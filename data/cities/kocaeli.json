@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-20T11:57:26.260960",
+  "updated_at": "2026-11-21T16:29:55.427454",
   "city": "Kocaeli",
   "slug": "kocaeli",
   "title": "TVF Kocaeli Genç & Yıldız Kızlar Süper Lig",
@@ -207,34 +207,34 @@
       {
         "rank": 3,
         "team": "Darıca Çınaraltı Gençlik ve Spor Kulübü U18",
-        "played": 9,
-        "won": 7,
+        "played": 10,
+        "won": 8,
         "lost": 2,
-        "points": 21,
-        "sets_won": 21,
+        "points": 24,
+        "sets_won": 24,
         "sets_lost": 9,
         "form": []
       },
       {
         "rank": 4,
         "team": "Darıca Yıldız Spor Kulübü U18",
-        "played": 9,
-        "won": 6,
+        "played": 10,
+        "won": 7,
         "lost": 3,
-        "points": 18,
-        "sets_won": 20,
-        "sets_lost": 9,
+        "points": 21,
+        "sets_won": 23,
+        "sets_lost": 10,
         "form": []
       },
       {
         "rank": 5,
         "team": "Dev Ay Spor Kulübü U18",
-        "played": 9,
+        "played": 10,
         "won": 5,
-        "lost": 4,
+        "lost": 5,
         "points": 15,
-        "sets_won": 18,
-        "sets_lost": 15,
+        "sets_won": 19,
+        "sets_lost": 18,
         "form": []
       },
       {
@@ -262,12 +262,12 @@
       {
         "rank": 8,
         "team": "Gebze Olimpik Spor Kulübü U18",
-        "played": 9,
+        "played": 10,
         "won": 3,
-        "lost": 6,
+        "lost": 7,
         "points": 10,
         "sets_won": 13,
-        "sets_lost": 19,
+        "sets_lost": 22,
         "form": []
       },
       {
@@ -6014,11 +6014,16 @@
       "match_no": "51",
       "home_team": "Darıca Yıldız Spor Kulübü U18",
       "away_team": "Dev Ay Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-23",
+        "24-26",
+        "25-19",
+        "25-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "415175",
@@ -6055,11 +6060,15 @@
       "match_no": "52",
       "home_team": "Darıca Çınaraltı Gençlik ve Spor Kulübü U18",
       "away_team": "Gebze Olimpik Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-15",
+        "25-15",
+        "25-14"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "415176",
@@ -6207,9 +6216,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-20T08:57:26.279982+00:00",
-  "last_success_at": "2026-11-20T08:57:26.279982+00:00",
-  "content_changed_at": "2026-11-20T08:57:26.279982+00:00",
+  "last_attempt_at": "2026-11-21T16:29:55.431519+00:00",
+  "last_success_at": "2026-11-21T16:29:55.431519+00:00",
+  "content_changed_at": "2026-11-21T16:29:55.431519+00:00",
   "volleybox_synced_matches": 132,
-  "volleybox_sync_updated_at": "2026-11-20T12:06:38.923254"
+  "volleybox_sync_updated_at": "2026-11-21T16:31:25.222177"
 }
