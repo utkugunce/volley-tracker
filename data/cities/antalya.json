@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T15:20:56.595760",
+  "updated_at": "2026-11-22T16:46:37.504688",
   "city": "Antalya",
   "slug": "antalya",
   "title": "TVF Antalya Genç & Yıldız Kızlar Süper Lig",
@@ -49,6 +49,17 @@
       },
       {
         "rank": 2,
+        "team": "Gazipaşa Gençlerbirliği Spor Kulübü U18",
+        "played": 6,
+        "won": 4,
+        "lost": 2,
+        "points": 12,
+        "sets_won": 14,
+        "sets_lost": 7,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Akdeniz Bilgi Spor Kulübü U18",
         "played": 4,
         "won": 3,
@@ -59,25 +70,14 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "Gazipaşa Gençlerbirliği Spor Kulübü U18",
-        "played": 5,
-        "won": 3,
-        "lost": 2,
-        "points": 9,
-        "sets_won": 11,
-        "sets_lost": 7,
-        "form": []
-      },
-      {
         "rank": 4,
         "team": "07 Zenit Spor Kulübü U18",
-        "played": 4,
+        "played": 5,
         "won": 2,
-        "lost": 2,
+        "lost": 3,
         "points": 6,
         "sets_won": 6,
-        "sets_lost": 7,
+        "sets_lost": 10,
         "form": []
       },
       {
@@ -399,23 +399,23 @@
       {
         "rank": 4,
         "team": "ON Hotels Erse Spor Kulübü U16",
-        "played": 4,
+        "played": 5,
         "won": 2,
-        "lost": 2,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 7,
+        "lost": 3,
+        "points": 7,
+        "sets_won": 8,
+        "sets_lost": 10,
         "form": []
       },
       {
         "rank": 5,
         "team": "Alanya Belediyespor U16",
-        "played": 4,
-        "won": 1,
+        "played": 5,
+        "won": 2,
         "lost": 3,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 9,
+        "points": 5,
+        "sets_won": 6,
+        "sets_lost": 11,
         "form": []
       },
       {
@@ -1219,11 +1219,15 @@
       "match_no": "18",
       "home_team": "Gazipaşa Gençlerbirliği Spor Kulübü U18",
       "away_team": "07 Zenit Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-8",
+        "27-25",
+        "25-22"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419842",
@@ -4697,11 +4701,17 @@
       "match_no": "13",
       "home_team": "Alanya Belediyespor U16",
       "away_team": "ON Hotels Erse Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "27-25",
+        "25-21",
+        "12-25",
+        "21-25",
+        "18-16"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419861",
@@ -4814,9 +4824,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-22T12:20:56.601675+00:00",
-  "last_success_at": "2026-11-22T12:20:56.601675+00:00",
-  "content_changed_at": "2026-11-22T12:20:56.601675+00:00",
+  "last_attempt_at": "2026-11-22T16:46:37.507846+00:00",
+  "last_success_at": "2026-11-22T16:46:37.507846+00:00",
+  "content_changed_at": "2026-11-22T16:46:37.507846+00:00",
   "volleybox_synced_matches": 97,
-  "volleybox_sync_updated_at": "2026-11-22T15:29:27.384358"
+  "volleybox_sync_updated_at": "2026-11-22T16:48:45.253666"
 }

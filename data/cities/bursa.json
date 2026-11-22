@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T15:20:58.131140",
+  "updated_at": "2026-11-22T16:46:45.299082",
   "city": "Bursa",
   "slug": "bursa",
   "title": "TVF Bursa Genç & Yıldız Kızlar Süper Lig",
@@ -400,11 +400,11 @@
       {
         "rank": 2,
         "team": "Bursa Osmangazi Belediye Spor",
-        "played": 4,
-        "won": 3,
+        "played": 5,
+        "won": 4,
         "lost": 1,
-        "points": 9,
-        "sets_won": 9,
+        "points": 12,
+        "sets_won": 12,
         "sets_lost": 4,
         "form": []
       },
@@ -444,12 +444,12 @@
       {
         "rank": 6,
         "team": "Mesut Kökel Spor Kulübü U16",
-        "played": 4,
+        "played": 5,
         "won": 0,
-        "lost": 4,
+        "lost": 5,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 12,
+        "sets_lost": 15,
         "form": []
       }
     ],
@@ -4178,11 +4178,15 @@
       "match_no": "15",
       "home_team": "Bursa Osmangazi Belediye Spor",
       "away_team": "Mesut Kökel Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-23",
+        "25-13",
+        "25-11"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419884",
@@ -5112,9 +5116,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-22T12:20:58.145192+00:00",
-  "last_success_at": "2026-11-22T12:20:58.145192+00:00",
-  "content_changed_at": "2026-11-22T12:20:58.145192+00:00",
+  "last_attempt_at": "2026-11-22T16:46:45.302670+00:00",
+  "last_success_at": "2026-11-22T16:46:45.302670+00:00",
+  "content_changed_at": "2026-11-22T16:46:45.302670+00:00",
   "volleybox_synced_matches": 101,
-  "volleybox_sync_updated_at": "2026-11-22T15:29:34.260554"
+  "volleybox_sync_updated_at": "2026-11-22T16:48:44.965624"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T15:21:29.298103",
+  "updated_at": "2026-11-22T16:47:23.682169",
   "city": "Samsun",
   "slug": "samsun",
   "title": "TVF Samsun Genç & Yıldız Kızlar Süper Lig",
@@ -91,23 +91,23 @@
       {
         "rank": 6,
         "team": "Samsun Büyükşehir Belediyesi Spor Kulübü U18",
-        "played": 5,
-        "won": 1,
+        "played": 6,
+        "won": 2,
         "lost": 4,
-        "points": 3,
-        "sets_won": 4,
-        "sets_lost": 12,
+        "points": 6,
+        "sets_won": 7,
+        "sets_lost": 13,
         "form": []
       },
       {
         "rank": 7,
         "team": "Samsun Gülizar-Hasan Yılmaz Spor Lisesi U18",
-        "played": 6,
+        "played": 7,
         "won": 1,
-        "lost": 5,
+        "lost": 6,
         "points": 3,
-        "sets_won": 4,
-        "sets_lost": 16,
+        "sets_won": 5,
+        "sets_lost": 19,
         "form": []
       },
       {
@@ -1273,11 +1273,16 @@
       "match_no": "24",
       "home_team": "Samsun Gülizar-Hasan Yılmaz Spor Lisesi U18",
       "away_team": "Samsun Büyükşehir Belediyesi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "18-25",
+        "16-25",
+        "26-24",
+        "17-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "402805",
@@ -2730,9 +2735,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-22T12:21:29.301846+00:00",
-  "last_success_at": "2026-11-22T12:21:29.301846+00:00",
-  "content_changed_at": "2026-11-22T12:21:29.301846+00:00",
+  "last_attempt_at": "2026-11-22T16:47:23.684300+00:00",
+  "last_success_at": "2026-11-22T16:47:23.684300+00:00",
+  "content_changed_at": "2026-11-22T16:47:23.684300+00:00",
   "volleybox_synced_matches": 56,
-  "volleybox_sync_updated_at": "2026-11-22T15:30:37.703307"
+  "volleybox_sync_updated_at": "2026-11-22T16:48:45.284311"
 }

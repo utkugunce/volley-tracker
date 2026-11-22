@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-20T11:57:35.838533",
+  "updated_at": "2026-11-22T16:47:13.682397",
   "city": "Ordu",
   "slug": "ordu",
   "title": "TVF Ordu Genç & Yıldız Kızlar Süper Lig",
@@ -30,56 +30,91 @@
       {
         "rank": 1,
         "team": "52 Çamlık Spor U18",
-        "played": 4,
-        "won": 4,
+        "played": 7,
+        "won": 7,
         "lost": 0,
-        "points": 12,
-        "sets_won": 12,
+        "points": 21,
+        "sets_won": 21,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
         "team": "Ordu Pars Spor U18",
-        "played": 4,
-        "won": 3,
-        "lost": 1,
-        "points": 9,
-        "sets_won": 9,
-        "sets_lost": 3,
+        "played": 6,
+        "won": 4,
+        "lost": 2,
+        "points": 12,
+        "sets_won": 12,
+        "sets_lost": 6,
         "form": []
       },
       {
         "rank": 3,
-        "team": "Ordu Academy Volley - B U18",
-        "played": 4,
-        "won": 1,
-        "lost": 3,
+        "team": "1921 Ordu Spor U18",
+        "played": 7,
+        "won": 2,
+        "lost": 5,
         "points": 4,
-        "sets_won": 5,
-        "sets_lost": 9,
+        "sets_won": 6,
+        "sets_lost": 19,
         "form": []
       },
       {
         "rank": 4,
         "team": "Ordu Academy Volley U18",
-        "played": 4,
-        "won": 1,
-        "lost": 3,
+        "played": 6,
+        "won": 2,
+        "lost": 4,
         "points": 3,
-        "sets_won": 5,
-        "sets_lost": 11,
+        "sets_won": 8,
+        "sets_lost": 14,
         "form": []
       },
       {
         "rank": 5,
-        "team": "1921 Ordu Spor U18",
-        "played": 4,
+        "team": "Ordu Academy Volley - B U18",
+        "played": 6,
         "won": 1,
-        "lost": 3,
-        "points": 2,
-        "sets_won": 3,
-        "sets_lost": 11,
+        "lost": 5,
+        "points": 5,
+        "sets_won": 7,
+        "sets_lost": 15,
+        "form": []
+      }
+    ],
+    "Genç Kızlar Süper Lig - Fatsa": [
+      {
+        "rank": 1,
+        "team": "Büyük Ata Ortaokulu Spor",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Efor Gelişim Okulları",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Fatsa Anadolu Lisesi Spor",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
         "form": []
       }
     ]
@@ -552,11 +587,15 @@
       "match_no": "11",
       "home_team": "Ordu Pars Spor U18",
       "away_team": "52 Çamlık Spor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "16-25",
+        "13-25",
+        "22-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420053",
@@ -593,11 +632,17 @@
       "match_no": "12",
       "home_team": "1921 Ordu Spor U18",
       "away_team": "Ordu Academy Volley - B U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "22-25",
+        "18-25",
+        "25-23",
+        "25-20",
+        "16-14"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420054",
@@ -634,11 +679,15 @@
       "match_no": "13",
       "home_team": "Ordu Academy Volley - B U18",
       "away_team": "Ordu Academy Volley U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "14-25",
+        "20-25",
+        "19-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420055",
@@ -675,11 +724,15 @@
       "match_no": "14",
       "home_team": "52 Çamlık Spor U18",
       "away_team": "1921 Ordu Spor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-7",
+        "25-10",
+        "25-7"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420056",
@@ -716,11 +769,15 @@
       "match_no": "15",
       "home_team": "1921 Ordu Spor U18",
       "away_team": "Ordu Pars Spor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "11-25",
+        "6-25",
+        "20-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420057",
@@ -757,11 +814,16 @@
       "match_no": "16",
       "home_team": "Ordu Academy Volley U18",
       "away_team": "52 Çamlık Spor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "0-25",
+        "0-25",
+        "0-25"
+      ],
+      "status": "finished",
+      "forfeit": true,
       "volleybox": {
         "synced": true,
         "match_id": "420058",
@@ -950,9 +1012,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-22T15:21:27.263389+03:00",
-  "last_success_at": "2026-11-20T08:57:35.888479+00:00",
-  "content_changed_at": "2026-11-20T08:57:35.888479+00:00",
+  "last_attempt_at": "2026-11-22T16:47:13.683208+00:00",
+  "last_success_at": "2026-11-22T16:47:13.683208+00:00",
+  "content_changed_at": "2026-11-22T16:47:13.683208+00:00",
   "volleybox_synced_matches": 20,
-  "volleybox_sync_updated_at": "2026-11-22T15:30:32.013870"
+  "volleybox_sync_updated_at": "2026-11-22T16:48:45.407008"
 }
