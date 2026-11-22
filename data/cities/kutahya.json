@@ -1439,18 +1439,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "420284",
+        "url": "https://women.volleybox.net/tr/kutahya-gelisim-akademi-43-spor-kulubu-u16-kutahya-genclik-ve-spor-l-mudurlugu-sk-u16-c420284",
+        "host_name": "Kütahya Gelişim Akademi 43 Spor Kulübü - B U16",
+        "guest_name": "Kütahya Gençlik ve Spor İl Müdürlüğü SK U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-11-27",
+        "vb_time": "19:00",
+        "vb_hall": "TOKİ 1000 Kişilik Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-27",
+          "vb_time": "19:00",
+          "vb_hall": "TOKİ 1000 Kişilik Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1555,18 +1562,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "420287",
+        "url": "https://women.volleybox.net/tr/kutahya-genclik-ve-spor-l-mudurlugu-sk-u16-kutahya-belediyespor-u16-c420287",
+        "host_name": "Kütahya Gençlik ve Spor İl Müdürlüğü SK U16",
+        "guest_name": "Kütahya Belediyespor - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-11-29",
+        "vb_time": "12:30",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-29",
+          "vb_time": "12:30",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1664,18 +1678,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "420291",
+        "url": "https://women.volleybox.net/tr/kutahya-genclik-ve-spor-l-mudurlugu-sk-u16-simav-seref-koleji-spor-kulubu-u16-c420291",
+        "host_name": "Kütahya Gençlik ve Spor İl Müdürlüğü SK U16",
+        "guest_name": "Simav Şeref Koleji Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-06",
+        "vb_time": "12:30",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": true,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": true,
+          "vb_date": "2026-12-06",
+          "vb_time": "12:30",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": "Salon Değişti (TVF: Toki 1000 Kişilik / VB: Kütahya Yeni Spor Salonu)"
         }
       }
     },
@@ -1862,18 +1883,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "421513",
+        "url": "https://women.volleybox.net/tr/kutahya-belediyespor-u16-tavsanl-belediyesi-spor-kulubu-b-u16-c421513",
+        "host_name": "Kütahya Belediyespor U16",
+        "guest_name": "Tavşanlı Belediyesi Spor Kulübü - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-11-28",
+        "vb_time": "14:30",
+        "vb_hall": "TOKİ 1000 Kişilik Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-28",
+          "vb_time": "14:30",
+          "vb_hall": "TOKİ 1000 Kişilik Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2209,6 +2237,6 @@
   "last_attempt_at": "2026-11-22T15:21:20.487353+03:00",
   "last_success_at": "2026-11-20T08:57:29.915093+00:00",
   "content_changed_at": "2026-11-20T08:57:29.915093+00:00",
-  "volleybox_synced_matches": 36,
-  "volleybox_sync_updated_at": "2026-11-22T15:30:26.152342"
+  "volleybox_synced_matches": 40,
+  "volleybox_sync_updated_at": "2026-11-22T16:27:11.941608"
 }
