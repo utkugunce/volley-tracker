@@ -307,4 +307,42 @@ describe("Açıklanacak salonlu maçların Girilmedi filtresinden hariç tutulma
     });
     expect(filteredAll).toHaveLength(2);
   });
+
+  it("geçmiş tarihli skorsuz maçları Girilmedi (unsynced) sayımından ve filtresinden çıkarır; skorlu veya bugün/gelecek maçları tutar", () => {
+    const pastUnscored: Match = {
+      ...announcedHallUnsyncedMatch,
+      id: "m-past-unscored",
+      date: "2026-11-17",
+    };
+    const pastScored: Match = {
+      ...announcedHallUnsyncedMatch,
+      id: "m-past-scored",
+      date: "2026-11-17",
+      home_score: 3,
+      away_score: 0,
+      status: "finished",
+    };
+    const todayUnscored: Match = {
+      ...announcedHallUnsyncedMatch,
+      id: "m-today-unscored",
+      date: "2026-11-18",
+    };
+
+    const matches = [pastUnscored, pastScored, todayUnscored];
+    const stats = computeVolleyboxStats(matches, "2026-11-18");
+    expect(stats.unsynced).toBe(2);
+
+    const filtered = filterFixtureMatches(matches, {
+      showOnlyFavorites: false,
+      favorites: [],
+      selectedCategory: "Tümü",
+      selectedDate: "all",
+      statusFilter: "all",
+      selectedHall: "Tümü",
+      searchQuery: "",
+      volleyboxFilter: "unsynced",
+      todayStr: "2026-11-18",
+    });
+    expect(filtered.map((m) => m.id)).toEqual(["m-past-scored", "m-today-unscored"]);
+  });
 });

@@ -1,5 +1,5 @@
 import type { Match, StandingItem } from "@/types/fixture";
-import { isUnannouncedHall } from "@/utils/dashboardFilters";
+import { isPastUnscoredMatch, isUnannouncedHall } from "@/utils/dashboardFilters";
 import { getMatchForfeitInfo } from "@/utils/forfeit";
 import { isMatchScored } from "@/utils/matchScoring";
 import { sameGroup } from "@/utils/standingsForm";
@@ -502,8 +502,7 @@ export function buildVolleyboxWorkbenchData(
 
     // Queue 3: Dated TVF matches not yet entered on Volleybox
     // (excluding unannounced halls and past-dated unscored matches)
-    const isPastUnscored = Boolean(hasValidDate && m.date && m.date < todayStr && !scored);
-    if (hasValidDate && !m.volleybox?.synced && !isUnannouncedHall(m.hall) && !isPastUnscored) {
+    if (hasValidDate && !m.volleybox?.synced && !isUnannouncedHall(m.hall) && !isPastUnscoredMatch(m, todayStr)) {
       unsynced.push(m);
     }
 

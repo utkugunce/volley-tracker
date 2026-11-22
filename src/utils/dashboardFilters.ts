@@ -54,6 +54,12 @@ export function isUnannouncedHall(hall?: string | null): boolean {
   return normalized.includes("açıklanacak") || normalized.includes("aciklanacak");
 }
 
+/** Geçmiş tarihli olup henüz skoru girilmemiş maçlar Volleybox'a girilemediği için Girilmedi filtresinden çıkarılır. */
+export function isPastUnscoredMatch(match: Match, todayStr?: string): boolean {
+  if (!match.date || match.date === "TBD" || !todayStr) return false;
+  return match.date < todayStr && !isMatchScored(match);
+}
+
 /** Volleybox senkronizasyon ve skor istatistikleri. */
 export function computeVolleyboxStats(matches: Match[], todayStr: string): VolleyboxStats {
   const validMatches = matches.filter((m) => m.date && m.date !== "TBD");
@@ -70,7 +76,9 @@ export function computeVolleyboxStats(matches: Match[], todayStr: string): Volle
   const discrepancy = syncedMatches.filter(
     (m) => m.volleybox?.discrepancy?.has_diff && !isMatchScored(m) && m.status !== "finished"
   ).length;
-  const unsynced = validMatches.filter((m) => !m.volleybox?.synced && !isUnannouncedHall(m.hall)).length;
+  const unsynced = validMatches.filter(
+    (m) => !m.volleybox?.synced && !isUnannouncedHall(m.hall) && !isPastUnscoredMatch(m, todayStr)
+  ).length;
   const percent = total > 0 ? Math.round((synced / total) * 100) : 0;
   return { total, synced, scored, unscored, unsynced, discrepancy, percent };
 }
@@ -154,7 +162,10 @@ export function filterFixtureMatches(matches: Match[], opts: FixtureFilterOption
     ) {
       return false;
     }
-    if (volleyboxFilter === "unsynced" && (m.volleybox?.synced || isUnannouncedHall(m.hall))) {
+    if (
+      volleyboxFilter === "unsynced" &&
+      (m.volleybox?.synced || isUnannouncedHall(m.hall) || isPastUnscoredMatch(m, todayStr))
+    ) {
       return false;
     }
 
@@ -226,7 +237,10 @@ export function filterResultMatches(matches: Match[], opts: ResultFilterOptions)
     if (volleyboxFilter === "scored" && (!m.volleybox?.synced || !m.volleybox?.has_score)) {
       return false;
     }
-    if (volleyboxFilter === "unsynced" && (m.volleybox?.synced || isUnannouncedHall(m.hall))) {
+    if (
+      volleyboxFilter === "unsynced" &&
+      (m.volleybox?.synced || isUnannouncedHall(m.hall) || isPastUnscoredMatch(m, todayStr))
+    ) {
       return false;
     }
     if (volleyboxFilter === "discrepancy") {
