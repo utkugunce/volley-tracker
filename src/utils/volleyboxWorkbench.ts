@@ -426,13 +426,23 @@ export function detectStandingsAnomalies(
   );
 }
 
+function getTodayIstanbulDateStr(): string {
+  return new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Europe/Istanbul",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(new Date());
+}
+
 /**
  * Classifies all TVF matches & standings into operator queues for Volleybox data entry.
  */
 export function buildVolleyboxWorkbenchData(
   matches: Match[],
   standings?: Record<string, StandingItem[]>,
-  defaultCity?: string
+  defaultCity?: string,
+  todayStr: string = getTodayIstanbulDateStr()
 ): VolleyboxWorkbenchData {
   const missingScores: Match[] = [];
   const discrepancies: Match[] = [];
@@ -490,8 +500,10 @@ export function buildVolleyboxWorkbenchData(
       discrepancies.push(m);
     }
 
-    // Queue 3: Dated TVF matches not yet entered on Volleybox (excluding unannounced halls)
-    if (hasValidDate && !m.volleybox?.synced && !isUnannouncedHall(m.hall)) {
+    // Queue 3: Dated TVF matches not yet entered on Volleybox
+    // (excluding unannounced halls and past-dated unscored matches)
+    const isPastUnscored = Boolean(hasValidDate && m.date && m.date < todayStr && !scored);
+    if (hasValidDate && !m.volleybox?.synced && !isUnannouncedHall(m.hall) && !isPastUnscored) {
       unsynced.push(m);
     }
 

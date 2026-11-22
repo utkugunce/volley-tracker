@@ -149,7 +149,7 @@ describe("volleyboxWorkbench utility", () => {
       }),
     ];
 
-    const result = buildVolleyboxWorkbenchData(matches);
+    const result = buildVolleyboxWorkbenchData(matches, undefined, undefined, "2026-10-20");
     expect(result.missingScores.map((m) => m.id)).toEqual(["m-missing-score"]);
     expect(result.discrepancies.map((m) => m.id)).toEqual(["m-disc"]);
     expect(result.unsynced.map((m) => m.id)).toEqual(["m-unsynced"]);
@@ -164,6 +164,42 @@ describe("volleyboxWorkbench utility", () => {
     expect(result.counts.totalValidMatches).toBe(3);
     expect(result.counts.syncedMatches).toBe(2);
     expect(result.counts.syncPercent).toBe(67);
+  });
+
+  it("buildVolleyboxWorkbenchData excludes past-dated unscored matches from unsynced while keeping scored and today/future matches", () => {
+    const matches: Match[] = [
+      makeMatch({
+        id: "past-unscored",
+        date: "2026-10-19",
+        volleybox: { synced: false },
+      }),
+      makeMatch({
+        id: "past-scored",
+        date: "2026-10-19",
+        status: "finished",
+        home_score: 3,
+        away_score: 1,
+        score: "3 - 1",
+        volleybox: { synced: false },
+      }),
+      makeMatch({
+        id: "today-unscored",
+        date: "2026-10-20",
+        volleybox: { synced: false },
+      }),
+      makeMatch({
+        id: "future-unscored",
+        date: "2026-10-21",
+        volleybox: { synced: false },
+      }),
+    ];
+
+    const result = buildVolleyboxWorkbenchData(matches, undefined, undefined, "2026-10-20");
+    expect(result.unsynced.map((m) => m.id)).toEqual([
+      "past-scored",
+      "today-unscored",
+      "future-unscored",
+    ]);
   });
 
   it("detectStandingsAnomalies flags forfeit groups and played/won mismatches", () => {
