@@ -119,6 +119,12 @@ def build_arena_lookup(data_dir: Path = DATA_DIR) -> Tuple[Dict[Tuple[str, str],
     return city_map, global_map
 
 
+ARENA_NAME_OVERRIDES: Dict[str, str] = {
+    "ahmetaytar": "Ahmet Aytar Spor Salonu",
+    "ahmet aytar": "Ahmet Aytar Spor Salonu",
+}
+
+
 def resolve_arena_name(
     raw_hall: str,
     city: str,
@@ -134,6 +140,8 @@ def resolve_arena_name(
         return city_arena_map[(c_norm, h_norm)]
     if h_norm in global_arena_map:
         return global_arena_map[h_norm]
+    if h_norm in ARENA_NAME_OVERRIDES:
+        return ARENA_NAME_OVERRIDES[h_norm]
     return clean
 
 
@@ -286,7 +294,7 @@ def build_excel_rows(
                 it.get("home_team", ""),
                 team_alias_map,
                 mappings_data=mappings_data,
-                age_group=age_group,
+                age_group=cat or age_group,
                 city_slug=c_slug,
                 direct_vb_id=it.get("home_vb_id"),
                 direct_vb_name=it.get("home_vb_name"),
@@ -295,7 +303,7 @@ def build_excel_rows(
                 it.get("away_team", ""),
                 team_alias_map,
                 mappings_data=mappings_data,
-                age_group=age_group,
+                age_group=cat or age_group,
                 city_slug=c_slug,
                 direct_vb_id=it.get("away_vb_id"),
                 direct_vb_name=it.get("away_vb_name"),

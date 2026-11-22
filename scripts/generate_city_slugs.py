@@ -40,6 +40,7 @@ HIDDEN_CITY_SLUGS = {
     "nigde",
     "erzurum",
     "isparta",
+    "elazig",
     "bayburt",
     "ardahan",
 }

@@ -104,6 +104,18 @@ function shouldReplaceMapping(existing: VolleyboxMapping | undefined, candidate:
   return specificity(candidate) > specificity(existing);
 }
 
+function isSecondTierLeague(item?: VolleyboxMapping): boolean {
+  const cat = (item?.internal_category || "").toLocaleLowerCase("tr-TR");
+  return cat.includes("1. lig");
+}
+
+function isCityCompatible(item: VolleyboxMapping | undefined, citySlug: string): boolean {
+  if (!item) return false;
+  if (!citySlug) return true;
+  const itemCity = normalizeCitySlug(item.city || item.city_slug);
+  return !itemCity || itemCity === citySlug || itemCity === "turkiye" || itemCity === "turkey";
+}
+
 export function buildVolleyboxMap(
   data: VolleyboxMappingsFile = mappingsJson as unknown as VolleyboxMappingsFile
 ): Map<string, VolleyboxMapping> {
@@ -155,13 +167,17 @@ export function buildVolleyboxMap(
 
       if (age) {
         const generalAgeKey = `${teamKey}::${age}`;
-        if (shouldReplaceMapping(map.get(generalAgeKey), item)) {
+        const existingAge = map.get(generalAgeKey);
+        const keepMainOverSecondTier = existingAge && !isSecondTierLeague(existingAge) && isSecondTierLeague(item);
+        if (!keepMainOverSecondTier && shouldReplaceMapping(existingAge, item)) {
           map.set(generalAgeKey, item);
         }
       }
 
-      // Genel takım adı fallback (verified olan önceliklidir)
-      if (shouldReplaceMapping(map.get(teamKey), item)) {
+      // Genel takım adı fallback (verified ve ana takım önceliklidir)
+      const existingGeneral = map.get(teamKey);
+      const keepMainGeneral = existingGeneral && !isSecondTierLeague(existingGeneral) && isSecondTierLeague(item);
+      if (!keepMainGeneral && shouldReplaceMapping(existingGeneral, item)) {
         map.set(teamKey, item);
       }
     }
@@ -219,18 +235,18 @@ export function getVolleyboxMapping(
       }
     }
 
-    // 2. Kategori bazlı genel eşleşmeler
+    // 2. Kategori bazlı genel eşleşmeler (farklı bir ille çelişmiyorsa)
     const directMatch = map.get(`${teamKey}::${rawCat}`);
-    if (directMatch) return directMatch;
+    if (isCityCompatible(directMatch, citySlug)) return directMatch;
 
     if (leaguePart) {
       const leagueMatch = map.get(`${teamKey}::${leaguePart}`);
-      if (leagueMatch) return leagueMatch;
+      if (isCityCompatible(leagueMatch, citySlug)) return leagueMatch;
     }
 
     if (age) {
       const ageMatch = map.get(`${teamKey}::${age}`);
-      if (ageMatch) return ageMatch;
+      if (isCityCompatible(ageMatch, citySlug)) return ageMatch;
     }
 
     // 3. Şehir bazlı genel eşleşme fallback (yaş kategorisi çelişmiyorsa)
@@ -248,17 +264,20 @@ export function getVolleyboxMapping(
     if (matchCity) return matchCity;
   }
 
-  // 4. Takım adıyla genel eşleşme fallback (yaş kategorisi çelişmiyorsa)
+  // 4. Takım adıyla genel eşleşme fallback (şehir ve yaş kategorisi çelişmiyorsa)
   const generalMatch = map.get(teamKey);
-  if (generalMatch && category) {
-    const age = extractAgeGroup(category);
-    const candAge = generalMatch.age_category?.toLowerCase() || extractAgeGroup(generalMatch.internal_category);
-    if (!age || !candAge || age === candAge) {
-      return generalMatch;
+  if (generalMatch && isCityCompatible(generalMatch, citySlug)) {
+    if (category) {
+      const age = extractAgeGroup(category);
+      const candAge = generalMatch.age_category?.toLowerCase() || extractAgeGroup(generalMatch.internal_category);
+      if (!age || !candAge || age === candAge) {
+        return generalMatch;
+      }
+      return undefined;
     }
-    return undefined;
+    return generalMatch;
   }
-  return generalMatch;
+  return undefined;
 }
 
 /**

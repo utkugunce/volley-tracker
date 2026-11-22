@@ -842,6 +842,58 @@ describe("volleybox utility", () => {
       expect(eryaman2?.matched_as).toBe("Eryaman Gelişim SK - B U18");
       expect(eryaman2?.volleybox_url).toBe("https://women.volleybox.net/eryaman-gelisim-sk-b-u18-t41729");
     });
+
+    it("resolves Ankara 1. Ligi and Süper Lig U18 teams without cross-league or cross-city collisions", () => {
+      const anadolu1 = getVolleyboxMapping("Anadolu Birlik", "Genç Kızlar 1. Ligi", undefined, "Ankara");
+      expect(anadolu1?.matched_as).toBe("Anadolu Birlik Spor Kulübü - B U18");
+      expect(anadolu1?.volleybox_url).toContain("t55580");
+
+      const karsiyaka1 = getVolleyboxMapping("Karşıyaka SK U18", "Genç Kızlar 1. Ligi", undefined, "Ankara");
+      expect(karsiyaka1?.matched_as).toBe("Karşıyaka Ankara SK - B U18");
+      expect(karsiyaka1?.volleybox_url).toContain("t55587");
+
+      const baskent1 = getVolleyboxMapping("Başkent Arma", "Genç Kızlar 1. Ligi", undefined, "Ankara");
+      expect(baskent1?.matched_as).toBe("Başkent Arma Spor - B U18");
+      expect(baskent1?.volleybox_url).toContain("t55599");
+
+      const anadoluSuper = getVolleyboxMapping("Anadolu Birlik", "Genç Kızlar Süper Lig", undefined, "Ankara");
+      expect(anadoluSuper?.matched_as).toBe("Anadolu Birlik Spor Kulübü U18");
+      expect(anadoluSuper?.volleybox_url).toContain("t54444");
+
+      const baskentSuper = getVolleyboxMapping("Başkent Arma", "Genç Kızlar Süper Lig", undefined, "Ankara");
+      expect(baskentSuper?.matched_as).toBe("Başkent Arma Spor U18");
+      expect(baskentSuper?.volleybox_url).toContain("t54445");
+
+      const izmirKarsiyaka = getVolleyboxMapping("Karşıyaka SK U18", "Genç Kızlar Süper Lig", undefined, "İzmir");
+      expect(izmirKarsiyaka?.matched_as).toBe("Karşıyaka SK U18");
+      expect(izmirKarsiyaka?.volleybox_url).toContain("t35869");
+
+      const izmirKarsiyaka1 = getVolleyboxMapping("Karşıyaka SK U18", "Genç Kızlar 1. Ligi", undefined, "İzmir");
+      expect(izmirKarsiyaka1?.matched_as).toBe("Karşıyaka SK - B U18");
+      expect(izmirKarsiyaka1?.volleybox_url).toContain("t53586");
+
+      const izege = getVolleyboxMapping("İZEGE Spor Kulübü - A U18", "Genç Kızlar 1. Ligi", undefined, "İzmir");
+      expect(izege?.matched_as).toBe("İZEGE Spor Kulübü U18");
+
+      const eczacibasiA = getVolleyboxMapping("Eczacıbaşı - A U16", "Yıldız Kızlar Süper Lig", undefined, "İstanbul");
+      expect(eczacibasiA?.matched_as).toBe("Eczacıbaşı U16");
+
+      const marmaraU18 = getVolleyboxMapping("Marmara Akademi Spor Kulübü U18", "Genç Kızlar Süper Lig", undefined, "İstanbul");
+      expect(marmaraU18?.matched_as).toBe("Marmara Akademi Atletik Spor Kulübü U18");
+
+      const parlaA = getVolleyboxMapping("Parla Voleybol Kulübü - A U16", "Yıldız Kızlar Süper Lig", undefined, "İzmir");
+      expect(parlaA?.matched_as).toBe("Parla Voleybol Kulübü U16");
+
+      const kutahyaGsim = getVolleyboxMapping("GENÇLİK SPOR İL MÜDÜRLÜĞÜ SPOR KULÜBÜ", "Yıldız Kızlar Süper Lig", undefined, "Kütahya");
+      expect(kutahyaGsim?.matched_as).toBe("Kütahya Gençlik ve Spor İl Müdürlüğü SK U16");
+      expect(kutahyaGsim?.volleybox_url).toContain("t56275");
+
+      const kutahyaBldA = getVolleyboxMapping("Kütahya Belediyespor A U16", "Yıldız Kızlar Süper Lig", undefined, "Kütahya");
+      expect(kutahyaBldA?.matched_as).toBe("Kütahya Belediyespor U16");
+
+      const tavsanliB = getVolleyboxMapping("Tavşanlı Belediyesi Spor Kulübü B U16", "Yıldız Kızlar Süper Lig", undefined, "Kütahya");
+      expect(tavsanliB?.matched_as).toBe("Tavşanlı Belediyesi Spor Kulübü - B U16");
+    });
   });
 });
 

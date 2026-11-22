@@ -84,6 +84,7 @@ EXCLUDED_SLUGS = {
     "nigde",     # Yalnızca kamu sporları turnuvası mevcut, resmi altyapı ligi yok
     "erzurum",   # Yalnızca kamu sporları turnuvası mevcut, resmi altyapı ligi yok
     "isparta",   # Genç ve yıldız kulüp turnuvası değil (Cumhuriyet Kupası)
+    "elazig",    # Yalnızca Midi Kızlar grubu mevcut, resmi U18/U16 ligi yok
     "bayburt",   # Verisi henüz açıklanmamış/boş il
     "ardahan",   # Verisi henüz açıklanmamış/boş il
 }

@@ -41,7 +41,6 @@ export const CITY_SLUGS: readonly string[] = [
   "diyarbakir",
   "duzce",
   "edirne",
-  "elazig",
   "erzincan",
   "eskisehir",
   "gaziantep",

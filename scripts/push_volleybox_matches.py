@@ -259,6 +259,8 @@ def build_tournament_lookup(mappings_data: Dict[str, Any]) -> Dict[str, str]:
     """2026/27 sezonu için (kategori, il) -> volleybox_url haritasını oluşturur."""
     lookup: Dict[str, str] = {}
     for l in mappings_data.get("leagues", []):
+        if l.get("confidence") == "broken":
+            continue
         season = (l.get("season") or "").strip()
         url = (l.get("volleybox_url") or "").strip()
         if not url or (season and season != "2026/27"):
@@ -419,6 +421,8 @@ def collect_unsynced_matches(
             cf = normalize_name(city_filter)
             if cf not in (normalize_name(city_name), normalize_name(city_slug), city_slug.lower()):
                 return
+        elif city_slug.lower() in {"adana", "kirikkale", "usak", "nigde", "erzurum", "isparta", "elazig", "bayburt", "ardahan"}:
+            return
 
         # İldeki turnuva bazlı normal grupları, yarı final ve finalleri önceden tespit et
         city_tourn_groups: Dict[str, set] = {}
@@ -598,12 +602,20 @@ _DIRECT_TEAM_MAP: Optional[Dict[str, Dict[str, Any]]] = None
 _CITY_SCOPED_MAP: Optional[Dict[str, List[Dict[str, Any]]]] = None
 
 
-def get_direct_team_maps(mappings_data: Dict[str, Any]) -> Tuple[Dict[str, Dict[str, Any]], Dict[str, List[Dict[str, Any]]]]:
+def _norm_cat_key(cat: str) -> str:
+    return re.sub(
+        r"\s+",
+        " ",
+        (cat or "").replace("İ", "i").replace("I", "ı").lower().replace("\u0307", "").split(" - ")[0],
+    ).strip()
+
+
+def get_direct_team_maps(mappings_data: Dict[str, Any]) -> Tuple[Dict[Any, Dict[str, Any]], Dict[str, List[Dict[str, Any]]]]:
     global _DIRECT_TEAM_MAP, _CITY_SCOPED_MAP
     if _DIRECT_TEAM_MAP is not None and _CITY_SCOPED_MAP is not None:
         return _DIRECT_TEAM_MAP, _CITY_SCOPED_MAP
 
-    direct_map: Dict[str, Dict[str, Any]] = {}
+    direct_map: Dict[Any, Dict[str, Any]] = {}
     city_map: Dict[str, List[Dict[str, Any]]] = {}
 
     for m in mappings_data.get("mappings", []):
@@ -615,6 +627,7 @@ def get_direct_team_maps(mappings_data: Dict[str, Any]) -> Tuple[Dict[str, Dict[
         label = m.get("matched_as") or m.get("internal_name") or ""
         c_raw = (m.get("city_slug") or m.get("city") or "").lower().strip()
         c_norm = re.sub(r"[^a-z0-9]", "", c_raw)
+        cat_norm = _norm_cat_key(m.get("internal_category") or "")
         age_cat = (m.get("age_category") or "").strip().lower()
         if not age_cat:
             if "u18" in label.lower():
@@ -626,6 +639,7 @@ def get_direct_team_maps(mappings_data: Dict[str, Any]) -> Tuple[Dict[str, Dict[
             "id": tid,
             "label": label,
             "city": c_norm,
+            "cat": cat_norm,
             "matched_as": label,
             "internal_name": m.get("internal_name") or "",
             "aliases": m.get("aliases") or [],
@@ -638,9 +652,18 @@ def get_direct_team_maps(mappings_data: Dict[str, Any]) -> Tuple[Dict[str, Dict[
         def register_direct(name_key: str):
             if not name_key:
                 return
+            if cat_norm and c_norm:
+                direct_map[(name_key, cat_norm, c_norm)] = entry
+            if cat_norm:
+                if not c_norm or (name_key, cat_norm) not in direct_map:
+                    direct_map[(name_key, cat_norm)] = entry
+            if age_cat and c_norm:
+                if "1. lig" not in cat_norm or (name_key, age_cat, c_norm) not in direct_map:
+                    direct_map[(name_key, age_cat, c_norm)] = entry
             if age_cat:
-                direct_map[(name_key, age_cat)] = entry
-            if name_key not in direct_map:
+                if (not c_norm and "1. lig" not in cat_norm) or (name_key, age_cat) not in direct_map:
+                    direct_map[(name_key, age_cat)] = entry
+            if name_key not in direct_map or (not c_norm and "1. lig" not in cat_norm):
                 direct_map[name_key] = entry
 
         register_direct(in_name)
@@ -736,14 +759,30 @@ def resolve_team_for_match(
             "turkey",
         ) or "ligi" in city_slug.lower()
 
-        # Doğrudan tam isim veya takma ad (O(1) lookup - yaş grubu öncelikli)
+        # Doğrudan tam isim veya takma ad (O(1) lookup - kategori + şehir + yaş grubu öncelikli)
         norm_age = "u16" if ("yıldız" in age_group.lower() or "u16" in age_group.lower()) else ("u18" if ("genç" in age_group.lower() or "u18" in age_group.lower()) else "")
-        d_hit = (direct_map.get((clean_tvf.lower(), norm_age)) if norm_age else None) or direct_map.get(clean_tvf.lower())
-        if d_hit:
+        norm_cat = _norm_cat_key(age_group)
+        clean_lower = clean_tvf.lower()
+        candidate_keys: List[Any] = []
+        if norm_cat and norm_c_slug:
+            candidate_keys.append((clean_lower, norm_cat, norm_c_slug))
+        if norm_cat:
+            candidate_keys.append((clean_lower, norm_cat))
+        if norm_age and norm_c_slug:
+            candidate_keys.append((clean_lower, norm_age, norm_c_slug))
+        if norm_age:
+            candidate_keys.append((clean_lower, norm_age))
+        candidate_keys.append(clean_lower)
+
+        for c_key in candidate_keys:
+            d_hit = direct_map.get(c_key)
+            if not d_hit:
+                continue
             d_city = d_hit.get("city", "")
             d_age = (d_hit.get("age_category") or "").lower()
             age_ok = not norm_age or not d_age or d_age == norm_age
-            if age_ok and (is_national_league or not norm_c_slug or not d_city or d_city == norm_c_slug or d_city == "turkiye"):
+            city_ok = is_national_league or not norm_c_slug or not d_city or d_city == norm_c_slug or d_city == "turkiye"
+            if age_ok and city_ok:
                 res = {"id": d_hit["id"], "label": d_hit["label"]}
                 if cache_key:
                     _RESOLVE_CACHE[cache_key] = res

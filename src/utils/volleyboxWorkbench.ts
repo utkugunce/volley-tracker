@@ -141,6 +141,7 @@ const CURATED_VOLLEYBOX_HALLS: Array<{ city?: string; keywords: string[]; vbName
   { city: "izmir", keywords: ["kınık", "kinik"], vbName: "Kınık Spor Salonu" },
   { city: "bursa", keywords: ["cengiz göllü", "cengiz gollu"], vbName: "TVF Cengiz Göllü Voleybol Salonu" },
   { city: "bursa", keywords: ["çekirge", "cekirge"], vbName: "Çekirge Spor Salonu" },
+  { city: "elazig", keywords: ["ahmetaytar", "ahmet aytar"], vbName: "Ahmet Aytar Spor Salonu" },
 ];
 
 function asciiFoldTr(text: string): string {
