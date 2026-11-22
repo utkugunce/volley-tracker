@@ -17,6 +17,7 @@
     "scrape:provinces": "python scripts/scrape_all_provinces.py",
     "sync:volleybox": "python scripts/sync_volleybox_matches.py",
     "push:volleybox": "python scripts/push_volleybox_matches.py",
+    "export:volleybox-excel": "python scripts/export_volleybox_excel.py",
     "check:bot": "python scripts/check_bot_health.py",
     "supabase:import": "node scripts/import_json_to_supabase.mjs",
     "supabase:check-roles": "node scripts/check_supabase_roles.mjs",

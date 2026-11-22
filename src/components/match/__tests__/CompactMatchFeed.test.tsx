@@ -90,7 +90,7 @@ describe("CompactMatchFeed keyboard navigation", () => {
 
     expect(screen.getByRole("link", { name: "Genç Kızlar (U18)" })).toHaveAttribute(
       "href",
-      "/lig/genc-kizlar-u18"
+      "/lig/genc-kizlar"
     );
   });
 

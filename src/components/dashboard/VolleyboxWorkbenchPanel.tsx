@@ -7,6 +7,7 @@ import {
   CheckCircle2,
   ClipboardCopy,
   Database,
+  Download,
   ExternalLink,
   ListChecks,
   Search,
@@ -16,14 +17,18 @@ import {
 import type { Match, StandingItem } from "@/types/fixture";
 import { getVolleyboxLeagueMapping } from "@/utils/volleybox";
 import {
+  buildVolleyboxExcelRows,
   buildVolleyboxWorkbenchData,
   formatMatchForVolleyboxCopy,
   formatSetScoresForVolleybox,
   getResolvedVolleyboxHallName,
   getResolvedVolleyboxTeamName,
   getVolleyboxTournamentMatchesUrl,
+  VOLLEYBOX_EXCEL_HEADERS,
+  VOLLEYBOX_EXCEL_MAX_ROWS,
   type VolleyboxQueueTab,
 } from "@/utils/volleyboxWorkbench";
+import { buildXlsxBytes, triggerXlsxDownload } from "@/utils/xlsxWriter";
 
 interface VolleyboxWorkbenchPanelProps {
   matches: Match[];
@@ -190,6 +195,39 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
   const visibleCount = Math.min(activeItems.length, visibleLimit);
   const hasMore = activeItems.length > visibleLimit;
 
+  const unsyncedExportMatches = useMemo(() => {
+    if (activeTab === "unsynced") {
+      return activeItems as Match[];
+    }
+    return workbench.unsynced;
+  }, [activeTab, activeItems, workbench.unsynced]);
+
+  const handleExportExcel = () => {
+    const { rows } = buildVolleyboxExcelRows(unsyncedExportMatches, matches, city);
+    if (rows.length === 0) return;
+
+    const today = new Date().toISOString().slice(0, 10);
+    const cityTag =
+      activeTab === "unsynced" && cityFilter !== "all"
+        ? `_${cityFilter.toLowerCase().replace(/[^a-z0-9]/g, "")}`
+        : "";
+    const totalParts = Math.ceil(rows.length / VOLLEYBOX_EXCEL_MAX_ROWS);
+
+    for (let i = 0; i < totalParts; i++) {
+      const slice = rows.slice(i * VOLLEYBOX_EXCEL_MAX_ROWS, (i + 1) * VOLLEYBOX_EXCEL_MAX_ROWS);
+      const bytes = buildXlsxBytes("Matches", VOLLEYBOX_EXCEL_HEADERS, slice);
+      const filename =
+        totalParts === 1
+          ? `volleybox_import${cityTag}_${today}.xlsx`
+          : `volleybox_import${cityTag}_${today}_part${i + 1}.xlsx`;
+      triggerXlsxDownload(filename, bytes);
+    }
+
+    setCopiedKey("excel-export");
+    if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
+    copyTimerRef.current = setTimeout(() => setCopiedKey(null), 2000);
+  };
+
   return (
     <section
       aria-label="Volleybox Operatör İş Kuyruğu"
@@ -210,7 +248,22 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
           </div>
         </div>
 
-        <div className="flex items-center gap-2 shrink-0">
+        <div className="flex items-center gap-2 shrink-0 flex-wrap">
+          {unsyncedExportMatches.length > 0 && (
+            <button
+              type="button"
+              onClick={handleExportExcel}
+              title="Volleybox Excel toplu maç yükleme şablonu (.xlsx) olarak indir (en fazla 200 maç/dosya)"
+              className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/35 text-[11px] font-bold transition-colors cursor-pointer"
+            >
+              {copiedKey === "excel-export" ? <Check size={12} /> : <Download size={12} />}
+              <span>
+                {copiedKey === "excel-export"
+                  ? "Excel İndirildi"
+                  : `Excel (.xlsx) İndir (${unsyncedExportMatches.length})`}
+              </span>
+            </button>
+          )}
           {isPartialData && onEnsureFullData && (
             <button
               type="button"

@@ -33,7 +33,7 @@ describe("User Provided Volleybox Team Mappings", () => {
     { name: "SEYDİŞEHİR CİMNASTİK", city: "Konya", category: "Genç Kızlar Süper Lig", expectedId: "t42727" },
     { name: "TÜRMAK SPOR", city: "Konya", category: "Genç Kızlar Süper Lig", expectedId: "t48579" },
     { name: "VAKIF AKADEMİ", city: "Konya", category: "Genç Kızlar Süper Lig", expectedId: "t42729" },
-    { name: "Nilüfer Belediyespor - B U16", city: "Bursa", category: "Yıldız Kızlar Süper Lig", expectedId: "t2202" },
+    { name: "Nilüfer Belediyespor - B U16", city: "Bursa", category: "Yıldız Kızlar Süper Lig", expectedId: "t54296" },
     { name: "Bursa Fethiye 1973 Spor Kulübü - B U16", city: "Bursa", category: "Yıldız Kızlar Süper Lig", expectedId: "t54290" },
     { name: "Nallıhan Belediyesi Çayırhan Spor Kulübü U18", city: "Ankara", category: "Genç Kızlar 1. Ligi", expectedId: "t55598" },
     { name: "Çayırhan", city: "Ankara", category: "Genç Kızlar 1. Ligi", expectedId: "t55598" },

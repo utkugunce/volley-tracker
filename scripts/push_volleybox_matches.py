@@ -741,7 +741,9 @@ def resolve_team_for_match(
         d_hit = (direct_map.get((clean_tvf.lower(), norm_age)) if norm_age else None) or direct_map.get(clean_tvf.lower())
         if d_hit:
             d_city = d_hit.get("city", "")
-            if is_national_league or not norm_c_slug or not d_city or d_city == norm_c_slug or d_city == "turkiye":
+            d_age = (d_hit.get("age_category") or "").lower()
+            age_ok = not norm_age or not d_age or d_age == norm_age
+            if age_ok and (is_national_league or not norm_c_slug or not d_city or d_city == norm_c_slug or d_city == "turkiye"):
                 res = {"id": d_hit["id"], "label": d_hit["label"]}
                 if cache_key:
                     _RESOLVE_CACHE[cache_key] = res
@@ -750,14 +752,22 @@ def resolve_team_for_match(
         # Doğrudan eşleşmediyse, sadece ilgili şehrin takımlarını tara
         search_pool = mappings_data.get("mappings", []) if is_national_league or not norm_c_slug else [e["raw_mapping"] for e in city_map.get(norm_c_slug, [])]
 
-        is_u18 = "genç" in age_group.lower() or "u18" in age_group.lower()
-        is_u16 = "yıldız" in age_group.lower() or "u16" in age_group.lower()
+        is_u18 = norm_age == "u18"
+        is_u16 = norm_age == "u16"
         best_opt = None
         best_score = 0
 
         for m in search_pool:
             in_name = (m.get("internal_name") or "").strip()
             matched_as = (m.get("matched_as") or "").strip()
+            m_age = (m.get("age_category") or "").strip().lower()
+            if not m_age:
+                if "u18" in matched_as.lower():
+                    m_age = "u18"
+                elif "u16" in matched_as.lower():
+                    m_age = "u16"
+            if norm_age and m_age in ("u18", "u16") and m_age != norm_age:
+                continue
             aliases = m.get("aliases") or []
             url = m.get("volleybox_url") or ""
             mat = re.search(r"[-/]t(\d+)", url)

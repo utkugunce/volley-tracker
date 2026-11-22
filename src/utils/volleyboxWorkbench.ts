@@ -6,6 +6,7 @@ import { sameGroup } from "@/utils/standingsForm";
 import { parseStandingKey } from "@/utils/standingsParsing";
 import { trIncludes, trLower } from "@/utils/turkishLocale";
 import { getVolleyboxLeagueMapping, getVolleyboxMapping } from "@/utils/volleybox";
+import type { XlsxCellValue } from "@/utils/xlsxWriter";
 
 export type VolleyboxQueueTab =
   | "missing_scores"
@@ -529,4 +530,256 @@ export function buildVolleyboxWorkbenchData(
     standingsAnomalies,
     counts,
   };
+}
+
+export const VOLLEYBOX_EXCEL_HEADERS = [
+  "Gender",
+  "Date",
+  "Time",
+  "Tournament",
+  "Round",
+  "Home team",
+  "Away team",
+  "Home sets",
+  "Away sets",
+  "Arena",
+] as const;
+
+export const VOLLEYBOX_EXCEL_MAX_ROWS = 200;
+
+/**
+ * Strips the trailing season suffix (e.g. " 2026/27") from a Volleybox league mapping name,
+ * matching Volleybox's Excel import requirement where season is inferred from Date.
+ */
+export function getVolleyboxTournamentName(category?: string, city?: string): string {
+  if (!category || !category.trim()) return "";
+  const mapping = getVolleyboxLeagueMapping(category, city);
+  const raw = (mapping?.matched_as || "").trim();
+  return raw.replace(/\s+20\d{2}\/\d{2}$/, "").trim();
+}
+
+function vbOrdinal(n: number): string {
+  if (n === 12) return "12nd";
+  if (n === 13) return "13rd";
+  if (n % 100 >= 11 && n % 100 <= 13) return `${n}th`;
+  const last = n % 10;
+  if (last === 1) return `${n}st`;
+  if (last === 2) return `${n}nd`;
+  if (last === 3) return `${n}rd`;
+  return `${n}th`;
+}
+
+/**
+ * Maps a TVF group/stage label to an exact option from Volleybox's official Round dropdown.
+ */
+export function mapGroupToVolleyboxRound(
+  group?: string,
+  category?: string,
+  isSingleGroup = false
+): string {
+  const raw = (group || "").trim();
+  const grpLower = trLower(raw);
+  const catLower = trLower(category || "");
+
+  const weekMatch = grpLower.match(/\b(\d+)\s*\.?\s*(?:hafta|round)\b/);
+  if (
+    weekMatch &&
+    (catLower.includes("sultanlar") || catLower.includes("kadınlar") || catLower.includes("kadinlar") || grpLower.includes("hafta"))
+  ) {
+    return `regular season - ${vbOrdinal(Number(weekMatch[1]))} round`;
+  }
+
+  if (/\b(?:yar[ıi]\s*final|semi[\s-]*final)\b/.test(grpLower)) {
+    const letterMatch = grpLower.match(/\b([a-e])\b(?:\s*grub[uı]?)?$/) || grpLower.match(/\b([a-e])\s+grub/);
+    if (letterMatch) return `Semi Final - Group ${letterMatch[1].toUpperCase()}`;
+    const numMatch = grpLower.match(/\b([1-4])\s*\.?\s*(?:grup)?/);
+    if (numMatch) return `Semi Final - Group ${numMatch[1]}`;
+    return "Semi Final";
+  }
+
+  if (/\b(?:3\.?\s*l[üu]k|3\s*[-/]\s*4|third\s*place|[üu][çc][üu]nc[üu]l[üu]k)\b/.test(grpLower)) {
+    return "3rd place match";
+  }
+
+  if (/\bfinal\b/.test(grpLower)) {
+    const letterMatch = grpLower.match(/\b([a-e])\s*\.?\s*(?:grup)?/);
+    if (letterMatch && ["A", "B", "E"].includes(letterMatch[1].toUpperCase())) {
+      return `Final - Group ${letterMatch[1].toUpperCase()}`;
+    }
+    const numMatch = grpLower.match(/\b(\d+)\s*\.?\s*grup/);
+    if (numMatch) return `Final - Group ${numMatch[1]}`;
+    if (grpLower.includes("grup") || grpLower.includes("grub") || grpLower.includes("round")) return "Final Round";
+    return "final";
+  }
+
+  if (/play[\s-]*off/.test(grpLower)) {
+    const letterMatch = grpLower.match(/\b([a-p])\s*\.?\s*(?:grup)?/);
+    if (letterMatch) return `Playoff Group ${letterMatch[1].toUpperCase()}`;
+    return "Play-Off";
+  }
+
+  if (isSingleGroup || !raw || grpLower === "gruplar" || grpLower === "tek grup" || grpLower === "normal sezon") {
+    return "1st round";
+  }
+
+  const grpLetterMatch = grpLower.match(/^([a-x])\s*(?:grubu|grup)?$/) || grpLower.match(/\b([a-x])\s+grubu?\b/);
+  if (grpLetterMatch) {
+    return `Group ${grpLetterMatch[1].toUpperCase()}`;
+  }
+
+  const grpNumMatch = grpLower.match(/^(\d+)\s*\.?\s*(?:grup|grubu)?$/);
+  if (grpNumMatch) {
+    const num = Number(grpNumMatch[1]);
+    if (num >= 1 && num <= 64) return `Group ${num}`;
+  }
+
+  return "1st round";
+}
+
+function formatExcelTime(rawTime?: string | null): string | null {
+  const t = (rawTime || "").trim();
+  if (!t || t === "--:--" || t === "TBD" || t === "-") return null;
+  const hm = t.match(/^(\d{1,2}):(\d{2})$/);
+  if (hm) return `${hm[1].padStart(2, "0")}:${hm[2]}:00`;
+  const hms = t.match(/^(\d{1,2}):(\d{2}):(\d{2})$/);
+  if (hms) return `${hms[1].padStart(2, "0")}:${hms[2]}:${hms[3]}`;
+  return null;
+}
+
+/**
+ * Builds verified (city, rawHall) -> vb_hall and global rawHall -> vb_hall lookups
+ * from already-synced Volleybox matches, falling back to curated hall resolution.
+ */
+function buildArenaResolver(allMatches: Match[], defaultCity?: string) {
+  const cityCounts = new Map<string, Map<string, number>>();
+  const globalCounts = new Map<string, Map<string, number>>();
+
+  for (const m of allMatches) {
+    const vbHall = m.volleybox?.vb_hall?.trim();
+    const rawHall = m.hall?.trim();
+    if (!vbHall || !rawHall) continue;
+    const cityKey = trLower((m.city || defaultCity || "").trim());
+    const hallKey = trLower(rawHall);
+    const ck = `${cityKey}:::${hallKey}`;
+
+    if (!cityCounts.has(ck)) cityCounts.set(ck, new Map());
+    const cMap = cityCounts.get(ck)!;
+    cMap.set(vbHall, (cMap.get(vbHall) || 0) + 1);
+
+    if (!globalCounts.has(hallKey)) globalCounts.set(hallKey, new Map());
+    const gMap = globalCounts.get(hallKey)!;
+    gMap.set(vbHall, (gMap.get(vbHall) || 0) + 1);
+  }
+
+  const pickBest = (counts?: Map<string, number>): string | null => {
+    if (!counts || counts.size === 0) return null;
+    let bestName: string | null = null;
+    let bestCount = -1;
+    for (const [name, cnt] of counts.entries()) {
+      if (cnt > bestCount) {
+        bestName = name;
+        bestCount = cnt;
+      }
+    }
+    return bestName;
+  };
+
+  return (rawHall?: string, city?: string): string => {
+    const clean = (rawHall || "").trim();
+    if (!clean) return "";
+    const hallKey = trLower(clean);
+    const cityKey = trLower((city || "").trim());
+    return (
+      pickBest(cityCounts.get(`${cityKey}:::${hallKey}`)) ||
+      pickBest(globalCounts.get(hallKey)) ||
+      getResolvedVolleyboxHallName(clean, city)
+    );
+  };
+}
+
+/**
+ * Converts unsynced matches into Volleybox Excel template rows ("Matches" sheet).
+ * Matches without a known Volleybox tournament name are skipped and counted.
+ */
+export function buildVolleyboxExcelRows(
+  unsyncedMatches: Match[],
+  allMatches: Match[],
+  defaultCity?: string
+): { rows: XlsxCellValue[][]; skippedCount: number } {
+  const resolveArena = buildArenaResolver(allMatches, defaultCity);
+
+  // Detect single-group tournaments so Round maps to "1st round"
+  const groupsByTournament = new Map<string, Set<string>>();
+  for (const m of allMatches) {
+    const c = m.city || defaultCity || "";
+    const cat = m.category || "";
+    const key = `${trLower(c)}:::${trLower(cat)}`;
+    if (!groupsByTournament.has(key)) groupsByTournament.set(key, new Set());
+    if (m.group && m.group.trim()) {
+      groupsByTournament.get(key)!.add(trLower(m.group.trim()));
+    }
+  }
+
+  const rows: XlsxCellValue[][] = [];
+  let skippedCount = 0;
+
+  for (const m of unsyncedMatches) {
+    const effectiveCity = m.city || defaultCity || "";
+    const effectiveCat = m.category || "Genç Kızlar Süper Lig";
+    const tournament = getVolleyboxTournamentName(effectiveCat, effectiveCity);
+    if (!tournament) {
+      skippedCount += 1;
+      continue;
+    }
+
+    const tournGroups = groupsByTournament.get(`${trLower(effectiveCity)}:::${trLower(effectiveCat)}`);
+    const isSingleGroup =
+      !tournGroups ||
+      tournGroups.size <= 1 ||
+      Array.from(tournGroups).some((g) => g.includes("tek")) ||
+      trLower(effectiveCity).includes("kırklareli") ||
+      trLower(effectiveCity).includes("kirklareli");
+
+    const homeTeam = getResolvedVolleyboxTeamName(m.home_team, effectiveCat, effectiveCity);
+    const awayTeam = getResolvedVolleyboxTeamName(m.away_team, effectiveCat, effectiveCity);
+    const round = mapGroupToVolleyboxRound(m.group, effectiveCat, isSingleGroup);
+    const arena = resolveArena(m.hall, effectiveCity);
+
+    let homeSets: number | null = null;
+    let awaySets: number | null = null;
+    if (
+      m.home_score !== null &&
+      m.home_score !== undefined &&
+      m.away_score !== null &&
+      m.away_score !== undefined &&
+      (m.home_score > 0 || m.away_score > 0)
+    ) {
+      homeSets = m.home_score;
+      awaySets = m.away_score;
+    } else if (isMatchScored(m)) {
+      const forfeit = getMatchForfeitInfo(m);
+      if (forfeit.isForfeit && forfeit.winner === "home") {
+        homeSets = 3;
+        awaySets = 0;
+      } else if (forfeit.isForfeit && forfeit.winner === "away") {
+        homeSets = 0;
+        awaySets = 3;
+      }
+    }
+
+    rows.push([
+      "Women",
+      m.date,
+      formatExcelTime(m.time),
+      tournament,
+      round,
+      homeTeam,
+      awayTeam,
+      homeSets,
+      awaySets,
+      arena,
+    ]);
+  }
+
+  return { rows, skippedCount };
 }

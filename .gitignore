@@ -58,6 +58,7 @@ wheels/
 .pytest_cache/
 .venv
 venv/
+data/exports/
 ENV/
 
 # OS
