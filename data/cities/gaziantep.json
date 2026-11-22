@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-20T11:56:58.031930",
+  "updated_at": "2026-11-22T15:21:03.736228",
   "city": "Gaziantep",
   "slug": "gaziantep",
   "title": "TVF Gaziantep Genç & Yıldız Kızlar Süper Lig",
@@ -30,28 +30,39 @@
     "Genç Kızlar Süper Lig - 1. Grup": [
       {
         "rank": 1,
-        "team": "Anadolugücü Spor Kulübü U18",
-        "played": 5,
-        "won": 3,
-        "lost": 2,
-        "points": 10,
-        "sets_won": 11,
-        "sets_lost": 7,
-        "form": []
-      },
-      {
-        "rank": 2,
         "team": "Gaziantep Büyükşehir Belediyespor U18",
-        "played": 3,
-        "won": 3,
+        "played": 4,
+        "won": 4,
         "lost": 0,
-        "points": 8,
-        "sets_won": 9,
+        "points": 11,
+        "sets_won": 12,
         "sets_lost": 4,
         "form": []
       },
       {
+        "rank": 2,
+        "team": "Anadolugücü Spor Kulübü U18",
+        "played": 6,
+        "won": 3,
+        "lost": 3,
+        "points": 10,
+        "sets_won": 11,
+        "sets_lost": 10,
+        "form": []
+      },
+      {
         "rank": 3,
+        "team": "Zeugma Spor Kulübü U18",
+        "played": 3,
+        "won": 3,
+        "lost": 0,
+        "points": 9,
+        "sets_won": 9,
+        "sets_lost": 1,
+        "form": []
+      },
+      {
+        "rank": 4,
         "team": "Merinos SK U18",
         "played": 2,
         "won": 2,
@@ -62,7 +73,7 @@
         "form": []
       },
       {
-        "rank": 4,
+        "rank": 5,
         "team": "Antepia Spor Kulübü U18",
         "played": 2,
         "won": 2,
@@ -70,17 +81,6 @@
         "points": 6,
         "sets_won": 6,
         "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "Zeugma Spor Kulübü U18",
-        "played": 2,
-        "won": 2,
-        "lost": 0,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 1,
         "form": []
       },
       {
@@ -108,12 +108,12 @@
       {
         "rank": 8,
         "team": "Av. Mahmut Düşün MTAL U18",
-        "played": 5,
+        "played": 6,
         "won": 0,
-        "lost": 5,
+        "lost": 6,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 15,
+        "sets_lost": 18,
         "form": []
       }
     ],
@@ -121,16 +121,27 @@
       {
         "rank": 1,
         "team": "Zeugma Spor Kulübü U16",
-        "played": 3,
-        "won": 3,
+        "played": 5,
+        "won": 5,
         "lost": 0,
-        "points": 8,
-        "sets_won": 9,
+        "points": 14,
+        "sets_won": 15,
         "sets_lost": 2,
         "form": []
       },
       {
         "rank": 2,
+        "team": "Antepia Spor Kulübü U16",
+        "played": 3,
+        "won": 2,
+        "lost": 1,
+        "points": 7,
+        "sets_won": 8,
+        "sets_lost": 4,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Merinos SK U16",
         "played": 2,
         "won": 2,
@@ -141,7 +152,7 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 4,
         "team": "Anadolugücü Spor Kulübü U16",
         "played": 2,
         "won": 2,
@@ -152,36 +163,25 @@
         "form": []
       },
       {
-        "rank": 4,
-        "team": "Antepia Spor Kulübü U16",
-        "played": 2,
-        "won": 1,
-        "lost": 1,
-        "points": 4,
-        "sets_won": 5,
-        "sets_lost": 3,
-        "form": []
-      },
-      {
         "rank": 5,
         "team": "Zeugma Spor Kulübü - B U16",
-        "played": 2,
-        "won": 1,
+        "played": 3,
+        "won": 2,
         "lost": 1,
-        "points": 3,
-        "sets_won": 3,
+        "points": 6,
+        "sets_won": 6,
         "sets_lost": 3,
         "form": []
       },
       {
         "rank": 6,
         "team": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U16",
-        "played": 3,
+        "played": 6,
         "won": 1,
-        "lost": 2,
+        "lost": 5,
         "points": 3,
-        "sets_won": 4,
-        "sets_lost": 7,
+        "sets_won": 5,
+        "sets_lost": 16,
         "form": []
       },
       {
@@ -198,12 +198,12 @@
       {
         "rank": 8,
         "team": "Doğuş27 Spor Kulübü U16",
-        "played": 4,
+        "played": 5,
         "won": 0,
-        "lost": 4,
+        "lost": 5,
         "points": 1,
         "sets_won": 3,
-        "sets_lost": 12,
+        "sets_lost": 15,
         "form": []
       },
       {
@@ -915,11 +915,15 @@
       "match_no": "16",
       "home_team": "Gaziantep Büyükşehir Belediyespor U18",
       "away_team": "Av. Mahmut Düşün MTAL U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-13",
+        "25-22",
+        "25-12"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419905",
@@ -956,11 +960,15 @@
       "match_no": "17",
       "home_team": "Anadolugücü Spor Kulübü U18",
       "away_team": "Zeugma Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "21-25",
+        "16-25",
+        "16-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419906",
@@ -1581,11 +1589,15 @@
       "match_no": "12",
       "home_team": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U16",
       "away_team": "Zeugma Spor Kulübü - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "14-25",
+        "12-25",
+        "22-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419913",
@@ -1622,11 +1634,15 @@
       "match_no": "13",
       "home_team": "Doğuş27 Spor Kulübü U16",
       "away_team": "Zeugma Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "9-25",
+        "9-25",
+        "15-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419914",
@@ -1663,11 +1679,16 @@
       "match_no": "14",
       "home_team": "Antepia Spor Kulübü U16",
       "away_team": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "20-25",
+        "25-15",
+        "25-17",
+        "25-19"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419915",
@@ -1704,11 +1725,15 @@
       "match_no": "15",
       "home_team": "Zeugma Spor Kulübü U16",
       "away_team": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-11",
+        "25-18",
+        "25-13"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419916",
@@ -1938,9 +1963,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-20T08:56:58.038708+00:00",
-  "last_success_at": "2026-11-20T08:56:58.038708+00:00",
-  "content_changed_at": "2026-11-20T08:56:58.038708+00:00",
+  "last_attempt_at": "2026-11-22T12:21:03.817777+00:00",
+  "last_success_at": "2026-11-22T12:21:03.817777+00:00",
+  "content_changed_at": "2026-11-22T12:21:03.817777+00:00",
   "volleybox_synced_matches": 39,
-  "volleybox_sync_updated_at": "2026-11-20T12:05:37.157817"
+  "volleybox_sync_updated_at": "2026-11-22T15:29:40.215190"
 }

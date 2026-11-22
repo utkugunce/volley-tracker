@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-20T11:57:51.501835",
+  "updated_at": "2026-11-22T15:21:38.730068",
   "city": "Aksaray",
   "slug": "aksaray",
   "title": "TVF Aksaray Genç & Yıldız Kızlar Süper Lig",
@@ -1381,25 +1381,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "420794",
+        "url": "https://women.volleybox.net/tr/aksaray-egitim-futbol-spor-kulubu-u18-eskil-tuzgolu-spor-kulubu-u18-c420794",
+        "host_name": "Aksaray Eğitim Futbol Spor Kulübü U18",
+        "guest_name": "Eskil Tuzgölü Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-11-22",
+        "vb_time": "11:30",
+        "vb_hall": "Aksaray Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-22",
+          "vb_time": "11:30",
+          "vb_hall": "Aksaray Merkez Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-11-20T08:57:51.507982+00:00",
-  "last_success_at": "2026-11-20T08:57:51.507982+00:00",
-  "content_changed_at": "2026-11-20T08:57:51.507982+00:00",
-  "volleybox_synced_matches": 26,
-  "volleybox_sync_updated_at": "2026-11-20T12:05:00.022838"
+  "last_attempt_at": "2026-11-22T12:21:38.739043+00:00",
+  "last_success_at": "2026-11-22T12:21:38.739043+00:00",
+  "content_changed_at": "2026-11-22T12:21:38.739043+00:00",
+  "volleybox_synced_matches": 27,
+  "volleybox_sync_updated_at": "2026-11-22T15:29:07.519323"
 }

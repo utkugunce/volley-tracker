@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-18T19:02:17.360439",
+  "updated_at": "2026-11-22T15:21:12.016578",
   "city": "Kırklareli",
   "slug": "kirklareli",
   "title": "TVF Kırklareli Genç & Yıldız Kızlar Süper Lig",
@@ -34,16 +34,27 @@
       {
         "rank": 1,
         "team": "Lüleburgaz Akademi Spor U18",
-        "played": 2,
-        "won": 2,
+        "played": 3,
+        "won": 3,
         "lost": 0,
-        "points": 6,
-        "sets_won": 6,
+        "points": 9,
+        "sets_won": 9,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
+        "team": "Kırklareli Gençlik Spor Kulübü U18",
+        "played": 2,
+        "won": 2,
+        "lost": 0,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 1,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Lüleburgaz Akım Koleji SK U18",
         "played": 3,
         "won": 2,
@@ -54,25 +65,14 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 4,
         "team": "Lüleburgaz Akademi Spor - D U18",
-        "played": 3,
+        "played": 4,
         "won": 2,
-        "lost": 1,
+        "lost": 2,
         "points": 6,
         "sets_won": 6,
-        "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "Kırklareli Gençlik Spor Kulübü U18",
-        "played": 1,
-        "won": 1,
-        "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 1,
+        "sets_lost": 6,
         "form": []
       },
       {
@@ -89,12 +89,12 @@
       {
         "rank": 6,
         "team": "Lüleburgaz Akademi Spor - B U18",
-        "played": 3,
+        "played": 4,
         "won": 0,
-        "lost": 3,
+        "lost": 4,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 9,
+        "sets_lost": 12,
         "form": []
       }
     ],
@@ -541,11 +541,15 @@
       "match_no": "8",
       "home_team": "Lüleburgaz Akademi Spor - B U18",
       "away_team": "Kırklareli Gençlik Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "10-25",
+        "5-25",
+        "6-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "415803",
@@ -582,11 +586,15 @@
       "match_no": "9",
       "home_team": "Lüleburgaz Akademi Spor - D U18",
       "away_team": "Lüleburgaz Akademi Spor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "22-25",
+        "14-25",
+        "23-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "415804",
@@ -2620,9 +2628,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-20T11:57:23.941396+03:00",
-  "last_success_at": "2026-11-18T16:02:17.363044+00:00",
-  "content_changed_at": "2026-11-18T16:02:17.363044+00:00",
+  "last_attempt_at": "2026-11-22T12:21:12.049880+00:00",
+  "last_success_at": "2026-11-22T12:21:12.049880+00:00",
+  "content_changed_at": "2026-11-22T12:21:12.049880+00:00",
   "volleybox_synced_matches": 58,
-  "volleybox_sync_updated_at": "2026-11-20T12:06:23.615419"
+  "volleybox_sync_updated_at": "2026-11-22T15:30:13.136486"
 }

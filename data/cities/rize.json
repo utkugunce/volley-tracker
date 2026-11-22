@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-20T11:57:37.338655",
+  "updated_at": "2026-11-22T15:21:23.147062",
   "city": "Rize",
   "slug": "rize",
   "title": "TVF Rize Genç & Yıldız Kızlar Süper Lig",
@@ -40,46 +40,46 @@
       },
       {
         "rank": 2,
-        "team": "Kurtözü Spor Kulübü U18",
-        "played": 1,
-        "won": 1,
-        "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 3,
         "team": "Rize DNZ Spor Kulübü U18",
-        "played": 2,
-        "won": 1,
+        "played": 3,
+        "won": 2,
         "lost": 1,
-        "points": 2,
-        "sets_won": 3,
+        "points": 5,
+        "sets_won": 6,
         "sets_lost": 5,
         "form": []
       },
       {
-        "rank": 4,
+        "rank": 3,
         "team": "Fındıklı 1974 Spor Kulübü",
-        "played": 1,
-        "won": 0,
+        "played": 2,
+        "won": 1,
         "lost": 1,
-        "points": 1,
-        "sets_won": 2,
+        "points": 4,
+        "sets_won": 5,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Kurtözü Spor Kulübü U18",
+        "played": 2,
+        "won": 1,
+        "lost": 1,
+        "points": 3,
+        "sets_won": 3,
         "sets_lost": 3,
         "form": []
       },
       {
         "rank": 5,
         "team": "Çayeli Gençlik Ve Spor İlçe Müdürlüğü SK U18",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       }
     ],
@@ -370,11 +370,15 @@
       "match_no": "5",
       "home_team": "Rize DNZ Spor Kulübü U18",
       "away_team": "Çayeli Gençlik Ve Spor İlçe Müdürlüğü SK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-13",
+        "25-10",
+        "25-19"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420211",
@@ -411,11 +415,15 @@
       "match_no": "6",
       "home_team": "Kurtözü Spor Kulübü U18",
       "away_team": "Fındıklı 1974 Spor Kulübü",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "19-25",
+        "21-25",
+        "26-28"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420212",
@@ -1752,9 +1760,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-20T08:57:37.354030+00:00",
-  "last_success_at": "2026-11-20T08:57:37.354030+00:00",
-  "content_changed_at": "2026-11-20T08:57:37.354030+00:00",
+  "last_attempt_at": "2026-11-22T12:21:23.155215+00:00",
+  "last_success_at": "2026-11-22T12:21:23.155215+00:00",
+  "content_changed_at": "2026-11-22T12:21:23.155215+00:00",
   "volleybox_synced_matches": 38,
-  "volleybox_sync_updated_at": "2026-11-20T13:10:54.774439"
+  "volleybox_sync_updated_at": "2026-11-22T15:30:32.665507"
 }
