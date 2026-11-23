@@ -78,7 +78,6 @@ OFFICIAL_CITIES = {
 
 # Bu slug'lar sitede gösterilmeyecek (veri yetersiz / geçici olarak devre dışı)
 EXCLUDED_SLUGS = {
-    "adana",     # Kulüpler fikstürü/puan durumu henüz oluşmadı
     "kirikkale", # Yalnızca kurumlar arası turnuva mevcut, resmi altyapı ligi yok
     "usak",      # Yalnızca büyük kadınlar ligi turnuvası mevcut, resmi altyapı ligi yok
     "nigde",     # Yalnızca kamu sporları turnuvası mevcut, resmi altyapı ligi yok
@@ -923,7 +922,7 @@ def scrape_single_city(city_info):
     halls_set = set()
     match_counter = 1
 
-    if subdomain == "mersin":
+    if subdomain in ("mersin", "adana"):
         target_kumes = [
             ("GKSL", "Genç Kızlar Süper Lig", "Genç"),
         ]
@@ -1153,13 +1152,13 @@ def scrape_single_city(city_info):
             "total_matches": len(city_matches),
             "source": f"https://{subdomain}.voleyboliltemsilciligi.com",
             "filters": {
-                "categories": ["Tümü", "Genç Kızlar Süper Lig"] if subdomain == "mersin" else (
+                "categories": ["Tümü", "Genç Kızlar Süper Lig"] if subdomain in ("mersin", "adana") else (
                     ["Tümü", "Genç Kızlar Süper Lig", "Yıldız Kızlar Süper Lig"] if subdomain in ("manisa", "tekirdag") else (
                         ["Tümü", "Genç Kızlar Süper Lig", "Genç Kızlar 1. Lig 1. Bölge", "Genç Kızlar 1. Lig 2. Bölge", "Genç Kızlar 1. Lig 3. Bölge", "Genç Kızlar 1. Lig 4. Bölge", "Genç Kızlar 1. Lig 5. Bölge", "Yıldız Kızlar Süper Lig"]
                         if subdomain == "istanbul" else ["Tümü", "Genç Kızlar Süper Lig", "Genç Kızlar 1. Ligi", "Yıldız Kızlar Süper Lig"]
                     )
                 ),
-                "age_groups": ["Tümü", "Genç"] if subdomain == "mersin" else ["Tümü", "Genç", "Yıldız"],
+                "age_groups": ["Tümü", "Genç"] if subdomain in ("mersin", "adana") else ["Tümü", "Genç", "Yıldız"],
                 "genders": ["Kız"],
                 "halls": ["Tümü"] + sorted(list(halls_set)),
             },

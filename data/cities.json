@@ -1,19 +1,18 @@
 {
   "updated_at": "2026-11-23T10:44:56.774196+03:00",
   "total_cities": 81,
-  "active_cities": 41,
-  "total_matches": 2236,
+  "active_cities": 42,
+  "total_matches": 2252,
   "cities": [
     {
       "ilid": "1",
       "name": "Adana",
       "slug": "adana",
-      "url": "adana.voleyboliltemsilciligi.com",
-      "status": "Devre Dışı",
-      "matches_count": 0,
-      "standings_count": 0,
-      "data_file": null,
-      "excluded": true
+      "url": "https://adana.voleyboliltemsilciligi.com/PuanDurumu",
+      "status": "Aktif (16 Maç Mevcut)",
+      "matches_count": 16,
+      "standings_count": 1,
+      "data_file": "data/cities/adana.json"
     },
     {
       "ilid": "2",
