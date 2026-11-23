@@ -414,10 +414,10 @@ describe("volleybox utility", () => {
       expect(getVolleyboxLeagueMapping("Bilinmeyen Bölgesel Turnuva")).toBeUndefined();
     });
 
-    it("never returns past season (2025/26) tournament links for current season tracker (e.g. Adana)", () => {
-      // Adana in volleybox-mappings.json has only 2025/26 tournament entries, which must NOT be returned for 2026/27
+    it("never returns past season (2025/26) tournament links for current season tracker (e.g. Adana U16)", () => {
+      // Adana U18 now has a 2026/27 tournament entry, while Adana U16 only has 2025/26 (must NOT be returned)
       const adanaU18 = getVolleyboxLeagueMapping("Genç Kızlar Süper Lig", "Adana");
-      expect(adanaU18).toBeUndefined();
+      expect(adanaU18?.volleybox_url).toContain("o52209");
 
       const adanaU16 = getVolleyboxLeagueMapping("Yıldız Kızlar Süper Lig", "Adana");
       expect(adanaU16).toBeUndefined();
