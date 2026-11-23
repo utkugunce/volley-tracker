@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T16:45:57.550746",
+  "updated_at": "2026-11-23T16:55:40.131330",
   "city": "Adana",
   "slug": "adana",
   "title": "TVF Adana Genç & Yıldız Kızlar Süper Lig",
@@ -28,7 +28,7 @@
     "Genç Kızlar Süper Lig - A Grubu": [
       {
         "rank": 1,
-        "team": "Adana Tenis Dağcılık Spor Kulübü",
+        "team": "Adana Tenis Dağ ve Su Sporları Kulübü U18",
         "played": 4,
         "won": 4,
         "lost": 0,
@@ -39,7 +39,7 @@
       },
       {
         "rank": 2,
-        "team": "Akkapı Tek.Ve End.Mes.Lis.Spor Kulübü",
+        "team": "ATEM Spor Kulübü U18",
         "played": 4,
         "won": 3,
         "lost": 1,
@@ -50,7 +50,7 @@
       },
       {
         "rank": 3,
-        "team": "Adana Büyükşehir Belediye Spor Kulübü",
+        "team": "Adana Büyükşehir Belediyespor Kulübü U18",
         "played": 4,
         "won": 3,
         "lost": 1,
@@ -61,7 +61,7 @@
       },
       {
         "rank": 4,
-        "team": "Şehit Ahmet Mehmet Oruç Spor Lisesi",
+        "team": "Şehit Ahmet Mehmet Oruç Spor Lisesi SK U18",
         "played": 4,
         "won": 2,
         "lost": 2,
@@ -72,7 +72,7 @@
       },
       {
         "rank": 5,
-        "team": "Yp Your Prime Spor Kulübü",
+        "team": "YP Spor Kulübü U18",
         "played": 4,
         "won": 2,
         "lost": 2,
@@ -83,7 +83,7 @@
       },
       {
         "rank": 6,
-        "team": "Kamp Voleybol Sk",
+        "team": "Kamp Voleybol Spor Kulübü U18",
         "played": 4,
         "won": 1,
         "lost": 3,
@@ -94,7 +94,7 @@
       },
       {
         "rank": 7,
-        "team": "Adana Sporcu Eğitim Spor Kulübü",
+        "team": "Adana Sporcu Eğitim Merkezi Spor Kulübü U18",
         "played": 4,
         "won": 1,
         "lost": 3,
@@ -105,7 +105,7 @@
       },
       {
         "rank": 8,
-        "team": "Çukurova Efes Spor Kulübü",
+        "team": "Çukurova Efes Spor Kulübü U18",
         "played": 4,
         "won": 0,
         "lost": 4,
@@ -128,8 +128,8 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "1",
-      "home_team": "Adana Tenis Dağcılık Spor Kulübü",
-      "away_team": "Adana Sporcu Eğitim Spor Kulübü",
+      "home_team": "Adana Tenis Dağ ve Su Sporları Kulübü U18",
+      "away_team": "Adana Sporcu Eğitim Merkezi Spor Kulübü U18",
       "score": "3 - 0",
       "home_score": 3,
       "away_score": 0,
@@ -138,22 +138,7 @@
         "25-23",
         "25-21"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "adana-20261020-002",
@@ -166,8 +151,8 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "2",
-      "home_team": "Akkapı Tek.Ve End.Mes.Lis.Spor Kulübü",
-      "away_team": "Adana Büyükşehir Belediye Spor Kulübü",
+      "home_team": "ATEM Spor Kulübü U18",
+      "away_team": "Adana Büyükşehir Belediyespor Kulübü U18",
       "score": "2 - 3",
       "home_score": 2,
       "away_score": 3,
@@ -178,22 +163,7 @@
         "21-25",
         "13-15"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "adana-20261022-003",
@@ -206,8 +176,8 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "3",
-      "home_team": "Kamp Voleybol Sk",
-      "away_team": "Çukurova Efes Spor Kulübü",
+      "home_team": "Kamp Voleybol Spor Kulübü U18",
+      "away_team": "Çukurova Efes Spor Kulübü U18",
       "score": "3 - 0",
       "home_score": 3,
       "away_score": 0,
@@ -216,22 +186,7 @@
         "25-21",
         "25-16"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "adana-20261023-004",
@@ -244,8 +199,8 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "4",
-      "home_team": "Yp Your Prime Spor Kulübü",
-      "away_team": "Şehit Ahmet Mehmet Oruç Spor Lisesi",
+      "home_team": "YP Spor Kulübü U18",
+      "away_team": "Şehit Ahmet Mehmet Oruç Spor Lisesi SK U18",
       "score": "0 - 3",
       "home_score": 0,
       "away_score": 3,
@@ -254,22 +209,7 @@
         "17-25",
         "23-25"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "adana-20261026-005",
@@ -282,8 +222,8 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "5",
-      "home_team": "Çukurova Efes Spor Kulübü",
-      "away_team": "Yp Your Prime Spor Kulübü",
+      "home_team": "Çukurova Efes Spor Kulübü U18",
+      "away_team": "YP Spor Kulübü U18",
       "score": "0 - 3",
       "home_score": 0,
       "away_score": 3,
@@ -292,22 +232,7 @@
         "16-25",
         "21-25"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "adana-20261028-006",
@@ -320,8 +245,8 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "6",
-      "home_team": "Adana Büyükşehir Belediye Spor Kulübü",
-      "away_team": "Adana Tenis Dağcılık Spor Kulübü",
+      "home_team": "Adana Büyükşehir Belediyespor Kulübü U18",
+      "away_team": "Adana Tenis Dağ ve Su Sporları Kulübü U18",
       "score": "1 - 3",
       "home_score": 1,
       "away_score": 3,
@@ -331,22 +256,7 @@
         "20-25",
         "19-25"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "adana-20261028-007",
@@ -359,8 +269,8 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "7",
-      "home_team": "Şehit Ahmet Mehmet Oruç Spor Lisesi",
-      "away_team": "Akkapı Tek.Ve End.Mes.Lis.Spor Kulübü",
+      "home_team": "Şehit Ahmet Mehmet Oruç Spor Lisesi SK U18",
+      "away_team": "ATEM Spor Kulübü U18",
       "score": "0 - 3",
       "home_score": 0,
       "away_score": 3,
@@ -369,22 +279,7 @@
         "20-25",
         "21-25"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "adana-20261029-008",
@@ -397,8 +292,8 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "8",
-      "home_team": "Adana Sporcu Eğitim Spor Kulübü",
-      "away_team": "Kamp Voleybol Sk",
+      "home_team": "Adana Sporcu Eğitim Merkezi Spor Kulübü U18",
+      "away_team": "Kamp Voleybol Spor Kulübü U18",
       "score": "3 - 1",
       "home_score": 3,
       "away_score": 1,
@@ -408,22 +303,7 @@
         "25-13",
         "25-23"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "adana-20261031-009",
@@ -436,8 +316,8 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "9",
-      "home_team": "Kamp Voleybol Sk",
-      "away_team": "Yp Your Prime Spor Kulübü",
+      "home_team": "Kamp Voleybol Spor Kulübü U18",
+      "away_team": "YP Spor Kulübü U18",
       "score": "0 - 3",
       "home_score": 0,
       "away_score": 3,
@@ -446,22 +326,7 @@
         "22-25",
         "16-25"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "adana-20261103-010",
@@ -474,8 +339,8 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "10",
-      "home_team": "Adana Sporcu Eğitim Spor Kulübü",
-      "away_team": "Adana Büyükşehir Belediye Spor Kulübü",
+      "home_team": "Adana Sporcu Eğitim Merkezi Spor Kulübü U18",
+      "away_team": "Adana Büyükşehir Belediyespor Kulübü U18",
       "score": "0 - 3",
       "home_score": 0,
       "away_score": 3,
@@ -484,22 +349,7 @@
         "19-25",
         "20-25"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "adana-20261103-011",
@@ -512,8 +362,8 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "11",
-      "home_team": "Adana Tenis Dağcılık Spor Kulübü",
-      "away_team": "Şehit Ahmet Mehmet Oruç Spor Lisesi",
+      "home_team": "Adana Tenis Dağ ve Su Sporları Kulübü U18",
+      "away_team": "Şehit Ahmet Mehmet Oruç Spor Lisesi SK U18",
       "score": "3 - 0",
       "home_score": 3,
       "away_score": 0,
@@ -522,22 +372,7 @@
         "25-21",
         "25-16"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "adana-20261106-012",
@@ -550,8 +385,8 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "12",
-      "home_team": "Akkapı Tek.Ve End.Mes.Lis.Spor Kulübü",
-      "away_team": "Çukurova Efes Spor Kulübü",
+      "home_team": "ATEM Spor Kulübü U18",
+      "away_team": "Çukurova Efes Spor Kulübü U18",
       "score": "3 - 0",
       "home_score": 3,
       "away_score": 0,
@@ -560,22 +395,7 @@
         "25-11",
         "25-10"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "adana-20261117-013",
@@ -588,8 +408,8 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "13",
-      "home_team": "Yp Your Prime Spor Kulübü",
-      "away_team": "Akkapı Tek.Ve End.Mes.Lis.Spor Kulübü",
+      "home_team": "YP Spor Kulübü U18",
+      "away_team": "ATEM Spor Kulübü U18",
       "score": "0 - 3",
       "home_score": 0,
       "away_score": 3,
@@ -598,22 +418,7 @@
         "12-25",
         "14-25"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "adana-20261117-014",
@@ -626,8 +431,8 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "14",
-      "home_team": "Çukurova Efes Spor Kulübü",
-      "away_team": "Adana Tenis Dağcılık Spor Kulübü",
+      "home_team": "Çukurova Efes Spor Kulübü U18",
+      "away_team": "Adana Tenis Dağ ve Su Sporları Kulübü U18",
       "score": "0 - 3",
       "home_score": 0,
       "away_score": 3,
@@ -636,22 +441,7 @@
         "13-25",
         "8-25"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "adana-20261118-015",
@@ -664,8 +454,8 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "15",
-      "home_team": "Adana Büyükşehir Belediye Spor Kulübü",
-      "away_team": "Kamp Voleybol Sk",
+      "home_team": "Adana Büyükşehir Belediyespor Kulübü U18",
+      "away_team": "Kamp Voleybol Spor Kulübü U18",
       "score": "3 - 0",
       "home_score": 3,
       "away_score": 0,
@@ -674,22 +464,7 @@
         "25-15",
         "25-20"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "adana-20261118-016",
@@ -702,8 +477,8 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "16",
-      "home_team": "Şehit Ahmet Mehmet Oruç Spor Lisesi",
-      "away_team": "Adana Sporcu Eğitim Spor Kulübü",
+      "home_team": "Şehit Ahmet Mehmet Oruç Spor Lisesi SK U18",
+      "away_team": "Adana Sporcu Eğitim Merkezi Spor Kulübü U18",
       "score": "3 - 0",
       "home_score": 3,
       "away_score": 0,
@@ -712,27 +487,10 @@
         "25-10",
         "26-24"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "finished"
     }
   ],
-  "last_attempt_at": "2026-11-23T13:45:57.551041+00:00",
-  "last_success_at": "2026-11-23T13:45:57.551041+00:00",
-  "content_changed_at": "2026-11-23T13:45:57.551041+00:00",
-  "volleybox_synced_matches": 0,
-  "volleybox_sync_updated_at": "2026-11-23T16:52:30.986854"
+  "last_attempt_at": "2026-11-23T13:55:40.132107+00:00",
+  "last_success_at": "2026-11-23T13:55:40.132107+00:00",
+  "content_changed_at": "2026-11-23T13:55:40.132107+00:00"
 }
