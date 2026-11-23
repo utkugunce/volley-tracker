@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T15:21:14.453491",
+  "updated_at": "2026-11-23T10:44:37.742062",
   "city": "Konya",
   "slug": "konya",
   "title": "TVF Konya Genç & Yıldız Kızlar Süper Lig",
@@ -162,12 +162,12 @@
       {
         "rank": 1,
         "team": "Diltaş Spor Kulübü U18",
-        "played": 5,
-        "won": 5,
+        "played": 6,
+        "won": 6,
         "lost": 0,
-        "points": 14,
-        "sets_won": 15,
-        "sets_lost": 3,
+        "points": 17,
+        "sets_won": 18,
+        "sets_lost": 4,
         "form": []
       },
       {
@@ -184,12 +184,12 @@
       {
         "rank": 3,
         "team": "Konya Armada Spor Kulübü U18",
-        "played": 5,
+        "played": 6,
         "won": 2,
-        "lost": 3,
+        "lost": 4,
         "points": 4,
-        "sets_won": 9,
-        "sets_lost": 10,
+        "sets_won": 10,
+        "sets_lost": 13,
         "form": []
       },
       {
@@ -2406,11 +2406,16 @@
       "match_no": "12",
       "home_team": "Diltaş Spor Kulübü U18",
       "away_team": "Konya Armada Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-21",
+        "23-25",
+        "25-17",
+        "25-22"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420185",
@@ -2435,9 +2440,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-22T12:21:14.457395+00:00",
-  "last_success_at": "2026-11-22T12:21:14.457395+00:00",
-  "content_changed_at": "2026-11-22T12:21:14.457395+00:00",
+  "last_attempt_at": "2026-11-23T07:44:37.752546+00:00",
+  "last_success_at": "2026-11-23T07:44:37.752546+00:00",
+  "content_changed_at": "2026-11-23T07:44:37.752546+00:00",
   "volleybox_synced_matches": 42,
-  "volleybox_sync_updated_at": "2026-11-22T15:30:25.256854"
+  "volleybox_sync_updated_at": "2026-11-23T10:52:08.646906"
 }

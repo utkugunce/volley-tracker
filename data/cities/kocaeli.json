@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T15:21:14.356767",
+  "updated_at": "2026-11-23T10:44:37.921187",
   "city": "Kocaeli",
   "slug": "kocaeli",
   "title": "TVF Kocaeli Genç & Yıldız Kızlar Süper Lig",
@@ -94,6 +94,17 @@
       },
       {
         "rank": 6,
+        "team": "Kocaeli Anka Spor Kulübü U18",
+        "played": 9,
+        "won": 6,
+        "lost": 3,
+        "points": 18,
+        "sets_won": 20,
+        "sets_lost": 11,
+        "form": []
+      },
+      {
+        "rank": 7,
         "team": "Körfez Akademi SK U18",
         "played": 10,
         "won": 5,
@@ -101,17 +112,6 @@
         "points": 17,
         "sets_won": 19,
         "sets_lost": 17,
-        "form": []
-      },
-      {
-        "rank": 7,
-        "team": "Kocaeli Anka Spor Kulübü U18",
-        "played": 8,
-        "won": 5,
-        "lost": 3,
-        "points": 15,
-        "sets_won": 17,
-        "sets_lost": 11,
         "form": []
       },
       {
@@ -172,12 +172,12 @@
       {
         "rank": 13,
         "team": "Kandıra Voleybol Kulübü U18",
-        "played": 8,
+        "played": 9,
         "won": 0,
-        "lost": 8,
+        "lost": 9,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 24,
+        "sets_lost": 27,
         "form": []
       }
     ],
@@ -3047,11 +3047,15 @@
       "match_no": "61",
       "home_team": "Kandıra Voleybol Kulübü U18",
       "away_team": "Kocaeli Anka Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "9-25",
+        "8-25",
+        "3-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "415115",
@@ -3363,48 +3367,7 @@
       }
     },
     {
-      "id": "kocaeli-20261126-069",
-      "city": "Kocaeli",
-      "date": "2026-11-26",
-      "time": "20:00",
-      "hall": "Derince S.S",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "B Grubu",
-      "match_no": "69",
-      "home_team": "Körfez Vaveyla Spor Kulübü U18",
-      "away_team": "Kandıra Voleybol Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "415124",
-        "url": "https://women.volleybox.net/tr/korfez-vaveyla-spor-kulubu-u18-kandra-voleybol-kulubu-u18-c415124",
-        "host_name": "Körfez Vaveyla Spor Kulübü U18",
-        "guest_name": "Kandıra Voleybol Kulübü U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-11-26",
-        "vb_time": "20:00",
-        "vb_hall": "Derince Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-26",
-          "vb_time": "20:00",
-          "vb_hall": "Derince Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "kocaeli-20261127-070",
+      "id": "kocaeli-20261127-069",
       "city": "Kocaeli",
       "date": "2026-11-27",
       "time": "18:30",
@@ -3413,7 +3376,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "B Grubu",
-      "match_no": "70",
+      "match_no": "69",
       "home_team": "Siyah Kuğular Spor Kulübü U18",
       "away_team": "Kocaeli Anka Spor Kulübü U18",
       "score": "- : -",
@@ -3445,7 +3408,7 @@
       }
     },
     {
-      "id": "kocaeli-20261127-071",
+      "id": "kocaeli-20261127-070",
       "city": "Kocaeli",
       "date": "2026-11-27",
       "time": "18:30",
@@ -3454,7 +3417,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "B Grubu",
-      "match_no": "71",
+      "match_no": "70",
       "home_team": "İzmit Spor U18",
       "away_team": "Gölcük Belediye Spor Kulübü U18",
       "score": "- : -",
@@ -3486,11 +3449,52 @@
       }
     },
     {
+      "id": "kocaeli-20261128-071",
+      "city": "Kocaeli",
+      "date": "2026-11-28",
+      "time": "13:00",
+      "hall": "Derince S.S",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "71",
+      "home_team": "Körfez Vaveyla Spor Kulübü U18",
+      "away_team": "Kandıra Voleybol Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "415124",
+        "url": "https://women.volleybox.net/tr/korfez-vaveyla-spor-kulubu-u18-kandra-voleybol-kulubu-u18-c415124",
+        "host_name": "Körfez Vaveyla Spor Kulübü U18",
+        "guest_name": "Kandıra Voleybol Kulübü U18",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-11-26",
+        "vb_time": "20:00",
+        "vb_hall": "Derince Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2026-11-26",
+          "vb_time": "20:00",
+          "vb_hall": "Derince Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2026-11-28 / VB: 2026-11-26) | Saat Değişti (TVF: 13:00 / VB: 20:00)"
+        }
+      }
+    },
+    {
       "id": "kocaeli-20261128-072",
       "city": "Kocaeli",
       "date": "2026-11-28",
       "time": "13:00",
-      "hall": "H.Gemici S.S.",
+      "hall": "H.İbrahim Ss",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -3515,14 +3519,14 @@
         "vb_time": "13:00",
         "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": false,
+          "hall_diff": true,
           "vb_date": "2026-11-28",
           "vb_time": "13:00",
           "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
-          "details": null
+          "details": "Salon Değişti (TVF: H.İbrahim Ss / VB: Şampiyon Hasan Gemici Spor Salonu)"
         }
       }
     },
@@ -3530,7 +3534,7 @@
       "id": "kocaeli-20261128-073",
       "city": "Kocaeli",
       "date": "2026-11-28",
-      "time": "14:30",
+      "time": "16:00",
       "hall": "H.Gemici S.S.",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
@@ -3556,14 +3560,14 @@
         "vb_time": "14:30",
         "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-11-28",
           "vb_time": "14:30",
           "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 16:00 / VB: 14:30)"
         }
       }
     },
@@ -3571,7 +3575,7 @@
       "id": "kocaeli-20261130-074",
       "city": "Kocaeli",
       "date": "2026-11-30",
-      "time": "18:30",
+      "time": "20:00",
       "hall": "Derince S.S",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
@@ -3597,14 +3601,14 @@
         "vb_time": "18:30",
         "vb_hall": "Derince Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-11-30",
           "vb_time": "18:30",
           "vb_hall": "Derince Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 20:00 / VB: 18:30)"
         }
       }
     },
@@ -6071,8 +6075,8 @@
         "url": "https://women.volleybox.net/tr/darca-yldz-spor-kulubu-u18-dev-ay-spor-kulubu-u18-c415175",
         "host_name": "Darıca Yıldız Spor Kulübü U18",
         "guest_name": "Dev Ay Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-11-20",
         "vb_time": "14:00",
         "vb_hall": "Darıca Spor Salonu",
@@ -6116,8 +6120,8 @@
         "url": "https://women.volleybox.net/tr/darca-cnaralt-genclik-ve-spor-kulubu-u18-gebze-olimpik-spor-kulubu-u18-c415176",
         "host_name": "Darıca Çınaraltı Gençlik ve Spor Kulübü U18",
         "guest_name": "Gebze Olimpik Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-20",
         "vb_time": "15:30",
         "vb_hall": "Darıca Spor Salonu",
@@ -6257,9 +6261,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-22T12:21:14.367665+00:00",
-  "last_success_at": "2026-11-22T12:21:14.367665+00:00",
-  "content_changed_at": "2026-11-22T12:21:14.367665+00:00",
+  "last_attempt_at": "2026-11-23T07:44:37.959845+00:00",
+  "last_success_at": "2026-11-23T07:44:37.959845+00:00",
+  "content_changed_at": "2026-11-23T07:44:37.959845+00:00",
   "volleybox_synced_matches": 133,
-  "volleybox_sync_updated_at": "2026-11-22T15:30:23.757973"
+  "volleybox_sync_updated_at": "2026-11-23T10:52:07.724310"
 }

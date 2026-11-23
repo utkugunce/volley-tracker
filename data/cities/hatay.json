@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T15:21:08.155299",
+  "updated_at": "2026-11-23T10:44:30.782958",
   "city": "Hatay",
   "slug": "hatay",
   "title": "TVF Hatay Genç & Yıldız Kızlar Süper Lig",
@@ -91,7 +91,7 @@
         "played": 6,
         "won": 4,
         "lost": 2,
-        "points": 12,
+        "points": 9,
         "sets_won": 12,
         "sets_lost": 7,
         "form": []
@@ -113,7 +113,7 @@
         "played": 6,
         "won": 0,
         "lost": 6,
-        "points": 2,
+        "points": 0,
         "sets_won": 4,
         "sets_lost": 18,
         "form": []
@@ -1831,8 +1831,8 @@
         "url": "https://women.volleybox.net/tr/mas-smac-spor-kulubu-u18-dortyol-dokuz-ocak-spor-kulubu-u18-c401100",
         "host_name": "Mas Smaç Spor Kulübü U18",
         "guest_name": "Dörtyol Dokuz Ocak Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "2 - 3",
+        "has_score": true,
         "vb_date": "2026-11-21",
         "vb_time": "13:00",
         "vb_hall": "İskenderun Sakarya Spor Salonu",
@@ -1876,8 +1876,8 @@
         "url": "https://women.volleybox.net/tr/skenderun-12-dev-adam-spor-kulubu-u18-skenderun-yurdum-spor-u18-c401101",
         "host_name": "İskenderun 12 Dev Adam Spor Kulübü U18",
         "guest_name": "İskenderun Yurdum Spor U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-11-21",
         "vb_time": "14:30",
         "vb_hall": "İskenderun Sakarya Spor Salonu",
@@ -2730,9 +2730,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-22T12:21:08.161706+00:00",
-  "last_success_at": "2026-11-22T12:21:08.161706+00:00",
-  "content_changed_at": "2026-11-22T12:21:08.161706+00:00",
+  "last_attempt_at": "2026-11-23T07:44:30.828217+00:00",
+  "last_success_at": "2026-11-23T07:44:30.828217+00:00",
+  "content_changed_at": "2026-11-23T07:44:30.828217+00:00",
   "volleybox_synced_matches": 56,
-  "volleybox_sync_updated_at": "2026-11-22T15:29:42.834210"
+  "volleybox_sync_updated_at": "2026-11-23T10:51:50.557883"
 }

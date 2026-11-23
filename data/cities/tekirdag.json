@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T19:18:19.459803",
+  "updated_at": "2026-11-23T10:44:49.579637",
   "city": "Tekirdağ",
   "slug": "tekirdag",
   "title": "TVF Tekirdağ Genç & Yıldız Kızlar Süper Lig",
@@ -4426,25 +4426,25 @@
         "guest_name": "Çerkezköy Voleybol Akademi Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-08",
+        "vb_date": "2026-12-02",
         "vb_time": null,
         "vb_hall": "Çorlu Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-08",
+          "vb_date": "2026-12-02",
           "vb_time": null,
           "vb_hall": "Çorlu Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-02 / VB: 2026-12-08)"
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-11-22T16:18:19.473176+00:00",
-  "last_success_at": "2026-11-22T16:18:19.473176+00:00",
-  "content_changed_at": "2026-11-22T16:18:19.473176+00:00",
+  "last_attempt_at": "2026-11-23T07:44:49.593001+00:00",
+  "last_success_at": "2026-11-23T07:44:49.593001+00:00",
+  "content_changed_at": "2026-11-23T07:44:49.593001+00:00",
   "volleybox_synced_matches": 88,
-  "volleybox_sync_updated_at": "2026-11-22T19:19:32.719540"
+  "volleybox_sync_updated_at": "2026-11-23T10:52:16.465046"
 }
