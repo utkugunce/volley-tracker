@@ -36,6 +36,7 @@ def test_write_volleybox_excel_files_chunks_by_200(tmp_path: Path):
             "2026-11-29",
             "15:00:00",
             "İstanbul Süper Ligi U18",
+            "2026/27",
             "Group A",
             f"Team A {i}",
             f"Team B {i}",
@@ -58,13 +59,14 @@ def test_write_volleybox_excel_files_chunks_by_200(tmp_path: Path):
     assert list(all_rows_1[0]) == exp.EXCEL_HEADERS
     assert len(all_rows_1) == 201  # 1 header + 200 matches
     assert all_rows_1[1][0] == "Women"
-    assert all_rows_1[1][7] == 3
-    assert all_rows_1[1][8] == 1
+    assert all_rows_1[1][4] == "2026/27"
+    assert all_rows_1[1][8] == 3
+    assert all_rows_1[1][9] == 1
 
     wb2 = load_workbook(written[1])
     ws2 = wb2["Matches"]
     all_rows_2 = list(ws2.iter_rows(values_only=True))
     assert len(all_rows_2) == 6  # 1 header + 5 matches
-    assert all_rows_2[1][7] == 3
-    assert all_rows_2[2][7] is None
+    assert all_rows_2[1][8] == 3
     assert all_rows_2[2][8] is None
+    assert all_rows_2[2][9] is None

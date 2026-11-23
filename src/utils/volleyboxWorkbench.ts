@@ -549,6 +549,7 @@ export const VOLLEYBOX_EXCEL_HEADERS = [
   "Date",
   "Time",
   "Tournament",
+  "Season",
   "Round",
   "Home team",
   "Away team",
@@ -561,13 +562,21 @@ export const VOLLEYBOX_EXCEL_MAX_ROWS = 200;
 
 /**
  * Strips the trailing season suffix (e.g. " 2026/27") from a Volleybox league mapping name,
- * matching Volleybox's Excel import requirement where season is inferred from Date.
+ * matching Volleybox's updated Excel import template where Season has its own column.
  */
 export function getVolleyboxTournamentName(category?: string, city?: string): string {
   if (!category || !category.trim()) return "";
   const mapping = getVolleyboxLeagueMapping(category, city);
   const raw = (mapping?.matched_as || "").trim();
   return raw.replace(/\s+20\d{2}\/\d{2}$/, "").trim();
+}
+
+export function getVolleyboxTournamentSeason(category?: string, city?: string): string {
+  if (!category || !category.trim()) return "2026/27";
+  const mapping = getVolleyboxLeagueMapping(category, city);
+  if (mapping?.season?.trim()) return mapping.season.trim();
+  const match = (mapping?.matched_as || "").trim().match(/(20\d{2}\/\d{2})$/);
+  return match ? match[1] : "2026/27";
 }
 
 function vbOrdinal(n: number): string {
@@ -752,6 +761,7 @@ export function buildVolleyboxExcelRows(
       trLower(effectiveCity).includes("kırklareli") ||
       trLower(effectiveCity).includes("kirklareli");
 
+    const season = getVolleyboxTournamentSeason(effectiveCat, effectiveCity);
     const homeTeam = getResolvedVolleyboxTeamName(m.home_team, effectiveCat, effectiveCity);
     const awayTeam = getResolvedVolleyboxTeamName(m.away_team, effectiveCat, effectiveCity);
     const round = mapGroupToVolleyboxRound(m.group, effectiveCat, isSingleGroup);
@@ -784,6 +794,7 @@ export function buildVolleyboxExcelRows(
       m.date,
       formatExcelTime(m.time),
       tournament,
+      season,
       round,
       homeTeam,
       awayTeam,

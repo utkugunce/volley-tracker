@@ -36,6 +36,7 @@ EXCEL_HEADERS = [
     "Date",
     "Time",
     "Tournament",
+    "Season",
     "Round",
     "Home team",
     "Away team",
@@ -77,6 +78,21 @@ def build_tournament_name_lookup(mappings_data: Dict[str, Any]) -> Dict[str, str
         clean_name = re.sub(r"\s+20\d{2}/\d{2}$", "", matched_as).strip()
         url_to_name.setdefault(url, clean_name)
     return url_to_name
+
+
+def build_tournament_season_lookup(mappings_data: Dict[str, Any]) -> Dict[str, str]:
+    """volleybox_url -> sezon (örn. "2026/27") eşlemesi üretir."""
+    url_to_season: Dict[str, str] = {}
+    for lg in mappings_data.get("leagues", []):
+        url = (lg.get("volleybox_url") or "").strip()
+        if not url:
+            continue
+        season = (lg.get("season") or "").strip()
+        if not season:
+            m = re.search(r"(20\d{2}/\d{2})$", (lg.get("matched_as") or "").strip())
+            season = m.group(1) if m else "2026/27"
+        url_to_season.setdefault(url, season)
+    return url_to_season
 
 
 def build_arena_lookup(data_dir: Path = DATA_DIR) -> Tuple[Dict[Tuple[str, str], str], Dict[str, str]]:
@@ -261,6 +277,7 @@ def build_excel_rows(
     mappings_data, team_alias_map = load_mappings()
     tourn_lookup = build_tournament_lookup(mappings_data)
     tourn_name_lookup = build_tournament_name_lookup(mappings_data)
+    tourn_season_lookup = build_tournament_season_lookup(mappings_data)
     city_arena_map, global_arena_map = build_arena_lookup()
     by_tournament = collect_unsynced_matches(
         tourn_lookup,
@@ -273,6 +290,7 @@ def build_excel_rows(
 
     for t_url, items in by_tournament.items():
         tourn_name = tourn_name_lookup.get(t_url, "")
+        tourn_season = tourn_season_lookup.get(t_url, "2026/27")
         if not tourn_name:
             for it in items:
                 skipped.append({
@@ -350,6 +368,7 @@ def build_excel_rows(
                 str(it.get("date") or "").strip(),
                 format_vb_time(str(it.get("time") or "")),
                 tourn_name,
+                tourn_season,
                 vb_round,
                 home_name,
                 away_name,
@@ -359,7 +378,7 @@ def build_excel_rows(
             ])
 
     # Tarih, saat ve turnuva adına göre düzenli sırala
-    rows.sort(key=lambda r: (r[1] or "", r[2] or "", r[3] or "", r[5] or ""))
+    rows.sort(key=lambda r: (r[1] or "", r[2] or "", r[3] or "", r[6] or ""))
     return rows, skipped
 
 
