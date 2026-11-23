@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T10:44:09.364830",
+  "updated_at": "2026-11-23T20:41:17.524804",
   "city": "Aydın",
   "slug": "aydin",
   "title": "TVF Aydın Genç & Yıldız Kızlar Süper Lig",
@@ -33,11 +33,11 @@
       {
         "rank": 1,
         "team": "Aydın Büyükşehir Belediyespor U18",
-        "played": 7,
-        "won": 7,
+        "played": 8,
+        "won": 8,
         "lost": 0,
-        "points": 21,
-        "sets_won": 21,
+        "points": 24,
+        "sets_won": 24,
         "sets_lost": 3,
         "form": []
       },
@@ -77,12 +77,12 @@
       {
         "rank": 5,
         "team": "Aydın DSİ Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 0,
-        "lost": 6,
+        "lost": 7,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 18,
+        "sets_lost": 21,
         "form": []
       }
     ]
@@ -867,11 +867,15 @@
       "match_no": "18",
       "home_team": "Aydın Büyükşehir Belediyespor U18",
       "away_team": "Aydın DSİ Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-4",
+        "25-2",
+        "25-14"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "406622",
@@ -978,9 +982,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-23T07:44:09.368055+00:00",
-  "last_success_at": "2026-11-23T07:44:09.368055+00:00",
-  "content_changed_at": "2026-11-23T07:44:09.368055+00:00",
+  "last_attempt_at": "2026-11-23T20:41:17.526185+00:00",
+  "last_success_at": "2026-11-23T20:41:17.526185+00:00",
+  "content_changed_at": "2026-11-23T20:41:17.526185+00:00",
   "volleybox_synced_matches": 20,
-  "volleybox_sync_updated_at": "2026-11-23T10:51:43.399668"
+  "volleybox_sync_updated_at": "2026-11-23T20:43:59.255414"
 }

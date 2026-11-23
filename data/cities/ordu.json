@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T10:44:42.943265",
+  "updated_at": "2026-11-23T20:41:57.740334",
   "city": "Ordu",
   "slug": "ordu",
   "title": "TVF Ordu Genç & Yıldız Kızlar Süper Lig",
@@ -30,22 +30,22 @@
       {
         "rank": 1,
         "team": "52 Çamlık Spor U18",
-        "played": 7,
-        "won": 7,
+        "played": 8,
+        "won": 8,
         "lost": 0,
-        "points": 21,
-        "sets_won": 21,
+        "points": 24,
+        "sets_won": 24,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
         "team": "Ordu Pars Spor U18",
-        "played": 6,
-        "won": 4,
+        "played": 7,
+        "won": 5,
         "lost": 2,
-        "points": 12,
-        "sets_won": 12,
+        "points": 15,
+        "sets_won": 15,
         "sets_lost": 6,
         "form": []
       },
@@ -63,23 +63,23 @@
       {
         "rank": 4,
         "team": "Ordu Academy Volley U18",
-        "played": 6,
+        "played": 7,
         "won": 2,
-        "lost": 4,
+        "lost": 5,
         "points": 3,
         "sets_won": 8,
-        "sets_lost": 14,
+        "sets_lost": 17,
         "form": []
       },
       {
         "rank": 5,
         "team": "Ordu Academy Volley - B U18",
-        "played": 6,
+        "played": 7,
         "won": 1,
-        "lost": 5,
+        "lost": 6,
         "points": 5,
         "sets_won": 7,
-        "sets_lost": 15,
+        "sets_lost": 18,
         "form": []
       }
     ],
@@ -860,11 +860,15 @@
       "match_no": "17",
       "home_team": "52 Çamlık Spor U18",
       "away_team": "Ordu Academy Volley - B U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-13",
+        "25-7",
+        "25-7"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420059",
@@ -901,11 +905,15 @@
       "match_no": "18",
       "home_team": "Ordu Pars Spor U18",
       "away_team": "Ordu Academy Volley U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-17",
+        "25-14",
+        "25-6"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420060",
@@ -1012,9 +1020,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-23T07:44:42.946081+00:00",
-  "last_success_at": "2026-11-23T07:44:42.946081+00:00",
-  "content_changed_at": "2026-11-23T07:44:42.946081+00:00",
+  "last_attempt_at": "2026-11-23T20:41:57.746045+00:00",
+  "last_success_at": "2026-11-23T20:41:57.746045+00:00",
+  "content_changed_at": "2026-11-23T20:41:57.746045+00:00",
   "volleybox_synced_matches": 20,
-  "volleybox_sync_updated_at": "2026-11-23T10:52:12.905620"
+  "volleybox_sync_updated_at": "2026-11-23T20:43:59.509434"
 }
