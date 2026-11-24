@@ -731,7 +731,7 @@
     {
       "internal_name": "Roberteam",
       "internal_category": "Yıldız Kızlar Süper Lig",
-      "matched_as": "Roberteam Spor U16",
+      "matched_as": "Robert Spor Kulübü U16",
       "volleybox_url": "https://women.volleybox.net/robert-spor-kulubu-u16-t54142",
       "age_category": "U16",
       "confidence": "verified",
@@ -740,7 +740,9 @@
       "local_logo": "/logos/robert-spor-kulubu-u16-t54142.png",
       "logo_url": "https://volleybox.net/media/upload/teams/big_1788785047DpHO9.png",
       "aliases": [
-        "Robert Spor Kulübü U16"
+        "Robert Spor Kulübü U16",
+        "Roberteam Spor U16",
+        "Roberteam Spor"
       ]
     },
     {
@@ -5673,11 +5675,11 @@
       "city": "İzmir",
       "city_slug": "izmir",
       "matched_as": "Vakıfbank İzmir U16",
-      "volleybox_url": null,
+      "volleybox_url": "https://women.volleybox.net/tr/vakfbank-zmir-u16-t53602",
       "age_category": "U16",
       "confidence": "verified",
       "note": "Vakıfbank İzmir U16 (İzmir Yıldız Kızlar Süper Lig)",
-      "verified_at": "2026-09-16",
+      "verified_at": "2026-11-24",
       "aliases": [
         "Vakıfbank",
         "Vakıfbank İzmir",
@@ -27221,6 +27223,66 @@
       "verified_at": "2026-11-24",
       "aliases": [
         "Kapaklı Site Spor U18"
+      ]
+    },
+    {
+      "internal_name": "1907 Marmaris Voleybol Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "1907 Marmaris Voleybol Spor Kulübü U16",
+      "city": "Muğla",
+      "city_slug": "mugla",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/1907-marmaris-voleybol-spor-kulubu-a-u16-t46256",
+      "confidence": "verified",
+      "verified_at": "2026-11-24",
+      "aliases": [
+        "1907 Marmaris Voleybol Spor Kulübü U16",
+        "1907 Marmaris Voleybol Spor Kulübü U18"
+      ]
+    },
+    {
+      "internal_name": "Marmaris Belediyesi GSK U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Marmaris Belediyesi GSK U16",
+      "city": "Muğla",
+      "city_slug": "mugla",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/marmaris-belediyesi-gsk-u16-t46259",
+      "confidence": "verified",
+      "verified_at": "2026-11-24",
+      "aliases": [
+        "Marmaris Belediyesi GSK U16",
+        "Marmaris Belediyesi Gençlik Ve Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "Muğla SS Voleybol Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Muğla SS Voleybol Spor Kulübü U16",
+      "city": "Muğla",
+      "city_slug": "mugla",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/mugla-ss-voleybol-spor-kulubu-u16-t55258",
+      "confidence": "verified",
+      "verified_at": "2026-11-24",
+      "aliases": [
+        "Muğla SS Voleybol Spor Kulübü U16",
+        "Muğla SS Voleybol Spor Kulübü U18"
+      ]
+    },
+    {
+      "internal_name": "Yeşil Marmaris Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Yeşil Marmaris Spor Kulübü U16",
+      "city": "Muğla",
+      "city_slug": "mugla",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/yesil-marmaris-spor-kulubu-u16-t46260",
+      "confidence": "verified",
+      "verified_at": "2026-11-24",
+      "aliases": [
+        "Yeşil Marmaris Spor Kulübü U16",
+        "Yeşil Marmaris Spor Kulübü U18"
       ]
     }
   ],
