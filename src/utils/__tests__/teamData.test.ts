@@ -78,7 +78,7 @@ describe("teamData utility", () => {
   });
 
   it("finds sister club teams across U18 and U16 categories (e.g. Eryaman Gelişim)", () => {
-    const eryamanU18 = getTeamDetailsBySlug("eryaman-gelisim-sk-u18", "ankara");
+    const eryamanU18 = getTeamDetailsBySlug("eryaman-gelisim-sk-b-u18", "ankara");
     expect(eryamanU18).not.toBeNull();
     expect(eryamanU18?.clubTeams).toBeDefined();
     expect(eryamanU18?.clubTeams?.length).toBeGreaterThanOrEqual(2);
@@ -109,7 +109,7 @@ describe("teamData utility", () => {
   it("resolves Nallıhan Belediyesi Çayırhan Spor Kulübü U18 with Volleybox mapping in Ankara", () => {
     const team = getTeamDetailsBySlug("nallihan-belediyesi-cayirhan-spor-kulubu-u18", "ankara");
     expect(team).not.toBeNull();
-    expect(team?.teamName).toBe("Nallıhan Belediyesi Çayırhan Spor Kulübü U18");
+    expect(team?.teamName).toBe("Çayırhan Spor Kulübü U18");
     expect(team?.mapping).toBeDefined();
     expect(team?.mapping?.volleybox_url).toContain("t55598");
   });
