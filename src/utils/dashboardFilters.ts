@@ -5,7 +5,7 @@ import { AGE_CATEGORIES, classifyAgeCategory } from "@/utils/leagueHierarchy";
 import { trLower, trIncludes } from "@/utils/turkishLocale";
 import { isMatchScored } from "@/utils/matchScoring";
 
-export type VolleyboxFilter = "all" | "synced" | "scored" | "unscored" | "unsynced" | "discrepancy";
+export type VolleyboxFilter = "all" | "synced" | "scored" | "unscored" | "missing_score" | "unsynced" | "discrepancy";
 
 export type FixtureSection = {
   title: string;
@@ -25,6 +25,7 @@ export type VolleyboxStats = {
   synced: number;
   scored: number;
   unscored: number;
+  missingScore: number;
   unsynced: number;
   discrepancy: number;
   percent: number;
@@ -72,6 +73,8 @@ export function computeVolleyboxStats(matches: Match[], todayStr: string): Volle
   const unscored = syncedMatches.filter(
     (m) => !m.volleybox?.has_score && isMatchOverdueForScore(m.volleybox?.vb_date || m.date, todayStr)
   ).length;
+  // Skoru Girilmedi: TVF'de skoru var (bitmiş) ancak Volleybox'ta skoru henüz girilmemiş olanlar
+  const missingScore = syncedMatches.filter((m) => isMatchScored(m) && !m.volleybox?.has_score).length;
   // Değişenler: İl bülteninde tarihi, saati veya salonu değişen maçlar (oynanmış/sonucu olan maçlar hariç)
   const discrepancy = syncedMatches.filter(
     (m) => m.volleybox?.discrepancy?.has_diff && !isMatchScored(m) && m.status !== "finished"
@@ -80,7 +83,7 @@ export function computeVolleyboxStats(matches: Match[], todayStr: string): Volle
     (m) => !m.volleybox?.synced && !isUnannouncedHall(m.hall) && !isPastUnscoredMatch(m, todayStr)
   ).length;
   const percent = total > 0 ? Math.round((synced / total) * 100) : 0;
-  return { total, synced, scored, unscored, unsynced, discrepancy, percent };
+  return { total, synced, scored, unscored, missingScore, unsynced, discrepancy, percent };
 }
 
 export interface FixtureFilterOptions {
@@ -152,6 +155,13 @@ export function filterFixtureMatches(matches: Match[], opts: FixtureFilterOption
     if (
       volleyboxFilter === "unscored" &&
       (!m.volleybox?.synced || m.volleybox?.has_score || !isMatchOverdueForScore(m.volleybox?.vb_date || m.date, todayStr))
+    ) {
+      return false;
+    }
+    // Skoru Girilmedi: TVF'de skoru girilmiş, Volleybox'ta eşleşmiş ancak Volleybox'ta skoru girilmemiş olanlar
+    if (
+      volleyboxFilter === "missing_score" &&
+      (!isMatchScored(m) || !m.volleybox?.synced || m.volleybox?.has_score)
     ) {
       return false;
     }
@@ -235,6 +245,12 @@ export function filterResultMatches(matches: Match[], opts: ResultFilterOptions)
       return false;
     }
     if (volleyboxFilter === "scored" && (!m.volleybox?.synced || !m.volleybox?.has_score)) {
+      return false;
+    }
+    if (
+      volleyboxFilter === "missing_score" &&
+      (!isMatchScored(m) || !m.volleybox?.synced || m.volleybox?.has_score)
+    ) {
       return false;
     }
     if (

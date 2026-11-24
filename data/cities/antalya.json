@@ -1278,17 +1278,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-11-26",
-        "vb_time": "18:30",
+        "vb_time": "20:00",
         "vb_hall": "Kepez Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-11-26",
-          "vb_time": "18:30",
+          "vb_time": "20:00",
           "vb_hall": "Kepez Çok Amaçlı Spor Salonu",
-          "details": "Saat Değişti (TVF: 20:00 / VB: 18:30)"
+          "details": null
         }
       }
     },
@@ -5238,5 +5238,5 @@
   "last_success_at": "2026-11-24T11:06:35.237549+00:00",
   "content_changed_at": "2026-11-24T11:06:35.237549+00:00",
   "volleybox_synced_matches": 107,
-  "volleybox_sync_updated_at": "2026-11-24T14:14:21.550183"
+  "volleybox_sync_updated_at": "2026-11-24T14:33:04.573347"
 }

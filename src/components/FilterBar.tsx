@@ -27,13 +27,14 @@ interface FilterBarProps {
   onSearchChange: (q: string) => void;
 
   // Volleybox filtreleri & istatistikleri
-  volleyboxFilter?: "all" | "synced" | "scored" | "unscored" | "discrepancy" | "unsynced";
-  onSelectVolleyboxFilter?: (filter: "all" | "synced" | "scored" | "unscored" | "discrepancy" | "unsynced") => void;
+  volleyboxFilter?: "all" | "synced" | "scored" | "unscored" | "missing_score" | "discrepancy" | "unsynced";
+  onSelectVolleyboxFilter?: (filter: "all" | "synced" | "scored" | "unscored" | "missing_score" | "discrepancy" | "unsynced") => void;
   volleyboxStats?: {
     total: number;
     synced: number;
     scored: number;
     unscored: number;
+    missingScore?: number;
     unsynced: number;
     discrepancy?: number;
     percent?: number;
@@ -365,6 +366,25 @@ export const FilterBar: React.FC<FilterBarProps> = ({
                 {volleyboxStats && (
                   <span className={`text-[10px] font-mono ${volleyboxFilter === "unscored" ? "text-amber-100" : "text-amber-500 font-bold"}`}>
                     ({volleyboxStats.unscored})
+                  </span>
+                )}
+              </button>
+
+              <button
+                type="button"
+                aria-pressed={volleyboxFilter === "missing_score"}
+                onClick={() => onSelectVolleyboxFilter("missing_score")}
+                className={`px-2.5 py-1 rounded-lg text-[11px] font-semibold transition-all flex items-center gap-1 focus:outline-none focus-visible:ring-1 focus-visible:ring-rose-400 ${
+                  volleyboxFilter === "missing_score"
+                    ? "bg-rose-600 text-white shadow-xs font-bold"
+                    : "text-rose-400 hover:bg-rose-950/60"
+                }`}
+                title="TVF'de skoru girilmiş ancak Volleybox'ta skoru henüz girilmemiş maçlar"
+              >
+                <span>Skoru Girilmedi</span>
+                {volleyboxStats && (
+                  <span className={`text-[10px] font-mono ${volleyboxFilter === "missing_score" ? "text-rose-100" : "text-rose-500 font-bold"}`}>
+                    ({volleyboxStats.missingScore ?? 0})
                   </span>
                 )}
               </button>

@@ -6996,18 +6996,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "419805",
+        "url": "https://women.volleybox.net/tr/baskent-arma-spor-b-u18-dereli-voleybol-akademi-spor-kulubu-u18-c419805",
+        "host_name": "Başkent Arma Spor - B U18",
+        "guest_name": "Dereli Voleybol Akademi Spor Kulübü U18",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-11-19",
+        "vb_time": "18:00",
+        "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-19",
+          "vb_time": "18:00",
+          "vb_hall": "Mamak Spor Salonu",
+          "details": null
         }
       }
     },
@@ -10735,6 +10742,6 @@
   "last_attempt_at": "2026-11-24T11:06:29.944491+00:00",
   "last_success_at": "2026-11-24T11:06:29.944491+00:00",
   "content_changed_at": "2026-11-24T11:06:29.944491+00:00",
-  "volleybox_synced_matches": 195,
-  "volleybox_sync_updated_at": "2026-11-24T14:14:19.812841"
+  "volleybox_synced_matches": 196,
+  "volleybox_sync_updated_at": "2026-11-24T14:32:45.902233"
 }
