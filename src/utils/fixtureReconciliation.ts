@@ -49,6 +49,14 @@ export function reconcileWithLocalFixtures(supabaseData: FixturesData, citySlug:
         lm.status === "finished" ||
         (lm.home_score !== null && lm.home_score !== undefined && lm.away_score !== null && lm.away_score !== undefined);
 
+      const shouldUseLocalVolleybox = Boolean(
+        lm.volleybox?.synced &&
+          (!sm.volleybox?.synced ||
+            (!sm.volleybox?.has_score && lm.volleybox?.has_score) ||
+            (lm.volleybox?.has_score && sm.volleybox?.score !== lm.volleybox?.score))
+      );
+      const mergedVolleybox = shouldUseLocalVolleybox ? lm.volleybox : sm.volleybox;
+
       if (!supaHasScore && localHasScore) {
         return {
           ...sm,
@@ -58,17 +66,17 @@ export function reconcileWithLocalFixtures(supabaseData: FixturesData, citySlug:
           set_scores: lm.set_scores && lm.set_scores.length > 0 ? lm.set_scores : sm.set_scores,
           status: lm.status || "finished",
           forfeit: lm.forfeit ?? sm.forfeit,
-          volleybox: lm.volleybox?.synced ? lm.volleybox : sm.volleybox,
+          volleybox: mergedVolleybox,
         };
       }
       if ((!sm.set_scores || sm.set_scores.length === 0) && lm.set_scores && lm.set_scores.length > 0) {
         return {
           ...sm,
           set_scores: lm.set_scores,
-          volleybox: lm.volleybox?.synced ? lm.volleybox : sm.volleybox,
+          volleybox: mergedVolleybox,
         };
       }
-      if (!sm.volleybox?.synced && lm.volleybox?.synced) {
+      if (shouldUseLocalVolleybox) {
         return {
           ...sm,
           volleybox: lm.volleybox,
