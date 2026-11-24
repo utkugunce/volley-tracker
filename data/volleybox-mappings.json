@@ -7060,7 +7060,8 @@
       "confidence": "verified",
       "aliases": [
         "Eskişehir Peyman SK U16",
-        "Eskişehir Peyman SK"
+        "Eskişehir Peyman SK",
+        "Eskişehir Peyman Spor Kulübü"
       ],
       "verified_at": "2026-09-24",
       "local_logo": "/logos/eskisehir-peyman-sk-u16-t43245.png",
@@ -7920,8 +7921,8 @@
       "internal_category": "Yıldız Kızlar Süper Lig",
       "city": "Eskişehir",
       "city_slug": "eskisehir",
-      "matched_as": "Es Voleybol Akademi Spor Kulübü - A U16",
-      "volleybox_url": "https://women.volleybox.net/es-voleybol-akademi-spor-kulubu-u16",
+      "matched_as": "Es Voleybol Akademi Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/es-voleybol-akademi-spor-kulubu-a-u16-t43235",
       "age_category": "U16",
       "confidence": "verified",
       "local_logo": "/logos/es-voleybol-akademi-spor-kulubu-a-u18-t41887.png",
@@ -12178,7 +12179,8 @@
       "confidence": "verified",
       "aliases": [
         "Es Voleybol Akademi Spor Kulübü U16",
-        "Es Voleybol Akademi Spor Kulübü"
+        "Es Voleybol Akademi Spor Kulübü",
+        "Es Voleybol Akademi Spor Kulübü - A U16"
       ],
       "verified_at": "2026-09-24",
       "local_logo": "/logos/es-voleybol-akademi-spor-kulubu-a-u16-t43235.png",
@@ -25139,6 +25141,111 @@
       "aliases": [
         "Şehit Ahmet Mehmet Oruç Spor Lisesi",
         "Şehit Ahmet Mehmet Oruç Spor Lisesi SK U18"
+      ]
+    },
+    {
+      "internal_name": "Anadolu Pars Spor Kulübü",
+      "matched_as": "Denizli Anadolu Pars GSK U16",
+      "city": "Denizli",
+      "city_slug": "denizli",
+      "league": "Yıldız Kızlar Süper Lig",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/denizli-anadolu-pars-gsk-u16-t44502",
+      "confidence": "verified",
+      "verified_at": "2026-11-24",
+      "aliases": [
+        "Denizli Anadolu Pars GSK U16",
+        "Anadolu Pars Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "Denizli Büyükşehir Belediye S.K.",
+      "matched_as": "Denizli Büyükşehir Belediyespor U16",
+      "city": "Denizli",
+      "city_slug": "denizli",
+      "league": "Yıldız Kızlar Süper Lig",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/denizli-buyuksehir-belediyespor-u16-t44507",
+      "confidence": "verified",
+      "verified_at": "2026-11-24",
+      "aliases": [
+        "Denizli Büyükşehir Belediyespor U16",
+        "Denizli Büyükşehir Belediye S.K."
+      ]
+    },
+    {
+      "internal_name": "Damla Spor Kulübü",
+      "matched_as": "Denizli Damlaspor Kulübü U16",
+      "city": "Denizli",
+      "city_slug": "denizli",
+      "league": "Yıldız Kızlar Süper Lig",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/denizli-damlaspor-kulubu-u16-t45189",
+      "confidence": "verified",
+      "verified_at": "2026-11-24",
+      "aliases": [
+        "Denizli Damlaspor Kulübü U16",
+        "Damla Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "Merkez Akademi Spor Kulübü",
+      "matched_as": "Denizli Merkez Akademi Spor Kulübü U16",
+      "city": "Denizli",
+      "city_slug": "denizli",
+      "league": "Yıldız Kızlar Süper Lig",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/denizli-merkez-akademi-spor-kulubu-u16-t55359",
+      "confidence": "verified",
+      "verified_at": "2026-11-24",
+      "aliases": [
+        "Denizli Merkez Akademi Spor Kulübü U16",
+        "Merkez Akademi Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "Tutku Spor Kulübü",
+      "matched_as": "Denizli Tutku GSK U16",
+      "city": "Denizli",
+      "city_slug": "denizli",
+      "league": "Yıldız Kızlar Süper Lig",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/denizli-tutku-gsk-u16-t44508",
+      "confidence": "verified",
+      "verified_at": "2026-11-24",
+      "aliases": [
+        "Denizli Tutku GSK U16",
+        "Tutku Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "Hierapolis Spor Kulübü",
+      "matched_as": "Hierapolis Spor Kulübü U16",
+      "city": "Denizli",
+      "city_slug": "denizli",
+      "league": "Yıldız Kızlar Süper Lig",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/hierapolis-spor-kulubu-u16-t44504",
+      "confidence": "verified",
+      "verified_at": "2026-11-24",
+      "aliases": [
+        "Hierapolis Spor Kulübü U16",
+        "Hierapolis Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "Yeşil Çivril Belediye Spor Kulübü",
+      "matched_as": "Yeşil Çivril Belediyespor U16",
+      "city": "Denizli",
+      "city_slug": "denizli",
+      "league": "Yıldız Kızlar Süper Lig",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/yesil-civril-belediyespor-u16-t44509",
+      "confidence": "verified",
+      "verified_at": "2026-11-24",
+      "aliases": [
+        "Yeşil Çivril Belediyespor U16",
+        "Yeşil Çivril Belediye Spor Kulübü"
       ]
     }
   ],
