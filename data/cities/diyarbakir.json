@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T10:37:37.413944",
+  "updated_at": "2026-11-24T14:06:36.095416",
   "city": "Diyarbakır",
   "slug": "diyarbakir",
   "title": "TVF Diyarbakır Genç & Yıldız Kızlar Süper Lig",
@@ -22,8 +22,8 @@
     ],
     "halls": [
       "Tümü",
-      "Bağlar Belediyesi Spor Salonu",
-      "Şehit Polis Halit Gürsel Spor Salonu",
+      "Bağlar Spor Kompleksi",
+      "Ş.Halit Gürsel",
       "Şehitlik Spor Salonu"
     ]
   },
@@ -31,7 +31,7 @@
     "Genç Kızlar 1. Ligi - Genç Kadın": [
       {
         "rank": 1,
-        "team": "Megaron İnşaat Diyarbakır Spor Kulübü U18",
+        "team": "Megaron İnşaat Diyarbakır Spor",
         "played": 4,
         "won": 4,
         "lost": 0,
@@ -116,7 +116,7 @@
       "city": "Diyarbakır",
       "date": "2026-10-23",
       "time": "18:00",
-      "hall": "Bağlar Belediyesi Spor Salonu",
+      "hall": "Bağlar Spor Kompleksi",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
@@ -214,7 +214,7 @@
       "group": "Genç Kadın",
       "match_no": "3",
       "home_team": "Diyarbakır Gençlik Spor Kulübü U18",
-      "away_team": "Megaron İnşaat Diyarbakır Spor Kulübü U18",
+      "away_team": "Megaron İnşaat Diyarbakır Spor",
       "score": "0 - 3",
       "home_score": 0,
       "away_score": 3,
@@ -304,7 +304,7 @@
       "gender": "Kız",
       "group": "Genç Kadın",
       "match_no": "5",
-      "home_team": "Megaron İnşaat Diyarbakır Spor Kulübü U18",
+      "home_team": "Megaron İnşaat Diyarbakır Spor",
       "away_team": "Diyarbakır Voleybolcular Spor Kulübü U18",
       "score": "3 - 0",
       "home_score": 3,
@@ -396,7 +396,7 @@
       "gender": "Kız",
       "group": "Genç Kadın",
       "match_no": "7",
-      "home_team": "Megaron İnşaat Diyarbakır Spor Kulübü U18",
+      "home_team": "Megaron İnşaat Diyarbakır Spor",
       "away_team": "Dicle Üniversitesi Spor Kulübü U18",
       "score": "3 - 0",
       "home_score": 3,
@@ -435,7 +435,7 @@
       "city": "Diyarbakır",
       "date": "2026-11-01",
       "time": "17:00",
-      "hall": "Şehit Polis Halit Gürsel Spor Salonu",
+      "hall": "Ş.Halit Gürsel",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
@@ -480,7 +480,7 @@
       "city": "Diyarbakır",
       "date": "2026-11-04",
       "time": "18:00",
-      "hall": "Şehit Polis Halit Gürsel Spor Salonu",
+      "hall": "Ş.Halit Gürsel",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
@@ -525,14 +525,14 @@
       "city": "Diyarbakır",
       "date": "2026-11-05",
       "time": "18:00",
-      "hall": "Şehit Polis Halit Gürsel Spor Salonu",
+      "hall": "Ş.Halit Gürsel",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "Genç Kadın",
       "match_no": "10",
       "home_team": "Diyarbakır Büyükşehir Belediyespor U18",
-      "away_team": "Megaron İnşaat Diyarbakır Spor Kulübü U18",
+      "away_team": "Megaron İnşaat Diyarbakır Spor",
       "score": "0 - 3",
       "home_score": 0,
       "away_score": 3,
@@ -611,9 +611,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-24T07:37:37.423031+00:00",
-  "last_success_at": "2026-11-24T07:37:37.423031+00:00",
-  "content_changed_at": "2026-11-24T07:37:37.423031+00:00",
+  "last_attempt_at": "2026-11-24T11:06:36.097528+00:00",
+  "last_success_at": "2026-11-24T11:06:36.097528+00:00",
+  "content_changed_at": "2026-11-24T11:06:36.097528+00:00",
   "volleybox_synced_matches": 11,
-  "volleybox_sync_updated_at": "2026-11-24T10:45:03.249686"
+  "volleybox_sync_updated_at": "2026-11-24T14:14:26.641232"
 }
