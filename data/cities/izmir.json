@@ -837,7 +837,7 @@
       },
       {
         "rank": 3,
-        "team": "Forza Spor Kulübü",
+        "team": "Forza Spor Kulübü U16",
         "played": 5,
         "won": 3,
         "lost": 2,
@@ -1199,7 +1199,7 @@
       },
       {
         "rank": 5,
-        "team": "Forza Spor Kulübü",
+        "team": "Forza Spor Kulübü U16",
         "played": 3,
         "won": 0,
         "lost": 3,
@@ -3474,10 +3474,10 @@
         "url": "https://women.volleybox.net/tr/zmir-altnay-spor-kulubu-u18-parla-voleybol-kulubu-u18-c419975",
         "host_name": "İzmir Altınay Spor Kulübü U18",
         "guest_name": "Parla Voleybol Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "1 - 3",
+        "has_score": true,
         "vb_date": "2026-11-23",
-        "vb_time": null,
+        "vb_time": "18:30",
         "vb_hall": "Balçova Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -3485,7 +3485,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-11-23",
-          "vb_time": null,
+          "vb_time": "18:30",
           "vb_hall": "Balçova Spor Salonu",
           "details": null
         }
@@ -3521,10 +3521,10 @@
         "url": "https://women.volleybox.net/tr/altnordu-voleybol-u18-karsyaka-sk-u18-c419976",
         "host_name": "Altınordu Voleybol U18",
         "guest_name": "Karşıyaka SK U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 2",
+        "has_score": true,
         "vb_date": "2026-11-23",
-        "vb_time": null,
+        "vb_time": "20:00",
         "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -3532,7 +3532,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-11-23",
-          "vb_time": null,
+          "vb_time": "20:00",
           "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
           "details": null
         }
@@ -3565,7 +3565,7 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-11-24",
-        "vb_time": null,
+        "vb_time": "20:00",
         "vb_hall": "Balçova Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -3573,7 +3573,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-11-24",
-          "vb_time": null,
+          "vb_time": "20:00",
           "vb_hall": "Balçova Spor Salonu",
           "details": null
         }
@@ -4182,10 +4182,10 @@
         "url": "https://women.volleybox.net/tr/goztepe-sk-u18-mavisehir-spor-kulubu-u18-c419979",
         "host_name": "Göztepe SK U18",
         "guest_name": "Mavişehir Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-23",
-        "vb_time": null,
+        "vb_time": "20:00",
         "vb_hall": "Balçova Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -4193,7 +4193,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-11-23",
-          "vb_time": null,
+          "vb_time": "20:00",
           "vb_hall": "Balçova Spor Salonu",
           "details": null
         }
@@ -4226,7 +4226,7 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-11-24",
-        "vb_time": null,
+        "vb_time": "18:30",
         "vb_hall": "Menemen Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -4234,7 +4234,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-11-24",
-          "vb_time": null,
+          "vb_time": "18:30",
           "vb_hall": "Menemen Spor Salonu",
           "details": null
         }
@@ -6136,18 +6136,18 @@
         "guest_name": "Dost Spor - C U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-11-28",
+        "vb_date": "2026-11-30",
         "vb_time": null,
-        "vb_hall": "Gaziemir Spor Salonu",
+        "vb_hall": "Balçova Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
-          "vb_date": "2026-11-28",
+          "hall_diff": false,
+          "vb_date": "2026-11-30",
           "vb_time": null,
-          "vb_hall": "Gaziemir Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-11-30 / VB: 2026-11-28) | Salon Değişti (TVF: Balçova / VB: Gaziemir Spor Salonu)"
+          "vb_hall": "Balçova Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6911,10 +6911,10 @@
         "url": "https://women.volleybox.net/tr/35-yldz-spor-kulubu-u18-zirve-35-spor-kulubu-u18-c419989",
         "host_name": "35 Yıldız Spor Kulübü U18",
         "guest_name": "Zirve 35 Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-23",
-        "vb_time": null,
+        "vb_time": "20:00",
         "vb_hall": "Karabağlar İzmir Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -6922,7 +6922,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-11-23",
-          "vb_time": null,
+          "vb_time": "20:00",
           "vb_hall": "Karabağlar İzmir Spor Salonu",
           "details": null
         }
@@ -8200,7 +8200,7 @@
       "gender": "Kız",
       "group": "C Grubu",
       "match_no": "1",
-      "home_team": "Forza Spor Kulübü",
+      "home_team": "Forza Spor Kulübü U16",
       "away_team": "Volkan Güç Spor Kulübü U16",
       "score": "0 - 3",
       "home_score": 0,
@@ -8337,7 +8337,7 @@
       "group": "C Grubu",
       "match_no": "4",
       "home_team": "Göksu Atletik Spor Kulübü U16",
-      "away_team": "Forza Spor Kulübü",
+      "away_team": "Forza Spor Kulübü U16",
       "score": "1 - 3",
       "home_score": 1,
       "away_score": 3,
@@ -8474,7 +8474,7 @@
       "gender": "Kız",
       "group": "C Grubu",
       "match_no": "7",
-      "home_team": "Forza Spor Kulübü",
+      "home_team": "Forza Spor Kulübü U16",
       "away_team": "Arkas Spor Kulübü U16",
       "score": "0 - 3",
       "home_score": 0,
@@ -8611,7 +8611,7 @@
       "group": "C Grubu",
       "match_no": "10",
       "home_team": "Mavişehir Spor Kulübü U16",
-      "away_team": "Forza Spor Kulübü",
+      "away_team": "Forza Spor Kulübü U16",
       "score": "1 - 3",
       "home_score": 1,
       "away_score": 3,
@@ -8746,7 +8746,7 @@
       "gender": "Kız",
       "group": "C Grubu",
       "match_no": "13",
-      "home_team": "Forza Spor Kulübü",
+      "home_team": "Forza Spor Kulübü U16",
       "away_team": "Parla Voleybol Kulübü - B U16",
       "score": "3 - 2",
       "home_score": 3,
@@ -11674,7 +11674,7 @@
       "group": "Yarı Final C Grubu",
       "match_no": "3",
       "home_team": "Göztepe SK - B U16",
-      "away_team": "Forza Spor Kulübü",
+      "away_team": "Forza Spor Kulübü U16",
       "score": "3 - 1",
       "home_score": 3,
       "away_score": 1,
@@ -11719,7 +11719,7 @@
       "gender": "Kız",
       "group": "Yarı Final C Grubu",
       "match_no": "4",
-      "home_team": "Forza Spor Kulübü",
+      "home_team": "Forza Spor Kulübü U16",
       "away_team": "Volkan Güç Spor Kulübü U16",
       "score": "1 - 3",
       "home_score": 1,
@@ -11812,7 +11812,7 @@
       "group": "Yarı Final C Grubu",
       "match_no": "6",
       "home_team": "Arkas Spor Kulübü U16",
-      "away_team": "Forza Spor Kulübü",
+      "away_team": "Forza Spor Kulübü U16",
       "score": "3 - 1",
       "home_score": 3,
       "away_score": 1,
@@ -11920,8 +11920,8 @@
         "url": "https://women.volleybox.net/tr/volkan-guc-spor-kulubu-u16-arkas-spor-kulubu-u16-c412782",
         "host_name": "Volkan Güç Spor Kulübü U16",
         "guest_name": "Arkas Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "1 - 3",
+        "has_score": true,
         "vb_date": "2026-11-22",
         "vb_time": "16:30",
         "vb_hall": "Menemen Spor Salonu",
@@ -11948,7 +11948,7 @@
       "gender": "Kız",
       "group": "Yarı Final C Grubu",
       "match_no": "9",
-      "home_team": "Forza Spor Kulübü",
+      "home_team": "Forza Spor Kulübü U16",
       "away_team": "Alfa Gaziemir Voleybol Spor Kulübü U16",
       "score": "- : -",
       "home_score": null,
@@ -12024,5 +12024,5 @@
   "last_success_at": "2026-11-24T07:37:45.062543+00:00",
   "content_changed_at": "2026-11-24T07:37:45.062543+00:00",
   "volleybox_synced_matches": 240,
-  "volleybox_sync_updated_at": "2026-11-24T10:45:13.744318"
+  "volleybox_sync_updated_at": "2026-11-24T12:58:11.167518"
 }

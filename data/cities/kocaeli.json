@@ -3062,8 +3062,8 @@
         "url": "https://women.volleybox.net/tr/kandra-voleybol-kulubu-u18-kocaeli-anka-spor-kulubu-u18-c415115",
         "host_name": "Kandıra Voleybol Kulübü U18",
         "guest_name": "Kocaeli Anka Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-11-22",
         "vb_time": "18:00",
         "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
@@ -3107,8 +3107,8 @@
         "url": "https://women.volleybox.net/tr/korfez-vaveyla-spor-kulubu-u18-nicomedia-akademi-spor-kulubu-u18-c415116",
         "host_name": "Körfez Vaveyla Spor Kulübü U18",
         "guest_name": "Nicomedia Akademi Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-11-23",
         "vb_time": "18:30",
         "vb_hall": "Derince Spor Salonu",
@@ -3478,18 +3478,18 @@
         "guest_name": "Kandıra Voleybol Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-11-26",
-        "vb_time": "20:00",
+        "vb_date": "2026-11-28",
+        "vb_time": "13:00",
         "vb_hall": "Derince Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-11-26",
-          "vb_time": "20:00",
+          "vb_date": "2026-11-28",
+          "vb_time": "13:00",
           "vb_hall": "Derince Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-11-28 / VB: 2026-11-26) | Saat Değişti (TVF: 13:00 / VB: 20:00)"
+          "details": null
         }
       }
     },
@@ -3521,16 +3521,16 @@
         "has_score": false,
         "vb_date": "2026-11-28",
         "vb_time": "13:00",
-        "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
+        "vb_hall": "Halil İbrahim Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
+          "hall_diff": false,
           "vb_date": "2026-11-28",
           "vb_time": "13:00",
-          "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
-          "details": "Salon Değişti (TVF: H.İbrahim Ss / VB: Şampiyon Hasan Gemici Spor Salonu)"
+          "vb_hall": "Halil İbrahim Spor Salonu",
+          "details": null
         }
       }
     },
@@ -3561,17 +3561,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-11-28",
-        "vb_time": "14:30",
+        "vb_time": "16:00",
         "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-11-28",
-          "vb_time": "14:30",
+          "vb_time": "16:00",
           "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
-          "details": "Saat Değişti (TVF: 16:00 / VB: 14:30)"
+          "details": null
         }
       }
     },
@@ -3602,17 +3602,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-11-30",
-        "vb_time": "18:30",
+        "vb_time": "20:00",
         "vb_hall": "Derince Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-11-30",
-          "vb_time": "18:30",
+          "vb_time": "20:00",
           "vb_hall": "Derince Spor Salonu",
-          "details": "Saat Değişti (TVF: 20:00 / VB: 18:30)"
+          "details": null
         }
       }
     },
@@ -6269,5 +6269,5 @@
   "last_success_at": "2026-11-24T07:37:49.516759+00:00",
   "content_changed_at": "2026-11-24T07:37:49.516759+00:00",
   "volleybox_synced_matches": 133,
-  "volleybox_sync_updated_at": "2026-11-24T10:45:22.154756"
+  "volleybox_sync_updated_at": "2026-11-24T12:58:28.098958"
 }

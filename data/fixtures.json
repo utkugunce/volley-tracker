@@ -10756,8 +10756,8 @@
         "url": "https://women.volleybox.net/tr/arena-anka-spor-kulubu-u18-cekmekoy-stanbul-sk-b-u18-c419958",
         "host_name": "Arena Anka Spor Kulübü U18",
         "guest_name": "Çekmeköy İstanbul SK - B U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-22",
         "vb_time": "19:00",
         "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
@@ -10801,8 +10801,8 @@
         "url": "https://women.volleybox.net/tr/dev-adm-spor-kulubu-u18-ates-spor-kulubu-b-u18-c419959",
         "host_name": "Dev Adım Spor Kulübü U18",
         "guest_name": "Ateş Spor Kulübü - B U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-22",
         "vb_time": "20:30",
         "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
@@ -11173,17 +11173,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-11-29",
-        "vb_time": "18:30",
+        "vb_time": "20:00",
         "vb_hall": "Kovan Spor Kültürü Merkezi",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-11-29",
-          "vb_time": "18:30",
+          "vb_time": "20:00",
           "vb_hall": "Kovan Spor Kültürü Merkezi",
-          "details": "Saat Değişti (TVF: 20:00 / VB: 18:30)"
+          "details": null
         }
       }
     },
@@ -11233,5 +11233,5 @@
   "last_success_at": "2026-11-24T07:37:45.176801+00:00",
   "content_changed_at": "2026-11-24T07:37:45.176801+00:00",
   "volleybox_synced_matches": 194,
-  "volleybox_sync_updated_at": "2026-11-24T10:44:52.128292"
+  "volleybox_sync_updated_at": "2026-11-24T12:59:29.041190"
 }
