@@ -53,7 +53,10 @@ export function reconcileWithLocalFixtures(supabaseData: FixturesData, citySlug:
         lm.volleybox?.synced &&
           (!sm.volleybox?.synced ||
             (!sm.volleybox?.has_score && lm.volleybox?.has_score) ||
-            (lm.volleybox?.has_score && sm.volleybox?.score !== lm.volleybox?.score))
+            (lm.volleybox?.has_score && sm.volleybox?.score !== lm.volleybox?.score) ||
+            Boolean(sm.volleybox?.discrepancy?.has_diff) !== Boolean(lm.volleybox?.discrepancy?.has_diff) ||
+            (lm.volleybox?.vb_date ?? null) !== (sm.volleybox?.vb_date ?? null) ||
+            (lm.volleybox?.vb_time ?? null) !== (sm.volleybox?.vb_time ?? null))
       );
       const mergedVolleybox = shouldUseLocalVolleybox ? lm.volleybox : sm.volleybox;
 

@@ -82,4 +82,61 @@ describe("reconcileWithLocalFixtures", () => {
     expect(result.matches[0].volleybox?.has_score).toBe(true);
     expect(result.matches[0].volleybox?.score).toBe("3 - 1");
   });
+
+  it("clears stale Supabase volleybox discrepancy when local JSON has resolved discrepancy", () => {
+    const supabaseMatch = makeMatch({
+      status: "upcoming",
+      score: "- : -",
+      home_score: null,
+      away_score: null,
+      set_scores: [],
+      volleybox: {
+        synced: true,
+        match_id: 456,
+        has_score: false,
+        vb_date: "2026-11-26",
+        vb_time: "19:00",
+        discrepancy: { has_diff: true, date_diff: true, time_diff: true, vb_date: "2026-11-26", vb_time: "19:00" },
+      },
+    });
+    const localMatch = makeMatch({
+      status: "upcoming",
+      score: "- : -",
+      home_score: null,
+      away_score: null,
+      set_scores: [],
+      volleybox: {
+        synced: true,
+        match_id: 456,
+        has_score: false,
+        vb_date: "2026-11-20",
+        vb_time: "18:00",
+        discrepancy: { has_diff: false },
+      },
+    });
+
+    mockGetInitialFixtures.mockReturnValue({
+      updated_at: "2026-11-24T14:30:00Z",
+      source: "test",
+      total_matches: 1,
+      filters: { categories: [], age_groups: [], genders: [], halls: [] },
+      matches: [localMatch],
+      standings: {},
+    } satisfies FixturesData);
+
+    const result = reconcileWithLocalFixtures(
+      {
+        updated_at: "2026-11-24T14:00:00Z",
+        source: "supabase",
+        total_matches: 1,
+        filters: { categories: [], age_groups: [], genders: [], halls: [] },
+        matches: [supabaseMatch],
+        standings: {},
+      },
+      "aksaray"
+    );
+
+    expect(result.matches[0].volleybox?.discrepancy?.has_diff).toBe(false);
+    expect(result.matches[0].volleybox?.vb_date).toBe("2026-11-20");
+  });
 });
