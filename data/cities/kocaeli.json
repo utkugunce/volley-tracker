@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T10:44:37.921187",
+  "updated_at": "2026-11-24T10:37:49.504919",
   "city": "Kocaeli",
   "slug": "kocaeli",
   "title": "TVF Kocaeli Genç & Yıldız Kızlar Süper Lig",
@@ -39,6 +39,17 @@
     "Genç Kızlar Süper Lig - B Grubu": [
       {
         "rank": 1,
+        "team": "Nicomedia Akademi Spor Kulübü U18",
+        "played": 9,
+        "won": 9,
+        "lost": 0,
+        "points": 26,
+        "sets_won": 27,
+        "sets_lost": 2,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "Kocaeli Voleybol Akademi Spor Kulübü U18",
         "played": 9,
         "won": 8,
@@ -46,17 +57,6 @@
         "points": 25,
         "sets_won": 26,
         "sets_lost": 6,
-        "form": []
-      },
-      {
-        "rank": 2,
-        "team": "Nicomedia Akademi Spor Kulübü U18",
-        "played": 8,
-        "won": 8,
-        "lost": 0,
-        "points": 23,
-        "sets_won": 24,
-        "sets_lost": 2,
         "form": []
       },
       {
@@ -161,12 +161,12 @@
       {
         "rank": 12,
         "team": "Körfez Vaveyla Spor Kulübü U18",
-        "played": 9,
+        "played": 10,
         "won": 0,
-        "lost": 9,
+        "lost": 10,
         "points": 1,
         "sets_won": 3,
-        "sets_lost": 27,
+        "sets_lost": 30,
         "form": []
       },
       {
@@ -3083,7 +3083,7 @@
       "id": "kocaeli-20261123-062",
       "city": "Kocaeli",
       "date": "2026-11-23",
-      "time": "18:30",
+      "time": "20:00",
       "hall": "Derince S.S",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
@@ -3092,11 +3092,15 @@
       "match_no": "62",
       "home_team": "Körfez Vaveyla Spor Kulübü U18",
       "away_team": "Nicomedia Akademi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "20-25",
+        "12-25",
+        "18-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "415116",
@@ -6261,9 +6265,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-23T07:44:37.959845+00:00",
-  "last_success_at": "2026-11-23T07:44:37.959845+00:00",
-  "content_changed_at": "2026-11-23T07:44:37.959845+00:00",
+  "last_attempt_at": "2026-11-24T07:37:49.516759+00:00",
+  "last_success_at": "2026-11-24T07:37:49.516759+00:00",
+  "content_changed_at": "2026-11-24T07:37:49.516759+00:00",
   "volleybox_synced_matches": 133,
-  "volleybox_sync_updated_at": "2026-11-23T10:52:07.724310"
+  "volleybox_sync_updated_at": "2026-11-24T10:45:22.154756"
 }

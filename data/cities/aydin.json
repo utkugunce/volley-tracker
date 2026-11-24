@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T10:44:09.364830",
+  "updated_at": "2026-11-24T10:37:27.873655",
   "city": "Aydın",
   "slug": "aydin",
   "title": "TVF Aydın Genç & Yıldız Kızlar Süper Lig",
@@ -33,11 +33,11 @@
       {
         "rank": 1,
         "team": "Aydın Büyükşehir Belediyespor U18",
-        "played": 7,
-        "won": 7,
+        "played": 8,
+        "won": 8,
         "lost": 0,
-        "points": 21,
-        "sets_won": 21,
+        "points": 24,
+        "sets_won": 24,
         "sets_lost": 3,
         "form": []
       },
@@ -54,35 +54,35 @@
       },
       {
         "rank": 3,
-        "team": "Efeler Altın Smaç Spor Kulübü U18",
-        "played": 6,
-        "won": 2,
+        "team": "Aydın Gençlik Ve Spor İl Müdürlüğü Spor Kulübü U18",
+        "played": 7,
+        "won": 3,
         "lost": 4,
-        "points": 7,
-        "sets_won": 8,
-        "sets_lost": 12,
+        "points": 8,
+        "sets_won": 10,
+        "sets_lost": 15,
         "form": []
       },
       {
         "rank": 4,
-        "team": "Aydın Gençlik Ve Spor İl Müdürlüğü Spor Kulübü U18",
-        "played": 6,
+        "team": "Efeler Altın Smaç Spor Kulübü U18",
+        "played": 7,
         "won": 2,
-        "lost": 4,
-        "points": 5,
-        "sets_won": 7,
-        "sets_lost": 14,
+        "lost": 5,
+        "points": 7,
+        "sets_won": 9,
+        "sets_lost": 15,
         "form": []
       },
       {
         "rank": 5,
         "team": "Aydın DSİ Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 0,
-        "lost": 6,
+        "lost": 7,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 18,
+        "sets_lost": 21,
         "form": []
       }
     ]
@@ -826,11 +826,16 @@
       "match_no": "17",
       "home_team": "Aydın Gençlik Ve Spor İl Müdürlüğü Spor Kulübü U18",
       "away_team": "Efeler Altın Smaç Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-21",
+        "25-21",
+        "23-25",
+        "25-17"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "406621",
@@ -867,11 +872,15 @@
       "match_no": "18",
       "home_team": "Aydın Büyükşehir Belediyespor U18",
       "away_team": "Aydın DSİ Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-4",
+        "25-2",
+        "25-14"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "406622",
@@ -978,9 +987,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-23T07:44:09.368055+00:00",
-  "last_success_at": "2026-11-23T07:44:09.368055+00:00",
-  "content_changed_at": "2026-11-23T07:44:09.368055+00:00",
+  "last_attempt_at": "2026-11-24T07:37:27.882275+00:00",
+  "last_success_at": "2026-11-24T07:37:27.882275+00:00",
+  "content_changed_at": "2026-11-24T07:37:27.882275+00:00",
   "volleybox_synced_matches": 20,
-  "volleybox_sync_updated_at": "2026-11-23T10:51:43.399668"
+  "volleybox_sync_updated_at": "2026-11-24T10:44:58.548679"
 }

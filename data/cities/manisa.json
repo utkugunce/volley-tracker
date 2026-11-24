@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T10:44:40.360002",
+  "updated_at": "2026-11-24T10:37:49.641872",
   "city": "Manisa",
   "slug": "manisa",
   "title": "TVF Manisa Genç & Yıldız Kızlar Süper Lig",
@@ -105,45 +105,45 @@
       {
         "rank": 1,
         "team": "Turgutlu Belediyespor U18",
-        "played": 6,
-        "won": 6,
+        "played": 7,
+        "won": 7,
         "lost": 0,
-        "points": 17,
-        "sets_won": 18,
+        "points": 20,
+        "sets_won": 21,
         "sets_lost": 3,
         "form": []
       },
       {
         "rank": 2,
         "team": "Akhisargücü Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 5,
-        "lost": 1,
+        "lost": 2,
         "points": 16,
         "sets_won": 17,
-        "sets_lost": 4,
+        "sets_lost": 7,
         "form": []
       },
       {
         "rank": 3,
         "team": "Yunusemre Belediyespor U18",
-        "played": 6,
-        "won": 4,
+        "played": 7,
+        "won": 5,
         "lost": 2,
-        "points": 12,
-        "sets_won": 12,
-        "sets_lost": 6,
+        "points": 15,
+        "sets_won": 15,
+        "sets_lost": 7,
         "form": []
       },
       {
         "rank": 4,
         "team": "Soma Belediye Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 3,
-        "lost": 3,
+        "lost": 4,
         "points": 9,
-        "sets_won": 11,
-        "sets_lost": 9,
+        "sets_won": 12,
+        "sets_lost": 12,
         "form": []
       },
       {
@@ -1623,11 +1623,16 @@
       "match_no": "16",
       "home_team": "Soma Belediye Spor Kulübü U18",
       "away_team": "Yunusemre Belediyespor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "24-26",
+        "20-25",
+        "25-17",
+        "12-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": false,
         "match_id": null,
@@ -1747,11 +1752,15 @@
       "match_no": "19",
       "home_team": "Akhisargücü Spor Kulübü U18",
       "away_team": "Turgutlu Belediyespor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "21-25",
+        "21-25",
+        "18-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": false,
         "match_id": null,
@@ -1983,9 +1992,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-23T07:44:40.370268+00:00",
-  "last_success_at": "2026-11-23T07:44:40.370268+00:00",
-  "content_changed_at": "2026-11-23T07:44:40.370268+00:00",
+  "last_attempt_at": "2026-11-24T07:37:49.650493+00:00",
+  "last_success_at": "2026-11-24T07:37:49.650493+00:00",
+  "content_changed_at": "2026-11-24T07:37:49.650493+00:00",
   "volleybox_synced_matches": 39,
-  "volleybox_sync_updated_at": "2026-11-23T10:52:11.470565"
+  "volleybox_sync_updated_at": "2026-11-24T10:45:23.999265"
 }

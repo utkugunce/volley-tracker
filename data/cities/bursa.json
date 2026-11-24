@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T10:44:20.188853",
+  "updated_at": "2026-11-24T10:37:38.860610",
   "city": "Bursa",
   "slug": "bursa",
   "title": "TVF Bursa Genç & Yıldız Kızlar Süper Lig",
@@ -92,6 +92,17 @@
     "Genç Kızlar Süper Lig - B Grubu": [
       {
         "rank": 1,
+        "team": "Eker Spor Kulübü U16",
+        "played": 3,
+        "won": 3,
+        "lost": 0,
+        "points": 9,
+        "sets_won": 9,
+        "sets_lost": 1,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "MG Spor Kulübü U18",
         "played": 3,
         "won": 2,
@@ -99,17 +110,6 @@
         "points": 7,
         "sets_won": 8,
         "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 2,
-        "team": "Eker Spor Kulübü U16",
-        "played": 2,
-        "won": 2,
-        "lost": 0,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 1,
         "form": []
       },
       {
@@ -137,12 +137,12 @@
       {
         "rank": 5,
         "team": "Güner Karakaya Spor Kulübü U18",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       }
     ],
@@ -252,6 +252,17 @@
     "Yıldız Kızlar Süper Lig - A Grubu": [
       {
         "rank": 1,
+        "team": "Bursa Koç Spor Kulübü U16",
+        "played": 5,
+        "won": 4,
+        "lost": 1,
+        "points": 13,
+        "sets_won": 14,
+        "sets_lost": 4,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "Güner Karakaya Spor Kulübü U16",
         "played": 5,
         "won": 4,
@@ -259,17 +270,6 @@
         "points": 11,
         "sets_won": 14,
         "sets_lost": 7,
-        "form": []
-      },
-      {
-        "rank": 2,
-        "team": "Bursa Koç Spor Kulübü U16",
-        "played": 4,
-        "won": 3,
-        "lost": 1,
-        "points": 10,
-        "sets_won": 11,
-        "sets_lost": 4,
         "form": []
       },
       {
@@ -308,12 +308,12 @@
       {
         "rank": 6,
         "team": "Orhangazi Voleybol Ve Dağcılık Spor Kulübü U16",
-        "played": 4,
+        "played": 5,
         "won": 0,
-        "lost": 4,
+        "lost": 5,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 12,
+        "sets_lost": 15,
         "form": []
       }
     ],
@@ -1306,11 +1306,15 @@
       "match_no": "7",
       "home_team": "Güner Karakaya Spor Kulübü U18",
       "away_team": "Eker Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "19-25",
+        "13-25",
+        "18-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419868",
@@ -2823,11 +2827,15 @@
       "match_no": "15",
       "home_team": "Bursa Koç Spor Kulübü U16",
       "away_team": "Orhangazi Voleybol Ve Dağcılık Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-22",
+        "25-9",
+        "25-13"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419877",
@@ -5116,9 +5124,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-23T07:44:20.203831+00:00",
-  "last_success_at": "2026-11-23T07:44:20.203831+00:00",
-  "content_changed_at": "2026-11-23T07:44:20.203831+00:00",
+  "last_attempt_at": "2026-11-24T07:37:38.870462+00:00",
+  "last_success_at": "2026-11-24T07:37:38.870462+00:00",
+  "content_changed_at": "2026-11-24T07:37:38.870462+00:00",
   "volleybox_synced_matches": 101,
-  "volleybox_sync_updated_at": "2026-11-23T10:51:46.543119"
+  "volleybox_sync_updated_at": "2026-11-24T10:45:01.621814"
 }

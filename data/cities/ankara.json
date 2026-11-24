@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T10:44:08.358741",
+  "updated_at": "2026-11-24T10:37:27.542353",
   "city": "Ankara",
   "slug": "ankara",
   "title": "TVF Ankara Genç & Yıldız Kızlar Süper Lig",
@@ -1699,6 +1699,28 @@
       },
       {
         "rank": 3,
+        "team": "Ankara Büyükşehir Belediyesi Spor Kulübü U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 1,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "DHMİ Spor Kulübü U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 1,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Zeren Spor Kulübü U16",
         "played": 1,
         "won": 0,
@@ -1709,8 +1731,32 @@
         "form": []
       },
       {
-        "rank": 4,
+        "rank": 6,
         "team": "Akademi Atletik",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      }
+    ],
+    "Yıldız Kızlar Süper Lig - Yarı Final B Grubu": [
+      {
+        "rank": 1,
+        "team": "Ankara DSİ GSK U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "TVF Spor Lisesi U16",
         "played": 1,
         "won": 0,
         "lost": 1,
@@ -1720,31 +1766,7 @@
         "form": []
       },
       {
-        "rank": 5,
-        "team": "Ankara Büyükşehir Belediyesi Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 6,
-        "team": "DHMİ Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      }
-    ],
-    "Yıldız Kızlar Süper Lig - Yarı Final B Grubu": [
-      {
-        "rank": 1,
+        "rank": 3,
         "team": "Ahmet Hamdi Tanpınar Ortaokulu SK U16",
         "played": 0,
         "won": 0,
@@ -1755,18 +1777,7 @@
         "form": []
       },
       {
-        "rank": 2,
-        "team": "Ankara DSİ GSK U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 3,
+        "rank": 4,
         "team": "Karayolları Spor Kulübü U16",
         "played": 0,
         "won": 0,
@@ -1777,7 +1788,7 @@
         "form": []
       },
       {
-        "rank": 4,
+        "rank": 5,
         "team": "PTT Spor U16",
         "played": 0,
         "won": 0,
@@ -1788,19 +1799,8 @@
         "form": []
       },
       {
-        "rank": 5,
-        "team": "TED Ankara Kolejliler - A U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 6,
-        "team": "TVF Spor Lisesi U16",
+        "team": "TED Ankara Kolejliler - A U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -1813,6 +1813,17 @@
     "Yıldız Kızlar Süper Lig - Yarı Final C Grubu": [
       {
         "rank": 1,
+        "team": "İlbank - B U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "Başkent Arma Spor U16",
         "played": 1,
         "won": 1,
@@ -1823,7 +1834,7 @@
         "form": []
       },
       {
-        "rank": 2,
+        "rank": 3,
         "team": "SET UP Spor Kulübü U16",
         "played": 1,
         "won": 1,
@@ -1834,7 +1845,7 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 4,
         "team": "Ufuk Üniversitesi Üç Pas Spor Kulübü U16",
         "played": 1,
         "won": 0,
@@ -1845,7 +1856,7 @@
         "form": []
       },
       {
-        "rank": 4,
+        "rank": 5,
         "team": "Blue Wolves Spor Kulübü - A U16",
         "played": 1,
         "won": 0,
@@ -1856,25 +1867,14 @@
         "form": []
       },
       {
-        "rank": 5,
-        "team": "Çaba Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 6,
-        "team": "İlbank - B U16",
-        "played": 0,
+        "team": "Çaba Spor Kulübü U16",
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       }
     ]
@@ -10433,11 +10433,16 @@
       "match_no": "3",
       "home_team": "DHMİ Spor Kulübü U16",
       "away_team": "Ankara Büyükşehir Belediyesi Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "14-25",
+        "12-25",
+        "28-26",
+        "18-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419816",
@@ -10474,11 +10479,15 @@
       "match_no": "1",
       "home_team": "TVF Spor Lisesi U16",
       "away_team": "Ankara DSİ GSK U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "23-25",
+        "20-25",
+        "25-27"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419817",
@@ -10690,11 +10699,15 @@
       "match_no": "3",
       "home_team": "İlbank - B U16",
       "away_team": "Çaba Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-21",
+        "25-19",
+        "25-19"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419822",
@@ -10719,9 +10732,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-23T07:44:08.382221+00:00",
-  "last_success_at": "2026-11-23T07:44:08.382221+00:00",
-  "content_changed_at": "2026-11-23T07:44:08.382221+00:00",
+  "last_attempt_at": "2026-11-24T07:37:27.559418+00:00",
+  "last_success_at": "2026-11-24T07:37:27.559418+00:00",
+  "content_changed_at": "2026-11-24T07:37:27.559418+00:00",
   "volleybox_synced_matches": 195,
-  "volleybox_sync_updated_at": "2026-11-23T10:51:40.438594"
+  "volleybox_sync_updated_at": "2026-11-24T10:44:56.858217"
 }

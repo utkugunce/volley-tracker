@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T10:44:33.224899+03:00",
+  "updated_at": "2026-11-24T10:37:45.104930+03:00",
   "city": "İstanbul",
   "slug": "istanbul",
   "title": "TVF İstanbul Genç & Yıldız Ligleri",
@@ -11109,47 +11109,6 @@
       }
     },
     {
-      "id": "ist-20261129-027",
-      "city": "İstanbul",
-      "date": "2026-11-29",
-      "time": "18:30",
-      "hall": "Kovan S.K.M.",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "A Grubu",
-      "match_no": "27",
-      "home_team": "ES Voleybol U18",
-      "away_team": "Bizimkent Voleybol Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "421515",
-        "url": "https://women.volleybox.net/tr/es-voleybol-u18-bizimkent-voleybol-spor-kulubu-u18-c421515",
-        "host_name": "ES Voleybol U18",
-        "guest_name": "Bizimkent Voleybol Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-11-29",
-        "vb_time": "18:30",
-        "vb_hall": "Kovan Spor Kültürü Merkezi",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-29",
-          "vb_time": "18:30",
-          "vb_hall": "Kovan Spor Kültürü Merkezi",
-          "details": null
-        }
-      }
-    },
-    {
       "id": "ist-20261129-073",
       "city": "İstanbul",
       "date": "2026-11-29",
@@ -11187,6 +11146,47 @@
           "vb_time": "18:30",
           "vb_hall": "Tuzla Kafkale Spor Salonu",
           "details": null
+        }
+      }
+    },
+    {
+      "id": "ist-20261129-027",
+      "city": "İstanbul",
+      "date": "2026-11-29",
+      "time": "20:00",
+      "hall": "Kovan S.K.M.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "27",
+      "home_team": "ES Voleybol U18",
+      "away_team": "Bizimkent Voleybol Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "421515",
+        "url": "https://women.volleybox.net/tr/es-voleybol-u18-bizimkent-voleybol-spor-kulubu-u18-c421515",
+        "host_name": "ES Voleybol U18",
+        "guest_name": "Bizimkent Voleybol Spor Kulübü U18",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-11-29",
+        "vb_time": "18:30",
+        "vb_hall": "Kovan Spor Kültürü Merkezi",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": false,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2026-11-29",
+          "vb_time": "18:30",
+          "vb_hall": "Kovan Spor Kültürü Merkezi",
+          "details": "Saat Değişti (TVF: 20:00 / VB: 18:30)"
         }
       }
     },
@@ -11232,9 +11232,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-23T07:44:33.261927+00:00",
-  "last_success_at": "2026-11-23T07:44:33.261927+00:00",
-  "content_changed_at": "2026-11-23T07:44:33.261927+00:00",
+  "last_attempt_at": "2026-11-24T07:37:45.134785+00:00",
+  "last_success_at": "2026-11-24T07:37:45.134785+00:00",
+  "content_changed_at": "2026-11-24T07:37:45.134785+00:00",
   "volleybox_synced_matches": 194,
-  "volleybox_sync_updated_at": "2026-11-23T10:51:52.596755"
+  "volleybox_sync_updated_at": "2026-11-24T10:45:07.874977"
 }
