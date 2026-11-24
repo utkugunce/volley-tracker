@@ -196,9 +196,62 @@ describe("volleyboxWorkbench utility", () => {
 
     const result = buildVolleyboxWorkbenchData(matches, undefined, undefined, "2026-10-20");
     expect(result.unsynced.map((m) => m.id)).toEqual([
-      "past-scored",
-      "today-unscored",
       "future-unscored",
+      "today-unscored",
+      "past-scored",
+    ]);
+  });
+
+  it("groups missingScores, discrepancies, and unsynced by city and sorts newest to oldest within each city", () => {
+    const matches: Match[] = [
+      makeMatch({
+        id: "ist-old",
+        city: "İstanbul",
+        date: "2026-10-10",
+        status: "finished",
+        home_score: 3,
+        away_score: 0,
+        score: "3 - 0",
+        volleybox: { synced: true, has_score: false },
+      }),
+      makeMatch({
+        id: "ank-old",
+        city: "Ankara",
+        date: "2026-10-12",
+        status: "finished",
+        home_score: 3,
+        away_score: 1,
+        score: "3 - 1",
+        volleybox: { synced: true, has_score: false },
+      }),
+      makeMatch({
+        id: "ist-new",
+        city: "İstanbul",
+        date: "2026-10-18",
+        status: "finished",
+        home_score: 3,
+        away_score: 2,
+        score: "3 - 2",
+        volleybox: { synced: true, has_score: false },
+      }),
+      makeMatch({
+        id: "ank-new",
+        city: "Ankara",
+        date: "2026-10-19",
+        status: "finished",
+        home_score: 3,
+        away_score: 0,
+        score: "3 - 0",
+        volleybox: { synced: true, has_score: false },
+      }),
+    ];
+
+    const result = buildVolleyboxWorkbenchData(matches, undefined, undefined, "2026-10-20");
+    expect(result.missingScores.map((m) => m.id)).toEqual([
+      "ank-new",
+      "ank-old",
+      "ist-new",
+      "ist-old",
     ]);
   });
 

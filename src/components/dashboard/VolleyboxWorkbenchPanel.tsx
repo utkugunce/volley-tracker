@@ -195,6 +195,35 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
   const visibleCount = Math.min(activeItems.length, visibleLimit);
   const hasMore = activeItems.length > visibleLimit;
 
+  const renderCityGroupedMatches = (
+    items: Match[],
+    renderCard: (m: Match) => React.ReactNode
+  ) => {
+    const groups: Array<{ cityName: string; items: Match[] }> = [];
+    for (const m of items) {
+      const cityName = (m.city || city || "Genel").trim() || "Genel";
+      const last = groups[groups.length - 1];
+      if (last && last.cityName === cityName) {
+        last.items.push(m);
+      } else {
+        groups.push({ cityName, items: [m] });
+      }
+    }
+    return groups.map((g) => (
+      <div key={g.cityName} className="space-y-2">
+        <div className="flex items-center justify-between px-1 pt-1.5 first:pt-0 border-b border-line/40 pb-1">
+          <span className="text-[11px] font-bold uppercase tracking-wider text-sky-300">
+            {g.cityName}
+          </span>
+          <span className="text-[10px] font-scoreboard tabular-nums text-ink-3 font-semibold">
+            {g.items.length} maç
+          </span>
+        </div>
+        <div className="space-y-2">{g.items.map(renderCard)}</div>
+      </div>
+    ));
+  };
+
   const unsyncedExportMatches = useMemo(() => {
     if (activeTab === "unsynced") {
       return activeItems as Match[];
@@ -354,7 +383,7 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
         ) : (
           <div className="space-y-2">
             {activeTab === "missing_scores" &&
-              (activeItems.slice(0, visibleCount) as Match[]).map((m) => {
+              renderCityGroupedMatches(activeItems.slice(0, visibleCount) as Match[], (m) => {
                 const effCity = m.city || city || "";
                 const vbHome = getResolvedVolleyboxTeamName(m.home_team, m.category, effCity);
                 const vbAway = getResolvedVolleyboxTeamName(m.away_team, m.category, effCity);
@@ -429,7 +458,7 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
               })}
 
             {activeTab === "discrepancies" &&
-              (activeItems.slice(0, visibleCount) as Match[]).map((m) => {
+              renderCityGroupedMatches(activeItems.slice(0, visibleCount) as Match[], (m) => {
                 const effCity = m.city || city || "";
                 const vbHome = getResolvedVolleyboxTeamName(m.home_team, m.category, effCity);
                 const vbAway = getResolvedVolleyboxTeamName(m.away_team, m.category, effCity);
@@ -501,7 +530,7 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
               })}
 
             {activeTab === "unsynced" &&
-              (activeItems.slice(0, visibleCount) as Match[]).map((m) => {
+              renderCityGroupedMatches(activeItems.slice(0, visibleCount) as Match[], (m) => {
                 const effCity = m.city || city || "";
                 const vbHome = getResolvedVolleyboxTeamName(m.home_team, m.category, effCity);
                 const vbAway = getResolvedVolleyboxTeamName(m.away_team, m.category, effCity);

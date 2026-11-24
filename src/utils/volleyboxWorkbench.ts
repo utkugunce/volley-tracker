@@ -511,9 +511,17 @@ export function buildVolleyboxWorkbenchData(
     trackUnmappedTeam(m.away_team, effectiveCategory, effectiveCity);
   }
 
-  missingScores.sort((a, b) => (b.date || "").localeCompare(a.date || "") || (b.time || "").localeCompare(a.time || ""));
-  discrepancies.sort((a, b) => (a.date || "").localeCompare(b.date || "") || (a.time || "").localeCompare(b.time || ""));
-  unsynced.sort((a, b) => (a.date || "").localeCompare(b.date || "") || (a.time || "").localeCompare(b.time || ""));
+  const compareByCityThenNewest = (a: Match, b: Match): number => {
+    const cityA = (a.city || defaultCity || "").trim();
+    const cityB = (b.city || defaultCity || "").trim();
+    const cityCmp = cityA.localeCompare(cityB, "tr");
+    if (cityCmp !== 0) return cityCmp;
+    return (b.date || "").localeCompare(a.date || "") || (b.time || "").localeCompare(a.time || "");
+  };
+
+  missingScores.sort(compareByCityThenNewest);
+  discrepancies.sort(compareByCityThenNewest);
+  unsynced.sort(compareByCityThenNewest);
 
   const unmappedTeams = Array.from(unmappedMap.values()).sort(
     (a, b) => b.matchCount - a.matchCount || a.city.localeCompare(b.city, "tr") || a.teamName.localeCompare(b.teamName, "tr")
