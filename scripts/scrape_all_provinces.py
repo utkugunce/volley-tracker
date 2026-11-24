@@ -330,6 +330,61 @@ def is_withdrawn_team(team: str, city: str = "", category: str = "", group: str 
 
     return False
 
+_HALL_MAPPINGS_CACHE = None
+
+
+def apply_volleybox_halls(matches: list, halls_set: set, city_name: str = ""):
+    """Maçlardaki salon isimlerini data/hall-mappings.json üzerinden Volleybox salon adlarıyla günceller."""
+    global _HALL_MAPPINGS_CACHE
+    if _HALL_MAPPINGS_CACHE is None:
+        hm_path = DATA_DIR / "hall-mappings.json"
+        if hm_path.exists():
+            try:
+                _HALL_MAPPINGS_CACHE = json.loads(hm_path.read_text(encoding="utf-8"))
+            except Exception:
+                _HALL_MAPPINGS_CACHE = {}
+        else:
+            _HALL_MAPPINGS_CACHE = {}
+
+    if not _HALL_MAPPINGS_CACHE:
+        return
+
+    def _norm_hall(val: str) -> str:
+        s = (
+            (val or "")
+            .strip()
+            .replace("İ", "i")
+            .replace("I", "ı")
+            .lower()
+            .replace("\u0307", "")
+            .replace("ı", "i")
+            .replace("ğ", "g")
+            .replace("ü", "u")
+            .replace("ş", "s")
+            .replace("ö", "o")
+            .replace("ç", "c")
+            .replace(".", "")
+        )
+        return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9\s]", " ", s)).strip()
+
+    new_halls = set()
+    for m in matches:
+        raw = (m.get("hall") or "").strip()
+        if not raw or raw == "TBD":
+            continue
+        c_norm = _norm_hall(m.get("city") or city_name)
+        h_norm = _norm_hall(raw)
+        mapped = _HALL_MAPPINGS_CACHE.get(f"{c_norm}::{h_norm}")
+        if mapped:
+            m["hall"] = mapped
+            new_halls.add(mapped)
+        else:
+            new_halls.add(raw)
+    if new_halls:
+        halls_set.clear()
+        halls_set.update(new_halls)
+
+
 def apply_volleybox_names(matches: list, standings: dict, city_name: str = ""):
     """Tüm maç ve puan durumu takımlarını Volleybox'taki resmi adıyla günceller.
     Aynı puan durumu grubunda mükerrer takım isimleri tespit edilirse ve takımların
@@ -1144,6 +1199,7 @@ def scrape_single_city(city_info):
     data_file_rel = None
     if city_matches or city_standings:
         apply_volleybox_names(city_matches, city_standings, name)
+        apply_volleybox_halls(city_matches, halls_set, name)
         city_payload = {
             "updated_at": datetime.now().isoformat(),
             "city": name,
