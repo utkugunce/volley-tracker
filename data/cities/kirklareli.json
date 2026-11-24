@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T14:06:47.096004",
+  "updated_at": "2026-11-24T19:48:06.402722",
   "city": "Kırklareli",
   "slug": "kirklareli",
   "title": "TVF Kırklareli Genç & Yıldız Kızlar Süper Lig",
@@ -44,6 +44,17 @@
       },
       {
         "rank": 2,
+        "team": "Lüleburgaz Akım Koleji SK U18",
+        "played": 4,
+        "won": 3,
+        "lost": 1,
+        "points": 9,
+        "sets_won": 10,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Kırklareli Gençlik Spor Kulübü U18",
         "played": 2,
         "won": 2,
@@ -51,17 +62,6 @@
         "points": 6,
         "sets_won": 6,
         "sets_lost": 1,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Lüleburgaz Akım Koleji SK U18",
-        "played": 3,
-        "won": 2,
-        "lost": 1,
-        "points": 6,
-        "sets_won": 7,
-        "sets_lost": 3,
         "form": []
       },
       {
@@ -78,12 +78,12 @@
       {
         "rank": 5,
         "team": "Lüleburgaz Akademi Spor - C U18",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       },
       {
@@ -631,11 +631,15 @@
       "match_no": "10",
       "home_team": "Lüleburgaz Akademi Spor - C U18",
       "away_team": "Lüleburgaz Akım Koleji SK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "17-25",
+        "15-25",
+        "21-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "415805",
@@ -2628,9 +2632,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-24T11:06:47.109816+00:00",
-  "last_success_at": "2026-11-24T11:06:47.109816+00:00",
-  "content_changed_at": "2026-11-24T11:06:47.109816+00:00",
+  "last_attempt_at": "2026-11-24T19:48:06.415448+00:00",
+  "last_success_at": "2026-11-24T19:48:06.415448+00:00",
+  "content_changed_at": "2026-11-24T19:48:06.415448+00:00",
   "volleybox_synced_matches": 58,
-  "volleybox_sync_updated_at": "2026-11-24T14:14:39.678664"
+  "volleybox_sync_updated_at": "2026-11-24T19:50:13.296299"
 }

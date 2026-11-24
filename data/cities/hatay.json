@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T14:06:43.840283",
+  "updated_at": "2026-11-24T19:48:02.262757",
   "city": "Hatay",
   "slug": "hatay",
   "title": "TVF Hatay Genç & Yıldız Kızlar Süper Lig",
@@ -31,11 +31,11 @@
       {
         "rank": 1,
         "team": "Antakya Güneş Spor Kulübü U18",
-        "played": 4,
-        "won": 4,
+        "played": 5,
+        "won": 5,
         "lost": 0,
-        "points": 12,
-        "sets_won": 12,
+        "points": 15,
+        "sets_won": 15,
         "sets_lost": 0,
         "form": []
       },
@@ -64,12 +64,12 @@
       {
         "rank": 4,
         "team": "Serinyol Yıldızlar Spor Kulübü U18",
-        "played": 4,
+        "played": 5,
         "won": 0,
-        "lost": 4,
+        "lost": 5,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 12,
+        "sets_lost": 15,
         "form": []
       }
     ],
@@ -598,11 +598,16 @@
       "match_no": "9",
       "home_team": "Antakya Güneş Spor Kulübü U18",
       "away_team": "Serinyol Yıldızlar Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-0",
+        "25-0",
+        "25-0"
+      ],
+      "status": "finished",
+      "forfeit": true,
       "volleybox": {
         "synced": true,
         "match_id": "401073",
@@ -2730,9 +2735,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-24T11:06:43.843642+00:00",
-  "last_success_at": "2026-11-24T11:06:43.843642+00:00",
-  "content_changed_at": "2026-11-24T11:06:43.843642+00:00",
+  "last_attempt_at": "2026-11-24T19:48:02.264067+00:00",
+  "last_success_at": "2026-11-24T19:48:02.264067+00:00",
+  "content_changed_at": "2026-11-24T19:48:02.264067+00:00",
   "volleybox_synced_matches": 56,
-  "volleybox_sync_updated_at": "2026-11-24T14:14:29.551998"
+  "volleybox_sync_updated_at": "2026-11-24T19:50:13.426419"
 }

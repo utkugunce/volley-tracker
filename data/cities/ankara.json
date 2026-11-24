@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T14:06:29.927456",
+  "updated_at": "2026-11-24T19:47:42.623349",
   "city": "Ankara",
   "slug": "ankara",
   "title": "TVF Ankara Genç & Yıldız Kızlar Süper Lig",
@@ -1118,7 +1118,7 @@
       },
       {
         "rank": 7,
-        "team": "Başkent Arma Spor - B U18",
+        "team": "Başkent Arma Spor U18",
         "played": 1,
         "won": 0,
         "lost": 1,
@@ -1745,7 +1745,7 @@
     "Yıldız Kızlar Süper Lig - Yarı Final B Grubu": [
       {
         "rank": 1,
-        "team": "Ankara DSİ GSK U16",
+        "team": "PTT Spor U16",
         "played": 1,
         "won": 1,
         "lost": 0,
@@ -1756,6 +1756,17 @@
       },
       {
         "rank": 2,
+        "team": "Ankara DSİ GSK U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "TVF Spor Lisesi U16",
         "played": 1,
         "won": 0,
@@ -1766,7 +1777,18 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 4,
+        "team": "TED Ankara Kolejliler - A U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Ahmet Hamdi Tanpınar Ortaokulu SK U16",
         "played": 0,
         "won": 0,
@@ -1777,30 +1799,8 @@
         "form": []
       },
       {
-        "rank": 4,
-        "team": "Karayolları Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "PTT Spor U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 6,
-        "team": "TED Ankara Kolejliler - A U16",
+        "team": "Karayolları Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -4496,25 +4496,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "412742",
-        "url": "https://women.volleybox.net/tr/baskent-ada-spor-b-u18-yedidag-spor-kulubu-b-u18-c412742",
-        "host_name": "Başkent Ada Spor - B U18",
-        "guest_name": "Yedidağ Spor Kulübü - B U18",
-        "score": "3 - 0",
-        "has_score": true,
-        "vb_date": "2026-11-13",
-        "vb_time": "18:00",
-        "vb_hall": "Mamak Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-13",
-          "vb_time": "18:00",
-          "vb_hall": "Mamak Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -5587,25 +5580,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "412746",
-        "url": "https://women.volleybox.net/tr/karsyaka-ankara-sk-b-u18-mamak-gelisim-spor-kulubu-b-u18-c412746",
-        "host_name": "Karşıyaka Ankara SK - B U18",
-        "guest_name": "Mamak Gelişim Spor Kulübü - B U18",
-        "score": "3 - 0",
-        "has_score": true,
-        "vb_date": "2026-11-13",
-        "vb_time": "19:30",
-        "vb_hall": "Mamak Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-13",
-          "vb_time": "19:30",
-          "vb_hall": "Mamak Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -5724,25 +5710,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "419791",
-        "url": "https://women.volleybox.net/tr/baskent-eryamangucu-u18-karsyaka-ankara-sk-b-u18-c419791",
-        "host_name": "Başkent Eryamangücü U18",
-        "guest_name": "Karşıyaka Ankara SK - B U18",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-11-17",
-        "vb_time": "14:00",
-        "vb_hall": "Mamak Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-17",
-          "vb_time": "14:00",
-          "vb_hall": "Mamak Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -5861,25 +5840,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "412681",
-        "url": "https://women.volleybox.net/tr/mamak-gelisim-spor-kulubu-u18-caba-spor-kulubu-b-u18-c412681",
-        "host_name": "Mamak Gelişim Spor Kulübü U18",
-        "guest_name": "Çaba Spor Kulübü - B U18",
-        "score": "2 - 3",
-        "has_score": true,
-        "vb_date": "2026-11-10",
-        "vb_time": "19:30",
-        "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-10",
-          "vb_time": "19:30",
-          "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -6984,7 +6956,7 @@
       "gender": "Kız",
       "group": "10. Grup",
       "match_no": "4",
-      "home_team": "Başkent Arma Spor - B U18",
+      "home_team": "Başkent Arma Spor U18",
       "away_team": "Dereli Voleybol Akademi Spor Kulübü U18",
       "score": "0 - 3",
       "home_score": 0,
@@ -6996,25 +6968,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "419805",
-        "url": "https://women.volleybox.net/tr/baskent-arma-spor-b-u18-dereli-voleybol-akademi-spor-kulubu-u18-c419805",
-        "host_name": "Başkent Arma Spor - B U18",
-        "guest_name": "Dereli Voleybol Akademi Spor Kulübü U18",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-11-19",
-        "vb_time": "18:00",
-        "vb_hall": "Mamak Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-19",
-          "vb_time": "18:00",
-          "vb_hall": "Mamak Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -7765,25 +7730,18 @@
       "status": "finished",
       "forfeit": true,
       "volleybox": {
-        "synced": true,
-        "match_id": "419811",
-        "url": "https://women.volleybox.net/tr/kayra-cansn-bat-kartallar-sk-u18-ahto-voleybol-spor-kulubu-u18-c419811",
-        "host_name": "Kayra Cansın Batı Kartalları SK U18",
-        "guest_name": "AHTO Voleybol Spor Kulübü U18",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-11-18",
-        "vb_time": "12:00",
-        "vb_hall": "Sinan Şamil Sam Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-18",
-          "vb_time": "12:00",
-          "vb_hall": "Sinan Şamil Sam Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -10531,11 +10489,15 @@
       "match_no": "2",
       "home_team": "PTT Spor U16",
       "away_team": "TED Ankara Kolejliler - A U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-17",
+        "25-16",
+        "25-18"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419818",
@@ -10739,9 +10701,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-24T11:06:29.944491+00:00",
-  "last_success_at": "2026-11-24T11:06:29.944491+00:00",
-  "content_changed_at": "2026-11-24T11:06:29.944491+00:00",
-  "volleybox_synced_matches": 196,
-  "volleybox_sync_updated_at": "2026-11-24T14:32:45.902233"
+  "last_attempt_at": "2026-11-24T19:47:42.627942+00:00",
+  "last_success_at": "2026-11-24T19:47:42.627942+00:00",
+  "content_changed_at": "2026-11-24T19:47:42.627942+00:00",
+  "volleybox_synced_matches": 190,
+  "volleybox_sync_updated_at": "2026-11-24T19:50:13.217654"
 }
