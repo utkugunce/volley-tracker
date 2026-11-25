@@ -229,11 +229,12 @@
       "name": "Elazığ",
       "slug": "elazig",
       "url": "elazig.voleyboliltemsilciligi.com",
-      "status": "Devre Dışı",
+      "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
       "data_file": null,
-      "excluded": true
+      "excluded": true,
+      "active": false
     },
     {
       "ilid": "24",

@@ -136,7 +136,7 @@
     "Yıldız Kızlar Süper Lig - A Grubu": [
       {
         "rank": 1,
-        "team": "1954 Hendek Spor Kulübü",
+        "team": "1954 Hendek Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -147,7 +147,7 @@
       },
       {
         "rank": 2,
-        "team": "Fener Akademi Spor Kulübü",
+        "team": "Fener Akademi Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -158,7 +158,7 @@
       },
       {
         "rank": 3,
-        "team": "Sakarya Voleybol Spor Kulübü",
+        "team": "Sakarya Voleybol SK U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -169,7 +169,7 @@
       },
       {
         "rank": 4,
-        "team": "Sakarya Gelişim Spor Kulübü A",
+        "team": "Sakarya Gelişim Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -180,7 +180,7 @@
       },
       {
         "rank": 5,
-        "team": "Sakarya Gelişim Spor Kulübü B",
+        "team": "Sakarya Gelişim Spor Kulübü - B U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -191,7 +191,7 @@
       },
       {
         "rank": 6,
-        "team": "Serdivan Belediyesi Spor Kulübü A",
+        "team": "Serdivan Belediyesi Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -204,7 +204,7 @@
     "Yıldız Kızlar Süper Lig - B Grubu": [
       {
         "rank": 1,
-        "team": "Alaağaçspor Kulübü",
+        "team": "Alaağaç Spor U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -215,7 +215,7 @@
       },
       {
         "rank": 2,
-        "team": "Asaş Spor Kulübü",
+        "team": "Asaş Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -226,7 +226,7 @@
       },
       {
         "rank": 3,
-        "team": "Kargenç Çevre Ve Spor Kulübü",
+        "team": "Kargenç Çevre Ve Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -237,7 +237,7 @@
       },
       {
         "rank": 4,
-        "team": "Sakarya Gelişim Spor Kulübü C",
+        "team": "Sakarya Gelişim Spor Kulübü - C U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -248,7 +248,7 @@
       },
       {
         "rank": 5,
-        "team": "Saraçhane 54 Spor Kulübü",
+        "team": "Saraçhane 54 Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -259,7 +259,7 @@
       },
       {
         "rank": 6,
-        "team": "Serdivan Belediyesi Spor Kulübü B",
+        "team": "Serdivan Belediyesi Spor Kulübü - B U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -708,8 +708,8 @@
         "url": "https://women.volleybox.net/tr/sarachane-54-spor-kulubu-u18-alaagac-spor-u18-c420263",
         "host_name": "Saraçhane 54 Spor Kulübü U18",
         "guest_name": "Alaağaç Spor U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 2",
+        "has_score": true,
         "vb_date": "2026-11-24",
         "vb_time": "20:30",
         "vb_hall": "Lütfü Yaman Spor Salonu",
@@ -1376,8 +1376,8 @@
         "url": "https://women.volleybox.net/tr/erenler-anadolu-voleybol-spor-kulubu-u18-sakarya-voleybol-sk-u18-c420270",
         "host_name": "Erenler Anadolu Voleybol Spor Kulübü U18",
         "guest_name": "Sakarya Voleybol SK U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-11-24",
         "vb_time": "18:30",
         "vb_hall": "Lütfü Yaman Spor Salonu",
@@ -1685,5 +1685,5 @@
   "last_success_at": "2026-11-25T07:55:28.191318+00:00",
   "content_changed_at": "2026-11-25T07:55:28.191318+00:00",
   "volleybox_synced_matches": 32,
-  "volleybox_sync_updated_at": "2026-11-25T11:03:36.887740"
+  "volleybox_sync_updated_at": "2026-11-25T12:41:00.412467"
 }

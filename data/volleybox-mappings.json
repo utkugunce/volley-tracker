@@ -5888,7 +5888,7 @@
       ],
       "confidence": "verified",
       "note": "İzmir 1. Liginde Arkas = Volleybox Arkas B",
-      "verified_at": "2026-09-17",
+      "verified_at": "2026-11-25",
       "local_logo": "/logos/arkas-spor-u18-t53580.png",
       "logo_url": "https://volleybox.net/media/upload/teams/big_1786607096Zh4sL.png"
     },
@@ -5948,7 +5948,7 @@
       ],
       "confidence": "verified",
       "note": "İzmir 1. Liginde Volkan Güç = Volleybox Volkan Güç B",
-      "verified_at": "2026-09-17",
+      "verified_at": "2026-11-25",
       "local_logo": "/logos/volkan-guc-spor-kulubu-u18-t53592.png",
       "logo_url": "https://volleybox.net/media/upload/teams/big_1786607593BzQ5u.png"
     },
@@ -8001,13 +8001,16 @@
       "aliases": [
         "Gençlik Ve Spor İl Müdürlü Spor Kulübü",
         "Yalova Gençlik ve Spor İl Müdürlüğü SK",
-        "Yalova Gençlik ve Spor İl Müdürlüğü SK U16"
+        "Yalova Gençlik ve Spor İl Müdürlüğü SK U16",
+        "Yalova Gençlik Ve Spor İl Müdürlüğü SK U16",
+        "Yalova Gençlik Ve Spor İl Müdürlüğü S.K."
       ],
-      "volleybox_url": "https://women.volleybox.net/yalova-genclik-ve-spor-l-mudurlugu-sk-u16-t54557",
+      "volleybox_url": "https://women.volleybox.net/tr/yalova-genclik-ve-spor-l-mudurlugu-sk-u16-t54557",
       "age_category": "U16",
       "confidence": "verified",
       "local_logo": "/logos/yalova-genclik-ve-spor-l-mudurlugu-sk-u16-t54557.png",
-      "logo_url": "https://volleybox.net/media/upload/teams/big_1789717913Fi5yy.png"
+      "logo_url": "https://volleybox.net/media/upload/teams/big_1789717913Fi5yy.png",
+      "verified_at": "2026-11-25"
     },
     {
       "internal_name": "Murat Akar Spor Kulübü U18",
@@ -8051,7 +8054,8 @@
         "Mavi Kurtlar GSK - A U16",
         "Mavi Kurtlar GSK",
         "Blue Wolves Spor Kulübü U16",
-        "Blue Wolves Volleyball U16"
+        "Blue Wolves Volleyball U16",
+        "Blue Wolves Spor Kulübü - A U16"
       ],
       "age_category": "U16",
       "confidence": "verified",
@@ -8059,7 +8063,8 @@
       "logo_url": null,
       "volleybox_url": "https://women.volleybox.net/mavi-kurtlar-gsk-u16-t41603",
       "city": "Ankara",
-      "city_slug": "ankara"
+      "city_slug": "ankara",
+      "verified_at": "2026-11-25"
     },
     {
       "internal_name": "Çaba Spor Kulübü - A U18",
@@ -8076,7 +8081,8 @@
       "logo_url": null,
       "volleybox_url": "https://women.volleybox.net/caba-spor-kulubu-u18-t41595",
       "city": "Ankara",
-      "city_slug": "ankara"
+      "city_slug": "ankara",
+      "verified_at": "2026-11-25"
     },
     {
       "internal_name": "Yedidağspor - A U18",
@@ -8085,7 +8091,9 @@
       "aliases": [
         "Yedidağspor - A U18",
         "Yedidağspor",
-        "Yedidağspor U18"
+        "Yedidağspor U18",
+        "Yedidağ Spor Kulübü U18",
+        "Yedidağ Spor Kulübü - A U18"
       ],
       "age_category": "U18",
       "confidence": "verified",
@@ -8093,7 +8101,8 @@
       "logo_url": null,
       "volleybox_url": "https://women.volleybox.net/yedidagspor-u18-t41738",
       "city": "Ankara",
-      "city_slug": "ankara"
+      "city_slug": "ankara",
+      "verified_at": "2026-11-25"
     },
     {
       "internal_name": "Nova Spor U15",
@@ -8119,7 +8128,8 @@
       "aliases": [
         "Eker Spor Kulübü U16",
         "Eker Spor Kulübü",
-        "Eker Spor Kulübü U18"
+        "Eker Spor Kulübü U18",
+        "Eker Spor Kulübü - A U16"
       ],
       "age_category": "U16",
       "confidence": "verified",
@@ -8128,7 +8138,8 @@
       "volleybox_url": "https://women.volleybox.net/eker-spor-kulubu-u16-t42629",
       "city": "Bursa",
       "city_slug": "bursa",
-      "league": "Yıldız Kızlar Süper Lig"
+      "league": "Yıldız Kızlar Süper Lig",
+      "verified_at": "2026-11-25"
     },
     {
       "internal_name": "Es Voleybol Akademi Spor Kulübü  - A U18",
@@ -10315,15 +10326,16 @@
       "city": "Konya",
       "city_slug": "konya",
       "matched_as": "1854 Akşehir Belediye Spor U16",
-      "volleybox_url": "https://women.volleybox.net/1854-aksehir-belediye-spor-u16-t54786",
+      "volleybox_url": "https://women.volleybox.net/tr/1854-aksehir-belediye-spor-u16-t54786",
       "age_category": "U16",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-09-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "1854 Akşehir Belediye Spor U16",
         "1854 Akşehir Belediye Spor",
-        "1854 Akşehir Belediye Spor U16"
+        "1854 Akşehir Belediye Spor U16",
+        "1854 AKŞEHİR BELEDİYE"
       ],
       "logo_url": "https://volleybox.net/media/upload/teams/1790246561jQpV1.png",
       "local_logo": "/logos/1854-aksehir-belediye-spor-u16-t54786.png"
@@ -10338,11 +10350,12 @@
       "age_category": "U16",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-09-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Anadolu Zirve Spor Kulübü U16",
         "Anadolu Zirve Spor Kulübü",
-        "Anadolu Zirve Spor Kulübü U16"
+        "Anadolu Zirve Spor Kulübü U16",
+        "ANADOLU ZİRVE"
       ],
       "logo_url": "https://volleybox.net/media/upload/teams/1790246568gBK0Y.png",
       "local_logo": "/logos/anadolu-zirve-spor-kulubu-u16-t54790.png"
@@ -10353,15 +10366,16 @@
       "city": "Konya",
       "city_slug": "konya",
       "matched_as": "Bal Akademi Spor Kulübü U16",
-      "volleybox_url": "https://women.volleybox.net/bal-akademi-spor-kulubu-u16-t54787",
+      "volleybox_url": "https://women.volleybox.net/tr/bal-akademi-spor-kulubu-u16-t54787",
       "age_category": "U16",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-09-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Bal Akademi Spor Kulübü U16",
         "Bal Akademi Spor Kulübü",
-        "Bal Akademi Spor Kulübü U16"
+        "Bal Akademi Spor Kulübü U16",
+        "BAL AKADEMİ"
       ],
       "logo_url": "https://volleybox.net/media/upload/teams/1790246714bTI6Q.png",
       "local_logo": "/logos/bal-akademi-spor-kulubu-u16-t54787.png"
@@ -10376,11 +10390,12 @@
       "age_category": "U16",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-09-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Ballas Spor Kulübü U16",
         "Ballas Spor Kulübü",
-        "Ballas Spor Kulübü U16"
+        "Ballas Spor Kulübü U16",
+        "BALLAS SPOR"
       ],
       "logo_url": "https://volleybox.net/media/upload/teams/1760093961Bo9Xs.png",
       "local_logo": "/logos/ballas-spor-kulubu-a-u16-t42443.png"
@@ -10395,11 +10410,12 @@
       "age_category": "U16",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-09-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Diltaş Spor Kulübü U16",
         "Diltaş Spor Kulübü",
-        "Diltaş Spor Kulübü U16"
+        "Diltaş Spor Kulübü U16",
+        "DİLTAŞ SPOR"
       ],
       "logo_url": "https://volleybox.net/media/upload/teams/1760094082tPpE3.png",
       "local_logo": "/logos/diltas-spor-kulubu-u16-t42449.png"
@@ -10414,11 +10430,12 @@
       "age_category": "U16",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-09-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Ereğli Arel Spor Kulübü U16",
         "Ereğli Arel Spor Kulübü",
-        "Ereğli Arel Spor Kulübü U16"
+        "Ereğli Arel Spor Kulübü U16",
+        "EREĞLİ AREL"
       ],
       "logo_url": "https://volleybox.net/media/upload/teams/1790246724g0yw7.png",
       "local_logo": "/logos/eregli-arel-spor-kulubu-u16-t54789.png"
@@ -10433,11 +10450,12 @@
       "age_category": "U16",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-09-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Ereğli Sümer SK U16",
         "Ereğli Sümer SK",
-        "Ereğli Sümer SK U16"
+        "Ereğli Sümer SK U16",
+        "EREĞLİ SÜMER"
       ],
       "logo_url": "https://volleybox.net/media/upload/teams/17691765528krUU.png",
       "local_logo": "/logos/eregli-sumer-sk-a-u16-t42458.png"
@@ -10452,11 +10470,12 @@
       "age_category": "U16",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-09-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Falcon Atletik Spor Kulübü U16",
         "Falcon Atletik Spor Kulübü",
-        "Falcon Atletik Spor Kulübü U16"
+        "Falcon Atletik Spor Kulübü U16",
+        "FALCON ATLETİK"
       ],
       "logo_url": "https://volleybox.net/media/upload/teams/1769903476Go3eY.png",
       "local_logo": "/logos/falcon-atletik-spor-kulubu-u16-t42452.png"
@@ -10467,15 +10486,16 @@
       "city": "Konya",
       "city_slug": "konya",
       "matched_as": "Ilgın Uğur Spor Kulübü U16",
-      "volleybox_url": "https://women.volleybox.net/ilgn-ugur-spor-kulubu-u16-t54788",
+      "volleybox_url": "https://women.volleybox.net/tr/ilgn-ugur-spor-kulubu-u16-t54788",
       "age_category": "U16",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-09-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Ilgın Uğur Spor Kulübü U16",
         "Ilgın Uğur Spor Kulübü",
-        "Ilgın Uğur Spor Kulübü U16"
+        "Ilgın Uğur Spor Kulübü U16",
+        "ILGIN UĞUR"
       ],
       "logo_url": "https://volleybox.net/media/upload/teams/17902467326cPcy.png",
       "local_logo": "/logos/ilgn-ugur-spor-kulubu-u16-t54788.png"
@@ -10490,11 +10510,12 @@
       "age_category": "U16",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-09-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Kadınhanı Gençlik Merkezi Spor Kulübü U16",
         "Kadınhanı Gençlik Merkezi Spor Kulübü",
-        "Kadınhanı Gençlik Merkezi Spor Kulübü U16"
+        "Kadınhanı Gençlik Merkezi Spor Kulübü U16",
+        "KADINHANI GMSK"
       ],
       "logo_url": "https://volleybox.net/media/upload/teams/1768570412Jon1L.png",
       "local_logo": "/logos/kadnhan-genclik-merkezi-spor-kulubu-u16-t42445.png"
@@ -10509,11 +10530,12 @@
       "age_category": "U16",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-09-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Karapınar Anadolu Leoparları Birlik Akademi SK U16",
         "Karapınar Anadolu Leoparları Birlik Akademi SK",
-        "Karapınar Anadolu Leoparları Birlik Akademi SK U16"
+        "Karapınar Anadolu Leoparları Birlik Akademi SK U16",
+        "KARAPINAR ALBA"
       ],
       "logo_url": "https://volleybox.net/media/upload/teams/1760094734lmF1T.png",
       "local_logo": "/logos/karapnar-anadolu-leoparlar-birlik-akademi-sk-u16-t42455.png"
@@ -10524,15 +10546,16 @@
       "city": "Konya",
       "city_slug": "konya",
       "matched_as": "Karatay Belediyespor Kulübü U16",
-      "volleybox_url": "https://women.volleybox.net/karatay-belediyespor-kulubu-u16-t42446",
+      "volleybox_url": "https://women.volleybox.net/tr/karatay-belediyespor-kulubu-u16-t42446",
       "age_category": "U16",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-09-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Karatay Belediyespor Kulübü U16",
         "Karatay Belediyespor Kulübü",
-        "Karatay Belediyespor Kulübü U16"
+        "Karatay Belediyespor Kulübü U16",
+        "KARATAY BELEDİYE"
       ],
       "logo_url": "https://volleybox.net/media/upload/teams/1769903576uz6mk.png",
       "local_logo": "/logos/karatay-belediyespor-kulubu-u16-t42446.png"
@@ -10547,11 +10570,12 @@
       "age_category": "U16",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-09-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Konya Anadolu Yıldızları Spor Kulübü U16",
         "Konya Anadolu Yıldızları Spor Kulübü",
-        "Konya Anadolu Yıldızları Spor Kulübü U16"
+        "Konya Anadolu Yıldızları Spor Kulübü U16",
+        "KONYA ANADOLU YILDIZLARI"
       ],
       "logo_url": "https://volleybox.net/media/upload/teams/1790246193cSEy0.png",
       "local_logo": "/logos/konya-anadolu-yldzlar-spor-kulubu-u16-t42451.png"
@@ -10566,11 +10590,12 @@
       "age_category": "U16",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-09-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Konya Anka Spor Kulübü U16",
         "Konya Anka Spor Kulübü",
-        "Konya Anka Spor Kulübü U16"
+        "Konya Anka Spor Kulübü U16",
+        "KONYA ANKA"
       ],
       "logo_url": "https://volleybox.net/media/upload/teams/1760094901uQvx5.png",
       "local_logo": "/logos/konya-anka-spor-kulubu-a-u16-t42432.png"
@@ -10585,11 +10610,12 @@
       "age_category": "U16",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-09-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Konya Armada Spor Kulübü U16",
         "Konya Armada Spor Kulübü",
-        "Konya Armada Spor Kulübü U16"
+        "Konya Armada Spor Kulübü U16",
+        "KONYA ARMADA"
       ],
       "logo_url": "https://volleybox.net/media/upload/teams/1768570653cjwc0.png",
       "local_logo": "/logos/konya-armada-spor-kulubu-a-u16-t42435.png"
@@ -10604,11 +10630,12 @@
       "age_category": "U16",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-09-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Selçuklu Belediyespor Kulübü U16",
         "Selçuklu Belediyespor Kulübü",
-        "Selçuklu Belediyespor Kulübü U16"
+        "Selçuklu Belediyespor Kulübü U16",
+        "SELÇUKLU BELEDİYE"
       ],
       "logo_url": "https://volleybox.net/media/upload/teams/1763551242qZFv2.png",
       "local_logo": "/logos/selcuklu-belediyespor-kulubu-u16-t42450.png"
@@ -10623,11 +10650,12 @@
       "age_category": "U16",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-09-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Seydişehir Cimnastik Spor U16",
         "Seydişehir Cimnastik Spor",
-        "Seydişehir Cimnastik Spor U16"
+        "Seydişehir Cimnastik Spor U16",
+        "SEYDİŞEHİR CİMNASTİK"
       ],
       "logo_url": "https://volleybox.net/media/upload/teams/17699036820rgQj.png",
       "local_logo": "/logos/seydisehir-cimnastik-spor-u16-t42437.png"
@@ -10642,11 +10670,12 @@
       "age_category": "U16",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-09-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Türmak Spor Kulübü U16",
         "Türmak Spor Kulübü",
-        "Türmak Spor Kulübü U16"
+        "Türmak Spor Kulübü U16",
+        "TÜRMAK SPOR"
       ],
       "logo_url": "https://volleybox.net/media/upload/teams/1790246743SIR1K.png",
       "local_logo": "/logos/turmak-spor-kulubu-u16-t54791.png"
@@ -10661,11 +10690,12 @@
       "age_category": "U16",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-09-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Vakıf Akademi Spor Kulübü U16",
         "Vakıf Akademi Spor Kulübü",
-        "Vakıf Akademi Spor Kulübü U16"
+        "Vakıf Akademi Spor Kulübü U16",
+        "VAKIF AKADEMİ"
       ],
       "logo_url": "https://volleybox.net/media/upload/teams/1760102567uzs8G.png",
       "local_logo": "/logos/vakf-akademi-spor-kulubu-u16-t42434.png"
@@ -10676,15 +10706,16 @@
       "city": "Konya",
       "city_slug": "konya",
       "matched_as": "Veziroğlu Spor Kulübü U16",
-      "volleybox_url": "https://women.volleybox.net/veziroglu-spor-kulubu-a-u16-t42441",
+      "volleybox_url": "https://women.volleybox.net/tr/veziroglu-spor-kulubu-a-u16-t42441",
       "age_category": "U16",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-09-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Veziroğlu Spor Kulübü U16",
         "Veziroğlu Spor Kulübü",
-        "Veziroğlu Spor Kulübü U16"
+        "Veziroğlu Spor Kulübü U16",
+        "VEZİROĞLU SPOR"
       ],
       "logo_url": "https://volleybox.net/media/upload/teams/17700203627VIo4.png",
       "local_logo": "/logos/veziroglu-spor-kulubu-a-u16-t42441.png"
@@ -20578,12 +20609,12 @@
       "internal_category": "Genç Kızlar 1. Ligi",
       "city": "Ankara",
       "city_slug": "ankara",
-      "matched_as": "Karşıyaka Ankara SK - B U18",
+      "matched_as": "Karşıyaka Ankara SK U18",
       "volleybox_url": "https://women.volleybox.net/tr/karsyaka-ankara-sk-u18-t55587",
       "age_category": "U18",
       "confidence": "verified",
       "note": null,
-      "verified_at": "2026-10-22",
+      "verified_at": "2026-11-25",
       "local_logo": null,
       "logo_url": null,
       "aliases": [
@@ -20591,7 +20622,8 @@
         "Karşıyaka Ankara SK - B U18",
         "Karşıyaka SK - B",
         "Karşıyaka Ankara SK - B",
-        "Karşıyaka SK U18"
+        "Karşıyaka SK U18",
+        "Karşıyaka Ankara SK U18"
       ]
     },
     {
@@ -21718,7 +21750,7 @@
       "age_category": "U16",
       "confidence": "verified",
       "note": "3. Grup A Takımı",
-      "verified_at": "2026-10-22",
+      "verified_at": "2026-11-25",
       "local_logo": "/logos/baskent-arma-spor-u16-t41618.png",
       "logo_url": null,
       "aliases": [
@@ -22247,13 +22279,14 @@
       "age_category": "U18",
       "confidence": "verified",
       "note": "Denizli U18 Genç Kızlar Süper Lig",
-      "verified_at": "2026-11-02",
+      "verified_at": "2026-11-25",
       "local_logo": null,
       "aliases": [
         "Denizli B.Şehir Bld.",
         "Denizli Büyükşehir Belediyespor",
         "Denizli BBSK",
-        "Denizli Büyükşehir Belediyespor U18"
+        "Denizli Büyükşehir Belediyespor U18",
+        "Denizli Büyükşehir Belediyespor U18 - A"
       ]
     },
     {
@@ -26477,9 +26510,10 @@
       "age_category": "U16",
       "volleybox_url": "https://women.volleybox.net/tr/bursa-fethiye-1973-spor-kulubu-u16-t42623",
       "confidence": "verified",
-      "verified_at": "2026-11-24",
+      "verified_at": "2026-11-25",
       "aliases": [
-        "Bursa Fethiye 1973 Spor Kulübü U16"
+        "Bursa Fethiye 1973 Spor Kulübü U16",
+        "Bursa Fethiye 1973 Spor Kulübü - A U16"
       ]
     },
     {
@@ -26828,9 +26862,10 @@
       "age_category": "U18",
       "volleybox_url": "https://women.volleybox.net/tr/bursa-koc-spor-kulubu-u18-t42336",
       "confidence": "verified",
-      "verified_at": "2026-11-24",
+      "verified_at": "2026-11-25",
       "aliases": [
-        "Bursa Koç Spor Kulübü U18"
+        "Bursa Koç Spor Kulübü U18",
+        "Bursa Koç Spor Kulübü - A U18"
       ]
     },
     {
@@ -27266,10 +27301,11 @@
       "age_category": "U16",
       "volleybox_url": "https://women.volleybox.net/tr/1907-marmaris-voleybol-spor-kulubu-a-u16-t46256",
       "confidence": "verified",
-      "verified_at": "2026-11-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "1907 Marmaris Voleybol Spor Kulübü U16",
-        "1907 Marmaris Voleybol Spor Kulübü U18"
+        "1907 Marmaris Voleybol Spor Kulübü U18",
+        "1907 MARMARİS VOLEYBOL"
       ]
     },
     {
@@ -27296,10 +27332,11 @@
       "age_category": "U16",
       "volleybox_url": "https://women.volleybox.net/tr/mugla-ss-voleybol-spor-kulubu-u16-t55258",
       "confidence": "verified",
-      "verified_at": "2026-11-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Muğla SS Voleybol Spor Kulübü U16",
-        "Muğla SS Voleybol Spor Kulübü U18"
+        "Muğla SS Voleybol Spor Kulübü U18",
+        "MUĞLA SS VOLEYBOL SPOR KULÜBÜ"
       ]
     },
     {
@@ -27311,10 +27348,918 @@
       "age_category": "U16",
       "volleybox_url": "https://women.volleybox.net/tr/yesil-marmaris-spor-kulubu-u16-t46260",
       "confidence": "verified",
-      "verified_at": "2026-11-24",
+      "verified_at": "2026-11-25",
       "aliases": [
         "Yeşil Marmaris Spor Kulübü U16",
-        "Yeşil Marmaris Spor Kulübü U18"
+        "Yeşil Marmaris Spor Kulübü U18",
+        "YEŞİL MARMARİS SPOR KULÜBÜ"
+      ]
+    },
+    {
+      "internal_name": "İstek Afyon Spor Kulubü",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "matched_as": "İstek Afyon Spor Kulübü U18",
+      "city": "Afyonkarahisar",
+      "city_slug": "afyon",
+      "age_category": "U18",
+      "volleybox_url": "https://women.volleybox.net/tr/stek-afyon-spor-kulubu-u18-t55218",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "İstek Afyon Spor Kulübü U18",
+        "İstek Afyon Spor Kulubü"
+      ]
+    },
+    {
+      "internal_name": "Akçakoca Orhan Özdemir Fen Lisesi Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Akçakoca Orhan Özdemir Fen Lisesi Spor Kulübü U16",
+      "city": "Düzce",
+      "city_slug": "duzce",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/akcakoca-orhan-ozdemir-fen-lisesi-spor-kulubu-u16-t54409",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Akçakoca Orhan Özdemir Fen Lisesi Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Düzce 1907 Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Düzce 1907 Spor Kulübü U16",
+      "city": "Düzce",
+      "city_slug": "duzce",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/duzce-1907-spor-kulubu-u16-t48689",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Düzce 1907 Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Düzce Atletik Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Düzce Atletik Spor Kulübü U16",
+      "city": "Düzce",
+      "city_slug": "duzce",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/duzce-atletik-spor-kulubu-u16-t54412",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Düzce Atletik Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Düzce Ay Spor U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Düzce Ay Spor U16",
+      "city": "Düzce",
+      "city_slug": "duzce",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/duzce-ay-spor-u16-t54410",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Düzce Ay Spor U16"
+      ]
+    },
+    {
+      "internal_name": "Düzce Can Sportif Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Düzce Can Sportif Spor Kulübü U16",
+      "city": "Düzce",
+      "city_slug": "duzce",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/duzce-can-sportif-spor-kulubu-u16-t54411",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Düzce Can Sportif Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Düzce Gençlik Spor U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Düzce Gençlik Spor U16",
+      "city": "Düzce",
+      "city_slug": "duzce",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/duzce-genclik-spor-u16-t54413",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Düzce Gençlik Spor U16"
+      ]
+    },
+    {
+      "internal_name": "Düzce UltrAslan Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Düzce UltrAslan Spor Kulübü U16",
+      "city": "Düzce",
+      "city_slug": "duzce",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/duzce-ultraslan-spor-kulubu-u15-t53550",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Düzce UltrAslan Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Düzce 1907 Spor Kulübü U18",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "matched_as": "Düzce 1907 Spor Kulübü U18",
+      "city": "Düzce",
+      "city_slug": "duzce",
+      "age_category": "U18",
+      "volleybox_url": "https://women.volleybox.net/tr/duzce-1907-spor-kulubu-u18-t48245",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Düzce 1907 Spor Kulübü U18"
+      ]
+    },
+    {
+      "internal_name": "Düzce Atletik Spor Kulübü U18",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "matched_as": "Düzce Atletik Spor Kulübü U18",
+      "city": "Düzce",
+      "city_slug": "duzce",
+      "age_category": "U18",
+      "volleybox_url": "https://women.volleybox.net/tr/duzce-atletik-spor-kulubu-u18-t54407",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Düzce Atletik Spor Kulübü U18"
+      ]
+    },
+    {
+      "internal_name": "Düzce UltrAslan Spor Kulübü U18",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "matched_as": "Düzce UltrAslan Spor Kulübü U18",
+      "city": "Düzce",
+      "city_slug": "duzce",
+      "age_category": "U18",
+      "volleybox_url": "https://women.volleybox.net/tr/duzce-ultraslan-spor-kulubu-u18-t54408",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Düzce UltrAslan Spor Kulübü U18"
+      ]
+    },
+    {
+      "internal_name": "AB Voleybol Akademi U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "AB Voleybol Akademi U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/ab-voleybol-akademi-u16-t53596",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "AB Voleybol Akademi U16"
+      ]
+    },
+    {
+      "internal_name": "Alfa Gaziemir Voleybol Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Alfa Gaziemir Voleybol Spor Kulübü U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/alfa-gaziemir-voleybol-spor-kulubu-u16-t53598",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Alfa Gaziemir Voleybol Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Altınordu Voleybol U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Altınordu Voleybol U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/altnordu-voleybol-u16-t42694",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Altınordu Voleybol U16"
+      ]
+    },
+    {
+      "internal_name": "Arkas Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Arkas Spor Kulübü U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/arkas-spor-u16-t41440",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Arkas Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Bayraklı Belediyesi Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Bayraklı Belediyesi Spor Kulübü U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/bayrakl-belediyesi-spor-kulubu-u16-t42701",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Bayraklı Belediyesi Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Dalton Koleji Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Dalton Koleji Spor Kulübü U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/dalton-koleji-spor-kulubu-u16-t42699",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Dalton Koleji Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Dokuz Eylül Voleybol U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Dokuz Eylül Voleybol U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/dokuz-eylul-voleybol-u16-t42695",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Dokuz Eylül Voleybol U16"
+      ]
+    },
+    {
+      "internal_name": "Gelişim Koleji SK U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Gelişim Koleji SK U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/gelisim-koleji-sk-u16-t41429",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Gelişim Koleji SK U16"
+      ]
+    },
+    {
+      "internal_name": "Göksu Atletik Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Göksu Atletik Spor Kulübü U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/goxu-atletik-spor-kulubu-u16-t53599",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Göksu Atletik Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Göztepe SK - A U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Göztepe SK U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/goztepe-sk-u16-t41425",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Göztepe SK U16",
+        "Göztepe SK - A U16"
+      ]
+    },
+    {
+      "internal_name": "Göztepe SK - B U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Göztepe SK - B U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/goztepe-sk-u16-t53600",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Göztepe SK - B U16"
+      ]
+    },
+    {
+      "internal_name": "KZY Bornova Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "KZY Bornova Spor Kulübü U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/kzy-bornova-spor-kulubu-u16-t42707",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "KZY Bornova Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "KZY Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "KZY Spor Kulübü U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/kzy-spor-kulubu-u16-t42689",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "KZY Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Mavişehir Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Mavişehir Spor Kulübü U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/mavisehir-voleybol-akademi-u15-t41430",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Mavişehir Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Monza Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Monza Spor Kulübü U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/monza-spor-kulubu-u16-t53601",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Monza Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Narlıdere Belediyesi Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Narlıdere Belediyesi Spor Kulübü U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/narldere-belediyesi-spor-kulubu-u16-t42708",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Narlıdere Belediyesi Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Parla Voleybol Kulübü - B U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Parla Voleybol Kulübü - B U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/parla-voleybol-kulubu-u16-t53603",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Parla Voleybol Kulübü - B U16"
+      ]
+    },
+    {
+      "internal_name": "Parla Voleybol Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Parla Voleybol Kulübü U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/parla-voleybol-kulubu-t39456",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Parla Voleybol Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Torbalı Gelişim Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Torbalı Gelişim Spor Kulübü U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/torbal-gelisim-spor-kulubu-u16-t42705",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Torbalı Gelişim Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Venüs Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Venüs Spor Kulübü U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/venus-spor-kulubu-u16-t43650",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Venüs Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Volkan Güç Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Volkan Güç Spor Kulübü U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/volkan-guc-spor-kulubu-u16-t42698",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Volkan Güç Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Özay Voleybol Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Özay Voleybol Spor Kulübü U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/ozay-voleybol-spor-kulubu-u16-t42703",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Özay Voleybol Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "İzmir Altınay Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "İzmir Altınay Spor Kulübü U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/zmir-altnay-spor-kulubu-u16-t42710",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "İzmir Altınay Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "İzmir DSİ Spor U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "İzmir DSİ Spor U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/zmir-ds-spor-u16-t42692",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "İzmir DSİ Spor U16"
+      ]
+    },
+    {
+      "internal_name": "İzmirspor U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "İzmirspor U16",
+      "city": "İzmir",
+      "city_slug": "izmir",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/zmirspor-u16-t42706",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "İzmirspor U16"
+      ]
+    },
+    {
+      "internal_name": "Büyük Ata Ortaokulu Spor",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "matched_as": "Fatsa Büyük Ata Ortaokulu Spor Kulübü U18",
+      "city": "Ordu",
+      "city_slug": "ordu",
+      "age_category": "U18",
+      "volleybox_url": "https://women.volleybox.net/tr/buyuk-ata-spor-kulubu-u18-t45946",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Fatsa Büyük Ata Ortaokulu Spor Kulübü U18",
+        "Büyük Ata Ortaokulu Spor"
+      ]
+    },
+    {
+      "internal_name": "Efor Gelişim Okulları",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "matched_as": "Efor Gelişim Okulları SK U18",
+      "city": "Ordu",
+      "city_slug": "ordu",
+      "age_category": "U18",
+      "volleybox_url": "https://women.volleybox.net/tr/efor-gelisim-okullar-sk-u18-t45947",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Efor Gelişim Okulları SK U18",
+        "Efor Gelişim Okulları"
+      ]
+    },
+    {
+      "internal_name": "Fatsa Anadolu Lisesi Spor",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "matched_as": "Fatsa Anadolu Lisesi SK U18",
+      "city": "Ordu",
+      "city_slug": "ordu",
+      "age_category": "U18",
+      "volleybox_url": "https://women.volleybox.net/tr/fatsa-anadolu-lisesi-sk-u18-t45948",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Fatsa Anadolu Lisesi SK U18",
+        "Fatsa Anadolu Lisesi Spor"
+      ]
+    },
+    {
+      "internal_name": "1954 Hendek Spor Kulübü",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "1954 Hendek Spor Kulübü U16",
+      "city": "Sakarya",
+      "city_slug": "sakarya",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/1954-hendek-spor-kulubu-u16-t56474",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "1954 Hendek Spor Kulübü U16",
+        "1954 Hendek Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "Kargenç Çevre Ve Spor Kulübü",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Kargenç Çevre Ve Spor Kulübü U16",
+      "city": "Sakarya",
+      "city_slug": "sakarya",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/kargenc-cevre-ve-spor-kulubu-u16-t43876",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Kargenç Çevre Ve Spor Kulübü U16",
+        "Kargenç Çevre Ve Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "Sakarya Gelişim Spor Kulübü A",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Sakarya Gelişim Spor Kulübü U16",
+      "city": "Sakarya",
+      "city_slug": "sakarya",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/sakarya-gelisim-spor-kulubu-u16-t43868",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Sakarya Gelişim Spor Kulübü U16",
+        "Sakarya Gelişim Spor Kulübü A"
+      ]
+    },
+    {
+      "internal_name": "Sakarya Gelişim Spor Kulübü B",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Sakarya Gelişim Spor Kulübü - B U16",
+      "city": "Sakarya",
+      "city_slug": "sakarya",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/sakarya-gelisim-spor-kulubu-b-u16-t43873",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Sakarya Gelişim Spor Kulübü - B U16",
+        "Sakarya Gelişim Spor Kulübü B"
+      ]
+    },
+    {
+      "internal_name": "Sakarya Gelişim Spor Kulübü C",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Sakarya Gelişim Spor Kulübü - C U16",
+      "city": "Sakarya",
+      "city_slug": "sakarya",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/sakarya-gelisim-spor-kulubu-u16-t56476",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Sakarya Gelişim Spor Kulübü - C U16",
+        "Sakarya Gelişim Spor Kulübü C"
+      ]
+    },
+    {
+      "internal_name": "Serdivan Belediyesi Spor Kulübü A",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Serdivan Belediyesi Spor Kulübü U16",
+      "city": "Sakarya",
+      "city_slug": "sakarya",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/serdivan-belediyesi-spor-kulubu-a-u16-t43878",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Serdivan Belediyesi Spor Kulübü U16",
+        "Serdivan Belediyesi Spor Kulübü A"
+      ]
+    },
+    {
+      "internal_name": "Serdivan Belediyesi Spor Kulübü B",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Serdivan Belediyesi Spor Kulübü - B U16",
+      "city": "Sakarya",
+      "city_slug": "sakarya",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/serdivan-belediyesi-spor-kulubu-b-u16-t43879",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Serdivan Belediyesi Spor Kulübü - B U16",
+        "Serdivan Belediyesi Spor Kulübü B"
+      ]
+    },
+    {
+      "internal_name": "Pars Akademi Spor Kulübü",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Pars Akademi Spor Kulübü U16",
+      "city": "Sivas",
+      "city_slug": "sivas",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/pars-akademi-spor-kulubu-u16-t44108",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Pars Akademi Spor Kulübü U16",
+        "Pars Akademi Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "Sivas Cihan Haspolat Spor Kulübü",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Sivas Cihan Haspolat Spor Kulübü U16",
+      "city": "Sivas",
+      "city_slug": "sivas",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/sivas-cihan-haspolat-spor-kulubu-u16-t44110",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Sivas Cihan Haspolat Spor Kulübü U16",
+        "Sivas Cihan Haspolat Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "Sivas Gençlik Spor Kulübü",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Sivas Gençlik Spor Kulübü U16",
+      "city": "Sivas",
+      "city_slug": "sivas",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/sivas-genclik-spor-kulubu-u16-t44111",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Sivas Gençlik Spor Kulübü U16",
+        "Sivas Gençlik Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "Sivas Kros Spor Kulübü",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Sivas Kros Spor Kulübü U16",
+      "city": "Sivas",
+      "city_slug": "sivas",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/sivas-kros-spor-kulubu-u16-t44113",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Sivas Kros Spor Kulübü U16",
+        "Sivas Kros Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "Sivas Yurdum Spor Kulübü",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Sivas Yurdum Gençlik Spor Kulübü U16",
+      "city": "Sivas",
+      "city_slug": "sivas",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/sivas-yurdum-genclik-spor-kulubu-u16-t44115",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Sivas Yurdum Gençlik Spor Kulübü U16",
+        "Sivas Yurdum Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "Sivas İl Özel İdaresi Spor Kulübü",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Sivas İl Özel İdarespor U16",
+      "city": "Sivas",
+      "city_slug": "sivas",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/sivas-l-ozel-darespor-u16-t44112",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Sivas İl Özel İdarespor U16",
+        "Sivas İl Özel İdaresi Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "Ted Sivas Koleji Spor Kulübü",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "TED Sivas Koleji SK U16",
+      "city": "Sivas",
+      "city_slug": "sivas",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/ted-sivas-koleji-sk-u16-t44116",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "TED Sivas Koleji SK U16",
+        "Ted Sivas Koleji Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "Pars Akademi Spor Kulübü",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "matched_as": "Pars Akademi Spor Kulübü U18",
+      "city": "Sivas",
+      "city_slug": "sivas",
+      "age_category": "U18",
+      "volleybox_url": "https://women.volleybox.net/tr/pars-akademi-spor-kulubu-u18-t44100",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Pars Akademi Spor Kulübü U18",
+        "Pars Akademi Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "Sivas Gençlik Spor Kulübü",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "matched_as": "Sivas Gençlik Spor Kulübü U18",
+      "city": "Sivas",
+      "city_slug": "sivas",
+      "age_category": "U18",
+      "volleybox_url": "https://women.volleybox.net/tr/sivas-genclik-spor-kulubu-u18-t44102",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Sivas Gençlik Spor Kulübü U18",
+        "Sivas Gençlik Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "Sivas Yurdum Spor Kulübü",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "matched_as": "Sivas Yurdum Gençlik Spor Kulübü U18",
+      "city": "Sivas",
+      "city_slug": "sivas",
+      "age_category": "U18",
+      "volleybox_url": "https://women.volleybox.net/tr/sivas-yurdum-genclik-spor-kulubu-u18-t56478",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Sivas Yurdum Gençlik Spor Kulübü U18",
+        "Sivas Yurdum Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "Sivas İl Özel İdaresi Spor Kulübü",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "matched_as": "Sivas İl Özel İdarespor U18",
+      "city": "Sivas",
+      "city_slug": "sivas",
+      "age_category": "U18",
+      "volleybox_url": "https://women.volleybox.net/tr/sivas-l-ozel-darespor-u18-t44103",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Sivas İl Özel İdarespor U18",
+        "Sivas İl Özel İdaresi Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "Atakent Spor Kulübü",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "matched_as": "Yalova Atakent Spor Kulübü U16",
+      "city": "Yalova",
+      "city_slug": "yalova",
+      "age_category": "U16",
+      "volleybox_url": "https://women.volleybox.net/tr/yalova-atakent-spor-kulubu-u16-t42089",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Yalova Atakent Spor Kulübü U16",
+        "Atakent Spor Kulübü"
+      ]
+    },
+    {
+      "internal_name": "Koru Akademi Spor Kulübü - B U18",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "matched_as": "Koru Akademi Spor Kulübü - B U18",
+      "city": "Yalova",
+      "city_slug": "yalova",
+      "age_category": "U18",
+      "volleybox_url": "https://women.volleybox.net/tr/koru-akademi-spor-kulubu-u18-t54223",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Koru Akademi Spor Kulübü - B U18"
+      ]
+    },
+    {
+      "internal_name": "Koru Akademi Spor Kulübü U18",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "matched_as": "Koru Akademi Spor Kulübü U18",
+      "city": "Yalova",
+      "city_slug": "yalova",
+      "age_category": "U18",
+      "volleybox_url": "https://women.volleybox.net/tr/koru-akademi-spor-kulubu-u18-t41961",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Koru Akademi Spor Kulübü U18"
+      ]
+    },
+    {
+      "internal_name": "Yalova Atakent Spor Kulübü U18",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "matched_as": "Yalova Atakent Spor Kulübü U18",
+      "city": "Yalova",
+      "city_slug": "yalova",
+      "age_category": "U18",
+      "volleybox_url": "https://women.volleybox.net/tr/yalova-atakent-spor-kulubu-u18-t41959",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Yalova Atakent Spor Kulübü U18"
+      ]
+    },
+    {
+      "internal_name": "Yalova Voleybol Spor Kulübü - A U18",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "matched_as": "Yalova Voleybol Spor Kulübü U18",
+      "city": "Yalova",
+      "city_slug": "yalova",
+      "age_category": "U18",
+      "volleybox_url": "https://women.volleybox.net/tr/yalova-voleybol-spor-kulubu-u18-t41962",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Yalova Voleybol Spor Kulübü U18",
+        "Yalova Voleybol Spor Kulübü - A U18"
+      ]
+    },
+    {
+      "internal_name": "Yalova Voleybol Spor Kulübü - B U18",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "matched_as": "Yalova Voleybol Spor Kulübü - B U18",
+      "city": "Yalova",
+      "city_slug": "yalova",
+      "age_category": "U18",
+      "volleybox_url": "https://women.volleybox.net/tr/yalova-voleybol-spor-kulubu-u18-t54224",
+      "confidence": "verified",
+      "verified_at": "2026-11-25",
+      "aliases": [
+        "Yalova Voleybol Spor Kulübü - B U18"
       ]
     }
   ],
@@ -28366,6 +29311,39 @@
       "confidence": "verified",
       "season": "2026/27",
       "verified_at": "2026-11-23"
+    },
+    {
+      "internal_name": "Yıldız Kızlar Süper Lig",
+      "city": "Sakarya",
+      "city_slug": "sakarya",
+      "matched_as": "Sakarya Süper Ligi U16 2026/27",
+      "volleybox_url": "https://women.volleybox.net/women-sakarya-super-ligi-u16-2026-27-o52234",
+      "age_category": "U16",
+      "confidence": "verified",
+      "season": "2026/27",
+      "verified_at": "2026-11-25"
+    },
+    {
+      "internal_name": "Yıldız Kızlar Süper Lig",
+      "city": "Sivas",
+      "city_slug": "sivas",
+      "matched_as": "Sivas Süper Ligi U16 2026/27",
+      "volleybox_url": "https://women.volleybox.net/women-sivas-super-ligi-u16-2026-27-o52235",
+      "age_category": "U16",
+      "confidence": "verified",
+      "season": "2026/27",
+      "verified_at": "2026-11-25"
+    },
+    {
+      "internal_name": "Genç Kızlar Süper Lig",
+      "city": "Sivas",
+      "city_slug": "sivas",
+      "matched_as": "Sivas Süper Ligi U18 2026/27",
+      "volleybox_url": "https://women.volleybox.net/women-sivas-super-ligi-u18-2026-27-o52236",
+      "age_category": "U18",
+      "confidence": "verified",
+      "season": "2026/27",
+      "verified_at": "2026-11-25"
     }
   ],
   "tournaments": [

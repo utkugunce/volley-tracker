@@ -849,7 +849,7 @@ describe("volleybox utility", () => {
       expect(anadolu1?.volleybox_url).toContain("t55580");
 
       const karsiyaka1 = getVolleyboxMapping("Karşıyaka SK U18", "Genç Kızlar 1. Ligi", undefined, "Ankara");
-      expect(karsiyaka1?.matched_as).toBe("Karşıyaka Ankara SK - B U18");
+      expect(karsiyaka1?.matched_as).toBe("Karşıyaka Ankara SK U18");
       expect(karsiyaka1?.volleybox_url).toContain("t55587");
 
       const baskent1 = getVolleyboxMapping("Başkent Arma", "Genç Kızlar 1. Ligi", undefined, "Ankara");

@@ -29,7 +29,7 @@
     "Genç Kızlar Süper Lig - 1. Grup": [
       {
         "rank": 1,
-        "team": "Pars Akademi Spor Kulübü",
+        "team": "Pars Akademi Spor Kulübü U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -40,7 +40,7 @@
       },
       {
         "rank": 2,
-        "team": "Sivas Gençlik Spor Kulübü",
+        "team": "Sivas Gençlik Spor Kulübü U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -51,7 +51,7 @@
       },
       {
         "rank": 3,
-        "team": "Sivas İl Özel İdaresi Spor Kulübü",
+        "team": "Sivas İl Özel İdarespor U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -62,7 +62,7 @@
       },
       {
         "rank": 4,
-        "team": "Sivas Yurdum Spor Kulübü",
+        "team": "Sivas Yurdum Gençlik Spor Kulübü U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -75,7 +75,7 @@
     "Yıldız Kızlar Süper Lig - 1. Grup": [
       {
         "rank": 1,
-        "team": "Pars Akademi Spor Kulübü",
+        "team": "Pars Akademi Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -86,7 +86,7 @@
       },
       {
         "rank": 2,
-        "team": "Sivas Cihan Haspolat Spor Kulübü",
+        "team": "Sivas Cihan Haspolat Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -97,7 +97,7 @@
       },
       {
         "rank": 3,
-        "team": "Sivas Gençlik Spor Kulübü",
+        "team": "Sivas Gençlik Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -108,7 +108,7 @@
       },
       {
         "rank": 4,
-        "team": "Sivas İl Özel İdaresi Spor Kulübü",
+        "team": "Sivas İl Özel İdarespor U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -119,7 +119,7 @@
       },
       {
         "rank": 5,
-        "team": "Sivas Kros Spor Kulübü",
+        "team": "Sivas Kros Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -130,7 +130,7 @@
       },
       {
         "rank": 6,
-        "team": "Sivas Yurdum Spor Kulübü",
+        "team": "Sivas Yurdum Gençlik Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -141,7 +141,7 @@
       },
       {
         "rank": 7,
-        "team": "Ted Sivas Koleji Spor Kulübü",
+        "team": "TED Sivas Koleji SK U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -164,8 +164,8 @@
       "gender": "Kız",
       "group": "1. Grup",
       "match_no": "1",
-      "home_team": "Pars Akademi Spor Kulübü",
-      "away_team": "Sivas Yurdum Spor Kulübü",
+      "home_team": "Pars Akademi Spor Kulübü U18",
+      "away_team": "Sivas Yurdum Gençlik Spor Kulübü U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -198,8 +198,8 @@
       "gender": "Kız",
       "group": "1. Grup",
       "match_no": "2",
-      "home_team": "Sivas Gençlik Spor Kulübü",
-      "away_team": "Sivas İl Özel İdaresi Spor Kulübü",
+      "home_team": "Sivas Gençlik Spor Kulübü U18",
+      "away_team": "Sivas İl Özel İdarespor U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -232,8 +232,8 @@
       "gender": "Kız",
       "group": "1. Grup",
       "match_no": "3",
-      "home_team": "Sivas Yurdum Spor Kulübü",
-      "away_team": "Sivas Gençlik Spor Kulübü",
+      "home_team": "Sivas Yurdum Gençlik Spor Kulübü U18",
+      "away_team": "Sivas Gençlik Spor Kulübü U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -266,8 +266,8 @@
       "gender": "Kız",
       "group": "1. Grup",
       "match_no": "4",
-      "home_team": "Sivas İl Özel İdaresi Spor Kulübü",
-      "away_team": "Pars Akademi Spor Kulübü",
+      "home_team": "Sivas İl Özel İdarespor U18",
+      "away_team": "Pars Akademi Spor Kulübü U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -294,5 +294,5 @@
   "last_success_at": "2026-11-25T07:55:28.086905+00:00",
   "content_changed_at": "2026-11-25T07:55:28.086905+00:00",
   "volleybox_synced_matches": 0,
-  "volleybox_sync_updated_at": "2026-11-25T11:03:38.856258"
+  "volleybox_sync_updated_at": "2026-11-25T12:41:06.530770"
 }
