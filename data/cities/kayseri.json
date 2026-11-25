@@ -1055,8 +1055,8 @@
         "url": "https://women.volleybox.net/tr/kvk-voleybol-kulubu-b-u18-evola-spor-kulubu-u18-c420003",
         "host_name": "KVK Voleybol Kulübü - B U18",
         "guest_name": "Evola Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 2",
+        "has_score": true,
         "vb_date": "2026-11-24",
         "vb_time": "18:00",
         "vb_hall": "Gevher Nesibe Spor Salonu",
@@ -1100,8 +1100,8 @@
         "url": "https://women.volleybox.net/tr/kayseri-atletik-spor-kulubu-u18-kvk-voleybol-kulubu-u18-c420004",
         "host_name": "Kayseri Atletik Spor Kulübü U18",
         "guest_name": "KVK Voleybol Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-11-24",
         "vb_time": "19:30",
         "vb_hall": "Gevher Nesibe Spor Salonu",
@@ -3277,17 +3277,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-11-28",
-        "vb_time": "16:30",
+        "vb_time": "12:00",
         "vb_hall": "Gevher Nesibe Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-11-28",
-          "vb_time": "16:30",
+          "vb_time": "12:00",
           "vb_hall": "Gevher Nesibe Spor Salonu",
-          "details": "Saat Değişti (TVF: 12:00 / VB: 16:30)"
+          "details": null
         }
       }
     },
@@ -3661,9 +3661,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-25T07:55:12.695403+00:00",
+  "last_attempt_at": "2026-11-25T12:53:54.912132+03:00",
   "last_success_at": "2026-11-25T07:55:12.695403+00:00",
   "content_changed_at": "2026-11-25T07:55:12.695403+00:00",
   "volleybox_synced_matches": 72,
-  "volleybox_sync_updated_at": "2026-11-25T11:03:14.879454"
+  "volleybox_sync_updated_at": "2026-11-25T13:01:18.137477"
 }

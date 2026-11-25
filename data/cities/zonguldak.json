@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-25T10:55:36.508407",
+  "updated_at": "2026-11-25T12:54:16.304759",
   "city": "Zonguldak",
   "slug": "zonguldak",
   "title": "TVF Zonguldak Genç & Yıldız Kızlar Süper Lig",
@@ -198,7 +198,7 @@
       "city": "Zonguldak",
       "date": "2026-11-07",
       "time": "14:00",
-      "hall": "Ereğli Spor Salonu",
+      "hall": "Ereğli Atatürk Spor Salonu",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -225,7 +225,7 @@
         "has_score": true,
         "vb_date": "2026-11-07",
         "vb_time": "14:00",
-        "vb_hall": "Ereğli Atatürk Spor Salonu",
+        "vb_hall": "Ereğli Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -233,7 +233,7 @@
           "hall_diff": false,
           "vb_date": "2026-11-07",
           "vb_time": "14:00",
-          "vb_hall": "Ereğli Atatürk Spor Salonu",
+          "vb_hall": "Ereğli Spor Salonu",
           "details": null
         }
       }
@@ -243,7 +243,7 @@
       "city": "Zonguldak",
       "date": "2026-11-15",
       "time": "13:30",
-      "hall": "Ereğli Spor Salonu",
+      "hall": "Ereğli Atatürk Spor Salonu",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -270,7 +270,7 @@
         "has_score": true,
         "vb_date": "2026-11-15",
         "vb_time": "13:30",
-        "vb_hall": "Ereğli Atatürk Spor Salonu",
+        "vb_hall": "Ereğli Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -278,7 +278,7 @@
           "hall_diff": false,
           "vb_date": "2026-11-15",
           "vb_time": "13:30",
-          "vb_hall": "Ereğli Atatürk Spor Salonu",
+          "vb_hall": "Ereğli Spor Salonu",
           "details": null
         }
       }
@@ -288,7 +288,7 @@
       "city": "Zonguldak",
       "date": "2026-11-21",
       "time": "13:30",
-      "hall": "Ereğli Spor Salonu",
+      "hall": "Ereğli Atatürk Spor Salonu",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -316,7 +316,7 @@
         "has_score": true,
         "vb_date": "2026-11-21",
         "vb_time": "13:30",
-        "vb_hall": "Ereğli Atatürk Spor Salonu",
+        "vb_hall": "Ereğli Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -324,7 +324,7 @@
           "hall_diff": false,
           "vb_date": "2026-11-21",
           "vb_time": "13:30",
-          "vb_hall": "Ereğli Atatürk Spor Salonu",
+          "vb_hall": "Ereğli Spor Salonu",
           "details": null
         }
       }
@@ -425,7 +425,7 @@
       "city": "Zonguldak",
       "date": "2026-11-07",
       "time": "14:00",
-      "hall": "Kozlu Spor Salonu",
+      "hall": "Kozlu Ss",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -471,7 +471,7 @@
       "city": "Zonguldak",
       "date": "2026-11-22",
       "time": "13:00",
-      "hall": "Fener Sporcu Fabrikası Spor Salonu",
+      "hall": "F.Sporcu Fab.",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -498,7 +498,7 @@
         "has_score": true,
         "vb_date": "2026-11-22",
         "vb_time": "13:00",
-        "vb_hall": "Çanakkale Gençlik ve Sporcu Kamp Eğitim Merkezi",
+        "vb_hall": "Fener Sporcu Fabrikası Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -506,15 +506,15 @@
           "hall_diff": false,
           "vb_date": "2026-11-22",
           "vb_time": "13:00",
-          "vb_hall": "Çanakkale Gençlik ve Sporcu Kamp Eğitim Merkezi",
+          "vb_hall": "Fener Sporcu Fabrikası Spor Salonu",
           "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-11-25T07:55:36.518151+00:00",
-  "last_success_at": "2026-11-25T07:55:36.518151+00:00",
-  "content_changed_at": "2026-11-25T07:55:36.518151+00:00",
+  "last_attempt_at": "2026-11-25T09:54:16.305718+00:00",
+  "last_success_at": "2026-11-25T09:54:16.305718+00:00",
+  "content_changed_at": "2026-11-25T09:54:16.305718+00:00",
   "volleybox_synced_matches": 7,
-  "volleybox_sync_updated_at": "2026-11-25T11:03:43.100245"
+  "volleybox_sync_updated_at": "2026-11-25T13:01:31.706242"
 }

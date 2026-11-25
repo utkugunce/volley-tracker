@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-11-25T10:55:37.485277+03:00",
+  "updated_at": "2026-11-25T12:54:18.637706+03:00",
   "total_cities": 81,
   "active_cities": 42,
-  "total_matches": 2283,
+  "total_matches": 2282,
   "cities": [
     {
       "ilid": "1",
       "name": "Adana",
       "slug": "adana",
       "url": "https://adana.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (16 Maç Mevcut)",
+      "status": "Aktif (16 Maç Mevcut)",
       "matches_count": 16,
       "standings_count": 1,
       "data_file": "data/cities/adana.json"
@@ -29,7 +29,7 @@
       "name": "Afyonkarahisar",
       "slug": "afyon",
       "url": "https://afyon.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (18 Maç Mevcut)",
+      "status": "Aktif (18 Maç Mevcut)",
       "matches_count": 18,
       "standings_count": 3,
       "data_file": "data/cities/afyon.json"
@@ -89,7 +89,7 @@
       "name": "Aydın",
       "slug": "aydin",
       "url": "https://aydin.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (20 Maç Mevcut)",
+      "status": "Aktif (20 Maç Mevcut)",
       "matches_count": 20,
       "standings_count": 1,
       "data_file": "data/cities/aydin.json"
@@ -109,7 +109,7 @@
       "name": "Bilecik",
       "slug": "bilecik",
       "url": "https://bilecik.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (20 Maç Mevcut)",
+      "status": "Aktif (20 Maç Mevcut)",
       "matches_count": 20,
       "standings_count": 1,
       "data_file": "data/cities/bilecik.json"
@@ -149,7 +149,7 @@
       "name": "Burdur",
       "slug": "burdur",
       "url": "https://burdur.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (6 Maç Mevcut)",
+      "status": "Aktif (6 Maç Mevcut)",
       "matches_count": 6,
       "standings_count": 1,
       "data_file": "data/cities/burdur.json"
@@ -169,7 +169,7 @@
       "name": "Çanakkale",
       "slug": "canakkale",
       "url": "https://canakkale.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (60 Maç Mevcut)",
+      "status": "Aktif (60 Maç Mevcut)",
       "matches_count": 60,
       "standings_count": 8,
       "data_file": "data/cities/canakkale.json"
@@ -189,7 +189,7 @@
       "name": "Çorum",
       "slug": "corum",
       "url": "https://corum.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (13 Maç Mevcut)",
+      "status": "Aktif (13 Maç Mevcut)",
       "matches_count": 13,
       "standings_count": 4,
       "data_file": "data/cities/corum.json"
@@ -229,12 +229,11 @@
       "name": "Elazığ",
       "slug": "elazig",
       "url": "elazig.voleyboliltemsilciligi.com",
-      "status": "Fikstür Açıklanmadı",
+      "status": "Devre Dışı",
       "matches_count": 0,
       "standings_count": 0,
       "data_file": null,
-      "excluded": true,
-      "active": false
+      "excluded": true
     },
     {
       "ilid": "24",
@@ -282,7 +281,7 @@
       "name": "Giresun",
       "slug": "giresun",
       "url": "https://giresun.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (29 Maç Mevcut)",
+      "status": "Aktif (29 Maç Mevcut)",
       "matches_count": 29,
       "standings_count": 1,
       "data_file": "data/cities/giresun.json"
@@ -312,8 +311,8 @@
       "name": "Hatay",
       "slug": "hatay",
       "url": "https://hatay.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (56 Maç Mevcut)",
-      "matches_count": 56,
+      "status": "Aktif (55 Maç Mevcut)",
+      "matches_count": 55,
       "standings_count": 4,
       "data_file": "data/cities/hatay.json"
     },
@@ -335,7 +334,7 @@
       "url": "https://mersin.voleyboliltemsilciligi.com/PuanDurumu",
       "status": "Aktif (28 Maç Mevcut)",
       "matches_count": 28,
-      "standings_count": 1,
+      "standings_count": 2,
       "data_file": "data/cities/mersin.json"
     },
     {
@@ -383,7 +382,7 @@
       "name": "Kayseri",
       "slug": "kayseri",
       "url": "https://kayseri.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (72 Maç Mevcut)",
+      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (72 Maç Mevcut)",
       "matches_count": 72,
       "standings_count": 9,
       "data_file": "data/cities/kayseri.json"
@@ -393,7 +392,7 @@
       "name": "Kırklareli",
       "slug": "kirklareli",
       "url": "https://kirklareli.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (58 Maç Mevcut)",
+      "status": "Aktif (58 Maç Mevcut)",
       "matches_count": 58,
       "standings_count": 2,
       "data_file": "data/cities/kirklareli.json"
@@ -403,7 +402,7 @@
       "name": "Kırşehir",
       "slug": "kirsehir",
       "url": "https://kirsehir.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (36 Maç Mevcut)",
+      "status": "Aktif (36 Maç Mevcut)",
       "matches_count": 36,
       "standings_count": 2,
       "data_file": "data/cities/kirsehir.json"
@@ -453,7 +452,7 @@
       "name": "Manisa",
       "slug": "manisa",
       "url": "https://manisa.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (41 Maç Mevcut)",
+      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (41 Maç Mevcut)",
       "matches_count": 41,
       "standings_count": 2,
       "data_file": "data/cities/manisa.json"
@@ -534,7 +533,7 @@
       "name": "Rize",
       "slug": "rize",
       "url": "https://rize.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (38 Maç Mevcut)",
+      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (38 Maç Mevcut)",
       "matches_count": 38,
       "standings_count": 2,
       "data_file": "data/cities/rize.json"
@@ -554,7 +553,7 @@
       "name": "Samsun",
       "slug": "samsun",
       "url": "https://samsun.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (56 Maç Mevcut)",
+      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (56 Maç Mevcut)",
       "matches_count": 56,
       "standings_count": 2,
       "data_file": "data/cities/samsun.json"
