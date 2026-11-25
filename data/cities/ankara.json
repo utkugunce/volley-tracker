@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T14:06:29.927456",
+  "updated_at": "2026-11-25T10:54:40.138832",
   "city": "Ankara",
   "slug": "ankara",
   "title": "TVF Ankara Genç & Yıldız Kızlar Süper Lig",
@@ -1118,7 +1118,7 @@
       },
       {
         "rank": 7,
-        "team": "Başkent Arma Spor - B U18",
+        "team": "Başkent Arma Spor U18",
         "played": 1,
         "won": 0,
         "lost": 1,
@@ -1745,7 +1745,7 @@
     "Yıldız Kızlar Süper Lig - Yarı Final B Grubu": [
       {
         "rank": 1,
-        "team": "Ankara DSİ GSK U16",
+        "team": "PTT Spor U16",
         "played": 1,
         "won": 1,
         "lost": 0,
@@ -1756,6 +1756,17 @@
       },
       {
         "rank": 2,
+        "team": "Ankara DSİ GSK U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "TVF Spor Lisesi U16",
         "played": 1,
         "won": 0,
@@ -1766,7 +1777,18 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 4,
+        "team": "TED Ankara Kolejliler - A U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Ahmet Hamdi Tanpınar Ortaokulu SK U16",
         "played": 0,
         "won": 0,
@@ -1777,30 +1799,8 @@
         "form": []
       },
       {
-        "rank": 4,
-        "team": "Karayolları Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "PTT Spor U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 6,
-        "team": "TED Ankara Kolejliler - A U16",
+        "team": "Karayolları Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -6984,7 +6984,7 @@
       "gender": "Kız",
       "group": "10. Grup",
       "match_no": "4",
-      "home_team": "Başkent Arma Spor - B U18",
+      "home_team": "Başkent Arma Spor U18",
       "away_team": "Dereli Voleybol Akademi Spor Kulübü U18",
       "score": "0 - 3",
       "home_score": 0,
@@ -10531,11 +10531,15 @@
       "match_no": "2",
       "home_team": "PTT Spor U16",
       "away_team": "TED Ankara Kolejliler - A U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-17",
+        "25-16",
+        "25-18"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419818",
@@ -10739,9 +10743,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-24T11:06:29.944491+00:00",
-  "last_success_at": "2026-11-24T11:06:29.944491+00:00",
-  "content_changed_at": "2026-11-24T11:06:29.944491+00:00",
+  "last_attempt_at": "2026-11-25T07:54:40.184151+00:00",
+  "last_success_at": "2026-11-25T07:54:40.184151+00:00",
+  "content_changed_at": "2026-11-25T07:54:40.184151+00:00",
   "volleybox_synced_matches": 196,
-  "volleybox_sync_updated_at": "2026-11-24T14:32:45.902233"
+  "volleybox_sync_updated_at": "2026-11-25T11:02:33.770728"
 }

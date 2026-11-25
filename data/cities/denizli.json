@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T14:06:34.523064",
+  "updated_at": "2026-11-25T10:54:53.555055",
   "city": "Denizli",
   "slug": "denizli",
   "title": "TVF Denizli Genç & Yıldız Kızlar Süper Lig",
@@ -65,24 +65,24 @@
       },
       {
         "rank": 4,
-        "team": "Denizli Tutku GSK U18",
-        "played": 4,
-        "won": 3,
+        "team": "Denizli Damlaspor Kulübü U18",
+        "played": 5,
+        "won": 4,
         "lost": 1,
-        "points": 9,
-        "sets_won": 9,
-        "sets_lost": 3,
+        "points": 10,
+        "sets_won": 12,
+        "sets_lost": 9,
         "form": []
       },
       {
         "rank": 5,
-        "team": "Denizli Damlaspor Kulübü U18",
-        "played": 4,
+        "team": "Denizli Tutku GSK U18",
+        "played": 5,
         "won": 3,
-        "lost": 1,
-        "points": 8,
-        "sets_won": 9,
-        "sets_lost": 7,
+        "lost": 2,
+        "points": 10,
+        "sets_won": 11,
+        "sets_lost": 6,
         "form": []
       },
       {
@@ -1210,11 +1210,17 @@
       "match_no": "22",
       "home_team": "Denizli Tutku GSK U18",
       "away_team": "Denizli Damlaspor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "2 - 3",
+      "home_score": 2,
+      "away_score": 3,
+      "set_scores": [
+        "19-25",
+        "25-21",
+        "20-25",
+        "25-19",
+        "13-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421971",
@@ -2991,9 +2997,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-24T11:06:34.604071+00:00",
-  "last_success_at": "2026-11-24T11:06:34.604071+00:00",
-  "content_changed_at": "2026-11-24T11:06:34.604071+00:00",
+  "last_attempt_at": "2026-11-25T07:54:53.585983+00:00",
+  "last_success_at": "2026-11-25T07:54:53.585983+00:00",
+  "content_changed_at": "2026-11-25T07:54:53.585983+00:00",
   "volleybox_synced_matches": 62,
-  "volleybox_sync_updated_at": "2026-11-24T14:14:26.600284"
+  "volleybox_sync_updated_at": "2026-11-25T11:02:48.069375"
 }

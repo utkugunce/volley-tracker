@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T10:44:56.685980",
+  "updated_at": "2026-11-25T10:55:36.508407",
   "city": "Zonguldak",
   "slug": "zonguldak",
   "title": "TVF Zonguldak Genç & Yıldız Kızlar Süper Lig",
@@ -23,8 +23,8 @@
     "halls": [
       "Tümü",
       "Ereğli Atatürk Spor Salonu",
-      "Kozlu Spor Salonu",
-      "Çanakkale Gençlik ve Sporcu Kamp Eğitim Merkezi",
+      "F.Sporcu Fab.",
+      "Kozlu Ss",
       "Çaycuma Spor Salonu"
     ]
   },
@@ -425,7 +425,7 @@
       "city": "Zonguldak",
       "date": "2026-11-07",
       "time": "14:00",
-      "hall": "Kozlu Spor Salonu",
+      "hall": "Kozlu Ss",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -471,7 +471,7 @@
       "city": "Zonguldak",
       "date": "2026-11-22",
       "time": "13:00",
-      "hall": "Çanakkale Gençlik ve Sporcu Kamp Eğitim Merkezi",
+      "hall": "F.Sporcu Fab.",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -512,9 +512,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-24T14:07:33.281073+03:00",
-  "last_success_at": "2026-11-23T07:44:56.689111+00:00",
-  "content_changed_at": "2026-11-23T07:44:56.689111+00:00",
+  "last_attempt_at": "2026-11-25T07:55:36.518151+00:00",
+  "last_success_at": "2026-11-25T07:55:36.518151+00:00",
+  "content_changed_at": "2026-11-25T07:55:36.518151+00:00",
   "volleybox_synced_matches": 7,
-  "volleybox_sync_updated_at": "2026-11-24T14:14:53.229768"
+  "volleybox_sync_updated_at": "2026-11-25T11:03:43.100245"
 }
