@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-25T12:53:57.286228",
+  "updated_at": "2026-11-25T18:55:01.959432",
   "city": "Ordu",
   "slug": "ordu",
   "title": "TVF Ordu Genç & Yıldız Kızlar Süper Lig",
@@ -97,7 +97,7 @@
       },
       {
         "rank": 2,
-        "team": "Efor Gelişim Okulları SK U18",
+        "team": "Efor Gelişim Okulları A",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -108,6 +108,17 @@
       },
       {
         "rank": 3,
+        "team": "Efor Gelişim Okulları B",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
         "team": "Fatsa Anadolu Lisesi SK U18",
         "played": 0,
         "won": 0,
@@ -1020,9 +1031,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-25T09:53:57.288333+00:00",
-  "last_success_at": "2026-11-25T09:53:57.288333+00:00",
-  "content_changed_at": "2026-11-25T09:53:57.288333+00:00",
+  "last_attempt_at": "2026-11-25T18:55:01.963649+00:00",
+  "last_success_at": "2026-11-25T18:55:01.963649+00:00",
+  "content_changed_at": "2026-11-25T18:55:01.963649+00:00",
   "volleybox_synced_matches": 20,
-  "volleybox_sync_updated_at": "2026-11-25T13:01:28.131209"
+  "volleybox_sync_updated_at": "2026-11-25T18:56:46.741770"
 }

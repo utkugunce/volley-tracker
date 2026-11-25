@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T14:06:53.959173",
+  "updated_at": "2026-11-25T18:54:59.948091",
   "city": "Malatya",
   "slug": "malatya",
   "title": "TVF Malatya Genç & Yıldız Kızlar Süper Lig",
@@ -40,23 +40,23 @@
       },
       {
         "rank": 2,
+        "team": "Nicer Hotel Voleybol Kulübü U18",
+        "played": 7,
+        "won": 5,
+        "lost": 2,
+        "points": 15,
+        "sets_won": 16,
+        "sets_lost": 7,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Malatya Voleybol Kulübü - B U18",
         "played": 7,
         "won": 5,
         "lost": 2,
         "points": 15,
         "sets_won": 15,
-        "sets_lost": 7,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Nicer Hotel Voleybol Kulübü U18",
-        "played": 6,
-        "won": 4,
-        "lost": 2,
-        "points": 12,
-        "sets_won": 13,
         "sets_lost": 7,
         "form": []
       },
@@ -107,12 +107,12 @@
       {
         "rank": 8,
         "team": "Maldia Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 0,
-        "lost": 6,
+        "lost": 7,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 18,
+        "sets_lost": 21,
         "form": []
       }
     ]
@@ -1171,11 +1171,15 @@
       "match_no": "26",
       "home_team": "Nicer Hotel Voleybol Kulübü U18",
       "away_team": "Maldia Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-10",
+        "25-11",
+        "25-5"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420393",
@@ -2512,9 +2516,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-25T12:53:54.570117+03:00",
-  "last_success_at": "2026-11-24T11:06:53.961623+00:00",
-  "content_changed_at": "2026-11-24T11:06:53.961623+00:00",
+  "last_attempt_at": "2026-11-25T18:54:59.949644+00:00",
+  "last_success_at": "2026-11-25T18:54:59.949644+00:00",
+  "content_changed_at": "2026-11-25T18:54:59.949644+00:00",
   "volleybox_synced_matches": 56,
-  "volleybox_sync_updated_at": "2026-11-25T13:01:26.955812"
+  "volleybox_sync_updated_at": "2026-11-25T18:56:46.875200"
 }
