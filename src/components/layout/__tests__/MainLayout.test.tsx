@@ -95,10 +95,13 @@ describe("Sofascore 3-Kolonlu MainLayout ve MatchSelection Mimarisi", () => {
 
   describe("MainLayout 3-Kolonlu Render Testleri", () => {
     it("Header, Sol Kolon, Orta Kolon (Children) ve Sağ Kolon bileşenlerini eksiksiz render eder", () => {
+      const LeftSlot = (_props: { onToggleCollapse?: () => void }) => (
+        <div data-testid="left-slot">Sol Navigasyon</div>
+      );
       render(
         <MainLayout
           header={<div data-testid="header-slot">Header Bar</div>}
-          leftSidebar={<div data-testid="left-slot">Sol Navigasyon</div>}
+          leftSidebar={<LeftSlot />}
           rightSidebar={<div data-testid="right-slot">Sağ Detay Paneli</div>}
           footer={<div data-testid="footer-slot">Altbilgi</div>}
         >
@@ -114,10 +117,11 @@ describe("Sofascore 3-Kolonlu MainLayout ve MatchSelection Mimarisi", () => {
     });
 
     it("Sofascore koyu tema renk sınıflarını (canvas, panel, line) içerir", () => {
+      const LeftSlot = (_props: { onToggleCollapse?: () => void }) => <div>Sol</div>;
       const { container } = render(
         <MainLayout
           header={<div>Header</div>}
-          leftSidebar={<div>Sol</div>}
+          leftSidebar={<LeftSlot />}
           rightSidebar={<div>Sağ</div>}
         >
           <div>Orta</div>

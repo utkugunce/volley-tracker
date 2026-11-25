@@ -1,3 +1,4 @@
+// @vitest-environment node
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import { makeFakeDb, type FakeCall } from "./fakeDb";
 

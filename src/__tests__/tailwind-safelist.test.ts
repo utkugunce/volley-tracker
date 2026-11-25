@@ -1,3 +1,4 @@
+// @vitest-environment node
 import { describe, it, expect } from "vitest";
 import tailwindConfig from "../../tailwind.config";
 import teamColors from "../data/team-colors.json";

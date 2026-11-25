@@ -1,3 +1,4 @@
+// @vitest-environment node
 import { describe, it, expect } from "vitest";
 import sitemap from "../app/sitemap";
 import { HIDDEN_CITY_SLUGS } from "../utils/hiddenCities";

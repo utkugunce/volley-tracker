@@ -5,7 +5,7 @@ vi.mock("@/utils/supabaseClient", () => ({
   getSupabaseClient: () => null,
 }));
 vi.mock("next/link", () => ({
-  default: ({ href, children, ...rest }: any) => (
+  default: ({ href, children, prefetch: _prefetch, ...rest }: { href: string; children: React.ReactNode; prefetch?: boolean }) => (
     <a href={href} {...rest}>
       {children}
     </a>
