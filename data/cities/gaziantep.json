@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-25T12:53:36.047221",
+  "updated_at": "2026-11-26T16:10:28.383814",
   "city": "Gaziantep",
   "slug": "gaziantep",
   "title": "TVF Gaziantep Genç & Yıldız Kızlar Süper Lig",
@@ -996,7 +996,7 @@
       "id": "gaziantep-20261128-018",
       "city": "Gaziantep",
       "date": "2026-11-28",
-      "time": "09:30",
+      "time": "11:00",
       "hall": "Yurt Ss",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
@@ -1022,14 +1022,14 @@
         "vb_time": "09:30",
         "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-11-28",
           "vb_time": "09:30",
           "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 11:00 / VB: 09:30)"
         }
       }
     },
@@ -1785,8 +1785,8 @@
         "url": "https://women.volleybox.net/tr/anadolugucu-spor-kulubu-u16-dogus27-spor-kulubu-u16-c419917",
         "host_name": "Anadolugücü Spor Kulübü U16",
         "guest_name": "Doğuş27 Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-22",
         "vb_time": "12:30",
         "vb_hall": "Dumlupınar Spor Salonu",
@@ -1967,9 +1967,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-25T09:53:36.054363+00:00",
-  "last_success_at": "2026-11-25T09:53:36.054363+00:00",
-  "content_changed_at": "2026-11-25T09:53:36.054363+00:00",
+  "last_attempt_at": "2026-11-26T13:10:28.396193+00:00",
+  "last_success_at": "2026-11-26T13:10:28.396193+00:00",
+  "content_changed_at": "2026-11-26T13:10:28.396193+00:00",
   "volleybox_synced_matches": 39,
-  "volleybox_sync_updated_at": "2026-11-25T13:01:07.704765"
+  "volleybox_sync_updated_at": "2026-11-26T16:18:38.278059"
 }

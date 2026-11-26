@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-25T12:54:15.325322",
+  "updated_at": "2026-11-26T16:11:02.103507",
   "city": "Aksaray",
   "slug": "aksaray",
   "title": "TVF Aksaray Genç & Yıldız Kızlar Süper Lig",
@@ -52,6 +52,17 @@
       },
       {
         "rank": 3,
+        "team": "MBA Aksaray Anka Spor Kulübü - B U18",
+        "played": 7,
+        "won": 5,
+        "lost": 2,
+        "points": 15,
+        "sets_won": 15,
+        "sets_lost": 7,
+        "form": []
+      },
+      {
+        "rank": 4,
         "team": "Aksaray Yıldız Spor Kulübü U18",
         "played": 9,
         "won": 5,
@@ -62,25 +73,14 @@
         "form": []
       },
       {
-        "rank": 4,
-        "team": "MBA Aksaray Anka Spor Kulübü - B U18",
-        "played": 6,
-        "won": 4,
-        "lost": 2,
-        "points": 12,
-        "sets_won": 12,
-        "sets_lost": 7,
-        "form": []
-      },
-      {
         "rank": 5,
         "team": "MBA Aksaray Anka Spor Kulübü - C U18",
-        "played": 8,
+        "played": 9,
         "won": 4,
-        "lost": 4,
+        "lost": 5,
         "points": 12,
         "sets_won": 12,
-        "sets_lost": 12,
+        "sets_lost": 15,
         "form": []
       },
       {
@@ -1457,8 +1457,8 @@
         "url": "https://women.volleybox.net/tr/mba-aksaray-anka-spor-kulubu-u18-aksaray-yldz-spor-kulubu-u18-c421957",
         "host_name": "MBA Aksaray Anka Spor Kulübü U18",
         "guest_name": "Aksaray Yıldız Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-24",
         "vb_time": "18:30",
         "vb_hall": "Dağılgan Spor Salonu",
@@ -1503,8 +1503,8 @@
         "url": "https://women.volleybox.net/tr/kuzeyboru-maxipipe-spor-kulubu-u18-mba-aksaray-anka-spor-kulubu-c-u18-c421956",
         "host_name": "Kuzeyboru Maxipipe Spor Kulübü U18",
         "guest_name": "MBA Aksaray Anka Spor Kulübü - C U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-24",
         "vb_time": "20:00",
         "vb_hall": "Dağılgan Spor Salonu",
@@ -1533,11 +1533,15 @@
       "match_no": "32",
       "home_team": "MBA Aksaray Anka Spor Kulübü - C U18",
       "away_team": "MBA Aksaray Anka Spor Kulübü - B U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "18-25",
+        "6-25",
+        "7-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421947",
@@ -1972,9 +1976,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-25T09:54:15.327290+00:00",
-  "last_success_at": "2026-11-25T09:54:15.327290+00:00",
-  "content_changed_at": "2026-11-25T09:54:15.327290+00:00",
+  "last_attempt_at": "2026-11-26T13:11:02.120904+00:00",
+  "last_success_at": "2026-11-26T13:11:02.120904+00:00",
+  "content_changed_at": "2026-11-26T13:11:02.120904+00:00",
   "volleybox_synced_matches": 42,
-  "volleybox_sync_updated_at": "2026-11-25T13:00:54.833817"
+  "volleybox_sync_updated_at": "2026-11-26T16:18:13.319787"
 }

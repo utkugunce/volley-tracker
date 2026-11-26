@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-25T12:53:42.214501",
+  "updated_at": "2026-11-26T16:10:35.154832",
   "city": "Eskişehir",
   "slug": "eskisehir",
   "title": "TVF Eskişehir Genç & Yıldız Kızlar Süper Lig",
@@ -170,45 +170,45 @@
       {
         "rank": 1,
         "team": "Şehir Koleji Eğitim Kültür SK U18",
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
+        "points": 6,
+        "sets_won": 6,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
         "team": "Eskişehir DSİ Bentspor U18",
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
+        "points": 6,
+        "sets_won": 6,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 3,
         "team": "Eskişehir Yıldız Spor Kulübü U18",
-        "played": 2,
+        "played": 3,
         "won": 1,
-        "lost": 1,
+        "lost": 2,
         "points": 3,
         "sets_won": 5,
-        "sets_lost": 5,
+        "sets_lost": 8,
         "form": []
       },
       {
         "rank": 4,
         "team": "Eskişehir Ata Spor Kulübü U18",
-        "played": 2,
+        "played": 3,
         "won": 1,
-        "lost": 1,
+        "lost": 2,
         "points": 2,
         "sets_won": 3,
-        "sets_lost": 5,
+        "sets_lost": 8,
         "form": []
       },
       {
@@ -1733,11 +1733,15 @@
       "match_no": "5",
       "home_team": "Şehir Koleji Eğitim Kültür SK U18",
       "away_team": "Eskişehir Yıldız Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-6",
+        "25-15",
+        "25-13"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419827",
@@ -1774,11 +1778,15 @@
       "match_no": "6",
       "home_team": "Eskişehir DSİ Bentspor U18",
       "away_team": "Eskişehir Ata Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-15",
+        "25-13",
+        "25-19"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419828",
@@ -4349,9 +4357,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-25T09:53:42.221296+00:00",
-  "last_success_at": "2026-11-25T09:53:42.221296+00:00",
-  "content_changed_at": "2026-11-25T09:53:42.221296+00:00",
+  "last_attempt_at": "2026-11-26T13:10:35.178124+00:00",
+  "last_success_at": "2026-11-26T13:10:35.178124+00:00",
+  "content_changed_at": "2026-11-26T13:10:35.178124+00:00",
   "volleybox_synced_matches": 81,
-  "volleybox_sync_updated_at": "2026-11-25T13:01:07.413836"
+  "volleybox_sync_updated_at": "2026-11-26T16:18:37.708958"
 }

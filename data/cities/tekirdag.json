@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-25T12:54:10.388201",
+  "updated_at": "2026-11-26T16:10:58.176986",
   "city": "Tekirdağ",
   "slug": "tekirdag",
   "title": "TVF Tekirdağ Genç & Yıldız Kızlar Süper Lig",
@@ -4385,18 +4385,18 @@
         "guest_name": "Çorlu Yıldırım Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-08",
-        "vb_time": null,
+        "vb_date": "2026-12-01",
+        "vb_time": "19:00",
         "vb_hall": "Tekirdağ Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-08",
-          "vb_time": null,
+          "vb_date": "2026-12-01",
+          "vb_time": "19:00",
           "vb_hall": "Tekirdağ Atatürk Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-01 / VB: 2026-12-08)"
+          "details": null
         }
       }
     },
@@ -4426,25 +4426,25 @@
         "guest_name": "Çerkezköy Voleybol Akademi Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-05",
+        "vb_date": "2026-12-03",
         "vb_time": "20:00",
         "vb_hall": "Çorlu Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-05",
+          "vb_date": "2026-12-03",
           "vb_time": "20:00",
           "vb_hall": "Çorlu Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-03 / VB: 2026-12-05)"
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-11-25T09:54:10.392714+00:00",
-  "last_success_at": "2026-11-25T09:54:10.392714+00:00",
-  "content_changed_at": "2026-11-25T09:54:10.392714+00:00",
+  "last_attempt_at": "2026-11-26T13:10:58.202245+00:00",
+  "last_success_at": "2026-11-26T13:10:58.202245+00:00",
+  "content_changed_at": "2026-11-26T13:10:58.202245+00:00",
   "volleybox_synced_matches": 88,
-  "volleybox_sync_updated_at": "2026-11-25T13:01:31.145708"
+  "volleybox_sync_updated_at": "2026-11-26T16:19:24.090128"
 }

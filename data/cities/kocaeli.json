@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-25T12:53:45.347293",
+  "updated_at": "2026-11-26T16:10:43.626244",
   "city": "Kocaeli",
   "slug": "kocaeli",
   "title": "TVF Kocaeli Genç & Yıldız Kızlar Süper Lig",
@@ -40,23 +40,23 @@
       {
         "rank": 1,
         "team": "Nicomedia Akademi Spor Kulübü U18",
-        "played": 9,
-        "won": 9,
+        "played": 10,
+        "won": 10,
         "lost": 0,
-        "points": 26,
-        "sets_won": 27,
-        "sets_lost": 2,
+        "points": 29,
+        "sets_won": 30,
+        "sets_lost": 3,
         "form": []
       },
       {
         "rank": 2,
         "team": "Kocaeli Voleybol Akademi Spor Kulübü U18",
-        "played": 9,
+        "played": 10,
         "won": 8,
-        "lost": 1,
+        "lost": 2,
         "points": 25,
-        "sets_won": 26,
-        "sets_lost": 6,
+        "sets_won": 27,
+        "sets_lost": 9,
         "form": []
       },
       {
@@ -72,6 +72,17 @@
       },
       {
         "rank": 4,
+        "team": "Kocaeli Anka Spor Kulübü U18",
+        "played": 10,
+        "won": 7,
+        "lost": 3,
+        "points": 21,
+        "sets_won": 23,
+        "sets_lost": 11,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Kocaeli 19 Mayıs Spor Kulübü U18",
         "played": 10,
         "won": 7,
@@ -82,7 +93,7 @@
         "form": []
       },
       {
-        "rank": 5,
+        "rank": 6,
         "team": "Siyah Kuğular Spor Kulübü U18",
         "played": 9,
         "won": 7,
@@ -93,25 +104,14 @@
         "form": []
       },
       {
-        "rank": 6,
-        "team": "Kocaeli Anka Spor Kulübü U18",
-        "played": 9,
-        "won": 6,
-        "lost": 3,
-        "points": 18,
-        "sets_won": 20,
-        "sets_lost": 11,
-        "form": []
-      },
-      {
         "rank": 7,
         "team": "Körfez Akademi SK U18",
-        "played": 10,
+        "played": 11,
         "won": 5,
-        "lost": 5,
+        "lost": 6,
         "points": 17,
         "sets_won": 19,
-        "sets_lost": 17,
+        "sets_lost": 20,
         "form": []
       },
       {
@@ -127,6 +127,17 @@
       },
       {
         "rank": 9,
+        "team": "İzmit Yahya Kaptan SK U18",
+        "played": 11,
+        "won": 4,
+        "lost": 7,
+        "points": 11,
+        "sets_won": 14,
+        "sets_lost": 25,
+        "form": []
+      },
+      {
+        "rank": 10,
         "team": "Gölcük Belediye Spor Kulübü U18",
         "played": 9,
         "won": 3,
@@ -134,17 +145,6 @@
         "points": 9,
         "sets_won": 10,
         "sets_lost": 18,
-        "form": []
-      },
-      {
-        "rank": 10,
-        "team": "İzmit Yahya Kaptan SK U18",
-        "played": 10,
-        "won": 3,
-        "lost": 7,
-        "points": 8,
-        "sets_won": 11,
-        "sets_lost": 25,
         "form": []
       },
       {
@@ -172,12 +172,12 @@
       {
         "rank": 13,
         "team": "Kandıra Voleybol Kulübü U18",
-        "played": 9,
+        "played": 10,
         "won": 0,
-        "lost": 9,
+        "lost": 10,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 27,
+        "sets_lost": 30,
         "form": []
       }
     ],
@@ -240,27 +240,38 @@
       {
         "rank": 6,
         "team": "Dilovası Belediye Spor Kulübü U18",
-        "played": 9,
-        "won": 4,
+        "played": 10,
+        "won": 5,
         "lost": 5,
-        "points": 11,
-        "sets_won": 13,
+        "points": 14,
+        "sets_won": 16,
         "sets_lost": 18,
         "form": []
       },
       {
         "rank": 7,
         "team": "Yelkenkaya Spor Kulübü U18",
-        "played": 9,
+        "played": 10,
         "won": 4,
-        "lost": 5,
+        "lost": 6,
         "points": 10,
         "sets_won": 13,
-        "sets_lost": 20,
+        "sets_lost": 23,
         "form": []
       },
       {
         "rank": 8,
+        "team": "Darıca Kuzey Yıldızı SK U18",
+        "played": 9,
+        "won": 3,
+        "lost": 6,
+        "points": 11,
+        "sets_won": 13,
+        "sets_lost": 19,
+        "form": []
+      },
+      {
+        "rank": 9,
         "team": "Gebze Olimpik Spor Kulübü U18",
         "played": 10,
         "won": 3,
@@ -268,17 +279,6 @@
         "points": 10,
         "sets_won": 13,
         "sets_lost": 22,
-        "form": []
-      },
-      {
-        "rank": 9,
-        "team": "Darıca Kuzey Yıldızı SK U18",
-        "played": 8,
-        "won": 2,
-        "lost": 6,
-        "points": 8,
-        "sets_won": 10,
-        "sets_lost": 19,
         "form": []
       },
       {
@@ -295,12 +295,12 @@
       {
         "rank": 11,
         "team": "Darıca Anadolu Spor Kulübü U18",
-        "played": 9,
+        "played": 10,
         "won": 0,
-        "lost": 9,
+        "lost": 10,
         "points": 0,
         "sets_won": 2,
-        "sets_lost": 27,
+        "sets_lost": 30,
         "form": []
       }
     ]
@@ -3137,11 +3137,15 @@
       "match_no": "63",
       "home_team": "Körfez Akademi SK U18",
       "away_team": "Kocaeli Anka Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "14-25",
+        "16-25",
+        "17-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "415117",
@@ -3178,11 +3182,15 @@
       "match_no": "64",
       "home_team": "Kandıra Voleybol Kulübü U18",
       "away_team": "İzmit Yahya Kaptan SK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "10-25",
+        "12-25",
+        "12-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "415118",
@@ -3219,11 +3227,16 @@
       "match_no": "65",
       "home_team": "Kocaeli Voleybol Akademi Spor Kulübü U18",
       "away_team": "Nicomedia Akademi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "17-25",
+        "30-28",
+        "21-25",
+        "12-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "415120",
@@ -3252,53 +3265,12 @@
       "city": "Kocaeli",
       "date": "2026-11-26",
       "time": "18:30",
-      "hall": "Başiskele Ss",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "B Grubu",
-      "match_no": "66",
-      "home_team": "Siyah Kuğular Spor Kulübü U18",
-      "away_team": "Gölcük Belediye Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "415121",
-        "url": "https://women.volleybox.net/tr/siyah-kugular-spor-kulubu-u18-golcuk-belediye-spor-kulubu-u18-c415121",
-        "host_name": "Siyah Kuğular Spor Kulübü U18",
-        "guest_name": "Gölcük Belediye Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-11-26",
-        "vb_time": "18:30",
-        "vb_hall": "Başiskele Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-26",
-          "vb_time": "18:30",
-          "vb_hall": "Başiskele Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "kocaeli-20261126-067",
-      "city": "Kocaeli",
-      "date": "2026-11-26",
-      "time": "18:30",
       "hall": "Derince S.S",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "B Grubu",
-      "match_no": "67",
+      "match_no": "66",
       "home_team": "Kocaeli 19 Mayıs Spor Kulübü U18",
       "away_team": "Nicomedia Akademi Spor Kulübü U18",
       "score": "- : -",
@@ -3330,7 +3302,7 @@
       }
     },
     {
-      "id": "kocaeli-20261126-068",
+      "id": "kocaeli-20261126-067",
       "city": "Kocaeli",
       "date": "2026-11-26",
       "time": "18:30",
@@ -3339,7 +3311,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "B Grubu",
-      "match_no": "68",
+      "match_no": "67",
       "home_team": "5 Renk Spor Kulübü U18",
       "away_team": "Körfez Akademi SK U18",
       "score": "- : -",
@@ -3367,6 +3339,47 @@
           "vb_time": "18:30",
           "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
           "details": null
+        }
+      }
+    },
+    {
+      "id": "kocaeli-20261126-068",
+      "city": "Kocaeli",
+      "date": "2026-11-26",
+      "time": "20:00",
+      "hall": "H.Gemici S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "68",
+      "home_team": "Siyah Kuğular Spor Kulübü U18",
+      "away_team": "Gölcük Belediye Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "415121",
+        "url": "https://women.volleybox.net/tr/siyah-kugular-spor-kulubu-u18-golcuk-belediye-spor-kulubu-u18-c415121",
+        "host_name": "Siyah Kuğular Spor Kulübü U18",
+        "guest_name": "Gölcük Belediye Spor Kulübü U18",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-11-26",
+        "vb_time": "18:30",
+        "vb_hall": "Başiskele Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": false,
+          "time_diff": true,
+          "hall_diff": true,
+          "vb_date": "2026-11-26",
+          "vb_time": "18:30",
+          "vb_hall": "Başiskele Spor Salonu",
+          "details": "Saat Değişti (TVF: 20:00 / VB: 18:30) | Salon Değişti (TVF: H.Gemici S.S. / VB: Başiskele Spor Salonu)"
         }
       }
     },
@@ -6195,11 +6208,15 @@
       "match_no": "54",
       "home_team": "Yelkenkaya Spor Kulübü U18",
       "away_team": "Dilovası Belediye Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "22-25",
+        "17-25",
+        "12-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "415177",
@@ -6236,11 +6253,15 @@
       "match_no": "55",
       "home_team": "Darıca Anadolu Spor Kulübü U18",
       "away_team": "Darıca Kuzey Yıldızı SK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "15-25",
+        "16-25",
+        "19-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "415178",
@@ -6265,9 +6286,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-25T09:53:45.352593+00:00",
-  "last_success_at": "2026-11-25T09:53:45.352593+00:00",
-  "content_changed_at": "2026-11-25T09:53:45.352593+00:00",
+  "last_attempt_at": "2026-11-26T13:10:43.651601+00:00",
+  "last_success_at": "2026-11-26T13:10:43.651601+00:00",
+  "content_changed_at": "2026-11-26T13:10:43.651601+00:00",
   "volleybox_synced_matches": 133,
-  "volleybox_sync_updated_at": "2026-11-25T13:01:25.401012"
+  "volleybox_sync_updated_at": "2026-11-26T16:19:12.674679"
 }
