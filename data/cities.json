@@ -2,7 +2,7 @@
   "updated_at": "2026-11-26T16:11:06.099563+03:00",
   "total_cities": 81,
   "active_cities": 42,
-  "total_matches": 2307,
+  "total_matches": 2331,
   "cities": [
     {
       "ilid": "1",
@@ -149,9 +149,9 @@
       "name": "Burdur",
       "slug": "burdur",
       "url": "https://burdur.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (6 Maç Mevcut)",
-      "matches_count": 6,
-      "standings_count": 1,
+      "status": "Aktif (30 Maç Mevcut)",
+      "matches_count": 30,
+      "standings_count": 3,
       "data_file": "data/cities/burdur.json"
     },
     {
