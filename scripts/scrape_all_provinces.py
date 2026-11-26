@@ -987,6 +987,14 @@ def scrape_single_city(city_info):
             ("GKSL", "Genç Kızlar Süper Lig", "Genç"),
             ("YKSL", "Yıldız Kızlar Süper Lig", "Yıldız"),
         ]
+    elif subdomain == "diyarbakir":
+        # Diyarbakır il temsilciliği Yıldız Kızlar maçlarını YK1L (Yıldız Kızlar 1. Ligi) altında yayınlıyor
+        target_kumes = [
+            ("GKSL", "Genç Kızlar Süper Lig", "Genç"),
+            ("GK1L", "Genç Kızlar 1. Ligi", "Genç"),
+            ("YKSL", "Yıldız Kızlar Süper Lig", "Yıldız"),
+            ("YK1L", "Yıldız Kızlar 1. Ligi", "Yıldız"),
+        ]
     else:
         target_kumes = [
             ("GKSL", "Genç Kızlar Süper Lig", "Genç"),
