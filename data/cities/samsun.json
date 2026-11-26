@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26T16:10:57.797099",
+  "updated_at": "2026-11-26T17:38:39.515805",
   "city": "Samsun",
   "slug": "samsun",
   "title": "TVF Samsun Genç & Yıldız Kızlar Süper Lig",
@@ -2725,25 +2725,25 @@
         "guest_name": "Terme Gençlik Ve Spor İlçe Müdürlüğü SK U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-11-28",
-        "vb_time": "12:00",
+        "vb_date": "2026-12-05",
+        "vb_time": "13:00",
         "vb_hall": "Bahattin Ekinci Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-11-28",
-          "vb_time": "12:00",
+          "vb_date": "2026-12-05",
+          "vb_time": "13:00",
           "vb_hall": "Bahattin Ekinci Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-05 / VB: 2026-11-28) | Saat Değişti (TVF: 13:00 / VB: 12:00)"
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-11-26T13:10:57.835007+00:00",
-  "last_success_at": "2026-11-26T13:10:57.835007+00:00",
-  "content_changed_at": "2026-11-26T13:10:57.835007+00:00",
+  "last_attempt_at": "2026-11-26T14:38:39.529553+00:00",
+  "last_success_at": "2026-11-26T14:38:39.529553+00:00",
+  "content_changed_at": "2026-11-26T14:38:39.529553+00:00",
   "volleybox_synced_matches": 56,
-  "volleybox_sync_updated_at": "2026-11-26T16:19:20.988492"
+  "volleybox_sync_updated_at": "2026-11-26T17:47:19.482112"
 }

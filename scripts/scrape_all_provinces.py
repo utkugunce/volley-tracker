@@ -940,6 +940,8 @@ def scrape_single_city(city_info):
     
     try:
         r0 = client.get(puan_url)
+        if r0.status_code == 200 and "puandurumu" not in str(r0.url).lower():
+            r0 = client.get(puan_url)
         if r0.status_code != 200:
             return get_fallback_result(f"HTTP {r0.status_code}")
     except Exception:
@@ -986,6 +988,14 @@ def scrape_single_city(city_info):
         target_kumes = [
             ("GKSL", "Genç Kızlar Süper Lig", "Genç"),
             ("YKSL", "Yıldız Kızlar Süper Lig", "Yıldız"),
+        ]
+    elif subdomain in ("diyarbakir", "burdur"):
+        # Diyarbakır ve Burdur il temsilciliği Yıldız Kızlar maçlarını YK1L (Yıldız Kızlar 1. Ligi) altında yayınlıyor
+        target_kumes = [
+            ("GKSL", "Genç Kızlar Süper Lig", "Genç"),
+            ("GK1L", "Genç Kızlar 1. Ligi", "Genç"),
+            ("YKSL", "Yıldız Kızlar Süper Lig", "Yıldız"),
+            ("YK1L", "Yıldız Kızlar 1. Ligi", "Yıldız"),
         ]
     else:
         target_kumes = [

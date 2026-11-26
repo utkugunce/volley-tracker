@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26T16:10:28.383814",
+  "updated_at": "2026-11-26T17:38:12.719887",
   "city": "Gaziantep",
   "slug": "gaziantep",
   "title": "TVF Gaziantep Genç & Yıldız Kızlar Süper Lig",
@@ -1019,17 +1019,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-11-28",
-        "vb_time": "09:30",
+        "vb_time": "11:00",
         "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-11-28",
-          "vb_time": "09:30",
+          "vb_time": "11:00",
           "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
-          "details": "Saat Değişti (TVF: 11:00 / VB: 09:30)"
+          "details": null
         }
       }
     },
@@ -1967,9 +1967,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-26T13:10:28.396193+00:00",
-  "last_success_at": "2026-11-26T13:10:28.396193+00:00",
-  "content_changed_at": "2026-11-26T13:10:28.396193+00:00",
+  "last_attempt_at": "2026-11-26T14:38:12.785660+00:00",
+  "last_success_at": "2026-11-26T14:38:12.785660+00:00",
+  "content_changed_at": "2026-11-26T14:38:12.785660+00:00",
   "volleybox_synced_matches": 39,
-  "volleybox_sync_updated_at": "2026-11-26T16:18:38.278059"
+  "volleybox_sync_updated_at": "2026-11-26T17:46:31.492724"
 }
