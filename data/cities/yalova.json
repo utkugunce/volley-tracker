@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26T16:11:04.300183",
+  "updated_at": "2026-11-26T17:38:54.422715",
   "city": "Yalova",
   "slug": "yalova",
   "title": "TVF Yalova Genç & Yıldız Kızlar Süper Lig",
@@ -816,8 +816,8 @@
         "url": "https://women.volleybox.net/tr/yalova-atakent-spor-kulubu-u18-yalova-voleybol-spor-kulubu-b-u18-c398321",
         "host_name": "Yalova Atakent Spor Kulübü U18",
         "guest_name": "Yalova Voleybol Spor Kulübü - B U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-25",
         "vb_time": "18:30",
         "vb_hall": "Yalova 90. Yıl Kapalı Spor Salonu",
@@ -861,8 +861,8 @@
         "url": "https://women.volleybox.net/tr/yalova-voleybol-spor-kulubu-u18-koru-akademi-spor-kulubu-u18-c398322",
         "host_name": "Yalova Voleybol Spor Kulübü U18",
         "guest_name": "Koru Akademi Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-25",
         "vb_time": "20:30",
         "vb_hall": "Yalova 90. Yıl Kapalı Spor Salonu",
@@ -1046,7 +1046,7 @@
       "id": "yalova-20261205-021",
       "city": "Yalova",
       "date": "2026-12-05",
-      "time": "12:00",
+      "time": "14:00",
       "hall": "Ş.O.A.Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -1072,14 +1072,14 @@
         "vb_time": "12:00",
         "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-05",
           "vb_time": "12:00",
           "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 14:00 / VB: 12:00)"
         }
       }
     },
@@ -1087,7 +1087,7 @@
       "id": "yalova-20261205-022",
       "city": "Yalova",
       "date": "2026-12-05",
-      "time": "14:00",
+      "time": "16:00",
       "hall": "Ş.O.A.Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -1113,14 +1113,14 @@
         "vb_time": "14:00",
         "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-05",
           "vb_time": "14:00",
           "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 16:00 / VB: 14:00)"
         }
       }
     },
@@ -1128,7 +1128,7 @@
       "id": "yalova-20261205-023",
       "city": "Yalova",
       "date": "2026-12-05",
-      "time": "16:00",
+      "time": "18:00",
       "hall": "Ş.O.A.Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -1154,14 +1154,14 @@
         "vb_time": "16:00",
         "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-05",
           "vb_time": "16:00",
           "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 18:00 / VB: 16:00)"
         }
       }
     },
@@ -2273,9 +2273,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-26T13:11:04.313554+00:00",
-  "last_success_at": "2026-11-26T13:11:04.313554+00:00",
-  "content_changed_at": "2026-11-26T13:11:04.313554+00:00",
+  "last_attempt_at": "2026-11-26T14:38:54.452183+00:00",
+  "last_success_at": "2026-11-26T14:38:54.452183+00:00",
+  "content_changed_at": "2026-11-26T14:38:54.452183+00:00",
   "volleybox_synced_matches": 50,
-  "volleybox_sync_updated_at": "2026-11-26T16:19:25.136272"
+  "volleybox_sync_updated_at": "2026-11-26T17:47:23.926126"
 }

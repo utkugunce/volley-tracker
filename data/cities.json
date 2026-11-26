@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-26T16:11:06.099563+03:00",
+  "updated_at": "2026-11-26T17:39:01.910709+03:00",
   "total_cities": 81,
   "active_cities": 42,
-  "total_matches": 2331,
+  "total_matches": 2344,
   "cities": [
     {
       "ilid": "1",
@@ -109,7 +109,7 @@
       "name": "Bilecik",
       "slug": "bilecik",
       "url": "https://bilecik.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (20 Maç Mevcut)",
+      "status": "Aktif (20 Maç Mevcut)",
       "matches_count": 20,
       "standings_count": 1,
       "data_file": "data/cities/bilecik.json"
@@ -169,7 +169,7 @@
       "name": "Çanakkale",
       "slug": "canakkale",
       "url": "https://canakkale.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (60 Maç Mevcut)",
+      "status": "Aktif (60 Maç Mevcut)",
       "matches_count": 60,
       "standings_count": 8,
       "data_file": "data/cities/canakkale.json"
@@ -281,7 +281,7 @@
       "name": "Giresun",
       "slug": "giresun",
       "url": "https://giresun.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (29 Maç Mevcut)",
+      "status": "Aktif (29 Maç Mevcut)",
       "matches_count": 29,
       "standings_count": 1,
       "data_file": "data/cities/giresun.json"
@@ -342,8 +342,8 @@
       "name": "İstanbul",
       "slug": "istanbul",
       "url": "https://istanbul.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (189 Maç Mevcut)",
-      "matches_count": 189,
+      "status": "Aktif (202 Maç Mevcut)",
+      "matches_count": 202,
       "standings_count": 15,
       "data_file": "data/cities/istanbul.json"
     },
@@ -402,7 +402,7 @@
       "name": "Kırşehir",
       "slug": "kirsehir",
       "url": "https://kirsehir.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (36 Maç Mevcut)",
+      "status": "Aktif (36 Maç Mevcut)",
       "matches_count": 36,
       "standings_count": 2,
       "data_file": "data/cities/kirsehir.json"
@@ -432,7 +432,7 @@
       "name": "Kütahya",
       "slug": "kutahya",
       "url": "https://kutahya.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (41 Maç Mevcut)",
+      "status": "Aktif (41 Maç Mevcut)",
       "matches_count": 41,
       "standings_count": 12,
       "data_file": "data/cities/kutahya.json"
