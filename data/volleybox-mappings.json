@@ -2996,7 +2996,9 @@
       "verified_at": "2026-09-14",
       "local_logo": "/logos/zmir-altnay-spor-kulubu-t41236.png",
       "logo_url": "https://volleybox.net/media/upload/teams/big_1757595996uoYb9.png",
-      "aliases": []
+      "aliases": [],
+      "city": "İzmir",
+      "city_slug": "izmir"
     },
     {
       "internal_name": "Altınay",
@@ -3009,7 +3011,9 @@
       "verified_at": "2026-09-14",
       "local_logo": "/logos/zmir-altnay-spor-kulubu-t41236.png",
       "logo_url": "https://volleybox.net/media/upload/teams/big_1757595996uoYb9.png",
-      "aliases": []
+      "aliases": [],
+      "city": "İzmir",
+      "city_slug": "izmir"
     },
     {
       "internal_name": "ALTINAY",
@@ -16302,7 +16306,7 @@
       ]
     },
     {
-      "internal_name": "İzmir Altınay Spor Kulübü - B U18",
+      "internal_name": "İzmir Altınay Spor Kulübü U18",
       "city": "İzmir",
       "city_slug": "izmir",
       "internal_category": "Genç Kızlar Süper Lig",
@@ -16312,7 +16316,6 @@
       "confidence": "verified",
       "verified_at": "2026-09-28",
       "aliases": [
-        "İzmir Altınay Spor Kulübü - B U18",
         "İzmir Altınay Spor Kulübü U18",
         "İzmir Altınay Spor Kulübü",
         "Altınay"
