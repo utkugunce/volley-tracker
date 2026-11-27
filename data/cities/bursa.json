@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26T17:38:09.204610",
+  "updated_at": "2026-11-27T09:03:15.534463",
   "city": "Bursa",
   "slug": "bursa",
   "title": "TVF Bursa Genç & Yıldız Kızlar Süper Lig",
@@ -93,23 +93,23 @@
       {
         "rank": 1,
         "team": "Eker Spor Kulübü U16",
-        "played": 3,
-        "won": 3,
+        "played": 4,
+        "won": 4,
         "lost": 0,
-        "points": 9,
-        "sets_won": 9,
-        "sets_lost": 1,
+        "points": 12,
+        "sets_won": 12,
+        "sets_lost": 2,
         "form": []
       },
       {
         "rank": 2,
         "team": "MG Spor Kulübü U18",
-        "played": 3,
+        "played": 4,
         "won": 2,
-        "lost": 1,
+        "lost": 2,
         "points": 7,
-        "sets_won": 8,
-        "sets_lost": 3,
+        "sets_won": 9,
+        "sets_lost": 6,
         "form": []
       },
       {
@@ -171,6 +171,17 @@
       },
       {
         "rank": 3,
+        "team": "Mehmet Ege İnşaat Orhaniyespor Voleybol Kulübü U18",
+        "played": 4,
+        "won": 2,
+        "lost": 2,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 7,
+        "form": []
+      },
+      {
+        "rank": 4,
         "team": "Nilüfer Olimpik Spor Kulübü U18",
         "played": 3,
         "won": 1,
@@ -181,25 +192,14 @@
         "form": []
       },
       {
-        "rank": 4,
-        "team": "Mehmet Ege İnşaat Orhaniyespor Voleybol Kulübü U18",
-        "played": 3,
-        "won": 1,
-        "lost": 2,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 7,
-        "form": []
-      },
-      {
         "rank": 5,
         "team": "Bursa Genç Saray Spor Kulübü U18",
-        "played": 3,
+        "played": 4,
         "won": 0,
-        "lost": 3,
+        "lost": 4,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 9,
+        "sets_lost": 12,
         "form": []
       }
     ],
@@ -536,12 +536,12 @@
       {
         "rank": 3,
         "team": "Nilüfer Belediyespor U16",
-        "played": 3,
-        "won": 1,
+        "played": 4,
+        "won": 2,
         "lost": 2,
-        "points": 4,
-        "sets_won": 6,
-        "sets_lost": 6,
+        "points": 7,
+        "sets_won": 9,
+        "sets_lost": 7,
         "form": []
       },
       {
@@ -558,12 +558,12 @@
       {
         "rank": 5,
         "team": "Metin Küçükkenar Fırtına16 Spor Kulübü U16",
-        "played": 3,
+        "played": 4,
         "won": 0,
-        "lost": 3,
+        "lost": 4,
         "points": 0,
-        "sets_won": 0,
-        "sets_lost": 9,
+        "sets_won": 1,
+        "sets_lost": 12,
         "form": []
       }
     ]
@@ -1400,11 +1400,16 @@
       "match_no": "9",
       "home_team": "Eker Spor Kulübü U16",
       "away_team": "MG Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-14",
+        "25-22",
+        "19-25",
+        "25-20"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419870",
@@ -1846,11 +1851,15 @@
       "match_no": "9",
       "home_team": "Mehmet Ege İnşaat Orhaniyespor Voleybol Kulübü U18",
       "away_team": "Bursa Genç Saray Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-23",
+        "25-20",
+        "25-23"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419873",
@@ -5108,11 +5117,16 @@
       "match_no": "10",
       "home_team": "Nilüfer Belediyespor U16",
       "away_team": "Metin Küçükkenar Fırtına16 Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "18-25",
+        "25-22",
+        "25-19",
+        "25-12"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419891",
@@ -5137,9 +5151,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-26T14:38:09.213087+00:00",
-  "last_success_at": "2026-11-26T14:38:09.213087+00:00",
-  "content_changed_at": "2026-11-26T14:38:09.213087+00:00",
+  "last_attempt_at": "2026-11-27T06:03:15.558901+00:00",
+  "last_success_at": "2026-11-27T06:03:15.558901+00:00",
+  "content_changed_at": "2026-11-27T06:03:15.558901+00:00",
   "volleybox_synced_matches": 101,
-  "volleybox_sync_updated_at": "2026-11-26T17:46:24.534155"
+  "volleybox_sync_updated_at": "2026-11-27T09:11:25.837835"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26T17:38:24.638548",
+  "updated_at": "2026-11-27T09:03:37.856528",
   "city": "Kocaeli",
   "slug": "kocaeli",
   "title": "TVF Kocaeli Genç & Yıldız Kızlar Süper Lig",
@@ -40,12 +40,12 @@
       {
         "rank": 1,
         "team": "Nicomedia Akademi Spor Kulübü U18",
-        "played": 10,
+        "played": 11,
         "won": 10,
-        "lost": 0,
+        "lost": 1,
         "points": 29,
-        "sets_won": 30,
-        "sets_lost": 3,
+        "sets_won": 31,
+        "sets_lost": 6,
         "form": []
       },
       {
@@ -61,6 +61,17 @@
       },
       {
         "rank": 3,
+        "team": "Kocaeli 19 Mayıs Spor Kulübü U18",
+        "played": 11,
+        "won": 8,
+        "lost": 3,
+        "points": 24,
+        "sets_won": 25,
+        "sets_lost": 12,
+        "form": []
+      },
+      {
+        "rank": 4,
         "team": "İzmit Spor U18",
         "played": 10,
         "won": 8,
@@ -71,7 +82,18 @@
         "form": []
       },
       {
-        "rank": 4,
+        "rank": 5,
+        "team": "Siyah Kuğular Spor Kulübü U18",
+        "played": 10,
+        "won": 8,
+        "lost": 2,
+        "points": 22,
+        "sets_won": 25,
+        "sets_lost": 12,
+        "form": []
+      },
+      {
+        "rank": 6,
         "team": "Kocaeli Anka Spor Kulübü U18",
         "played": 10,
         "won": 7,
@@ -82,47 +104,25 @@
         "form": []
       },
       {
-        "rank": 5,
-        "team": "Kocaeli 19 Mayıs Spor Kulübü U18",
-        "played": 10,
-        "won": 7,
-        "lost": 3,
-        "points": 21,
-        "sets_won": 22,
-        "sets_lost": 11,
-        "form": []
-      },
-      {
-        "rank": 6,
-        "team": "Siyah Kuğular Spor Kulübü U18",
-        "played": 9,
-        "won": 7,
-        "lost": 2,
-        "points": 19,
-        "sets_won": 22,
-        "sets_lost": 12,
-        "form": []
-      },
-      {
         "rank": 7,
         "team": "Körfez Akademi SK U18",
-        "played": 11,
-        "won": 5,
+        "played": 12,
+        "won": 6,
         "lost": 6,
-        "points": 17,
-        "sets_won": 19,
-        "sets_lost": 20,
+        "points": 20,
+        "sets_won": 22,
+        "sets_lost": 21,
         "form": []
       },
       {
         "rank": 8,
         "team": "5 Renk Spor Kulübü U18",
-        "played": 10,
+        "played": 11,
         "won": 4,
-        "lost": 6,
+        "lost": 7,
         "points": 13,
-        "sets_won": 18,
-        "sets_lost": 18,
+        "sets_won": 19,
+        "sets_lost": 21,
         "form": []
       },
       {
@@ -139,12 +139,12 @@
       {
         "rank": 10,
         "team": "Gölcük Belediye Spor Kulübü U18",
-        "played": 9,
+        "played": 10,
         "won": 3,
-        "lost": 6,
+        "lost": 7,
         "points": 9,
         "sets_won": 10,
-        "sets_lost": 18,
+        "sets_lost": 21,
         "form": []
       },
       {
@@ -3273,11 +3273,16 @@
       "match_no": "66",
       "home_team": "Kocaeli 19 Mayıs Spor Kulübü U18",
       "away_team": "Nicomedia Akademi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-21",
+        "18-25",
+        "25-20",
+        "26-24"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "415122",
@@ -3314,11 +3319,16 @@
       "match_no": "67",
       "home_team": "5 Renk Spor Kulübü U18",
       "away_team": "Körfez Akademi SK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "18-25",
+        "25-23",
+        "23-25",
+        "23-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "415123",
@@ -3355,11 +3365,15 @@
       "match_no": "68",
       "home_team": "Siyah Kuğular Spor Kulübü U18",
       "away_team": "Gölcük Belediye Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-10",
+        "25-14",
+        "25-17"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "415121",
@@ -3369,17 +3383,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-11-26",
-        "vb_time": "18:30",
-        "vb_hall": "Başiskele Spor Salonu",
+        "vb_time": "20:00",
+        "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
-          "hall_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
           "vb_date": "2026-11-26",
-          "vb_time": "18:30",
-          "vb_hall": "Başiskele Spor Salonu",
-          "details": "Saat Değişti (TVF: 20:00 / VB: 18:30) | Salon Değişti (TVF: H.Gemici S.S. / VB: Başiskele Spor Salonu)"
+          "vb_time": "20:00",
+          "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
+          "details": null
         }
       }
     },
@@ -3410,17 +3424,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-11-27",
-        "vb_time": "20:00",
-        "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
+        "vb_time": "18:30",
+        "vb_hall": "Başiskele Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
-          "hall_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
           "vb_date": "2026-11-27",
-          "vb_time": "20:00",
-          "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
-          "details": "Saat Değişti (TVF: 18:30 / VB: 20:00) | Salon Değişti (TVF: Başiskele Ss / VB: Şampiyon Hasan Gemici Spor Salonu)"
+          "vb_time": "18:30",
+          "vb_hall": "Başiskele Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6286,9 +6300,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-26T14:38:24.649934+00:00",
-  "last_success_at": "2026-11-26T14:38:24.649934+00:00",
-  "content_changed_at": "2026-11-26T14:38:24.649934+00:00",
+  "last_attempt_at": "2026-11-27T06:03:37.959960+00:00",
+  "last_success_at": "2026-11-27T06:03:37.959960+00:00",
+  "content_changed_at": "2026-11-27T06:03:37.959960+00:00",
   "volleybox_synced_matches": 133,
-  "volleybox_sync_updated_at": "2026-11-26T17:47:10.204388"
+  "volleybox_sync_updated_at": "2026-11-27T09:12:05.561889"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26T17:38:25.513665",
+  "updated_at": "2026-11-27T09:03:41.245839",
   "city": "Manisa",
   "slug": "manisa",
   "title": "TVF Manisa Genç & Yıldız Kızlar Süper Lig",
@@ -37,11 +37,11 @@
       {
         "rank": 1,
         "team": "Manisa Büyükşehir Belediyespor Kulübü U18",
-        "played": 6,
-        "won": 6,
+        "played": 7,
+        "won": 7,
         "lost": 0,
-        "points": 18,
-        "sets_won": 18,
+        "points": 21,
+        "sets_won": 21,
         "sets_lost": 1,
         "form": []
       },
@@ -70,12 +70,12 @@
       {
         "rank": 4,
         "team": "Değerli Zamanlar Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 2,
-        "lost": 4,
+        "lost": 5,
         "points": 6,
         "sets_won": 7,
-        "sets_lost": 13,
+        "sets_lost": 16,
         "form": []
       },
       {
@@ -903,11 +903,15 @@
       "match_no": "18",
       "home_team": "Değerli Zamanlar Spor Kulübü U18",
       "away_team": "Manisa Büyükşehir Belediyespor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "16-25",
+        "19-25",
+        "19-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420853",
@@ -2182,9 +2186,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-26T14:38:25.519375+00:00",
-  "last_success_at": "2026-11-26T14:38:25.519375+00:00",
-  "content_changed_at": "2026-11-26T14:38:25.519375+00:00",
+  "last_attempt_at": "2026-11-27T06:03:41.260473+00:00",
+  "last_success_at": "2026-11-27T06:03:41.260473+00:00",
+  "content_changed_at": "2026-11-27T06:03:41.260473+00:00",
   "volleybox_synced_matches": 45,
-  "volleybox_sync_updated_at": "2026-11-26T17:47:14.653786"
+  "volleybox_sync_updated_at": "2026-11-27T09:12:09.641823"
 }

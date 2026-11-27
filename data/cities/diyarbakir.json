@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26T17:38:10.990528",
+  "updated_at": "2026-11-27T09:03:24.175879",
   "city": "Diyarbakır",
   "slug": "diyarbakir",
   "title": "TVF Diyarbakır Genç & Yıldız Kızlar Süper Lig",
@@ -156,6 +156,17 @@
       },
       {
         "rank": 5,
+        "team": "Diyarbakır Büyükşehir Belediyespor U16",
+        "played": 2,
+        "won": 1,
+        "lost": 1,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 6,
         "team": "1907 Diyarbakır Spor Kulübü U16",
         "played": 2,
         "won": 0,
@@ -166,7 +177,7 @@
         "form": []
       },
       {
-        "rank": 6,
+        "rank": 7,
         "team": "Ultra Aslan 21 Spor Kulübü U16",
         "played": 1,
         "won": 0,
@@ -177,8 +188,32 @@
         "form": []
       },
       {
-        "rank": 7,
-        "team": "Diyarbakır Büyükşehir Belediyespor U16",
+        "rank": 8,
+        "team": "Diyarbakır İçkale Spor Kulübü U16",
+        "played": 2,
+        "won": 0,
+        "lost": 2,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 6,
+        "form": []
+      }
+    ],
+    "Yıldız Kızlar 1. Ligi - B Grubu": [
+      {
+        "rank": 1,
+        "team": "Diyarbakır Voleybolcular Spor Kulübü U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Diyarbakır İçkale Spor Kulübü - B U16",
         "played": 1,
         "won": 0,
         "lost": 1,
@@ -188,20 +223,7 @@
         "form": []
       },
       {
-        "rank": 8,
-        "team": "Diyarbakır İçkale Spor Kulübü U16",
-        "played": 1,
-        "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
-        "form": []
-      }
-    ],
-    "Yıldız Kızlar 1. Ligi - B Grubu": [
-      {
-        "rank": 1,
+        "rank": 3,
         "team": "Amed Sportif Faaliyetler Spor Kulubü U16",
         "played": 0,
         "won": 0,
@@ -212,7 +234,7 @@
         "form": []
       },
       {
-        "rank": 2,
+        "rank": 4,
         "team": "Diclekent Spor Kulübü U16",
         "played": 0,
         "won": 0,
@@ -223,30 +245,8 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "Dicle Üniversitesi Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "Diyarbakır İçkale Spor Kulübü - B U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 5,
-        "team": "Diyarbakır Voleybolcular Spor Kulübü U16",
+        "team": "Dicle Üniversitesi Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -781,18 +781,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "423983",
+        "url": "https://women.volleybox.net/tr/diyarbakr-starlar-spor-kulubu-u16-ultra-aslan-21-spor-kulubu-u16-c423983",
+        "host_name": "Diyarbakır Starlar Spor Kulübü U16",
+        "guest_name": "Ultra Aslan 21 Spor Kulübü U16",
+        "score": "3 - 1",
+        "has_score": true,
+        "vb_date": "2026-11-24",
+        "vb_time": "18:00",
+        "vb_hall": "Bağlar Belediyesi Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-24",
+          "vb_time": "18:00",
+          "vb_hall": "Bağlar Belediyesi Spor Salonu",
+          "details": null
         }
       }
     },
@@ -820,18 +827,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "424018",
+        "url": "https://women.volleybox.net/tr/yurdum-genclik-seyrantepe-sk-u16-1907-diyarbakr-spor-kulubu-u16-c424018",
+        "host_name": "Yurdum Gençlik Seyrantepe SK U16",
+        "guest_name": "1907 Diyarbakır Spor Kulübü U16",
+        "score": "3 - 1",
+        "has_score": true,
+        "vb_date": "2026-11-24",
+        "vb_time": "18:00",
+        "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-24",
+          "vb_time": "18:00",
+          "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
+          "details": null
         }
       }
     },
@@ -858,18 +872,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "423982",
+        "url": "https://women.volleybox.net/tr/megaron-nsaat-diyarbakr-spor-kulubu-u16-diyarbakr-buyuksehir-belediyespor-u16-c423982",
+        "host_name": "Megaron İnşaat Diyarbakır Spor Kulübü U16",
+        "guest_name": "Diyarbakır Büyükşehir Belediyespor U16",
+        "score": "3 - 0",
+        "has_score": true,
+        "vb_date": "2026-11-24",
+        "vb_time": "20:00",
+        "vb_hall": "Bağlar Belediyesi Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-24",
+          "vb_time": "20:00",
+          "vb_hall": "Bağlar Belediyesi Spor Salonu",
+          "details": null
         }
       }
     },
@@ -897,18 +918,25 @@
       "status": "finished",
       "forfeit": true,
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "424017",
+        "url": "https://women.volleybox.net/tr/diyarbakr-ckale-spor-kulubu-u16-diyarbakr-genclik-spor-kulubu-u16-c424017",
+        "host_name": "Diyarbakır İçkale Spor Kulübü U16",
+        "guest_name": "Diyarbakır Gençlik Spor Kulübü U16",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-11-24",
+        "vb_time": "20:00",
+        "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-24",
+          "vb_time": "20:00",
+          "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
+          "details": null
         }
       }
     },
@@ -935,18 +963,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "424016",
+        "url": "https://women.volleybox.net/tr/diyarbakr-genclik-spor-kulubu-u16-yurdum-genclik-seyrantepe-sk-u16-c424016",
+        "host_name": "Diyarbakır Gençlik Spor Kulübü U16",
+        "guest_name": "Yurdum Gençlik Seyrantepe SK U16",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-11-25",
+        "vb_time": "18:00",
+        "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-25",
+          "vb_time": "18:00",
+          "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
+          "details": null
         }
       }
     },
@@ -974,18 +1009,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "424015",
+        "url": "https://women.volleybox.net/tr/1907-diyarbakr-spor-kulubu-u16-diyarbakr-starlar-spor-kulubu-u16-c424015",
+        "host_name": "1907 Diyarbakır Spor Kulübü U16",
+        "guest_name": "Diyarbakır Starlar Spor Kulübü U16",
+        "score": "1 - 3",
+        "has_score": true,
+        "vb_date": "2026-11-25",
+        "vb_time": "20:00",
+        "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-25",
+          "vb_time": "20:00",
+          "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1002,24 +1044,36 @@
       "match_no": "7",
       "home_team": "Diyarbakır Büyükşehir Belediyespor U16",
       "away_team": "Diyarbakır İçkale Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-0",
+        "25-0",
+        "25-0"
+      ],
+      "status": "finished",
+      "forfeit": true,
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "424014",
+        "url": "https://women.volleybox.net/tr/diyarbakr-buyuksehir-belediyespor-u16-diyarbakr-ckale-spor-kulubu-u16-c424014",
+        "host_name": "Diyarbakır Büyükşehir Belediyespor U16",
+        "guest_name": "Diyarbakır İçkale Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-11-26",
+        "vb_time": "18:00",
+        "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-26",
+          "vb_time": "18:00",
+          "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1036,24 +1090,35 @@
       "match_no": "1",
       "home_team": "Diyarbakır İçkale Spor Kulübü - B U16",
       "away_team": "Diyarbakır Voleybolcular Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "16-25",
+        "12-25",
+        "16-25"
+      ],
+      "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "424013",
+        "url": "https://women.volleybox.net/tr/diyarbakr-ckale-spor-kulubu-b-u16-diyarbakr-voleybolcular-spor-kulubu-u16-c424013",
+        "host_name": "Diyarbakır İçkale Spor Kulübü - B U16",
+        "guest_name": "Diyarbakır Voleybolcular Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-11-26",
+        "vb_time": "20:00",
+        "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-26",
+          "vb_time": "20:00",
+          "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1076,18 +1141,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "424012",
+        "url": "https://women.volleybox.net/tr/amed-sportif-faaliyetler-spor-kulubu-u16-diclekent-spor-kulubu-u16-c424012",
+        "host_name": "Amed Sportif Faaliyetler Spor Kulubü U16",
+        "guest_name": "Diclekent Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-11-27",
+        "vb_time": "18:00",
+        "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-27",
+          "vb_time": "18:00",
+          "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1110,25 +1182,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "424011",
+        "url": "https://women.volleybox.net/tr/dicle-universitesi-spor-kulubu-u16-diyarbakr-ckale-spor-kulubu-b-u16-c424011",
+        "host_name": "Dicle Üniversitesi Spor Kulübü U16",
+        "guest_name": "Diyarbakır İçkale Spor Kulübü - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-11-27",
+        "vb_time": "20:00",
+        "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-27",
+          "vb_time": "20:00",
+          "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-11-26T14:38:10.993972+00:00",
-  "last_success_at": "2026-11-26T14:38:10.993972+00:00",
-  "content_changed_at": "2026-11-26T14:38:10.993972+00:00",
-  "volleybox_synced_matches": 11,
-  "volleybox_sync_updated_at": "2026-11-26T17:46:28.161915"
+  "last_attempt_at": "2026-11-27T06:03:24.187131+00:00",
+  "last_success_at": "2026-11-27T06:03:24.187131+00:00",
+  "content_changed_at": "2026-11-27T06:03:24.187131+00:00",
+  "volleybox_synced_matches": 21,
+  "volleybox_sync_updated_at": "2026-11-27T09:11:27.579656"
 }

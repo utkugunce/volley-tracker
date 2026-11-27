@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26T17:38:08.931858",
+  "updated_at": "2026-11-27T09:03:15.878146",
   "city": "Çanakkale",
   "slug": "canakkale",
   "title": "TVF Çanakkale Genç & Yıldız Kızlar Süper Lig",
@@ -2952,11 +2952,15 @@
       "match_no": "1",
       "home_team": "ÇOMÜ Spor Kulübü - B U16",
       "away_team": "Nehir Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-15",
+        "25-7",
+        "25-8"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419892",
@@ -3104,9 +3108,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-26T14:38:08.963802+00:00",
-  "last_success_at": "2026-11-26T14:38:08.963802+00:00",
-  "content_changed_at": "2026-11-26T14:38:08.963802+00:00",
+  "last_attempt_at": "2026-11-27T06:03:15.889073+00:00",
+  "last_success_at": "2026-11-27T06:03:15.889073+00:00",
+  "content_changed_at": "2026-11-27T06:03:15.889073+00:00",
   "volleybox_synced_matches": 60,
-  "volleybox_sync_updated_at": "2026-11-26T17:46:26.886211"
+  "volleybox_sync_updated_at": "2026-11-27T09:11:26.937870"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26T17:38:54.422715",
+  "updated_at": "2026-11-27T09:04:14.278764",
   "city": "Yalova",
   "slug": "yalova",
   "title": "TVF Yalova Genç & Yıldız Kızlar Süper Lig",
@@ -1069,17 +1069,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-05",
-        "vb_time": "12:00",
+        "vb_time": "14:00",
         "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-05",
-          "vb_time": "12:00",
+          "vb_time": "14:00",
           "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
-          "details": "Saat Değişti (TVF: 14:00 / VB: 12:00)"
+          "details": null
         }
       }
     },
@@ -1110,17 +1110,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-05",
-        "vb_time": "14:00",
+        "vb_time": "16:00",
         "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-05",
-          "vb_time": "14:00",
+          "vb_time": "16:00",
           "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
-          "details": "Saat Değişti (TVF: 16:00 / VB: 14:00)"
+          "details": null
         }
       }
     },
@@ -1151,17 +1151,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-05",
-        "vb_time": "16:00",
+        "vb_time": "18:00",
         "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-05",
-          "vb_time": "16:00",
+          "vb_time": "18:00",
           "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
-          "details": "Saat Değişti (TVF: 18:00 / VB: 16:00)"
+          "details": null
         }
       }
     },
@@ -2273,9 +2273,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-26T14:38:54.452183+00:00",
-  "last_success_at": "2026-11-26T14:38:54.452183+00:00",
-  "content_changed_at": "2026-11-26T14:38:54.452183+00:00",
+  "last_attempt_at": "2026-11-27T06:04:14.288918+00:00",
+  "last_success_at": "2026-11-27T06:04:14.288918+00:00",
+  "content_changed_at": "2026-11-27T06:04:14.288918+00:00",
   "volleybox_synced_matches": 50,
-  "volleybox_sync_updated_at": "2026-11-26T17:47:23.926126"
+  "volleybox_sync_updated_at": "2026-11-27T09:12:18.189866"
 }

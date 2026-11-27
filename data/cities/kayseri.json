@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26T17:38:22.292586",
+  "updated_at": "2026-11-27T09:03:37.879021",
   "city": "Kayseri",
   "slug": "kayseri",
   "title": "TVF Kayseri Genç & Yıldız Kızlar Süper Lig",
@@ -387,46 +387,46 @@
     "Yıldız Kızlar Süper Lig - Yarı Final A Grubu": [
       {
         "rank": 1,
-        "team": "Çınar Akademi Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
+        "team": "KVK Voleybol Kulübü U16",
+        "played": 1,
+        "won": 1,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
+        "points": 3,
+        "sets_won": 3,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
-        "team": "Develi GSB Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
+        "team": "Kayseri Atletik Spor Kulübü U16",
+        "played": 1,
+        "won": 1,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
+        "points": 3,
+        "sets_won": 3,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 3,
-        "team": "Kayseri Atletik Spor Kulübü U16",
-        "played": 0,
+        "team": "Develi GSB Spor Kulübü U16",
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       },
       {
         "rank": 4,
-        "team": "KVK Voleybol Kulübü U16",
-        "played": 0,
+        "team": "Çınar Akademi Spor Kulübü U16",
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       }
     ],
@@ -3181,11 +3181,15 @@
       "match_no": "1",
       "home_team": "Develi GSB Spor Kulübü U16",
       "away_team": "Kayseri Atletik Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "14-25",
+        "20-25",
+        "20-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420015",
@@ -3222,11 +3226,15 @@
       "match_no": "2",
       "home_team": "KVK Voleybol Kulübü U16",
       "away_team": "Çınar Akademi Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-17",
+        "25-9",
+        "25-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420016",
@@ -3661,9 +3669,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-26T14:38:22.313301+00:00",
-  "last_success_at": "2026-11-26T14:38:22.313301+00:00",
-  "content_changed_at": "2026-11-26T14:38:22.313301+00:00",
+  "last_attempt_at": "2026-11-27T06:03:37.969778+00:00",
+  "last_success_at": "2026-11-27T06:03:37.969778+00:00",
+  "content_changed_at": "2026-11-27T06:03:37.969778+00:00",
   "volleybox_synced_matches": 72,
-  "volleybox_sync_updated_at": "2026-11-26T17:46:55.100354"
+  "volleybox_sync_updated_at": "2026-11-27T09:11:51.633591"
 }
