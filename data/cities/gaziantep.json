@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T09:03:24.592887",
+  "updated_at": "2026-11-28T18:26:45.416979",
   "city": "Gaziantep",
   "slug": "gaziantep",
   "title": "TVF Gaziantep Genç & Yıldız Kızlar Süper Lig",
@@ -42,16 +42,27 @@
       {
         "rank": 2,
         "team": "Anadolugücü Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 3,
-        "lost": 3,
+        "lost": 4,
         "points": 10,
         "sets_won": 11,
-        "sets_lost": 10,
+        "sets_lost": 13,
         "form": []
       },
       {
         "rank": 3,
+        "team": "Antepia Spor Kulübü U18",
+        "played": 3,
+        "won": 3,
+        "lost": 0,
+        "points": 9,
+        "sets_won": 9,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
         "team": "Zeugma Spor Kulübü U18",
         "played": 3,
         "won": 3,
@@ -62,19 +73,8 @@
         "form": []
       },
       {
-        "rank": 4,
-        "team": "Merinos SK U18",
-        "played": 2,
-        "won": 2,
-        "lost": 0,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 5,
-        "team": "Antepia Spor Kulübü U18",
+        "team": "Merinos SK U18",
         "played": 2,
         "won": 2,
         "lost": 0,
@@ -1005,11 +1005,15 @@
       "match_no": "18",
       "home_team": "Antepia Spor Kulübü U18",
       "away_team": "Anadolugücü Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-22",
+        "25-19",
+        "25-13"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419907",
@@ -1967,9 +1971,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-27T06:03:24.691570+00:00",
-  "last_success_at": "2026-11-27T06:03:24.691570+00:00",
-  "content_changed_at": "2026-11-27T06:03:24.691570+00:00",
+  "last_attempt_at": "2026-11-28T15:26:45.434116+00:00",
+  "last_success_at": "2026-11-28T15:26:45.434116+00:00",
+  "content_changed_at": "2026-11-28T15:26:45.434116+00:00",
   "volleybox_synced_matches": 39,
-  "volleybox_sync_updated_at": "2026-11-27T09:11:29.961854"
+  "volleybox_sync_updated_at": "2026-11-28T18:35:09.874877"
 }

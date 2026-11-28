@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T09:03:09.382798",
+  "updated_at": "2026-11-28T18:26:32.026924",
   "city": "Bilecik",
   "slug": "bilecik",
   "title": "TVF Bilecik Genç & Yıldız Kızlar Süper Lig",
@@ -45,11 +45,11 @@
       {
         "rank": 2,
         "team": "Söğüt Spor U18",
-        "played": 3,
-        "won": 2,
+        "played": 4,
+        "won": 3,
         "lost": 1,
-        "points": 6,
-        "sets_won": 6,
+        "points": 9,
+        "sets_won": 9,
         "sets_lost": 3,
         "form": []
       },
@@ -67,12 +67,12 @@
       {
         "rank": 4,
         "team": "Lefke Akademi Spor Kulübü U18",
-        "played": 3,
+        "played": 4,
         "won": 1,
-        "lost": 2,
+        "lost": 3,
         "points": 3,
         "sets_won": 4,
-        "sets_lost": 7,
+        "sets_lost": 10,
         "form": []
       },
       {
@@ -547,11 +547,15 @@
       "match_no": "11",
       "home_team": "Lefke Akademi Spor Kulübü U18",
       "away_team": "Söğüt Spor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "21-25",
+        "10-25",
+        "22-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "406659",
@@ -945,9 +949,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-27T06:03:09.392886+00:00",
-  "last_success_at": "2026-11-27T06:03:09.392886+00:00",
-  "content_changed_at": "2026-11-27T06:03:09.392886+00:00",
+  "last_attempt_at": "2026-11-28T15:26:32.035405+00:00",
+  "last_success_at": "2026-11-28T15:26:32.035405+00:00",
+  "content_changed_at": "2026-11-28T15:26:32.035405+00:00",
   "volleybox_synced_matches": 20,
-  "volleybox_sync_updated_at": "2026-11-27T09:11:24.173591"
+  "volleybox_sync_updated_at": "2026-11-28T18:35:04.183713"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T09:03:16.760583",
+  "updated_at": "2026-11-28T18:26:37.451211",
   "city": "Burdur",
   "slug": "burdur",
   "title": "TVF Burdur Genç & Yıldız Kızlar Süper Lig",
@@ -112,45 +112,45 @@
       {
         "rank": 1,
         "team": "Burdur Allstar Spor Kulübü U16",
-        "played": 3,
-        "won": 3,
+        "played": 4,
+        "won": 4,
         "lost": 0,
-        "points": 9,
-        "sets_won": 9,
+        "points": 12,
+        "sets_won": 12,
         "sets_lost": 1,
         "form": []
       },
       {
         "rank": 2,
         "team": "Çavdır Gençlik ve Spor Kulübü U16",
-        "played": 4,
-        "won": 3,
+        "played": 5,
+        "won": 4,
         "lost": 1,
-        "points": 9,
-        "sets_won": 10,
+        "points": 12,
+        "sets_won": 13,
         "sets_lost": 3,
         "form": []
       },
       {
         "rank": 3,
         "team": "Destan Burdur Spor Kulübü U16",
-        "played": 4,
+        "played": 5,
         "won": 1,
-        "lost": 3,
+        "lost": 4,
         "points": 3,
         "sets_won": 3,
-        "sets_lost": 9,
+        "sets_lost": 12,
         "form": []
       },
       {
         "rank": 4,
         "team": "Burdur Güneş Spor Kulübü - B U16",
-        "played": 3,
+        "played": 4,
         "won": 0,
-        "lost": 3,
+        "lost": 4,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 9,
+        "sets_lost": 12,
         "form": []
       }
     ]
@@ -1262,11 +1262,15 @@
       "match_no": "8",
       "home_team": "Destan Burdur Spor Kulübü U16",
       "away_team": "Burdur Allstar Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "8-25",
+        "12-25",
+        "19-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423991",
@@ -1303,11 +1307,15 @@
       "match_no": "9",
       "home_team": "Burdur Güneş Spor Kulübü - B U16",
       "away_team": "Çavdır Gençlik ve Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "5-25",
+        "12-25",
+        "20-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423990",
@@ -1455,9 +1463,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-27T06:03:16.771274+00:00",
-  "last_success_at": "2026-11-27T06:03:16.771274+00:00",
-  "content_changed_at": "2026-11-27T06:03:16.771274+00:00",
+  "last_attempt_at": "2026-11-28T15:26:37.495695+00:00",
+  "last_success_at": "2026-11-28T15:26:37.495695+00:00",
+  "content_changed_at": "2026-11-28T15:26:37.495695+00:00",
   "volleybox_synced_matches": 30,
-  "volleybox_sync_updated_at": "2026-11-27T09:11:24.328569"
+  "volleybox_sync_updated_at": "2026-11-28T18:35:04.351490"
 }

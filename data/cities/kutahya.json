@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T09:03:46.259958",
+  "updated_at": "2026-11-28T18:27:03.803734",
   "city": "Kütahya",
   "slug": "kutahya",
   "title": "TVF Kütahya Genç & Yıldız Kızlar Süper Lig",
@@ -349,11 +349,11 @@
       {
         "rank": 1,
         "team": "Kütahya Gençlik ve Spor İl Müdürlüğü SK U16",
-        "played": 0,
-        "won": 0,
+        "played": 1,
+        "won": 1,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
+        "points": 3,
+        "sets_won": 3,
         "sets_lost": 0,
         "form": []
       },
@@ -370,17 +370,6 @@
       },
       {
         "rank": 3,
-        "team": "Kütahya Gelişim Akademi 43 Spor Kulübü - B U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 4,
         "team": "Simav Şeref Koleji Spor Kulübü U16",
         "played": 0,
         "won": 0,
@@ -391,7 +380,7 @@
         "form": []
       },
       {
-        "rank": 5,
+        "rank": 4,
         "team": "Tavşanlı Belediyesi Spor Kulübü U16",
         "played": 0,
         "won": 0,
@@ -400,11 +389,44 @@
         "sets_won": 0,
         "sets_lost": 0,
         "form": []
+      },
+      {
+        "rank": 5,
+        "team": "Kütahya Gelişim Akademi 43 Spor Kulübü - B U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
       }
     ],
     "Yıldız Kızlar Süper Lig - B Grubu": [
       {
         "rank": 1,
+        "team": "Kütahya Demirspor U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Kütahya Gelişim Akademi 43 Spor Kulübü U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Kırdar Akademi Spor Kulübü U16",
         "played": 0,
         "won": 0,
@@ -415,30 +437,8 @@
         "form": []
       },
       {
-        "rank": 2,
-        "team": "Kütahya Belediyespor U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Kütahya Demirspor U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 4,
-        "team": "Kütahya Gelişim Akademi 43 Spor Kulübü U16",
+        "team": "Kütahya Belediyespor U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -1433,11 +1433,16 @@
       "match_no": "1",
       "home_team": "Kütahya Gelişim Akademi 43 Spor Kulübü - B U16",
       "away_team": "Kütahya Gençlik ve Spor İl Müdürlüğü SK U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "0-25",
+        "0-25",
+        "0-25"
+      ],
+      "status": "finished",
+      "forfeit": true,
       "volleybox": {
         "synced": true,
         "match_id": "420284",
@@ -1507,7 +1512,7 @@
       "city": "Kütahya",
       "date": "2026-11-29",
       "time": "11:00",
-      "hall": "Yeni Spor Salonu",
+      "hall": "Toki 1000 Kişilik",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -1532,14 +1537,14 @@
         "vb_time": "11:00",
         "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": false,
+          "hall_diff": true,
           "vb_date": "2026-11-29",
           "vb_time": "11:00",
           "vb_hall": "Kütahya Yeni Spor Salonu",
-          "details": null
+          "details": "Salon Değişti (TVF: Toki 1000 Kişilik / VB: Kütahya Yeni Spor Salonu)"
         }
       }
     },
@@ -1548,7 +1553,7 @@
       "city": "Kütahya",
       "date": "2026-11-29",
       "time": "12:30",
-      "hall": "Yeni Spor Salonu",
+      "hall": "Toki 1000 Kişilik",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -1573,14 +1578,14 @@
         "vb_time": "12:30",
         "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": false,
+          "hall_diff": true,
           "vb_date": "2026-11-29",
           "vb_time": "12:30",
           "vb_hall": "Kütahya Yeni Spor Salonu",
-          "details": null
+          "details": "Salon Değişti (TVF: Toki 1000 Kişilik / VB: Kütahya Yeni Spor Salonu)"
         }
       }
     },
@@ -1843,11 +1848,15 @@
       "match_no": "1",
       "home_team": "Kütahya Gelişim Akademi 43 Spor Kulübü U16",
       "away_team": "Kütahya Demirspor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "12-25",
+        "15-25",
+        "18-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420295",
@@ -2241,9 +2250,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-27T06:03:46.291481+00:00",
-  "last_success_at": "2026-11-27T06:03:46.291481+00:00",
-  "content_changed_at": "2026-11-27T06:03:46.291481+00:00",
+  "last_attempt_at": "2026-11-28T15:27:03.820993+00:00",
+  "last_success_at": "2026-11-28T15:27:03.820993+00:00",
+  "content_changed_at": "2026-11-28T15:27:03.820993+00:00",
   "volleybox_synced_matches": 41,
-  "volleybox_sync_updated_at": "2026-11-27T09:12:07.133122"
+  "volleybox_sync_updated_at": "2026-11-28T18:35:49.048080"
 }

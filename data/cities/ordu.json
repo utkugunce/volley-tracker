@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-27T09:03:51.687765",
+  "updated_at": "2026-11-28T18:27:12.599050",
   "city": "Ordu",
   "slug": "ordu",
   "title": "TVF Ordu Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 20,
+  "total_matches": 22,
   "source": "https://ordu.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -22,7 +22,8 @@
     ],
     "halls": [
       "Tümü",
-      "Atatürk S.S"
+      "Atatürk S.S",
+      "Fatsa 75. Yıl"
     ]
   },
   "standings": {
@@ -1039,11 +1040,79 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "ordu-20261128-021",
+      "city": "Ordu",
+      "date": "2026-11-28",
+      "time": "15:00",
+      "hall": "Fatsa 75. Yıl",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Fatsa",
+      "match_no": "1",
+      "home_team": "Fatsa Spor Kulübü",
+      "away_team": "Fatsa Büyük Ata Ortaokulu Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ordu-20261128-022",
+      "city": "Ordu",
+      "date": "2026-11-28",
+      "time": "16:30",
+      "hall": "Fatsa 75. Yıl",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Fatsa",
+      "match_no": "2",
+      "home_team": "Efor Gelişim Okulları B",
+      "away_team": "Efor Gelişim Okulları A",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-11-27T06:03:51.727612+00:00",
-  "last_success_at": "2026-11-27T06:03:51.727612+00:00",
-  "content_changed_at": "2026-11-27T06:03:51.727612+00:00",
+  "last_attempt_at": "2026-11-28T15:27:12.610478+00:00",
+  "last_success_at": "2026-11-28T15:27:12.610478+00:00",
+  "content_changed_at": "2026-11-28T15:27:12.610478+00:00",
   "volleybox_synced_matches": 20,
-  "volleybox_sync_updated_at": "2026-11-27T09:12:11.284971"
+  "volleybox_sync_updated_at": "2026-11-28T18:35:54.126259"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T09:03:47.456706",
+  "updated_at": "2026-11-28T18:27:10.969667",
   "city": "Muğla",
   "slug": "mugla",
   "title": "TVF Muğla Genç & Yıldız Kızlar Süper Lig",
@@ -95,11 +95,11 @@
       {
         "rank": 1,
         "team": "Marmaris Belediyesi GSK U18",
-        "played": 3,
-        "won": 3,
+        "played": 4,
+        "won": 4,
         "lost": 0,
-        "points": 9,
-        "sets_won": 9,
+        "points": 12,
+        "sets_won": 12,
         "sets_lost": 0,
         "form": []
       },
@@ -128,12 +128,12 @@
       {
         "rank": 4,
         "team": "Datça Gençlik Ve Spor Kulübü U18",
-        "played": 3,
+        "played": 4,
         "won": 0,
-        "lost": 3,
+        "lost": 4,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 9,
+        "sets_lost": 12,
         "form": []
       }
     ],
@@ -279,23 +279,23 @@
       {
         "rank": 2,
         "team": "Muğla Büyükşehir Belediyesi Spor Kulübü - B U16",
-        "played": 1,
-        "won": 0,
+        "played": 2,
+        "won": 1,
         "lost": 1,
-        "points": 0,
-        "sets_won": 1,
+        "points": 3,
+        "sets_won": 4,
         "sets_lost": 3,
         "form": []
       },
       {
         "rank": 3,
         "team": "Muğlaspor U16",
-        "played": 1,
+        "played": 2,
         "won": 0,
-        "lost": 1,
+        "lost": 2,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "form": []
       }
     ],
@@ -1173,11 +1173,15 @@
       "match_no": "7",
       "home_team": "Datça Gençlik Ve Spor Kulübü U18",
       "away_team": "Marmaris Belediyesi GSK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "16-25",
+        "12-25",
+        "7-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423791",
@@ -2011,11 +2015,15 @@
       "match_no": "3",
       "home_team": "Muğla Büyükşehir Belediyesi Spor Kulübü - B U16",
       "away_team": "Muğlaspor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-6",
+        "25-20",
+        "25-8"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": false,
         "match_id": null,
@@ -2661,9 +2669,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-27T06:03:47.468160+00:00",
-  "last_success_at": "2026-11-27T06:03:47.468160+00:00",
-  "content_changed_at": "2026-11-27T06:03:47.468160+00:00",
+  "last_attempt_at": "2026-11-28T15:27:10.990748+00:00",
+  "last_success_at": "2026-11-28T15:27:10.990748+00:00",
+  "content_changed_at": "2026-11-28T15:27:10.990748+00:00",
   "volleybox_synced_matches": 48,
-  "volleybox_sync_updated_at": "2026-11-27T09:12:11.110322"
+  "volleybox_sync_updated_at": "2026-11-28T18:35:53.877105"
 }

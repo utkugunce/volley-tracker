@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T09:03:08.899437",
+  "updated_at": "2026-11-28T18:26:39.101404",
   "city": "Antalya",
   "slug": "antalya",
   "title": "TVF Antalya Genç & Yıldız Kızlar Süper Lig",
@@ -240,6 +240,17 @@
       },
       {
         "rank": 6,
+        "team": "Sistem Eğitim Spor Kulübü U16",
+        "played": 6,
+        "won": 2,
+        "lost": 4,
+        "points": 6,
+        "sets_won": 8,
+        "sets_lost": 12,
+        "form": []
+      },
+      {
+        "rank": 7,
         "team": "Kemer Sarp Spor Kulübü U16",
         "played": 6,
         "won": 2,
@@ -250,25 +261,14 @@
         "form": []
       },
       {
-        "rank": 7,
-        "team": "Sistem Eğitim Spor Kulübü U16",
-        "played": 5,
-        "won": 1,
-        "lost": 4,
-        "points": 3,
-        "sets_won": 5,
-        "sets_lost": 12,
-        "form": []
-      },
-      {
         "rank": 8,
         "team": "Antalya Şimşek GSK U16",
-        "played": 5,
+        "played": 6,
         "won": 0,
-        "lost": 5,
+        "lost": 6,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 15,
+        "sets_lost": 18,
         "form": []
       }
     ],
@@ -297,24 +297,24 @@
       },
       {
         "rank": 3,
-        "team": "Antalya DSİ Spor Kulübü U16",
+        "team": "07 Anka Spor Kulübü U16",
         "played": 6,
-        "won": 4,
-        "lost": 2,
-        "points": 12,
-        "sets_won": 13,
-        "sets_lost": 10,
+        "won": 5,
+        "lost": 1,
+        "points": 11,
+        "sets_won": 16,
+        "sets_lost": 12,
         "form": []
       },
       {
         "rank": 4,
-        "team": "07 Anka Spor Kulübü U16",
-        "played": 5,
+        "team": "Antalya DSİ Spor Kulübü U16",
+        "played": 7,
         "won": 4,
-        "lost": 1,
-        "points": 9,
-        "sets_won": 13,
-        "sets_lost": 10,
+        "lost": 3,
+        "points": 13,
+        "sets_won": 15,
+        "sets_lost": 13,
         "form": []
       },
       {
@@ -1279,8 +1279,8 @@
         "url": "https://women.volleybox.net/tr/akdeniz-bilgi-spor-kulubu-u18-luna-spor-kulubu-u18-c419843",
         "host_name": "Akdeniz Bilgi Spor Kulübü U18",
         "guest_name": "Luna Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-26",
         "vb_time": "19:30",
         "vb_hall": "Kepez Çok Amaçlı Spor Salonu",
@@ -3106,11 +3106,15 @@
       "match_no": "24",
       "home_team": "Sistem Eğitim Spor Kulübü U16",
       "away_team": "Antalya Şimşek GSK U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-15",
+        "25-20",
+        "25-16"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "411622",
@@ -4458,11 +4462,17 @@
       "match_no": "26",
       "home_team": "Antalya DSİ Spor Kulübü U16",
       "away_team": "07 Anka Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "2 - 3",
+      "home_score": 2,
+      "away_score": 3,
+      "set_scores": [
+        "21-25",
+        "25-21",
+        "21-25",
+        "25-17",
+        "10-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419857",
@@ -5246,9 +5256,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-27T06:03:08.909914+00:00",
-  "last_success_at": "2026-11-27T06:03:08.909914+00:00",
-  "content_changed_at": "2026-11-27T06:03:08.909914+00:00",
+  "last_attempt_at": "2026-11-28T15:26:39.117555+00:00",
+  "last_success_at": "2026-11-28T15:26:39.117555+00:00",
+  "content_changed_at": "2026-11-28T15:26:39.117555+00:00",
   "volleybox_synced_matches": 107,
-  "volleybox_sync_updated_at": "2026-11-27T09:11:22.016891"
+  "volleybox_sync_updated_at": "2026-11-28T18:35:01.985920"
 }

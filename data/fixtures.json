@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T09:03:32.684876+03:00",
+  "updated_at": "2026-11-28T18:26:51.865957+03:00",
   "city": "İstanbul",
   "slug": "istanbul",
   "title": "TVF İstanbul Genç & Yıldız Ligleri",
@@ -1392,7 +1392,7 @@
       },
       {
         "rank": 6,
-        "team": "Bahçelievler Belediyespor ll U18",
+        "team": "Bahçelievler Belediyespor U18",
         "played": 3,
         "won": 0,
         "lost": 3,
@@ -3916,7 +3916,7 @@
       "group": "A Grubu",
       "match_no": "1",
       "home_team": "Avrupa Voleybol Gelişim Spor Kulübü - B U18",
-      "away_team": "Bahçelievler Belediyespor ll U18",
+      "away_team": "Bahçelievler Belediyespor U18",
       "score": "3 - 2",
       "home_score": 3,
       "away_score": 2,
@@ -7416,7 +7416,7 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "7",
-      "home_team": "Bahçelievler Belediyespor ll U18",
+      "home_team": "Bahçelievler Belediyespor U18",
       "away_team": "Avcılar Demirorduspor Kulübü U18",
       "score": "0 - 3",
       "home_score": 0,
@@ -9594,7 +9594,7 @@
       "group": "A Grubu",
       "match_no": "11",
       "home_team": "Ulus Spor Akademisi U18",
-      "away_team": "Bahçelievler Belediyespor ll U18",
+      "away_team": "Bahçelievler Belediyespor U18",
       "score": "3 - 0",
       "home_score": 3,
       "away_score": 0,
@@ -10793,8 +10793,8 @@
         "url": "https://women.volleybox.net/tr/eczacbas-u16-saryer-konak-spor-kulubu-u18-c421509",
         "host_name": "Eczacıbaşı U16",
         "guest_name": "Sarıyer Konak Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-26",
         "vb_time": "18:00",
         "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
@@ -10838,8 +10838,8 @@
         "url": "https://women.volleybox.net/tr/bahcelievler-belediyespor-ll-u18-marmara-akademi-atletik-spor-kulubu-u18-c421510",
         "host_name": "Bahçelievler Belediyespor U18",
         "guest_name": "Marmara Akademi Atletik Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-11-26",
         "vb_time": "19:30",
         "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
@@ -10885,8 +10885,8 @@
         "url": "https://women.volleybox.net/tr/basaksehir-belediyesi-sk-u16-bizimkent-voleybol-spor-kulubu-u16-c421511",
         "host_name": "Başakşehir Belediyesi SK U16",
         "guest_name": "Bizimkent Voleybol Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 2",
+        "has_score": true,
         "vb_date": "2026-11-26",
         "vb_time": "19:30",
         "vb_hall": "Tozkoparan Spor Salonu",
@@ -11235,7 +11235,7 @@
       "city": "İstanbul",
       "date": "2026-12-02",
       "time": "18:00",
-      "hall": "TVF 50. Yıl Deniz Esinduy",
+      "hall": "Yakacık İTO Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -11260,14 +11260,14 @@
         "vb_time": "18:00",
         "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": false,
+          "hall_diff": true,
           "vb_date": "2026-12-02",
           "vb_time": "18:00",
           "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
-          "details": null
+          "details": "Salon Değişti (TVF: Yakacık İTO Spor Salonu / VB: TVF 50. Yıl Deniz Esinduy Spor Salonu)"
         }
       }
     },
@@ -11559,9 +11559,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-27T06:03:32.757390+00:00",
-  "last_success_at": "2026-11-27T06:03:32.757390+00:00",
-  "content_changed_at": "2026-11-27T06:03:32.757390+00:00",
+  "last_attempt_at": "2026-11-28T15:26:52.009799+00:00",
+  "last_success_at": "2026-11-28T15:26:52.009799+00:00",
+  "content_changed_at": "2026-11-28T15:26:52.009799+00:00",
   "volleybox_synced_matches": 202,
-  "volleybox_sync_updated_at": "2026-11-27T09:11:15.331984"
+  "volleybox_sync_updated_at": "2026-11-28T18:34:49.544935"
 }

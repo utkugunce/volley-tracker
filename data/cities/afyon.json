@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-27T09:03:01.937872",
+  "updated_at": "2026-11-28T18:26:28.738572",
   "city": "Afyonkarahisar",
   "slug": "afyon",
   "title": "TVF Afyonkarahisar Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 18,
+  "total_matches": 21,
   "source": "https://afyon.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -23,7 +23,8 @@
     "halls": [
       "Tümü",
       "Mustafa Abi S.S.",
-      "Tınaztepe S.S."
+      "Tınaztepe S.S.",
+      "Veysel Eroğlu"
     ]
   },
   "standings": {
@@ -70,17 +71,6 @@
         "points": 0,
         "sets_won": 0,
         "sets_lost": 6,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "İstek Afyon Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
         "form": []
       }
     ],
@@ -370,7 +360,41 @@
       }
     },
     {
-      "id": "afyon-20261005-005",
+      "id": "afyon-20261129-005",
+      "city": "Afyonkarahisar",
+      "date": "2026-11-29",
+      "time": "12:00",
+      "hall": "Veysel Eroğlu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "5",
+      "home_team": "Sandıklı Gençlik Spor U18",
+      "away_team": "Afyon Belediye Yüntaş SK - B U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "afyon-20261005-006",
       "city": "Afyonkarahisar",
       "date": "2026-10-05",
       "time": "18:30",
@@ -415,7 +439,7 @@
       }
     },
     {
-      "id": "afyon-20261005-006",
+      "id": "afyon-20261005-007",
       "city": "Afyonkarahisar",
       "date": "2026-10-05",
       "time": "20:00",
@@ -460,7 +484,7 @@
       }
     },
     {
-      "id": "afyon-20261018-007",
+      "id": "afyon-20261018-008",
       "city": "Afyonkarahisar",
       "date": "2026-10-18",
       "time": "10:00",
@@ -505,7 +529,7 @@
       }
     },
     {
-      "id": "afyon-20261018-008",
+      "id": "afyon-20261018-009",
       "city": "Afyonkarahisar",
       "date": "2026-10-18",
       "time": "14:30",
@@ -552,7 +576,7 @@
       }
     },
     {
-      "id": "afyon-20261031-009",
+      "id": "afyon-20261031-010",
       "city": "Afyonkarahisar",
       "date": "2026-10-31",
       "time": "10:00",
@@ -598,7 +622,7 @@
       }
     },
     {
-      "id": "afyon-20261031-010",
+      "id": "afyon-20261031-011",
       "city": "Afyonkarahisar",
       "date": "2026-10-31",
       "time": "11:30",
@@ -644,7 +668,75 @@
       }
     },
     {
-      "id": "afyon-20261003-011",
+      "id": "afyon-20261128-012",
+      "city": "Afyonkarahisar",
+      "date": "2026-11-28",
+      "time": "10:00",
+      "hall": "Mustafa Abi S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "7",
+      "home_team": "MİMAL Spor Kulübü U18",
+      "away_team": "CEX Voleybol Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "afyon-20261128-013",
+      "city": "Afyonkarahisar",
+      "date": "2026-11-28",
+      "time": "12:00",
+      "hall": "Mustafa Abi S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "8",
+      "home_team": "Afyon Zirve Spor Kulübü U18",
+      "away_team": "Afyon Kartal Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "afyon-20261003-014",
       "city": "Afyonkarahisar",
       "date": "2026-10-03",
       "time": "16:00",
@@ -689,7 +781,7 @@
       }
     },
     {
-      "id": "afyon-20261007-012",
+      "id": "afyon-20261007-015",
       "city": "Afyonkarahisar",
       "date": "2026-10-07",
       "time": "20:00",
@@ -734,7 +826,7 @@
       }
     },
     {
-      "id": "afyon-20261010-013",
+      "id": "afyon-20261010-016",
       "city": "Afyonkarahisar",
       "date": "2026-10-10",
       "time": "11:30",
@@ -781,7 +873,7 @@
       }
     },
     {
-      "id": "afyon-20261010-014",
+      "id": "afyon-20261010-017",
       "city": "Afyonkarahisar",
       "date": "2026-10-10",
       "time": "13:00",
@@ -826,7 +918,7 @@
       }
     },
     {
-      "id": "afyon-20261017-015",
+      "id": "afyon-20261017-018",
       "city": "Afyonkarahisar",
       "date": "2026-10-17",
       "time": "11:30",
@@ -872,7 +964,7 @@
       }
     },
     {
-      "id": "afyon-20261024-016",
+      "id": "afyon-20261024-019",
       "city": "Afyonkarahisar",
       "date": "2026-10-24",
       "time": "10:00",
@@ -918,7 +1010,7 @@
       }
     },
     {
-      "id": "afyon-20261101-017",
+      "id": "afyon-20261101-020",
       "city": "Afyonkarahisar",
       "date": "2026-11-01",
       "time": "10:00",
@@ -963,7 +1055,7 @@
       }
     },
     {
-      "id": "afyon-20261101-018",
+      "id": "afyon-20261101-021",
       "city": "Afyonkarahisar",
       "date": "2026-11-01",
       "time": "11:30",
@@ -1008,9 +1100,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-27T06:03:01.946819+00:00",
-  "last_success_at": "2026-11-27T06:03:01.946819+00:00",
-  "content_changed_at": "2026-11-27T06:03:01.946819+00:00",
+  "last_attempt_at": "2026-11-28T15:26:28.747274+00:00",
+  "last_success_at": "2026-11-28T15:26:28.747274+00:00",
+  "content_changed_at": "2026-11-28T15:26:28.747274+00:00",
   "volleybox_synced_matches": 18,
-  "volleybox_sync_updated_at": "2026-11-27T09:11:15.484261"
+  "volleybox_sync_updated_at": "2026-11-28T18:34:49.837156"
 }

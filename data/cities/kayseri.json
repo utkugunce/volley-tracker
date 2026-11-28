@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T09:03:37.879021",
+  "updated_at": "2026-11-28T18:26:59.924027",
   "city": "Kayseri",
   "slug": "kayseri",
   "title": "TVF Kayseri Genç & Yıldız Kızlar Süper Lig",
@@ -399,28 +399,28 @@
       {
         "rank": 2,
         "team": "Kayseri Atletik Spor Kulübü U16",
-        "played": 1,
+        "played": 2,
         "won": 1,
-        "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Develi GSB Spor Kulübü U16",
-        "played": 1,
-        "won": 0,
         "lost": 1,
-        "points": 0,
-        "sets_won": 0,
+        "points": 3,
+        "sets_won": 4,
         "sets_lost": 3,
         "form": []
       },
       {
-        "rank": 4,
+        "rank": 3,
         "team": "Çınar Akademi Spor Kulübü U16",
+        "played": 2,
+        "won": 1,
+        "lost": 1,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 4,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Develi GSB Spor Kulübü U16",
         "played": 1,
         "won": 0,
         "lost": 1,
@@ -3196,8 +3196,8 @@
         "url": "https://women.volleybox.net/tr/develi-gsb-spor-kulubu-u16-kayseri-atletik-spor-kulubu-u18-c420015",
         "host_name": "Develi GSB Spor Kulübü U16",
         "guest_name": "Kayseri Atletik Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-11-26",
         "vb_time": "18:00",
         "vb_hall": "Gevher Nesibe Spor Salonu",
@@ -3241,8 +3241,8 @@
         "url": "https://women.volleybox.net/tr/kvk-voleybol-kulubu-u16-cnar-akademi-spor-kulubu-u16-c420016",
         "host_name": "KVK Voleybol Kulübü U16",
         "guest_name": "Çınar Akademi Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-26",
         "vb_time": "19:30",
         "vb_hall": "Gevher Nesibe Spor Salonu",
@@ -3271,11 +3271,16 @@
       "match_no": "3",
       "home_team": "Çınar Akademi Spor Kulübü U16",
       "away_team": "Kayseri Atletik Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-22",
+        "25-18",
+        "21-25",
+        "25-20"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420019",
@@ -3669,9 +3674,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-27T06:03:37.969778+00:00",
-  "last_success_at": "2026-11-27T06:03:37.969778+00:00",
-  "content_changed_at": "2026-11-27T06:03:37.969778+00:00",
+  "last_attempt_at": "2026-11-28T15:26:59.939244+00:00",
+  "last_success_at": "2026-11-28T15:26:59.939244+00:00",
+  "content_changed_at": "2026-11-28T15:26:59.939244+00:00",
   "volleybox_synced_matches": 72,
-  "volleybox_sync_updated_at": "2026-11-27T09:11:51.633591"
+  "volleybox_sync_updated_at": "2026-11-28T18:35:29.870156"
 }
