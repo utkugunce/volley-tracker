@@ -410,7 +410,10 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
                         <span className="font-scoreboard tabular-nums text-ink-2 font-semibold">
                           {m.date} {m.time}
                         </span>
-                        <span className="text-ink-2 truncate">{m.category}</span>
+                        <span className="text-ink-2 truncate">
+                          {m.category}
+                          {m.group ? ` · ${m.group}` : ""}
+                        </span>
                       </div>
                       <div className="text-xs sm:text-[13px] font-bold text-white flex items-center gap-2 flex-wrap">
                         <span className="truncate">{vbHome}</span>
@@ -481,7 +484,10 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
                         <span className="px-1.5 py-0.5 rounded bg-sky-500/15 text-sky-300 border border-sky-500/30 font-bold uppercase text-[10px]">
                           {effCity || "Genel"}
                         </span>
-                        <span className="text-ink-2 truncate">{m.category}</span>
+                        <span className="text-ink-2 truncate">
+                          {m.category}
+                          {m.group ? ` · ${m.group}` : ""}
+                        </span>
                       </div>
                       <div className="text-xs sm:text-[13px] font-bold text-white">
                         {vbHome} — {vbAway}
