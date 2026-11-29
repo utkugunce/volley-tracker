@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:31:18.989122",
+  "updated_at": "2026-11-29T17:16:49.073001",
   "city": "Gaziantep",
   "slug": "gaziantep",
   "title": "TVF Gaziantep Genç & Yıldız Kızlar Süper Lig",
@@ -175,24 +175,24 @@
       },
       {
         "rank": 6,
-        "team": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U16",
-        "played": 6,
-        "won": 1,
-        "lost": 5,
-        "points": 3,
-        "sets_won": 5,
-        "sets_lost": 16,
+        "team": "Gaziantep Büyükşehir Belediyespor U16",
+        "played": 2,
+        "won": 2,
+        "lost": 0,
+        "points": 5,
+        "sets_won": 6,
+        "sets_lost": 3,
         "form": []
       },
       {
         "rank": 7,
-        "team": "Gaziantep Büyükşehir Belediyespor U16",
-        "played": 1,
+        "team": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U16",
+        "played": 7,
         "won": 1,
-        "lost": 0,
-        "points": 2,
-        "sets_won": 3,
-        "sets_lost": 2,
+        "lost": 6,
+        "points": 3,
+        "sets_won": 6,
+        "sets_lost": 19,
         "form": []
       },
       {
@@ -1819,11 +1819,16 @@
       "match_no": "17",
       "home_team": "Gaziantep Büyükşehir Belediyespor U16",
       "away_team": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-23",
+        "21-25",
+        "25-20",
+        "25-21"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419918",
@@ -1971,9 +1976,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:19.000952+00:00",
-  "last_success_at": "2026-11-29T14:31:19.000952+00:00",
-  "content_changed_at": "2026-11-29T14:31:19.000952+00:00",
+  "last_attempt_at": "2026-11-29T17:16:49.079075+00:00",
+  "last_success_at": "2026-11-29T17:16:49.079075+00:00",
+  "content_changed_at": "2026-11-29T17:16:49.079075+00:00",
   "volleybox_synced_matches": 39,
-  "volleybox_sync_updated_at": "2026-11-29T17:39:37.710409"
+  "volleybox_sync_updated_at": "2026-11-29T17:19:00.308637"
 }
