@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:26:45.833977",
+  "updated_at": "2026-11-29T17:31:19.520593",
   "city": "Giresun",
   "slug": "giresun",
   "title": "TVF Giresun Genç & Yıldız Kızlar Süper Lig",
@@ -31,33 +31,33 @@
       {
         "rank": 1,
         "team": "Giresunspor - B U18",
-        "played": 8,
+        "played": 9,
         "won": 8,
-        "lost": 0,
-        "points": 24,
-        "sets_won": 24,
-        "sets_lost": 2,
+        "lost": 1,
+        "points": 25,
+        "sets_won": 26,
+        "sets_lost": 5,
         "form": []
       },
       {
         "rank": 2,
         "team": "Espiye Voleybol Kulübü U18",
-        "played": 7,
-        "won": 6,
+        "played": 8,
+        "won": 7,
         "lost": 1,
-        "points": 17,
-        "sets_won": 19,
-        "sets_lost": 6,
+        "points": 19,
+        "sets_won": 22,
+        "sets_lost": 8,
         "form": []
       },
       {
         "rank": 3,
         "team": "Giresun Gençlik Ve Spor Kulübü U18",
-        "played": 7,
-        "won": 5,
+        "played": 8,
+        "won": 6,
         "lost": 2,
-        "points": 15,
-        "sets_won": 15,
+        "points": 18,
+        "sets_won": 18,
         "sets_lost": 8,
         "form": []
       },
@@ -86,12 +86,12 @@
       {
         "rank": 6,
         "team": "Bulancak Karadenizspor U18",
-        "played": 8,
+        "played": 9,
         "won": 0,
-        "lost": 8,
+        "lost": 9,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 24,
+        "sets_lost": 27,
         "form": []
       }
     ]
@@ -1155,11 +1155,15 @@
       "match_no": "24",
       "home_team": "Giresun Gençlik Ve Spor Kulübü U18",
       "away_team": "Bulancak Karadenizspor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-6",
+        "25-4",
+        "25-9"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419931",
@@ -1196,11 +1200,17 @@
       "match_no": "25",
       "home_team": "Giresunspor - B U18",
       "away_team": "Espiye Voleybol Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "2 - 3",
+      "home_score": 2,
+      "away_score": 3,
+      "set_scores": [
+        "25-23",
+        "23-25",
+        "25-18",
+        "21-25",
+        "11-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419932",
@@ -1389,9 +1399,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-28T15:26:45.845245+00:00",
-  "last_success_at": "2026-11-28T15:26:45.845245+00:00",
-  "content_changed_at": "2026-11-28T15:26:45.845245+00:00",
+  "last_attempt_at": "2026-11-29T14:31:19.531809+00:00",
+  "last_success_at": "2026-11-29T14:31:19.531809+00:00",
+  "content_changed_at": "2026-11-29T14:31:19.531809+00:00",
   "volleybox_synced_matches": 29,
-  "volleybox_sync_updated_at": "2026-11-28T18:35:10.145728"
+  "volleybox_sync_updated_at": "2026-11-29T17:39:38.189498"
 }

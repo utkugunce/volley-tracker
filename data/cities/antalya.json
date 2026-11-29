@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:26:39.101404",
+  "updated_at": "2026-11-29T17:31:12.152078",
   "city": "Antalya",
   "slug": "antalya",
   "title": "TVF Antalya Genç & Yıldız Kızlar Süper Lig",
@@ -366,23 +366,23 @@
       {
         "rank": 1,
         "team": "Alanya MASK Spor Kulübü",
-        "played": 4,
-        "won": 4,
+        "played": 5,
+        "won": 5,
         "lost": 0,
-        "points": 12,
-        "sets_won": 12,
+        "points": 15,
+        "sets_won": 15,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
         "team": "Gazipaşa Gençlerbirliği Spor Kulübü U16",
-        "played": 4,
+        "played": 5,
         "won": 3,
-        "lost": 1,
+        "lost": 2,
         "points": 10,
         "sets_won": 11,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "form": []
       },
       {
@@ -5227,11 +5227,15 @@
       "match_no": "15",
       "home_team": "Alanya MASK Spor Kulübü",
       "away_team": "Gazipaşa Gençlerbirliği Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-18",
+        "25-11",
+        "25-23"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419863",
@@ -5256,9 +5260,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-28T15:26:39.117555+00:00",
-  "last_success_at": "2026-11-28T15:26:39.117555+00:00",
-  "content_changed_at": "2026-11-28T15:26:39.117555+00:00",
+  "last_attempt_at": "2026-11-29T14:31:12.289270+00:00",
+  "last_success_at": "2026-11-29T14:31:12.289270+00:00",
+  "content_changed_at": "2026-11-29T14:31:12.289270+00:00",
   "volleybox_synced_matches": 107,
-  "volleybox_sync_updated_at": "2026-11-28T18:35:01.985920"
+  "volleybox_sync_updated_at": "2026-11-29T17:39:23.600151"
 }

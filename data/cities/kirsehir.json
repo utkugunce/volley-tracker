@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:26:59.089350",
+  "updated_at": "2026-11-29T17:31:29.799173",
   "city": "Kırşehir",
   "slug": "kirsehir",
   "title": "TVF Kırşehir Genç & Yıldız Kızlar Süper Lig",
@@ -29,6 +29,28 @@
     "Genç Kızlar Süper Lig - 1. Grup": [
       {
         "rank": 1,
+        "team": "Kızıközü Spor Kulübü U18",
+        "played": 2,
+        "won": 2,
+        "lost": 0,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Kırşehir Akademi Spor Kulübü U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Kırşehir Şehit Ömer Halisdemir Spor Kulübü U18",
         "played": 1,
         "won": 1,
@@ -39,58 +61,36 @@
         "form": []
       },
       {
-        "rank": 2,
+        "rank": 4,
         "team": "Kırşehir Gençlik Spor Kulübü U18",
-        "played": 1,
+        "played": 2,
         "won": 0,
-        "lost": 1,
+        "lost": 2,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "İlgim Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "Kırşehir Akademi Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 6,
         "form": []
       },
       {
         "rank": 5,
-        "team": "Kırşehir Asya Spor Kulübü U18",
-        "played": 0,
+        "team": "İlgim Spor Kulübü U18",
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       },
       {
         "rank": 6,
-        "team": "Kızıközü Spor Kulübü U18",
-        "played": 0,
+        "team": "Kırşehir Asya Spor Kulübü U18",
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       }
     ],
@@ -234,11 +234,15 @@
       "match_no": "2",
       "home_team": "İlgim Spor Kulübü U18",
       "away_team": "Kızıközü Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "10-25",
+        "21-25",
+        "15-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "401458",
@@ -275,11 +279,16 @@
       "match_no": "3",
       "home_team": "Kırşehir Akademi Spor Kulübü U18",
       "away_team": "Kırşehir Asya Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-0",
+        "25-0",
+        "25-0"
+      ],
+      "status": "finished",
+      "forfeit": true,
       "volleybox": {
         "synced": true,
         "match_id": "401459",
@@ -316,11 +325,15 @@
       "match_no": "4",
       "home_team": "Kızıközü Spor Kulübü U18",
       "away_team": "Kırşehir Gençlik Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-17",
+        "25-16",
+        "25-16"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "401460",
@@ -1757,9 +1770,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-28T15:26:59.154079+00:00",
-  "last_success_at": "2026-11-28T15:26:59.154079+00:00",
-  "content_changed_at": "2026-11-28T15:26:59.154079+00:00",
+  "last_attempt_at": "2026-11-29T14:31:29.809317+00:00",
+  "last_success_at": "2026-11-29T14:31:29.809317+00:00",
+  "content_changed_at": "2026-11-29T14:31:29.809317+00:00",
   "volleybox_synced_matches": 36,
-  "volleybox_sync_updated_at": "2026-11-28T18:35:31.948601"
+  "volleybox_sync_updated_at": "2026-11-29T17:40:03.422101"
 }

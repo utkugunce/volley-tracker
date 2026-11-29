@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:26:52.211953",
+  "updated_at": "2026-11-29T17:31:25.588471",
   "city": "İzmir",
   "slug": "izmir",
   "title": "TVF İzmir Genç & Yıldız Kızlar Süper Lig",
@@ -455,6 +455,17 @@
       },
       {
         "rank": 4,
+        "team": "İZEGE Spor Kulübü U18",
+        "played": 5,
+        "won": 2,
+        "lost": 3,
+        "points": 6,
+        "sets_won": 7,
+        "sets_lost": 11,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Bal Spor Kulübü U18",
         "played": 5,
         "won": 2,
@@ -465,7 +476,7 @@
         "form": []
       },
       {
-        "rank": 5,
+        "rank": 6,
         "team": "Uzay 35 Voleybol Kulübü - B U18",
         "played": 5,
         "won": 1,
@@ -476,25 +487,14 @@
         "form": []
       },
       {
-        "rank": 6,
-        "team": "Bergama Belediyesi Spor Kulübü U18",
-        "played": 4,
-        "won": 1,
-        "lost": 3,
-        "points": 4,
-        "sets_won": 5,
-        "sets_lost": 10,
-        "form": []
-      },
-      {
         "rank": 7,
-        "team": "İZEGE Spor Kulübü U18",
-        "played": 4,
+        "team": "Bergama Belediyesi Spor Kulübü U18",
+        "played": 5,
         "won": 1,
-        "lost": 3,
-        "points": 3,
-        "sets_won": 4,
-        "sets_lost": 10,
+        "lost": 4,
+        "points": 4,
+        "sets_won": 6,
+        "sets_lost": 13,
         "form": []
       },
       {
@@ -614,11 +614,11 @@
       {
         "rank": 2,
         "team": "Güzelyalı Spor Kulübü U18",
-        "played": 4,
-        "won": 3,
+        "played": 5,
+        "won": 4,
         "lost": 1,
-        "points": 10,
-        "sets_won": 11,
+        "points": 13,
+        "sets_won": 14,
         "sets_lost": 5,
         "form": []
       },
@@ -646,24 +646,24 @@
       },
       {
         "rank": 5,
-        "team": "Efor Gençlik Spor Kulübü U18",
-        "played": 4,
+        "team": "Mavişehir Koleji Spor Kulübü U18",
+        "played": 5,
         "won": 2,
-        "lost": 2,
-        "points": 5,
-        "sets_won": 7,
-        "sets_lost": 8,
+        "lost": 3,
+        "points": 6,
+        "sets_won": 9,
+        "sets_lost": 9,
         "form": []
       },
       {
         "rank": 6,
-        "team": "Mavişehir Koleji Spor Kulübü U18",
-        "played": 4,
-        "won": 1,
+        "team": "Efor Gençlik Spor Kulübü U18",
+        "played": 5,
+        "won": 2,
         "lost": 3,
-        "points": 3,
-        "sets_won": 6,
-        "sets_lost": 9,
+        "points": 5,
+        "sets_won": 7,
+        "sets_lost": 11,
         "form": []
       },
       {
@@ -680,12 +680,12 @@
       {
         "rank": 8,
         "team": "Dost Spor U18",
-        "played": 4,
+        "played": 5,
         "won": 0,
-        "lost": 4,
+        "lost": 5,
         "points": 1,
         "sets_won": 3,
-        "sets_lost": 12,
+        "sets_lost": 15,
         "form": []
       }
     ],
@@ -5745,11 +5745,16 @@
       "match_no": "20",
       "home_team": "İZEGE Spor Kulübü U18",
       "away_team": "Bergama Belediyesi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "23-25",
+        "25-21",
+        "25-23",
+        "25-23"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419984",
@@ -7751,11 +7756,15 @@
       "match_no": "19",
       "home_team": "Mavişehir Koleji Spor Kulübü U18",
       "away_team": "Efor Gençlik Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "26-24",
+        "25-7",
+        "25-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419992",
@@ -7792,11 +7801,15 @@
       "match_no": "20",
       "home_team": "Güzelyalı Spor Kulübü U18",
       "away_team": "Dost Spor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-10",
+        "25-14",
+        "25-11"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419991",
@@ -12937,9 +12950,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-28T15:26:52.239496+00:00",
-  "last_success_at": "2026-11-28T15:26:52.239496+00:00",
-  "content_changed_at": "2026-11-28T15:26:52.239496+00:00",
+  "last_attempt_at": "2026-11-29T14:31:25.612399+00:00",
+  "last_success_at": "2026-11-29T14:31:25.612399+00:00",
+  "content_changed_at": "2026-11-29T14:31:25.612399+00:00",
   "volleybox_synced_matches": 247,
-  "volleybox_sync_updated_at": "2026-11-28T18:35:26.990039"
+  "volleybox_sync_updated_at": "2026-11-29T17:39:59.134092"
 }

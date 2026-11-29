@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-28T18:27:12.599050",
+  "updated_at": "2026-11-29T17:31:39.525650",
   "city": "Ordu",
   "slug": "ordu",
   "title": "TVF Ordu Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 22,
+  "total_matches": 24,
   "source": "https://ordu.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -87,46 +87,46 @@
     "Genç Kızlar Süper Lig - Fatsa": [
       {
         "rank": 1,
-        "team": "Fatsa Büyük Ata Ortaokulu Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
+        "team": "Efor Gelişim Okulları A",
+        "played": 1,
+        "won": 1,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
+        "points": 3,
+        "sets_won": 3,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
-        "team": "Efor Gelişim Okulları A",
-        "played": 0,
-        "won": 0,
+        "team": "Fatsa Büyük Ata Ortaokulu Spor Kulübü U18",
+        "played": 1,
+        "won": 1,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
+        "points": 2,
+        "sets_won": 3,
+        "sets_lost": 2,
         "form": []
       },
       {
         "rank": 3,
-        "team": "Efor Gelişim Okulları B",
-        "played": 0,
+        "team": "Fatsa Spor Kulübü",
+        "played": 1,
         "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
+        "lost": 1,
+        "points": 1,
+        "sets_won": 2,
+        "sets_lost": 3,
         "form": []
       },
       {
         "rank": 4,
-        "team": "Fatsa Spor Kulübü",
-        "played": 0,
+        "team": "Efor Gelişim Okulları B",
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       }
     ]
@@ -1054,11 +1054,17 @@
       "match_no": "1",
       "home_team": "Fatsa Spor Kulübü",
       "away_team": "Fatsa Büyük Ata Ortaokulu Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "2 - 3",
+      "home_score": 2,
+      "away_score": 3,
+      "set_scores": [
+        "17-25",
+        "26-24",
+        "15-25",
+        "25-20",
+        "11-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": false,
         "match_id": null,
@@ -1088,6 +1094,78 @@
       "match_no": "2",
       "home_team": "Efor Gelişim Okulları B",
       "away_team": "Efor Gelişim Okulları A",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "18-25",
+        "21-25",
+        "20-25"
+      ],
+      "status": "finished",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ordu-20261129-023",
+      "city": "Ordu",
+      "date": "2026-11-29",
+      "time": "15:00",
+      "hall": "Fatsa 75. Yıl",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Fatsa",
+      "match_no": "3",
+      "home_team": "Fatsa Büyük Ata Ortaokulu Spor Kulübü U18",
+      "away_team": "Efor Gelişim Okulları A",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ordu-20261129-024",
+      "city": "Ordu",
+      "date": "2026-11-29",
+      "time": "16:30",
+      "hall": "Fatsa 75. Yıl",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Fatsa",
+      "match_no": "4",
+      "home_team": "Fatsa Spor Kulübü",
+      "away_team": "Efor Gelişim Okulları B",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -1110,9 +1188,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-28T15:27:12.610478+00:00",
-  "last_success_at": "2026-11-28T15:27:12.610478+00:00",
-  "content_changed_at": "2026-11-28T15:27:12.610478+00:00",
+  "last_attempt_at": "2026-11-29T14:31:39.535869+00:00",
+  "last_success_at": "2026-11-29T14:31:39.535869+00:00",
+  "content_changed_at": "2026-11-29T14:31:39.535869+00:00",
   "volleybox_synced_matches": 20,
-  "volleybox_sync_updated_at": "2026-11-28T18:35:54.126259"
+  "volleybox_sync_updated_at": "2026-11-29T17:40:22.807187"
 }

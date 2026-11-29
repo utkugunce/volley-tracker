@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:27:16.111069",
+  "updated_at": "2026-11-29T17:31:45.148668",
   "city": "Samsun",
   "slug": "samsun",
   "title": "TVF Samsun Genç & Yıldız Kızlar Süper Lig",
@@ -36,11 +36,11 @@
       {
         "rank": 1,
         "team": "Atakum Atılım Spor Kulübü U18",
-        "played": 6,
-        "won": 6,
+        "played": 7,
+        "won": 7,
         "lost": 0,
-        "points": 18,
-        "sets_won": 18,
+        "points": 21,
+        "sets_won": 21,
         "sets_lost": 1,
         "form": []
       },
@@ -69,34 +69,34 @@
       {
         "rank": 4,
         "team": "Samsun Volley Team U18",
-        "played": 6,
+        "played": 7,
         "won": 4,
-        "lost": 2,
+        "lost": 3,
         "points": 12,
         "sets_won": 14,
-        "sets_lost": 7,
+        "sets_lost": 10,
         "form": []
       },
       {
         "rank": 5,
-        "team": "19 Mayıs Gençlik Ve Spor U18",
-        "played": 6,
+        "team": "Samsun Büyükşehir Belediyesi Spor Kulübü U18",
+        "played": 7,
         "won": 3,
-        "lost": 3,
-        "points": 8,
+        "lost": 4,
+        "points": 9,
         "sets_won": 10,
-        "sets_lost": 12,
+        "sets_lost": 13,
         "form": []
       },
       {
         "rank": 6,
-        "team": "Samsun Büyükşehir Belediyesi Spor Kulübü U18",
-        "played": 6,
-        "won": 2,
+        "team": "19 Mayıs Gençlik Ve Spor U18",
+        "played": 7,
+        "won": 3,
         "lost": 4,
-        "points": 6,
-        "sets_won": 7,
-        "sets_lost": 13,
+        "points": 8,
+        "sets_won": 10,
+        "sets_lost": 15,
         "form": []
       },
       {
@@ -1411,11 +1411,15 @@
       "match_no": "27",
       "home_team": "Samsun Büyükşehir Belediyesi Spor Kulübü U18",
       "away_team": "19 Mayıs Gençlik Ve Spor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-19",
+        "25-17",
+        "25-21"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "402809",
@@ -1452,11 +1456,15 @@
       "match_no": "28",
       "home_team": "Samsun Volley Team U18",
       "away_team": "Atakum Atılım Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "21-25",
+        "17-25",
+        "15-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "402810",
@@ -2745,9 +2753,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-28T15:27:16.140566+00:00",
-  "last_success_at": "2026-11-28T15:27:16.140566+00:00",
-  "content_changed_at": "2026-11-28T15:27:16.140566+00:00",
+  "last_attempt_at": "2026-11-29T14:31:45.165977+00:00",
+  "last_success_at": "2026-11-29T14:31:45.165977+00:00",
+  "content_changed_at": "2026-11-29T14:31:45.165977+00:00",
   "volleybox_synced_matches": 56,
-  "volleybox_sync_updated_at": "2026-11-28T18:35:58.450743"
+  "volleybox_sync_updated_at": "2026-11-29T17:40:25.719867"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:27:22.224240",
+  "updated_at": "2026-11-29T17:31:54.065469",
   "city": "Aksaray",
   "slug": "aksaray",
   "title": "TVF Aksaray Genç & Yıldız Kızlar Süper Lig",
@@ -41,45 +41,45 @@
       },
       {
         "rank": 2,
-        "team": "MBA Aksaray Anka Spor Kulübü - B U18",
-        "played": 9,
+        "team": "MBA Aksaray Anka Spor Kulübü U18",
+        "played": 8,
         "won": 7,
-        "lost": 2,
+        "lost": 1,
         "points": 21,
         "sets_won": 21,
-        "sets_lost": 7,
+        "sets_lost": 3,
         "form": []
       },
       {
         "rank": 3,
-        "team": "MBA Aksaray Anka Spor Kulübü U18",
-        "played": 7,
-        "won": 6,
-        "lost": 1,
-        "points": 18,
-        "sets_won": 18,
-        "sets_lost": 3,
+        "team": "MBA Aksaray Anka Spor Kulübü - B U18",
+        "played": 10,
+        "won": 7,
+        "lost": 3,
+        "points": 21,
+        "sets_won": 21,
+        "sets_lost": 10,
         "form": []
       },
       {
         "rank": 4,
         "team": "Aksaray Yıldız Spor Kulübü U18",
-        "played": 10,
-        "won": 6,
+        "played": 11,
+        "won": 7,
         "lost": 4,
-        "points": 18,
-        "sets_won": 19,
+        "points": 21,
+        "sets_won": 22,
         "sets_lost": 12,
         "form": []
       },
       {
         "rank": 5,
         "team": "MBA Aksaray Anka Spor Kulübü - C U18",
-        "played": 9,
-        "won": 4,
+        "played": 10,
+        "won": 5,
         "lost": 5,
-        "points": 12,
-        "sets_won": 12,
+        "points": 15,
+        "sets_won": 15,
         "sets_lost": 15,
         "form": []
       },
@@ -97,23 +97,23 @@
       {
         "rank": 7,
         "team": "Kuzeyboru U18",
-        "played": 9,
+        "played": 10,
         "won": 1,
-        "lost": 8,
+        "lost": 9,
         "points": 4,
         "sets_won": 5,
-        "sets_lost": 24,
+        "sets_lost": 27,
         "form": []
       },
       {
         "rank": 8,
         "team": "Eskil Tuzgölü Spor Kulübü U18",
-        "played": 9,
+        "played": 10,
         "won": 1,
-        "lost": 8,
+        "lost": 9,
         "points": 0,
         "sets_won": 3,
-        "sets_lost": 24,
+        "sets_lost": 27,
         "form": []
       }
     ]
@@ -1760,11 +1760,15 @@
       "match_no": "37",
       "home_team": "MBA Aksaray Anka Spor Kulübü - B U18",
       "away_team": "MBA Aksaray Anka Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "11-25",
+        "23-25",
+        "16-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421945",
@@ -1801,11 +1805,15 @@
       "match_no": "38",
       "home_team": "Kuzeyboru U18",
       "away_team": "MBA Aksaray Anka Spor Kulübü - C U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "13-25",
+        "12-25",
+        "17-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421944",
@@ -1842,11 +1850,15 @@
       "match_no": "39",
       "home_team": "Eskil Tuzgölü Spor Kulübü U18",
       "away_team": "Aksaray Yıldız Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "11-25",
+        "16-25",
+        "23-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421943",
@@ -1994,9 +2006,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-28T15:27:22.246017+00:00",
-  "last_success_at": "2026-11-28T15:27:22.246017+00:00",
-  "content_changed_at": "2026-11-28T15:27:22.246017+00:00",
+  "last_attempt_at": "2026-11-29T14:31:54.079173+00:00",
+  "last_success_at": "2026-11-29T14:31:54.079173+00:00",
+  "content_changed_at": "2026-11-29T14:31:54.079173+00:00",
   "volleybox_synced_matches": 42,
-  "volleybox_sync_updated_at": "2026-11-28T18:34:51.076036"
+  "volleybox_sync_updated_at": "2026-11-29T17:39:10.753996"
 }

@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-28T18:27:35.295707+03:00",
+  "updated_at": "2026-11-29T17:32:04.015417+03:00",
   "total_cities": 81,
   "active_cities": 42,
-  "total_matches": 2385,
+  "total_matches": 2394,
   "cities": [
     {
       "ilid": "1",
@@ -101,7 +101,7 @@
       "url": "https://balikesir.voleyboliltemsilciligi.com/PuanDurumu",
       "status": "Aktif (74 Maç Mevcut)",
       "matches_count": 74,
-      "standings_count": 10,
+      "standings_count": 11,
       "data_file": "data/cities/balikesir.json"
     },
     {
@@ -523,8 +523,8 @@
       "name": "Ordu",
       "slug": "ordu",
       "url": "https://ordu.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (22 Maç Mevcut)",
-      "matches_count": 22,
+      "status": "Aktif (24 Maç Mevcut)",
+      "matches_count": 24,
       "standings_count": 2,
       "data_file": "data/cities/ordu.json"
     },
@@ -593,8 +593,8 @@
       "name": "Tekirdağ",
       "slug": "tekirdag",
       "url": "https://tekirdag.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (87 Maç Mevcut)",
-      "matches_count": 87,
+      "status": "Aktif (94 Maç Mevcut)",
+      "matches_count": 94,
       "standings_count": 6,
       "data_file": "data/cities/tekirdag.json"
     },

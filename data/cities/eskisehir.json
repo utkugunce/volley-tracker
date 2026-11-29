@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:26:57.565687",
+  "updated_at": "2026-11-29T17:31:28.066653",
   "city": "Eskişehir",
   "slug": "eskisehir",
   "title": "TVF Eskişehir Genç & Yıldız Kızlar Süper Lig",
@@ -662,17 +662,6 @@
     "Yıldız Kızlar Süper Lig - Klasman A Grubu": [
       {
         "rank": 1,
-        "team": "Anadolu Üniversitesi Spor Kulübü U16",
-        "played": 1,
-        "won": 1,
-        "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 2,
         "team": "Eskişehir Voleybol Spor Kulübü U16",
         "played": 1,
         "won": 1,
@@ -683,14 +672,25 @@
         "form": []
       },
       {
+        "rank": 2,
+        "team": "Anadolu Üniversitesi Spor Kulübü U16",
+        "played": 2,
+        "won": 1,
+        "lost": 1,
+        "points": 3,
+        "sets_won": 4,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
         "rank": 3,
         "team": "Eskişehir Ata Spor Kulübü - B U16",
-        "played": 1,
-        "won": 0,
+        "played": 2,
+        "won": 1,
         "lost": 1,
-        "points": 0,
-        "sets_won": 1,
-        "sets_lost": 3,
+        "points": 3,
+        "sets_won": 4,
+        "sets_lost": 4,
         "form": []
       },
       {
@@ -4489,11 +4489,16 @@
       "match_no": "3",
       "home_team": "Anadolu Üniversitesi Spor Kulübü U16",
       "away_team": "Eskişehir Ata Spor Kulübü - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "25-20",
+        "8-25",
+        "23-25",
+        "22-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420305",
@@ -4627,9 +4632,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-28T15:26:57.742932+00:00",
-  "last_success_at": "2026-11-28T15:26:57.742932+00:00",
-  "content_changed_at": "2026-11-28T15:26:57.742932+00:00",
+  "last_attempt_at": "2026-11-29T14:31:28.082923+00:00",
+  "last_success_at": "2026-11-29T14:31:28.082923+00:00",
+  "content_changed_at": "2026-11-29T14:31:28.082923+00:00",
   "volleybox_synced_matches": 81,
-  "volleybox_sync_updated_at": "2026-11-28T18:35:09.546282"
+  "volleybox_sync_updated_at": "2026-11-29T17:39:37.100325"
 }

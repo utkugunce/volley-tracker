@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:26:41.550967",
+  "updated_at": "2026-11-29T17:31:16.192096",
   "city": "Çanakkale",
   "slug": "canakkale",
   "title": "TVF Çanakkale Genç & Yıldız Kızlar Süper Lig",
@@ -3088,11 +3088,15 @@
       "match_no": "4",
       "home_team": "Çanakkale Belediyespor - B U16",
       "away_team": "Biga Gelişim Voleybol Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-20",
+        "25-21",
+        "25-17"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419895",
@@ -3117,9 +3121,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-28T15:26:41.675925+00:00",
-  "last_success_at": "2026-11-28T15:26:41.675925+00:00",
-  "content_changed_at": "2026-11-28T15:26:41.675925+00:00",
+  "last_attempt_at": "2026-11-29T14:31:16.205633+00:00",
+  "last_success_at": "2026-11-29T14:31:16.205633+00:00",
+  "content_changed_at": "2026-11-29T14:31:16.205633+00:00",
   "volleybox_synced_matches": 60,
-  "volleybox_sync_updated_at": "2026-11-28T18:35:07.255112"
+  "volleybox_sync_updated_at": "2026-11-29T17:39:32.920097"
 }

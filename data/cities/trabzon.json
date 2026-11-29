@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:27:21.113370",
+  "updated_at": "2026-11-29T17:31:50.489524",
   "city": "Trabzon",
   "slug": "trabzon",
   "title": "TVF Trabzon Genç & Yıldız Kızlar Süper Lig",
@@ -77,46 +77,46 @@
     "Genç Kızlar Süper Lig - Yarı Final Grubu": [
       {
         "rank": 1,
-        "team": "Akçaabat Belediyesi SK U18",
-        "played": 0,
-        "won": 0,
+        "team": "İskofya Spor Kulübü U18",
+        "played": 1,
+        "won": 1,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
+        "points": 3,
+        "sets_won": 3,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
-        "team": "İskofya Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
+        "team": "Akçaabat Belediyesi SK U18",
+        "played": 1,
+        "won": 1,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
+        "points": 3,
+        "sets_won": 3,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 3,
-        "team": "İskofya Spor Kulübü - B U18",
-        "played": 0,
+        "team": "REVUP Spor Kulübü U18",
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       },
       {
         "rank": 4,
-        "team": "REVUP Spor Kulübü U18",
-        "played": 0,
+        "team": "İskofya Spor Kulübü - B U18",
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       }
     ]
@@ -678,11 +678,15 @@
       "match_no": "1",
       "home_team": "İskofya Spor Kulübü U18",
       "away_team": "İskofya Spor Kulübü - B U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-13",
+        "25-6",
+        "25-13"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421987",
@@ -719,11 +723,15 @@
       "match_no": "2",
       "home_team": "Akçaabat Belediyesi SK U18",
       "away_team": "REVUP Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-10",
+        "25-13",
+        "25-16"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421986",
@@ -748,9 +756,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-28T15:27:21.126131+00:00",
-  "last_success_at": "2026-11-28T15:27:21.126131+00:00",
-  "content_changed_at": "2026-11-28T15:27:21.126131+00:00",
+  "last_attempt_at": "2026-11-29T14:31:50.498735+00:00",
+  "last_success_at": "2026-11-29T14:31:50.498735+00:00",
+  "content_changed_at": "2026-11-29T14:31:50.498735+00:00",
   "volleybox_synced_matches": 14,
-  "volleybox_sync_updated_at": "2026-11-28T18:36:04.044480"
+  "volleybox_sync_updated_at": "2026-11-29T17:40:29.303247"
 }
