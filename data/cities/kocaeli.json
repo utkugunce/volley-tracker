@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:31:31.382090",
+  "updated_at": "2026-11-30T21:46:37.733978",
   "city": "Kocaeli",
   "slug": "kocaeli",
   "title": "TVF Kocaeli Genç & Yıldız Kızlar Süper Lig",
@@ -51,11 +51,11 @@
       {
         "rank": 2,
         "team": "İzmit Spor U18",
-        "played": 11,
-        "won": 9,
+        "played": 12,
+        "won": 10,
         "lost": 2,
-        "points": 26,
-        "sets_won": 30,
+        "points": 29,
+        "sets_won": 33,
         "sets_lost": 11,
         "form": []
       },
@@ -95,12 +95,12 @@
       {
         "rank": 6,
         "team": "Kocaeli Anka Spor Kulübü U18",
-        "played": 11,
+        "played": 12,
         "won": 7,
-        "lost": 4,
+        "lost": 5,
         "points": 21,
         "sets_won": 23,
-        "sets_lost": 14,
+        "sets_lost": 17,
         "form": []
       },
       {
@@ -3591,11 +3591,15 @@
       "match_no": "73",
       "home_team": "İzmit Spor U18",
       "away_team": "Kocaeli Anka Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "26-24",
+        "25-10",
+        "26-24"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "415129",
@@ -6317,9 +6321,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:31.452861+00:00",
-  "last_success_at": "2026-11-29T14:31:31.452861+00:00",
-  "content_changed_at": "2026-11-29T14:31:31.452861+00:00",
+  "last_attempt_at": "2026-11-30T21:46:37.737899+00:00",
+  "last_success_at": "2026-11-30T21:46:37.737899+00:00",
+  "content_changed_at": "2026-11-30T21:46:37.737899+00:00",
   "volleybox_synced_matches": 133,
-  "volleybox_sync_updated_at": "2026-11-29T17:40:16.636660"
+  "volleybox_sync_updated_at": "2026-11-30T21:48:26.997638"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:31:19.520593",
+  "updated_at": "2026-11-30T21:46:22.957854",
   "city": "Giresun",
   "slug": "giresun",
   "title": "TVF Giresun Genç & Yıldız Kızlar Süper Lig",
@@ -64,23 +64,23 @@
       {
         "rank": 4,
         "team": "Giresunspor U18",
-        "played": 8,
-        "won": 3,
+        "played": 9,
+        "won": 4,
         "lost": 5,
-        "points": 9,
-        "sets_won": 12,
-        "sets_lost": 16,
+        "points": 11,
+        "sets_won": 15,
+        "sets_lost": 18,
         "form": []
       },
       {
         "rank": 5,
         "team": "Giresun Gençlik Ve Spor Kulübü - B U18",
-        "played": 8,
+        "played": 9,
         "won": 1,
-        "lost": 7,
-        "points": 4,
-        "sets_won": 7,
-        "sets_lost": 22,
+        "lost": 8,
+        "points": 5,
+        "sets_won": 9,
+        "sets_lost": 25,
         "form": []
       },
       {
@@ -1247,11 +1247,17 @@
       "match_no": "26",
       "home_team": "Giresunspor U18",
       "away_team": "Giresun Gençlik Ve Spor Kulübü - B U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "22-25",
+        "23-25",
+        "25-19",
+        "25-22",
+        "15-9"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419933",
@@ -1399,9 +1405,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:19.531809+00:00",
-  "last_success_at": "2026-11-29T14:31:19.531809+00:00",
-  "content_changed_at": "2026-11-29T14:31:19.531809+00:00",
+  "last_attempt_at": "2026-11-30T21:46:22.958891+00:00",
+  "last_success_at": "2026-11-30T21:46:22.958891+00:00",
+  "content_changed_at": "2026-11-30T21:46:22.958891+00:00",
   "volleybox_synced_matches": 29,
-  "volleybox_sync_updated_at": "2026-11-29T17:39:38.189498"
+  "volleybox_sync_updated_at": "2026-11-30T21:48:26.804423"
 }

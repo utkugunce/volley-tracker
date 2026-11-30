@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:31:16.567764",
+  "updated_at": "2026-11-30T21:46:13.065883",
   "city": "Bursa",
   "slug": "bursa",
   "title": "TVF Bursa Genç & Yıldız Kızlar Süper Lig",
@@ -246,6 +246,120 @@
         "points": 0,
         "sets_won": 0,
         "sets_lost": 9,
+        "form": []
+      }
+    ],
+    "Genç Kızlar Süper Lig - Yarı Final E Grubu": [
+      {
+        "rank": 1,
+        "team": "Bursa Büyükşehir Belediyespor U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Bursa Koç Spor Kulübü - B U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Osmangazi Belediyespor U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "DSİ Nilüfer Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 5,
+        "team": "MG Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      }
+    ],
+    "Genç Kızlar Süper Lig - Yarı Final F Grubu": [
+      {
+        "rank": 1,
+        "team": "23 Nisan Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Bursa Fethiye 1973 Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Bursa Koç Spor Kulübü - A U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Eker Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 5,
+        "team": "Nilüfer Belediyespor U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
         "form": []
       }
     ],
@@ -5366,47 +5480,13 @@
       "id": "bursa-20261202-106",
       "city": "Bursa",
       "date": "2026-12-02",
-      "time": "18:00",
-      "hall": "Çekirge Spor Salonu",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
-      "gender": "Kız",
-      "group": "Final Grubu",
-      "match_no": "2",
-      "home_team": "Bursa Fethiye 1973 Spor Kulübü - A U16",
-      "away_team": "Kestel Belediye 1952 Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "bursa-20261202-107",
-      "city": "Bursa",
-      "date": "2026-12-02",
       "time": "20:00",
       "hall": "Çekirge Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "Final Grubu",
-      "match_no": "3",
+      "match_no": "2",
       "home_team": "Eker Spor Kulübü - B U16",
       "away_team": "Eker Spor Kulübü - A U16",
       "score": "- : -",
@@ -5429,11 +5509,45 @@
           "has_diff": false
         }
       }
+    },
+    {
+      "id": "bursa-20261204-107",
+      "city": "Bursa",
+      "date": "2026-12-04",
+      "time": "19:00",
+      "hall": "Kestel Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "3",
+      "home_team": "Bursa Fethiye 1973 Spor Kulübü - A U16",
+      "away_team": "Kestel Belediye 1952 Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:16.598625+00:00",
-  "last_success_at": "2026-11-29T14:31:16.598625+00:00",
-  "content_changed_at": "2026-11-29T14:31:16.598625+00:00",
+  "last_attempt_at": "2026-11-30T21:46:13.068937+00:00",
+  "last_success_at": "2026-11-30T21:46:13.068937+00:00",
+  "content_changed_at": "2026-11-30T21:46:13.068937+00:00",
   "volleybox_synced_matches": 101,
-  "volleybox_sync_updated_at": "2026-11-29T17:39:30.678878"
+  "volleybox_sync_updated_at": "2026-11-30T21:48:26.530094"
 }
