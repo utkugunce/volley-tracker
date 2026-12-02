@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-29T17:31:20.699232",
+  "updated_at": "2026-12-02T06:17:39.552968",
   "city": "Mersin",
   "slug": "mersin",
   "title": "TVF Mersin Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 28,
+  "total_matches": 30,
   "source": "https://mersin.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -1429,11 +1429,79 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "mersin-20261206-029",
+      "city": "Mersin",
+      "date": "2026-12-06",
+      "time": "10:30",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final B Grubu",
+      "match_no": "1",
+      "home_team": "MEV Toros Spor Kulübü U18",
+      "away_team": "Mezitli Belediyesi Gençlik ve Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261209-030",
+      "city": "Mersin",
+      "date": "2026-12-09",
+      "time": "17:15",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final B Grubu",
+      "match_no": "2",
+      "home_team": "Mersin İhtisas Spor Kulübü U18",
+      "away_team": "Yenişehir Gençlerbirliği Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:20.765380+00:00",
-  "last_success_at": "2026-11-29T14:31:20.765380+00:00",
-  "content_changed_at": "2026-11-29T14:31:20.765380+00:00",
+  "last_attempt_at": "2026-12-02T06:17:39.553954+00:00",
+  "last_success_at": "2026-12-02T06:17:39.553954+00:00",
+  "content_changed_at": "2026-12-02T06:17:39.553954+00:00",
   "volleybox_synced_matches": 28,
-  "volleybox_sync_updated_at": "2026-11-29T17:40:21.635888"
+  "volleybox_sync_updated_at": "2026-12-02T06:19:49.984904"
 }

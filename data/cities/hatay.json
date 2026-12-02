@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:31:28.051431",
+  "updated_at": "2026-12-02T06:17:46.717410",
   "city": "Hatay",
   "slug": "hatay",
   "title": "TVF Hatay Genç & Yıldız Kızlar Süper Lig",
@@ -123,16 +123,27 @@
       {
         "rank": 1,
         "team": "İskenderun 12 Dev Adam Spor Kulübü U18",
-        "played": 7,
+        "played": 8,
         "won": 6,
-        "lost": 1,
+        "lost": 2,
         "points": 17,
-        "sets_won": 18,
-        "sets_lost": 7,
+        "sets_won": 19,
+        "sets_lost": 10,
         "form": []
       },
       {
         "rank": 2,
+        "team": "İskenderun Tan Spor Kulübü U18",
+        "played": 7,
+        "won": 4,
+        "lost": 3,
+        "points": 11,
+        "sets_won": 13,
+        "sets_lost": 14,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "İskenderun Yurdum Spor U18",
         "played": 7,
         "won": 3,
@@ -143,36 +154,25 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "İskenderun Tan Spor Kulübü U18",
-        "played": 6,
-        "won": 3,
-        "lost": 3,
-        "points": 9,
-        "sets_won": 10,
-        "sets_lost": 12,
-        "form": []
-      },
-      {
         "rank": 4,
         "team": "Mas Smaç Spor Kulübü U18",
-        "played": 6,
-        "won": 2,
+        "played": 7,
+        "won": 3,
         "lost": 4,
-        "points": 7,
-        "sets_won": 11,
-        "sets_lost": 14,
+        "points": 10,
+        "sets_won": 14,
+        "sets_lost": 15,
         "form": []
       },
       {
         "rank": 5,
         "team": "Dörtyol Dokuz Ocak Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 2,
-        "lost": 4,
-        "points": 5,
-        "sets_won": 8,
-        "sets_lost": 15,
+        "lost": 5,
+        "points": 6,
+        "sets_won": 10,
+        "sets_lost": 18,
         "form": []
       }
     ],
@@ -2063,11 +2063,16 @@
       "match_no": "17",
       "home_team": "İskenderun 12 Dev Adam Spor Kulübü U18",
       "away_team": "Mas Smaç Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "20-25",
+        "23-25",
+        "25-13",
+        "14-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "401104",
@@ -2104,11 +2109,17 @@
       "match_no": "18",
       "home_team": "İskenderun Tan Spor Kulübü U18",
       "away_team": "Dörtyol Dokuz Ocak Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "23-25",
+        "27-25",
+        "23-25",
+        "25-18",
+        "20-18"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "401105",
@@ -2764,10 +2775,10 @@
       }
     },
     {
-      "id": "hatay-20261206-056",
+      "id": "hatay-20261207-056",
       "city": "Hatay",
-      "date": "2026-12-06",
-      "time": "13:00",
+      "date": "2026-12-07",
+      "time": "18:00",
       "hall": "Toki S.S",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
@@ -2798,10 +2809,10 @@
       }
     },
     {
-      "id": "hatay-20261206-057",
+      "id": "hatay-20261207-057",
       "city": "Hatay",
-      "date": "2026-12-06",
-      "time": "14:30",
+      "date": "2026-12-07",
+      "time": "19:30",
       "hall": "Toki S.S",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
@@ -2832,9 +2843,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:28.086071+00:00",
-  "last_success_at": "2026-11-29T14:31:28.086071+00:00",
-  "content_changed_at": "2026-11-29T14:31:28.086071+00:00",
+  "last_attempt_at": "2026-12-02T06:17:46.719055+00:00",
+  "last_success_at": "2026-12-02T06:17:46.719055+00:00",
+  "content_changed_at": "2026-12-02T06:17:46.719055+00:00",
   "volleybox_synced_matches": 55,
-  "volleybox_sync_updated_at": "2026-11-29T17:39:39.963964"
+  "volleybox_sync_updated_at": "2026-12-02T06:19:50.010838"
 }

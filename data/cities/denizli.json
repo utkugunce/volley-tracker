@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:31:15.821726",
+  "updated_at": "2026-12-02T06:17:28.958066",
   "city": "Denizli",
   "slug": "denizli",
   "title": "TVF Denizli Genç & Yıldız Kızlar Süper Lig",
@@ -134,33 +134,33 @@
       {
         "rank": 1,
         "team": "Denizli Damlaspor Kulübü U16",
-        "played": 6,
-        "won": 6,
+        "played": 7,
+        "won": 7,
         "lost": 0,
-        "points": 18,
-        "sets_won": 18,
+        "points": 21,
+        "sets_won": 21,
         "sets_lost": 1,
         "form": []
       },
       {
         "rank": 2,
         "team": "Denizli Büyükşehir Belediyespor U16",
-        "played": 6,
-        "won": 5,
+        "played": 7,
+        "won": 6,
         "lost": 1,
-        "points": 15,
-        "sets_won": 15,
+        "points": 18,
+        "sets_won": 18,
         "sets_lost": 4,
         "form": []
       },
       {
         "rank": 3,
         "team": "Denizli Voleybol Spor Kulübü U16",
-        "played": 6,
-        "won": 4,
+        "played": 7,
+        "won": 5,
         "lost": 2,
-        "points": 13,
-        "sets_won": 15,
+        "points": 16,
+        "sets_won": 18,
         "sets_lost": 9,
         "form": []
       },
@@ -178,12 +178,12 @@
       {
         "rank": 5,
         "team": "Yeşil Çivril Belediyespor U16",
-        "played": 4,
+        "played": 5,
         "won": 3,
-        "lost": 1,
+        "lost": 2,
         "points": 9,
         "sets_won": 10,
-        "sets_lost": 5,
+        "sets_lost": 8,
         "form": []
       },
       {
@@ -211,23 +211,23 @@
       {
         "rank": 8,
         "team": "Denizli Merkez Akademi Spor Kulübü U16",
-        "played": 3,
-        "won": 0,
-        "lost": 3,
-        "points": 0,
-        "sets_won": 1,
-        "sets_lost": 9,
-        "form": []
-      },
-      {
-        "rank": 9,
-        "team": "Denizli GSİM SK U16",
         "played": 4,
         "won": 0,
         "lost": 4,
         "points": 0,
         "sets_won": 1,
         "sets_lost": 12,
+        "form": []
+      },
+      {
+        "rank": 9,
+        "team": "Denizli GSİM SK U16",
+        "played": 5,
+        "won": 0,
+        "lost": 5,
+        "points": 0,
+        "sets_won": 1,
+        "sets_lost": 15,
         "form": []
       },
       {
@@ -2644,11 +2644,15 @@
       "match_no": "27",
       "home_team": "Denizli Merkez Akademi Spor Kulübü U16",
       "away_team": "Denizli Voleybol Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "18-25",
+        "18-25",
+        "23-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421968",
@@ -2685,11 +2689,15 @@
       "match_no": "28",
       "home_team": "Denizli Damlaspor Kulübü U16",
       "away_team": "Denizli GSİM SK U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-14",
+        "25-17",
+        "25-16"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421967",
@@ -2726,11 +2734,15 @@
       "match_no": "29",
       "home_team": "Denizli Büyükşehir Belediyespor U16",
       "away_team": "Yeşil Çivril Belediyespor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-13",
+        "25-18",
+        "25-18"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421966",
@@ -3001,9 +3013,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:15.886260+00:00",
-  "last_success_at": "2026-11-29T14:31:15.886260+00:00",
-  "content_changed_at": "2026-11-29T14:31:15.886260+00:00",
+  "last_attempt_at": "2026-12-02T06:17:28.986779+00:00",
+  "last_success_at": "2026-12-02T06:17:28.986779+00:00",
+  "content_changed_at": "2026-12-02T06:17:28.986779+00:00",
   "volleybox_synced_matches": 62,
-  "volleybox_sync_updated_at": "2026-11-29T17:39:34.083723"
+  "volleybox_sync_updated_at": "2026-12-02T06:19:49.447836"
 }

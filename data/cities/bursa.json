@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-29T17:31:16.567764",
+  "updated_at": "2026-12-02T06:17:31.669327",
   "city": "Bursa",
   "slug": "bursa",
   "title": "TVF Bursa Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 107,
+  "total_matches": 111,
   "source": "https://bursa.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -246,6 +246,120 @@
         "points": 0,
         "sets_won": 0,
         "sets_lost": 9,
+        "form": []
+      }
+    ],
+    "Genç Kızlar Süper Lig - Yarı Final E Grubu": [
+      {
+        "rank": 1,
+        "team": "Bursa Büyükşehir Belediyespor U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Bursa Koç Spor Kulübü - B U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Osmangazi Belediyespor U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "DSİ Nilüfer Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 5,
+        "team": "MG Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      }
+    ],
+    "Genç Kızlar Süper Lig - Yarı Final F Grubu": [
+      {
+        "rank": 1,
+        "team": "23 Nisan Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Bursa Fethiye 1973 Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Bursa Koç Spor Kulübü - A U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Eker Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 5,
+        "team": "Nilüfer Belediyespor U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
         "form": []
       }
     ],
@@ -570,6 +684,28 @@
     "Yıldız Kızlar Süper Lig - Final Grubu": [
       {
         "rank": 1,
+        "team": "Osmangazi Belediyespor U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Güner Karakaya Spor Kulübü U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Bursa Fethiye 1973 Spor Kulübü - A U16",
         "played": 0,
         "won": 0,
@@ -580,18 +716,7 @@
         "form": []
       },
       {
-        "rank": 2,
-        "team": "Osmangazi Belediyespor U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 3,
+        "rank": 4,
         "team": "Eker Spor Kulübü - A U16",
         "played": 0,
         "won": 0,
@@ -602,19 +727,8 @@
         "form": []
       },
       {
-        "rank": 4,
-        "team": "Eker Spor Kulübü - B U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 5,
-        "team": "Güner Karakaya Spor Kulübü U16",
+        "team": "Eker Spor Kulübü - B U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -2271,7 +2385,143 @@
       }
     },
     {
-      "id": "bursa-20260928-037",
+      "id": "bursa-20261209-037",
+      "city": "Bursa",
+      "date": "2026-12-09",
+      "time": "18:00",
+      "hall": "Çekirge Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Yarı Final E Grubu",
+      "match_no": "1",
+      "home_team": "DSİ Nilüfer Spor Kulübü U18",
+      "away_team": "Bursa Büyükşehir Belediyespor U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "bursa-20261210-038",
+      "city": "Bursa",
+      "date": "2026-12-10",
+      "time": "20:00",
+      "hall": "Nilüfer 100.Yıl",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Yarı Final E Grubu",
+      "match_no": "2",
+      "home_team": "Bursa Koç Spor Kulübü - B U18",
+      "away_team": "Osmangazi Belediyespor U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "bursa-20261209-039",
+      "city": "Bursa",
+      "date": "2026-12-09",
+      "time": "20:00",
+      "hall": "Çekirge Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Yarı Final F Grubu",
+      "match_no": "1",
+      "home_team": "Eker Spor Kulübü U18",
+      "away_team": "Bursa Koç Spor Kulübü - A U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "bursa-20261210-040",
+      "city": "Bursa",
+      "date": "2026-12-10",
+      "time": "18:30",
+      "hall": "Nilüfer 100.Yıl",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Yarı Final F Grubu",
+      "match_no": "2",
+      "home_team": "Bursa Fethiye 1973 Spor Kulübü U18",
+      "away_team": "Nilüfer Belediyespor U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "bursa-20260928-041",
       "city": "Bursa",
       "date": "2026-09-28",
       "time": "18:00",
@@ -2316,7 +2566,7 @@
       }
     },
     {
-      "id": "bursa-20260929-038",
+      "id": "bursa-20260929-042",
       "city": "Bursa",
       "date": "2026-09-29",
       "time": "18:30",
@@ -2361,7 +2611,7 @@
       }
     },
     {
-      "id": "bursa-20261002-039",
+      "id": "bursa-20261002-043",
       "city": "Bursa",
       "date": "2026-10-02",
       "time": "18:00",
@@ -2408,7 +2658,7 @@
       }
     },
     {
-      "id": "bursa-20261012-040",
+      "id": "bursa-20261012-044",
       "city": "Bursa",
       "date": "2026-10-12",
       "time": "20:00",
@@ -2455,7 +2705,7 @@
       }
     },
     {
-      "id": "bursa-20261013-041",
+      "id": "bursa-20261013-045",
       "city": "Bursa",
       "date": "2026-10-13",
       "time": "19:00",
@@ -2500,7 +2750,7 @@
       }
     },
     {
-      "id": "bursa-20261014-042",
+      "id": "bursa-20261014-046",
       "city": "Bursa",
       "date": "2026-10-14",
       "time": "18:00",
@@ -2545,7 +2795,7 @@
       }
     },
     {
-      "id": "bursa-20261026-043",
+      "id": "bursa-20261026-047",
       "city": "Bursa",
       "date": "2026-10-26",
       "time": "20:00",
@@ -2592,7 +2842,7 @@
       }
     },
     {
-      "id": "bursa-20261027-044",
+      "id": "bursa-20261027-048",
       "city": "Bursa",
       "date": "2026-10-27",
       "time": "18:00",
@@ -2639,7 +2889,7 @@
       }
     },
     {
-      "id": "bursa-20261027-045",
+      "id": "bursa-20261027-049",
       "city": "Bursa",
       "date": "2026-10-27",
       "time": "19:00",
@@ -2684,7 +2934,7 @@
       }
     },
     {
-      "id": "bursa-20261107-046",
+      "id": "bursa-20261107-050",
       "city": "Bursa",
       "date": "2026-11-07",
       "time": "17:30",
@@ -2730,7 +2980,7 @@
       }
     },
     {
-      "id": "bursa-20261113-047",
+      "id": "bursa-20261113-051",
       "city": "Bursa",
       "date": "2026-11-13",
       "time": "19:00",
@@ -2775,7 +3025,7 @@
       }
     },
     {
-      "id": "bursa-20261113-048",
+      "id": "bursa-20261113-052",
       "city": "Bursa",
       "date": "2026-11-13",
       "time": "20:00",
@@ -2821,7 +3071,7 @@
       }
     },
     {
-      "id": "bursa-20261119-049",
+      "id": "bursa-20261119-053",
       "city": "Bursa",
       "date": "2026-11-19",
       "time": "15:00",
@@ -2868,7 +3118,7 @@
       }
     },
     {
-      "id": "bursa-20261121-050",
+      "id": "bursa-20261121-054",
       "city": "Bursa",
       "date": "2026-11-21",
       "time": "19:00",
@@ -2913,7 +3163,7 @@
       }
     },
     {
-      "id": "bursa-20261123-051",
+      "id": "bursa-20261123-055",
       "city": "Bursa",
       "date": "2026-11-23",
       "time": "19:00",
@@ -2958,7 +3208,7 @@
       }
     },
     {
-      "id": "bursa-20260926-052",
+      "id": "bursa-20260926-056",
       "city": "Bursa",
       "date": "2026-09-26",
       "time": "18:00",
@@ -3003,7 +3253,7 @@
       }
     },
     {
-      "id": "bursa-20260930-053",
+      "id": "bursa-20260930-057",
       "city": "Bursa",
       "date": "2026-09-30",
       "time": "18:00",
@@ -3048,7 +3298,7 @@
       }
     },
     {
-      "id": "bursa-20261001-054",
+      "id": "bursa-20261001-058",
       "city": "Bursa",
       "date": "2026-10-01",
       "time": "18:00",
@@ -3093,7 +3343,7 @@
       }
     },
     {
-      "id": "bursa-20261015-055",
+      "id": "bursa-20261015-059",
       "city": "Bursa",
       "date": "2026-10-15",
       "time": "18:00",
@@ -3139,7 +3389,7 @@
       }
     },
     {
-      "id": "bursa-20261015-056",
+      "id": "bursa-20261015-060",
       "city": "Bursa",
       "date": "2026-10-15",
       "time": "20:00",
@@ -3184,7 +3434,7 @@
       }
     },
     {
-      "id": "bursa-20261016-057",
+      "id": "bursa-20261016-061",
       "city": "Bursa",
       "date": "2026-10-16",
       "time": "20:00",
@@ -3229,7 +3479,7 @@
       }
     },
     {
-      "id": "bursa-20261027-058",
+      "id": "bursa-20261027-062",
       "city": "Bursa",
       "date": "2026-10-27",
       "time": "20:00",
@@ -3274,7 +3524,7 @@
       }
     },
     {
-      "id": "bursa-20261028-059",
+      "id": "bursa-20261028-063",
       "city": "Bursa",
       "date": "2026-10-28",
       "time": "14:00",
@@ -3319,7 +3569,7 @@
       }
     },
     {
-      "id": "bursa-20261028-060",
+      "id": "bursa-20261028-064",
       "city": "Bursa",
       "date": "2026-10-28",
       "time": "16:00",
@@ -3365,7 +3615,7 @@
       }
     },
     {
-      "id": "bursa-20261112-061",
+      "id": "bursa-20261112-065",
       "city": "Bursa",
       "date": "2026-11-12",
       "time": "18:00",
@@ -3412,7 +3662,7 @@
       }
     },
     {
-      "id": "bursa-20261112-062",
+      "id": "bursa-20261112-066",
       "city": "Bursa",
       "date": "2026-11-12",
       "time": "20:00",
@@ -3457,7 +3707,7 @@
       }
     },
     {
-      "id": "bursa-20261113-063",
+      "id": "bursa-20261113-067",
       "city": "Bursa",
       "date": "2026-11-13",
       "time": "18:00",
@@ -3503,7 +3753,7 @@
       }
     },
     {
-      "id": "bursa-20261117-064",
+      "id": "bursa-20261117-068",
       "city": "Bursa",
       "date": "2026-11-17",
       "time": "13:00",
@@ -3549,7 +3799,7 @@
       }
     },
     {
-      "id": "bursa-20261119-065",
+      "id": "bursa-20261119-069",
       "city": "Bursa",
       "date": "2026-11-19",
       "time": "13:00",
@@ -3594,7 +3844,7 @@
       }
     },
     {
-      "id": "bursa-20261122-066",
+      "id": "bursa-20261122-070",
       "city": "Bursa",
       "date": "2026-11-22",
       "time": "12:00",
@@ -3639,7 +3889,7 @@
       }
     },
     {
-      "id": "bursa-20260928-067",
+      "id": "bursa-20260928-071",
       "city": "Bursa",
       "date": "2026-09-28",
       "time": "20:00",
@@ -3684,7 +3934,7 @@
       }
     },
     {
-      "id": "bursa-20261001-068",
+      "id": "bursa-20261001-072",
       "city": "Bursa",
       "date": "2026-10-01",
       "time": "20:00",
@@ -3729,7 +3979,7 @@
       }
     },
     {
-      "id": "bursa-20261004-069",
+      "id": "bursa-20261004-073",
       "city": "Bursa",
       "date": "2026-10-04",
       "time": "19:30",
@@ -3775,7 +4025,7 @@
       }
     },
     {
-      "id": "bursa-20261011-070",
+      "id": "bursa-20261011-074",
       "city": "Bursa",
       "date": "2026-10-11",
       "time": "19:30",
@@ -3821,7 +4071,7 @@
       }
     },
     {
-      "id": "bursa-20261014-071",
+      "id": "bursa-20261014-075",
       "city": "Bursa",
       "date": "2026-10-14",
       "time": "20:00",
@@ -3867,7 +4117,7 @@
       }
     },
     {
-      "id": "bursa-20261015-072",
+      "id": "bursa-20261015-076",
       "city": "Bursa",
       "date": "2026-10-15",
       "time": "18:00",
@@ -3912,7 +4162,7 @@
       }
     },
     {
-      "id": "bursa-20261024-073",
+      "id": "bursa-20261024-077",
       "city": "Bursa",
       "date": "2026-10-24",
       "time": "19:00",
@@ -3957,7 +4207,7 @@
       }
     },
     {
-      "id": "bursa-20261029-074",
+      "id": "bursa-20261029-078",
       "city": "Bursa",
       "date": "2026-10-29",
       "time": "14:00",
@@ -4002,7 +4252,7 @@
       }
     },
     {
-      "id": "bursa-20261029-075",
+      "id": "bursa-20261029-079",
       "city": "Bursa",
       "date": "2026-10-29",
       "time": "16:00",
@@ -4047,7 +4297,7 @@
       }
     },
     {
-      "id": "bursa-20261107-076",
+      "id": "bursa-20261107-080",
       "city": "Bursa",
       "date": "2026-11-07",
       "time": "19:30",
@@ -4092,7 +4342,7 @@
       }
     },
     {
-      "id": "bursa-20261110-077",
+      "id": "bursa-20261110-081",
       "city": "Bursa",
       "date": "2026-11-10",
       "time": "18:00",
@@ -4137,7 +4387,7 @@
       }
     },
     {
-      "id": "bursa-20261112-078",
+      "id": "bursa-20261112-082",
       "city": "Bursa",
       "date": "2026-11-12",
       "time": "20:00",
@@ -4182,7 +4432,7 @@
       }
     },
     {
-      "id": "bursa-20261118-079",
+      "id": "bursa-20261118-083",
       "city": "Bursa",
       "date": "2026-11-18",
       "time": "15:00",
@@ -4227,7 +4477,7 @@
       }
     },
     {
-      "id": "bursa-20261119-080",
+      "id": "bursa-20261119-084",
       "city": "Bursa",
       "date": "2026-11-19",
       "time": "20:00",
@@ -4272,7 +4522,7 @@
       }
     },
     {
-      "id": "bursa-20261122-081",
+      "id": "bursa-20261122-085",
       "city": "Bursa",
       "date": "2026-11-22",
       "time": "14:00",
@@ -4317,7 +4567,7 @@
       }
     },
     {
-      "id": "bursa-20260930-082",
+      "id": "bursa-20260930-086",
       "city": "Bursa",
       "date": "2026-09-30",
       "time": "20:00",
@@ -4362,7 +4612,7 @@
       }
     },
     {
-      "id": "bursa-20261001-083",
+      "id": "bursa-20261001-087",
       "city": "Bursa",
       "date": "2026-10-01",
       "time": "20:00",
@@ -4407,7 +4657,7 @@
       }
     },
     {
-      "id": "bursa-20261012-084",
+      "id": "bursa-20261012-088",
       "city": "Bursa",
       "date": "2026-10-12",
       "time": "18:00",
@@ -4454,7 +4704,7 @@
       }
     },
     {
-      "id": "bursa-20261016-085",
+      "id": "bursa-20261016-089",
       "city": "Bursa",
       "date": "2026-10-16",
       "time": "18:00",
@@ -4499,7 +4749,7 @@
       }
     },
     {
-      "id": "bursa-20261025-086",
+      "id": "bursa-20261025-090",
       "city": "Bursa",
       "date": "2026-10-25",
       "time": "16:00",
@@ -4544,7 +4794,7 @@
       }
     },
     {
-      "id": "bursa-20261026-087",
+      "id": "bursa-20261026-091",
       "city": "Bursa",
       "date": "2026-10-26",
       "time": "18:00",
@@ -4589,7 +4839,7 @@
       }
     },
     {
-      "id": "bursa-20261109-088",
+      "id": "bursa-20261109-092",
       "city": "Bursa",
       "date": "2026-11-09",
       "time": "18:00",
@@ -4634,7 +4884,7 @@
       }
     },
     {
-      "id": "bursa-20261109-089",
+      "id": "bursa-20261109-093",
       "city": "Bursa",
       "date": "2026-11-09",
       "time": "20:00",
@@ -4680,7 +4930,7 @@
       }
     },
     {
-      "id": "bursa-20261118-090",
+      "id": "bursa-20261118-094",
       "city": "Bursa",
       "date": "2026-11-18",
       "time": "13:00",
@@ -4726,7 +4976,7 @@
       }
     },
     {
-      "id": "bursa-20261119-091",
+      "id": "bursa-20261119-095",
       "city": "Bursa",
       "date": "2026-11-19",
       "time": "11:00",
@@ -4771,7 +5021,7 @@
       }
     },
     {
-      "id": "bursa-20261001-092",
+      "id": "bursa-20261001-096",
       "city": "Bursa",
       "date": "2026-10-01",
       "time": "18:30",
@@ -4816,7 +5066,7 @@
       }
     },
     {
-      "id": "bursa-20261001-093",
+      "id": "bursa-20261001-097",
       "city": "Bursa",
       "date": "2026-10-01",
       "time": "18:30",
@@ -4863,7 +5113,7 @@
       }
     },
     {
-      "id": "bursa-20261012-094",
+      "id": "bursa-20261012-098",
       "city": "Bursa",
       "date": "2026-10-12",
       "time": "19:00",
@@ -4910,7 +5160,7 @@
       }
     },
     {
-      "id": "bursa-20261015-095",
+      "id": "bursa-20261015-099",
       "city": "Bursa",
       "date": "2026-10-15",
       "time": "20:00",
@@ -4955,7 +5205,7 @@
       }
     },
     {
-      "id": "bursa-20261024-096",
+      "id": "bursa-20261024-100",
       "city": "Bursa",
       "date": "2026-10-24",
       "time": "13:00",
@@ -5001,7 +5251,7 @@
       }
     },
     {
-      "id": "bursa-20261029-097",
+      "id": "bursa-20261029-101",
       "city": "Bursa",
       "date": "2026-10-29",
       "time": "18:00",
@@ -5046,7 +5296,7 @@
       }
     },
     {
-      "id": "bursa-20261110-098",
+      "id": "bursa-20261110-102",
       "city": "Bursa",
       "date": "2026-11-10",
       "time": "20:00",
@@ -5091,7 +5341,7 @@
       }
     },
     {
-      "id": "bursa-20261112-099",
+      "id": "bursa-20261112-103",
       "city": "Bursa",
       "date": "2026-11-12",
       "time": "18:00",
@@ -5136,7 +5386,7 @@
       }
     },
     {
-      "id": "bursa-20261118-100",
+      "id": "bursa-20261118-104",
       "city": "Bursa",
       "date": "2026-11-18",
       "time": "14:00",
@@ -5181,7 +5431,7 @@
       }
     },
     {
-      "id": "bursa-20261126-101",
+      "id": "bursa-20261126-105",
       "city": "Bursa",
       "date": "2026-11-26",
       "time": "18:00",
@@ -5227,7 +5477,7 @@
       }
     },
     {
-      "id": "bursa-20261201-102",
+      "id": "bursa-20261201-106",
       "city": "Bursa",
       "date": "2026-12-01",
       "time": "20:00",
@@ -5239,11 +5489,15 @@
       "match_no": "1",
       "home_team": "Bursa Büyükşehir Belediyespor U16",
       "away_team": "Doruk Voleybol Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "14-25",
+        "23-25",
+        "19-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": false,
         "match_id": null,
@@ -5261,7 +5515,7 @@
       }
     },
     {
-      "id": "bursa-20261203-103",
+      "id": "bursa-20261203-107",
       "city": "Bursa",
       "date": "2026-12-03",
       "time": "18:30",
@@ -5295,7 +5549,7 @@
       }
     },
     {
-      "id": "bursa-20261203-104",
+      "id": "bursa-20261203-108",
       "city": "Bursa",
       "date": "2026-12-03",
       "time": "20:00",
@@ -5329,7 +5583,7 @@
       }
     },
     {
-      "id": "bursa-20261201-105",
+      "id": "bursa-20261201-109",
       "city": "Bursa",
       "date": "2026-12-01",
       "time": "18:00",
@@ -5341,11 +5595,15 @@
       "match_no": "1",
       "home_team": "Güner Karakaya Spor Kulübü U16",
       "away_team": "Osmangazi Belediyespor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "23-25",
+        "19-25",
+        "15-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": false,
         "match_id": null,
@@ -5363,41 +5621,7 @@
       }
     },
     {
-      "id": "bursa-20261202-106",
-      "city": "Bursa",
-      "date": "2026-12-02",
-      "time": "18:00",
-      "hall": "Çekirge Spor Salonu",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
-      "gender": "Kız",
-      "group": "Final Grubu",
-      "match_no": "2",
-      "home_team": "Bursa Fethiye 1973 Spor Kulübü - A U16",
-      "away_team": "Kestel Belediye 1952 Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "bursa-20261202-107",
+      "id": "bursa-20261202-110",
       "city": "Bursa",
       "date": "2026-12-02",
       "time": "20:00",
@@ -5406,7 +5630,7 @@
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "Final Grubu",
-      "match_no": "3",
+      "match_no": "2",
       "home_team": "Eker Spor Kulübü - B U16",
       "away_team": "Eker Spor Kulübü - A U16",
       "score": "- : -",
@@ -5429,11 +5653,45 @@
           "has_diff": false
         }
       }
+    },
+    {
+      "id": "bursa-20261204-111",
+      "city": "Bursa",
+      "date": "2026-12-04",
+      "time": "19:00",
+      "hall": "Kestel Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "3",
+      "home_team": "Bursa Fethiye 1973 Spor Kulübü - A U16",
+      "away_team": "Kestel Belediye 1952 Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:16.598625+00:00",
-  "last_success_at": "2026-11-29T14:31:16.598625+00:00",
-  "content_changed_at": "2026-11-29T14:31:16.598625+00:00",
+  "last_attempt_at": "2026-12-02T06:17:31.673316+00:00",
+  "last_success_at": "2026-12-02T06:17:31.673316+00:00",
+  "content_changed_at": "2026-12-02T06:17:31.673316+00:00",
   "volleybox_synced_matches": 101,
-  "volleybox_sync_updated_at": "2026-11-29T17:39:30.678878"
+  "volleybox_sync_updated_at": "2026-12-02T06:19:49.566942"
 }

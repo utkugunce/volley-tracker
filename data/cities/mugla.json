@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:31:38.645930",
+  "updated_at": "2026-12-02T06:18:09.389359",
   "city": "Muğla",
   "slug": "mugla",
   "title": "TVF Muğla Genç & Yıldız Kızlar Süper Lig",
@@ -38,33 +38,33 @@
       {
         "rank": 1,
         "team": "Bodrum İhtisasspor U18",
-        "played": 4,
-        "won": 4,
+        "played": 5,
+        "won": 5,
         "lost": 0,
-        "points": 12,
-        "sets_won": 12,
+        "points": 15,
+        "sets_won": 15,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
         "team": "Bodrum Doğuş Spor U18",
-        "played": 3,
+        "played": 4,
         "won": 2,
-        "lost": 1,
+        "lost": 2,
         "points": 6,
         "sets_won": 6,
-        "sets_lost": 4,
+        "sets_lost": 7,
         "form": []
       },
       {
         "rank": 3,
         "team": "Bodrum Belediyesi Bodrumspor U18",
-        "played": 2,
-        "won": 1,
+        "played": 3,
+        "won": 2,
         "lost": 1,
-        "points": 2,
-        "sets_won": 3,
+        "points": 5,
+        "sets_won": 6,
         "sets_lost": 5,
         "form": []
       },
@@ -82,12 +82,12 @@
       {
         "rank": 5,
         "team": "Bodrum İhtisasspor - B U18",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       }
     ],
@@ -106,23 +106,23 @@
       {
         "rank": 2,
         "team": "Yeşil Marmaris Spor Kulübü U18",
-        "played": 3,
-        "won": 2,
+        "played": 4,
+        "won": 3,
         "lost": 1,
-        "points": 5,
-        "sets_won": 6,
+        "points": 8,
+        "sets_won": 9,
         "sets_lost": 6,
         "form": []
       },
       {
         "rank": 3,
         "team": "1907 Marmaris Voleybol Spor Kulübü U18",
-        "played": 3,
+        "played": 4,
         "won": 1,
-        "lost": 2,
+        "lost": 3,
         "points": 4,
         "sets_won": 5,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       },
       {
@@ -152,23 +152,23 @@
       {
         "rank": 2,
         "team": "Muğla Büyükşehir Belediyesi Spor Kulübü U18",
-        "played": 3,
-        "won": 2,
+        "played": 4,
+        "won": 3,
         "lost": 1,
-        "points": 6,
-        "sets_won": 6,
+        "points": 9,
+        "sets_won": 9,
         "sets_lost": 3,
         "form": []
       },
       {
         "rank": 3,
         "team": "Milas Belediye Spor Kulübü U18",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       },
       {
@@ -818,11 +818,15 @@
       "match_no": "8",
       "home_team": "Bodrum Belediyesi Bodrumspor U18",
       "away_team": "Bodrum İhtisasspor - B U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-18",
+        "25-17",
+        "25-20"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423788",
@@ -859,11 +863,15 @@
       "match_no": "9",
       "home_team": "Bodrum İhtisasspor U18",
       "away_team": "Bodrum Doğuş Spor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-15",
+        "26-24",
+        "25-12"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423787",
@@ -1218,11 +1226,15 @@
       "match_no": "8",
       "home_team": "Yeşil Marmaris Spor Kulübü U18",
       "away_team": "1907 Marmaris Voleybol Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-20",
+        "25-23",
+        "25-16"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423789",
@@ -1478,11 +1490,15 @@
       "match_no": "6",
       "home_team": "Milas Belediye Spor Kulübü U18",
       "away_team": "Muğla Büyükşehir Belediyesi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "17-25",
+        "18-25",
+        "15-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423790",
@@ -2669,9 +2685,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:38.659164+00:00",
-  "last_success_at": "2026-11-29T14:31:38.659164+00:00",
-  "content_changed_at": "2026-11-29T14:31:38.659164+00:00",
+  "last_attempt_at": "2026-12-02T06:18:09.390888+00:00",
+  "last_success_at": "2026-12-02T06:18:09.390888+00:00",
+  "content_changed_at": "2026-12-02T06:18:09.390888+00:00",
   "volleybox_synced_matches": 48,
-  "volleybox_sync_updated_at": "2026-11-29T17:40:22.608026"
+  "volleybox_sync_updated_at": "2026-12-02T06:19:49.974597"
 }

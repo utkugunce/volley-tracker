@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:31:31.612357",
+  "updated_at": "2026-12-02T06:17:54.164553",
   "city": "Manisa",
   "slug": "manisa",
   "title": "TVF Manisa Genç & Yıldız Kızlar Süper Lig",
@@ -48,23 +48,23 @@
       {
         "rank": 2,
         "team": "Salihli Değerli Zamanlar Spor Kulübü U18",
-        "played": 6,
-        "won": 4,
+        "played": 7,
+        "won": 5,
         "lost": 2,
-        "points": 12,
-        "sets_won": 12,
-        "sets_lost": 6,
+        "points": 15,
+        "sets_won": 15,
+        "sets_lost": 7,
         "form": []
       },
       {
         "rank": 3,
         "team": "Akhisar İlçe Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 3,
-        "lost": 3,
+        "lost": 4,
         "points": 9,
-        "sets_won": 9,
-        "sets_lost": 9,
+        "sets_won": 10,
+        "sets_lost": 12,
         "form": []
       },
       {
@@ -105,34 +105,34 @@
       {
         "rank": 1,
         "team": "Turgutlu Belediyespor U18",
-        "played": 8,
-        "won": 8,
+        "played": 9,
+        "won": 9,
         "lost": 0,
-        "points": 23,
-        "sets_won": 24,
+        "points": 26,
+        "sets_won": 27,
         "sets_lost": 3,
         "form": []
       },
       {
         "rank": 2,
         "team": "Akhisargücü Spor Kulübü U18",
-        "played": 8,
-        "won": 6,
+        "played": 9,
+        "won": 7,
         "lost": 2,
-        "points": 19,
-        "sets_won": 20,
+        "points": 22,
+        "sets_won": 23,
         "sets_lost": 7,
         "form": []
       },
       {
         "rank": 3,
         "team": "Yunusemre Belediyespor U18",
-        "played": 8,
+        "played": 9,
         "won": 6,
-        "lost": 2,
+        "lost": 3,
         "points": 18,
         "sets_won": 18,
-        "sets_lost": 7,
+        "sets_lost": 10,
         "form": []
       },
       {
@@ -149,12 +149,12 @@
       {
         "rank": 5,
         "team": "Sarıgöl Akademi Spor Kulübü U18",
-        "played": 8,
+        "played": 9,
         "won": 1,
-        "lost": 7,
+        "lost": 8,
         "points": 3,
         "sets_won": 3,
-        "sets_lost": 21,
+        "sets_lost": 24,
         "form": []
       },
       {
@@ -948,11 +948,16 @@
       "match_no": "19",
       "home_team": "Akhisar İlçe Spor Kulübü U18",
       "away_team": "Salihli Değerli Zamanlar Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "25-13",
+        "18-25",
+        "21-25",
+        "21-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423783",
@@ -2075,11 +2080,15 @@
       "match_no": "25",
       "home_team": "Yunusemre Belediyespor U18",
       "away_team": "Akhisargücü Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "22-25",
+        "16-25",
+        "17-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423784",
@@ -2116,11 +2125,15 @@
       "match_no": "26",
       "home_team": "Sarıgöl Akademi Spor Kulübü U18",
       "away_team": "Turgutlu Belediyespor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "7-25",
+        "13-25",
+        "17-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423786",
@@ -2186,9 +2199,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:31.625498+00:00",
-  "last_success_at": "2026-11-29T14:31:31.625498+00:00",
-  "content_changed_at": "2026-11-29T14:31:31.625498+00:00",
+  "last_attempt_at": "2026-12-02T06:17:54.165902+00:00",
+  "last_success_at": "2026-12-02T06:17:54.165902+00:00",
+  "content_changed_at": "2026-12-02T06:17:54.165902+00:00",
   "volleybox_synced_matches": 45,
-  "volleybox_sync_updated_at": "2026-11-29T17:40:21.013761"
+  "volleybox_sync_updated_at": "2026-12-02T06:19:49.531323"
 }

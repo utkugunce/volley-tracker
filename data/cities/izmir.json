@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:31:25.588471",
+  "updated_at": "2026-12-02T06:17:46.755512",
   "city": "İzmir",
   "slug": "izmir",
   "title": "TVF İzmir Genç & Yıldız Kızlar Süper Lig",
@@ -343,7 +343,7 @@
     "Genç Kızlar Süper Lig - Yarı Final B Grubu": [
       {
         "rank": 1,
-        "team": "Göztepe SK U18",
+        "team": "Rota Koleji SK U18",
         "played": 4,
         "won": 4,
         "lost": 0,
@@ -354,12 +354,12 @@
       },
       {
         "rank": 2,
-        "team": "Rota Koleji SK U18",
-        "played": 3,
-        "won": 3,
+        "team": "Göztepe SK U18",
+        "played": 4,
+        "won": 4,
         "lost": 0,
-        "points": 9,
-        "sets_won": 9,
+        "points": 12,
+        "sets_won": 12,
         "sets_lost": 0,
         "form": []
       },
@@ -377,12 +377,12 @@
       {
         "rank": 4,
         "team": "Arkas Spor Kulübü - B U18",
-        "played": 4,
+        "played": 5,
         "won": 2,
-        "lost": 2,
+        "lost": 3,
         "points": 6,
         "sets_won": 6,
-        "sets_lost": 8,
+        "sets_lost": 11,
         "form": []
       },
       {
@@ -512,6 +512,17 @@
     "Genç Kızlar 1. Ligi - B Grubu": [
       {
         "rank": 1,
+        "team": "Altınordu Voleybol U18",
+        "played": 5,
+        "won": 5,
+        "lost": 0,
+        "points": 14,
+        "sets_won": 15,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "Altekma SK U18",
         "played": 5,
         "won": 4,
@@ -519,17 +530,6 @@
         "points": 12,
         "sets_won": 13,
         "sets_lost": 5,
-        "form": []
-      },
-      {
-        "rank": 2,
-        "team": "Altınordu Voleybol U18",
-        "played": 4,
-        "won": 4,
-        "lost": 0,
-        "points": 11,
-        "sets_won": 12,
-        "sets_lost": 3,
         "form": []
       },
       {
@@ -579,12 +579,12 @@
       {
         "rank": 7,
         "team": "Dost Spor - C U18",
-        "played": 4,
+        "played": 5,
         "won": 1,
-        "lost": 3,
+        "lost": 4,
         "points": 3,
         "sets_won": 4,
-        "sets_lost": 9,
+        "sets_lost": 12,
         "form": []
       },
       {
@@ -1021,6 +1021,17 @@
     "Yıldız Kızlar Süper Lig - Yarı Final A Grubu": [
       {
         "rank": 1,
+        "team": "Göztepe SK - A U16",
+        "played": 4,
+        "won": 4,
+        "lost": 0,
+        "points": 12,
+        "sets_won": 12,
+        "sets_lost": 1,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "Gelişim Koleji SK U16",
         "played": 4,
         "won": 3,
@@ -1031,47 +1042,36 @@
         "form": []
       },
       {
-        "rank": 2,
-        "team": "Göztepe SK - A U16",
-        "played": 3,
-        "won": 3,
-        "lost": 0,
-        "points": 9,
-        "sets_won": 9,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 3,
         "team": "Karşıyaka U16",
-        "played": 3,
+        "played": 4,
         "won": 3,
-        "lost": 0,
+        "lost": 1,
         "points": 8,
-        "sets_won": 9,
-        "sets_lost": 2,
+        "sets_won": 10,
+        "sets_lost": 5,
         "form": []
       },
       {
         "rank": 4,
         "team": "İzmir DSİ Spor U16",
-        "played": 4,
-        "won": 1,
+        "played": 5,
+        "won": 2,
         "lost": 3,
-        "points": 3,
-        "sets_won": 3,
+        "points": 6,
+        "sets_won": 6,
         "sets_lost": 10,
         "form": []
       },
       {
         "rank": 5,
         "team": "Monza Spor Kulübü U16",
-        "played": 4,
+        "played": 5,
         "won": 1,
-        "lost": 3,
+        "lost": 4,
         "points": 2,
         "sets_won": 3,
-        "sets_lost": 11,
+        "sets_lost": 14,
         "form": []
       },
       {
@@ -4510,11 +4510,15 @@
       "match_no": "13",
       "home_team": "Rota Koleji SK U18",
       "away_team": "Arkas Spor Kulübü - B U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-11",
+        "25-7",
+        "25-14"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421517",
@@ -4890,25 +4894,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "399269",
-        "url": "https://women.volleybox.net/tr/arkas-spor-kulubu-b-u18-volkan-guc-spor-kulubu-b-u18-c399269",
-        "host_name": "Arkas Spor Kulübü - B U18",
-        "guest_name": "Volkan Güç Spor Kulübü - B U18",
-        "score": "3 - 1",
-        "has_score": true,
-        "vb_date": "2026-09-22",
-        "vb_time": "20:00",
-        "vb_hall": "Menemen Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-09-22",
-          "vb_time": "20:00",
-          "vb_hall": "Menemen Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -5074,25 +5071,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "406711",
-        "url": "https://women.volleybox.net/tr/zege-spor-kulubu-u18-arkas-spor-kulubu-b-u18-c406711",
-        "host_name": "İZEGE Spor Kulübü U18",
-        "guest_name": "Arkas Spor Kulübü - B U18",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-10-16",
-        "vb_time": "18:30",
-        "vb_hall": "Menemen Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-10-16",
-          "vb_time": "18:30",
-          "vb_hall": "Menemen Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -5211,25 +5201,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "406714",
-        "url": "https://women.volleybox.net/tr/volkan-guc-spor-kulubu-b-u18-uzay-35-voleybol-kulubu-b-u18-c406714",
-        "host_name": "Volkan Güç Spor Kulübü - B U18",
-        "guest_name": "Uzay 35 Voleybol Kulübü - B U18",
-        "score": "3 - 2",
-        "has_score": true,
-        "vb_date": "2026-10-18",
-        "vb_time": "16:30",
-        "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-10-18",
-          "vb_time": "16:30",
-          "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -5256,25 +5239,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "412704",
-        "url": "https://women.volleybox.net/tr/volkan-guc-spor-kulubu-b-u18-zege-spor-kulubu-u18-c412704",
-        "host_name": "Volkan Güç Spor Kulübü - B U18",
-        "guest_name": "İZEGE Spor Kulübü U18",
-        "score": "3 - 0",
-        "has_score": true,
-        "vb_date": "2026-10-28",
-        "vb_time": "18:30",
-        "vb_hall": "Menemen Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-10-28",
-          "vb_time": "18:30",
-          "vb_hall": "Menemen Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -5391,25 +5367,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "412707",
-        "url": "https://women.volleybox.net/tr/arkas-spor-kulubu-b-u18-bergama-belediyesi-spor-kulubu-u18-c412707",
-        "host_name": "Arkas Spor Kulübü - B U18",
-        "guest_name": "Bergama Belediyesi Spor Kulübü U18",
-        "score": "3 - 0",
-        "has_score": true,
-        "vb_date": "2026-11-01",
-        "vb_time": "11:30",
-        "vb_hall": "Menemen Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-01",
-          "vb_time": "11:30",
-          "vb_hall": "Menemen Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -5527,25 +5496,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "415055",
-        "url": "https://women.volleybox.net/tr/bal-spor-kulubu-u18-arkas-spor-kulubu-b-u18-c415055",
-        "host_name": "Bal Spor Kulübü U18",
-        "guest_name": "Arkas Spor Kulübü - B U18",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-11-14",
-        "vb_time": "13:30",
-        "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-14",
-          "vb_time": "13:30",
-          "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -5574,25 +5536,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "415056",
-        "url": "https://women.volleybox.net/tr/bergama-belediyesi-spor-kulubu-u18-volkan-guc-spor-kulubu-b-u18-c415056",
-        "host_name": "Bergama Belediyesi Spor Kulübü U18",
-        "guest_name": "Volkan Güç Spor Kulübü - B U18",
-        "score": "2 - 3",
-        "has_score": true,
-        "vb_date": "2026-11-15",
-        "vb_time": "13:30",
-        "vb_hall": "Menemen Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-15",
-          "vb_time": "13:30",
-          "vb_hall": "Menemen Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -5619,25 +5574,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "419981",
-        "url": "https://women.volleybox.net/tr/arkas-spor-kulubu-b-u18-monza-spor-kulubu-u18-c419981",
-        "host_name": "Arkas Spor Kulübü - B U18",
-        "guest_name": "Monza Spor Kulübü U18",
-        "score": "3 - 0",
-        "has_score": true,
-        "vb_date": "2026-11-26",
-        "vb_time": "20:00",
-        "vb_hall": "Menemen Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-26",
-          "vb_time": "20:00",
-          "vb_hall": "Menemen Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -5710,25 +5658,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "419983",
-        "url": "https://women.volleybox.net/tr/volkan-guc-spor-kulubu-b-u18-bal-spor-kulubu-u18-c419983",
-        "host_name": "Volkan Güç Spor Kulübü - B U18",
-        "guest_name": "Bal Spor Kulübü U18",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
         "score": null,
         "has_score": false,
-        "vb_date": "2026-11-27",
-        "vb_time": "20:00",
-        "vb_hall": "Menemen Spor Salonu",
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-27",
-          "vb_time": "20:00",
-          "vb_hall": "Menemen Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -6601,18 +6542,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "414649",
+        "url": "https://women.volleybox.net/tr/zmir-altnay-spor-kulubu-u18-altnordu-voleybol-u18-c414649",
+        "host_name": "İzmir Altınay Spor Kulübü U18",
+        "guest_name": "Altınordu Voleybol U18",
+        "score": "1 - 3",
+        "has_score": true,
+        "vb_date": "2026-11-18",
+        "vb_time": "19:30",
+        "vb_hall": "Gaziemir Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-18",
+          "vb_time": "19:30",
+          "vb_hall": "Gaziemir Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6757,11 +6705,15 @@
       "match_no": "20",
       "home_team": "Altınordu Voleybol U18",
       "away_team": "Dost Spor - C U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-14",
+        "25-14",
+        "25-6"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419988",
@@ -7834,9 +7786,9 @@
       }
     },
     {
-      "id": "izmir-20261212-151",
+      "id": "izmir-20261211-151",
       "city": "İzmir",
-      "date": "2026-12-12",
+      "date": "2026-12-11",
       "time": "--:--",
       "hall": "Gaziemir Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
@@ -7844,8 +7796,8 @@
       "gender": "Kız",
       "group": "C Grubu",
       "match_no": "21",
-      "home_team": "Dost Spor U18",
-      "away_team": "35 Yıldız Spor Kulübü U18",
+      "home_team": "Efor Gençlik Spor Kulübü U18",
+      "away_team": "Smyrna Voleybol Kulübü U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -7878,8 +7830,8 @@
       "gender": "Kız",
       "group": "C Grubu",
       "match_no": "22",
-      "home_team": "Zirve 35 Spor Kulübü U18",
-      "away_team": "Mavişehir Koleji Spor Kulübü U18",
+      "home_team": "Dost Spor U18",
+      "away_team": "35 Yıldız Spor Kulübü U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -7902,9 +7854,9 @@
       }
     },
     {
-      "id": "izmir-20261213-153",
+      "id": "izmir-20261212-153",
       "city": "İzmir",
-      "date": "2026-12-13",
+      "date": "2026-12-12",
       "time": "--:--",
       "hall": "Gaziemir Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
@@ -7912,8 +7864,8 @@
       "gender": "Kız",
       "group": "C Grubu",
       "match_no": "23",
-      "home_team": "Anka Spor Kulübü U18",
-      "away_team": "Güzelyalı Spor Kulübü U18",
+      "home_team": "Zirve 35 Spor Kulübü U18",
+      "away_team": "Mavişehir Koleji Spor Kulübü U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -7946,8 +7898,8 @@
       "gender": "Kız",
       "group": "C Grubu",
       "match_no": "24",
-      "home_team": "Efor Gençlik Spor Kulübü U18",
-      "away_team": "Smyrna Voleybol Kulübü U18",
+      "home_team": "Anka Spor Kulübü U18",
+      "away_team": "Güzelyalı Spor Kulübü U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -11675,11 +11627,16 @@
       "match_no": "12",
       "home_team": "Karşıyaka U16",
       "away_team": "Göztepe SK - A U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "19-25",
+        "21-25",
+        "25-20",
+        "21-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419995",
@@ -11716,11 +11673,15 @@
       "match_no": "13",
       "home_team": "İzmir DSİ Spor U16",
       "away_team": "Monza Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "26-24",
+        "25-22",
+        "26-24"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419996",
@@ -12463,7 +12424,7 @@
       "id": "izmir-20261206-254",
       "city": "İzmir",
       "date": "2026-12-06",
-      "time": "--:--",
+      "time": "16:00",
       "hall": "Halkapınar Küçük",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -12950,9 +12911,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:25.612399+00:00",
-  "last_success_at": "2026-11-29T14:31:25.612399+00:00",
-  "content_changed_at": "2026-11-29T14:31:25.612399+00:00",
-  "volleybox_synced_matches": 247,
-  "volleybox_sync_updated_at": "2026-11-29T17:39:59.134092"
+  "last_attempt_at": "2026-12-02T06:17:46.762264+00:00",
+  "last_success_at": "2026-12-02T06:17:46.762264+00:00",
+  "content_changed_at": "2026-12-02T06:17:46.762264+00:00",
+  "volleybox_synced_matches": 239,
+  "volleybox_sync_updated_at": "2026-12-02T06:19:49.510548"
 }

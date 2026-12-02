@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-29T17:31:28.066653",
+  "updated_at": "2026-12-02T06:17:45.797147",
   "city": "Eskişehir",
   "slug": "eskisehir",
   "title": "TVF Eskişehir Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 88,
+  "total_matches": 94,
   "source": "https://eskisehir.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -662,7 +662,7 @@
     "Yıldız Kızlar Süper Lig - Klasman A Grubu": [
       {
         "rank": 1,
-        "team": "Eskişehir Voleybol Spor Kulübü U16",
+        "team": "Meryem Boz Spor Kulübü U16",
         "played": 1,
         "won": 1,
         "lost": 0,
@@ -673,6 +673,17 @@
       },
       {
         "rank": 2,
+        "team": "Eskişehir Voleybol Spor Kulübü U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 1,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Anadolu Üniversitesi Spor Kulübü U16",
         "played": 2,
         "won": 1,
@@ -683,7 +694,7 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 4,
         "team": "Eskişehir Ata Spor Kulübü - B U16",
         "played": 2,
         "won": 1,
@@ -694,7 +705,18 @@
         "form": []
       },
       {
-        "rank": 4,
+        "rank": 5,
+        "team": "Eskişehir Türk Telekom Spor Kulübü U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 1,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 6,
         "team": "Beyhan Rıfat Çıkılıoğlu Anadolu Lisesi Spor Kulübü U16",
         "played": 1,
         "won": 0,
@@ -705,30 +727,8 @@
         "form": []
       },
       {
-        "rank": 5,
-        "team": "Eskişehir Türk Telekom Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 6,
-        "team": "Eskişehir Türk Telekom Spor Kulübü - B U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 7,
-        "team": "Meryem Boz Spor Kulübü U16",
+        "team": "Eskişehir Türk Telekom Spor Kulübü - B U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -4040,7 +4040,75 @@
       }
     },
     {
-      "id": "eskisehir-20261109-075",
+      "id": "eskisehir-20261213-075",
+      "city": "Eskişehir",
+      "date": "2026-12-13",
+      "time": "15:00",
+      "hall": "Şehit Anıl Gül",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final A Grubu",
+      "match_no": "5",
+      "home_team": "Esnova Spor Kulübü - B U16",
+      "away_team": "Eskişehir DSİ Bentspor U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "eskisehir-20261213-076",
+      "city": "Eskişehir",
+      "date": "2026-12-13",
+      "time": "17:00",
+      "hall": "Şehit Anıl Gül",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final A Grubu",
+      "match_no": "6",
+      "home_team": "Esnova Spor Kulübü U16",
+      "away_team": "Eskişehir Peyman SK U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "eskisehir-20261109-077",
       "city": "Eskişehir",
       "date": "2026-11-09",
       "time": "18:30",
@@ -4085,7 +4153,7 @@
       }
     },
     {
-      "id": "eskisehir-20261109-076",
+      "id": "eskisehir-20261109-078",
       "city": "Eskişehir",
       "date": "2026-11-09",
       "time": "20:00",
@@ -4107,30 +4175,23 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "419835",
-        "url": "https://women.volleybox.net/tr/eskisehir-yldz-spor-kulubu-u16-beyhan-rfat-ckloglu-anadolu-lisesi-spor-kulubu-u16-c419835",
-        "host_name": "Eskişehir Yıldız Spor Kulübü U16",
-        "guest_name": "Beyhan Rıfat Çıkılıoğlu Anadolu Lisesi Spor Kulübü U16",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-11-09",
-        "vb_time": "20:00",
-        "vb_hall": "Kemal Unakıtan Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-09",
-          "vb_time": "20:00",
-          "vb_hall": "Kemal Unakıtan Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
     {
-      "id": "eskisehir-20261204-077",
+      "id": "eskisehir-20261204-079",
       "city": "Eskişehir",
       "date": "2026-12-04",
       "time": "18:30",
@@ -4171,7 +4232,7 @@
       }
     },
     {
-      "id": "eskisehir-20261204-078",
+      "id": "eskisehir-20261204-080",
       "city": "Eskişehir",
       "date": "2026-12-04",
       "time": "20:00",
@@ -4212,7 +4273,75 @@
       }
     },
     {
-      "id": "eskisehir-20261105-079",
+      "id": "eskisehir-20261212-081",
+      "city": "Eskişehir",
+      "date": "2026-12-12",
+      "time": "15:00",
+      "hall": "Şehit Anıl Gül",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final B Grubu",
+      "match_no": "5",
+      "home_team": "Şehir Koleji Eğitim Kültür SK U16",
+      "away_team": "Anadolu Kolej Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "eskisehir-20261213-082",
+      "city": "Eskişehir",
+      "date": "2026-12-13",
+      "time": "19:00",
+      "hall": "Şehit Anıl Gül",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final B Grubu",
+      "match_no": "6",
+      "home_team": "Eskişehir Ata Spor Kulübü U16",
+      "away_team": "Eskişehir Yıldız Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "eskisehir-20261105-083",
       "city": "Eskişehir",
       "date": "2026-11-05",
       "time": "18:30",
@@ -4258,7 +4387,7 @@
       }
     },
     {
-      "id": "eskisehir-20261105-080",
+      "id": "eskisehir-20261105-084",
       "city": "Eskişehir",
       "date": "2026-11-05",
       "time": "20:00",
@@ -4304,7 +4433,7 @@
       }
     },
     {
-      "id": "eskisehir-20261202-081",
+      "id": "eskisehir-20261202-085",
       "city": "Eskişehir",
       "date": "2026-12-02",
       "time": "18:30",
@@ -4345,7 +4474,7 @@
       }
     },
     {
-      "id": "eskisehir-20261202-082",
+      "id": "eskisehir-20261202-086",
       "city": "Eskişehir",
       "date": "2026-12-02",
       "time": "20:00",
@@ -4386,7 +4515,75 @@
       }
     },
     {
-      "id": "eskisehir-20261121-083",
+      "id": "eskisehir-20261212-087",
+      "city": "Eskişehir",
+      "date": "2026-12-12",
+      "time": "17:00",
+      "hall": "Şehit Anıl Gül",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final C Grubu",
+      "match_no": "5",
+      "home_team": "Es Voleybol Akademi Spor Kulübü U16",
+      "away_team": "Es Güneş Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "eskisehir-20261212-088",
+      "city": "Eskişehir",
+      "date": "2026-12-12",
+      "time": "19:00",
+      "hall": "Şehit Anıl Gül",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final C Grubu",
+      "match_no": "6",
+      "home_team": "Es Voleybol Akademi Spor Kulübü - B U16",
+      "away_team": "Eskişehir Çağdaş Kolejliler Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "eskisehir-20261121-089",
       "city": "Eskişehir",
       "date": "2026-11-21",
       "time": "15:00",
@@ -4432,7 +4629,7 @@
       }
     },
     {
-      "id": "eskisehir-20261127-084",
+      "id": "eskisehir-20261127-090",
       "city": "Eskişehir",
       "date": "2026-11-27",
       "time": "18:30",
@@ -4477,7 +4674,7 @@
       }
     },
     {
-      "id": "eskisehir-20261129-085",
+      "id": "eskisehir-20261129-091",
       "city": "Eskişehir",
       "date": "2026-11-29",
       "time": "15:00",
@@ -4523,7 +4720,7 @@
       }
     },
     {
-      "id": "eskisehir-20261129-086",
+      "id": "eskisehir-20261129-092",
       "city": "Eskişehir",
       "date": "2026-11-29",
       "time": "19:00",
@@ -4535,11 +4732,16 @@
       "match_no": "4",
       "home_team": "Eskişehir Türk Telekom Spor Kulübü U16",
       "away_team": "Meryem Boz Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "19-25",
+        "8-25",
+        "25-22",
+        "13-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420306",
@@ -4564,7 +4766,7 @@
       }
     },
     {
-      "id": "eskisehir-20261205-087",
+      "id": "eskisehir-20261205-093",
       "city": "Eskişehir",
       "date": "2026-12-05",
       "time": "15:00",
@@ -4598,7 +4800,7 @@
       }
     },
     {
-      "id": "eskisehir-20261205-088",
+      "id": "eskisehir-20261205-094",
       "city": "Eskişehir",
       "date": "2026-12-05",
       "time": "19:00",
@@ -4632,9 +4834,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:28.082923+00:00",
-  "last_success_at": "2026-11-29T14:31:28.082923+00:00",
-  "content_changed_at": "2026-11-29T14:31:28.082923+00:00",
-  "volleybox_synced_matches": 81,
-  "volleybox_sync_updated_at": "2026-11-29T17:39:37.100325"
+  "last_attempt_at": "2026-12-02T06:17:45.799510+00:00",
+  "last_success_at": "2026-12-02T06:17:45.799510+00:00",
+  "content_changed_at": "2026-12-02T06:17:45.799510+00:00",
+  "volleybox_synced_matches": 80,
+  "volleybox_sync_updated_at": "2026-12-02T06:19:49.602036"
 }
