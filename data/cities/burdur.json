@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:31:13.373174",
+  "updated_at": "2026-12-03T10:48:53.849559",
   "city": "Burdur",
   "slug": "burdur",
   "title": "TVF Burdur Genç & Yıldız Kızlar Süper Lig",
@@ -77,11 +77,11 @@
       {
         "rank": 2,
         "team": "Destan Burdur Spor Kulübü - B U16",
-        "played": 4,
-        "won": 2,
+        "played": 5,
+        "won": 3,
         "lost": 2,
-        "points": 8,
-        "sets_won": 10,
+        "points": 11,
+        "sets_won": 13,
         "sets_lost": 7,
         "form": []
       },
@@ -99,12 +99,12 @@
       {
         "rank": 4,
         "team": "Burdur Belediyesi Gençlik ve Spor Kulübü U16",
-        "played": 4,
+        "played": 5,
         "won": 0,
-        "lost": 4,
+        "lost": 5,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 12,
+        "sets_lost": 15,
         "form": []
       }
     ],
@@ -782,11 +782,15 @@
       "match_no": "9",
       "home_team": "Destan Burdur Spor Kulübü - B U16",
       "away_team": "Burdur Belediyesi Gençlik ve Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-10",
+        "25-15",
+        "25-18"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423989",
@@ -1463,9 +1467,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:13.393968+00:00",
-  "last_success_at": "2026-11-29T14:31:13.393968+00:00",
-  "content_changed_at": "2026-11-29T14:31:13.393968+00:00",
+  "last_attempt_at": "2026-12-03T10:48:53.850999+00:00",
+  "last_success_at": "2026-12-03T10:48:53.850999+00:00",
+  "content_changed_at": "2026-12-03T10:48:53.850999+00:00",
   "volleybox_synced_matches": 30,
-  "volleybox_sync_updated_at": "2026-11-29T17:39:27.610292"
+  "volleybox_sync_updated_at": "2026-12-03T10:51:12.052369"
 }

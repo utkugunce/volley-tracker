@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-29T17:31:46.338879",
+  "updated_at": "2026-12-03T10:49:28.257442",
   "city": "Tekirdağ",
   "slug": "tekirdag",
   "title": "TVF Tekirdağ Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 94,
+  "total_matches": 119,
   "source": "https://tekirdag.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -37,11 +37,11 @@
       {
         "rank": 1,
         "team": "Çorlu Belediyesi Spor Kulübü U18",
-        "played": 4,
-        "won": 4,
+        "played": 5,
+        "won": 5,
         "lost": 0,
-        "points": 12,
-        "sets_won": 12,
+        "points": 15,
+        "sets_won": 15,
         "sets_lost": 0,
         "form": []
       },
@@ -70,12 +70,12 @@
       {
         "rank": 4,
         "team": "Tekirdağ Basket Spor Kulübü U18",
-        "played": 4,
+        "played": 5,
         "won": 1,
-        "lost": 3,
+        "lost": 4,
         "points": 3,
         "sets_won": 3,
-        "sets_lost": 9,
+        "sets_lost": 12,
         "form": []
       },
       {
@@ -409,7 +409,7 @@
     "Yıldız Kızlar Süper Lig - Yarı Final E Grubu": [
       {
         "rank": 1,
-        "team": "Tekirdağ Voleybol Akademi Spor Kulübü U16",
+        "team": "Çerkezköy Voleybol Akademi Spor Kulübü U16",
         "played": 1,
         "won": 1,
         "lost": 0,
@@ -420,6 +420,39 @@
       },
       {
         "rank": 2,
+        "team": "Tekirdağ Voleybol Akademi Spor Kulübü U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Çağdaş Spor Kulübü U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Çorlu Yıldırım Spor Kulübü U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Süleymanpaşa Spor Kulübü U16",
         "played": 1,
         "won": 0,
@@ -430,47 +463,14 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "Çerkezköy Voleybol Akademi Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "Çorlu GSB Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "Çorlu Yıldırım Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 6,
-        "team": "Çağdaş Spor Kulübü U16",
-        "played": 0,
+        "team": "Çorlu GSB Spor Kulübü U16",
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       }
     ]
@@ -940,11 +940,15 @@
       "match_no": "11",
       "home_team": "Tekirdağ Basket Spor Kulübü U18",
       "away_team": "Çorlu Belediyesi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "19-25",
+        "20-25",
+        "19-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420872",
@@ -1010,7 +1014,279 @@
       }
     },
     {
-      "id": "tekirdag-20260926-013",
+      "id": "tekirdag-20261213-013",
+      "city": "Tekirdağ",
+      "date": "2026-12-13",
+      "time": "--:--",
+      "hall": "Çerkezköy S.S",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "13",
+      "home_team": "Çerkezköy Voleybol Akademi Spor Kulübü U18",
+      "away_team": "Tekirdağ Basket Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261213-014",
+      "city": "Tekirdağ",
+      "date": "2026-12-13",
+      "time": "--:--",
+      "hall": "Çorlu Ss",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "14",
+      "home_team": "Çorlu GSB Spor Kulübü U18",
+      "away_team": "Kapaklı Site Spor U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261220-015",
+      "city": "Tekirdağ",
+      "date": "2026-12-20",
+      "time": "--:--",
+      "hall": "Çerkezköy S.S",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "15",
+      "home_team": "Kapaklı Site Spor U18",
+      "away_team": "Çerkezköy Voleybol Akademi Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261220-016",
+      "city": "Tekirdağ",
+      "date": "2026-12-20",
+      "time": "--:--",
+      "hall": "Çorlu Ss",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "16",
+      "home_team": "Çorlu Belediyesi Spor Kulübü U18",
+      "away_team": "Çorlu GSB Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261227-017",
+      "city": "Tekirdağ",
+      "date": "2026-12-27",
+      "time": "--:--",
+      "hall": "İsmet İnönü Ss",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "17",
+      "home_team": "Tekirdağ Basket Spor Kulübü U18",
+      "away_team": "Çorlu GSB Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261228-018",
+      "city": "Tekirdağ",
+      "date": "2026-12-28",
+      "time": "--:--",
+      "hall": "Çerkezköy S.S",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "18",
+      "home_team": "Kapaklı Site Spor U18",
+      "away_team": "Çorlu Belediyesi Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20270103-019",
+      "city": "Tekirdağ",
+      "date": "2027-01-03",
+      "time": "--:--",
+      "hall": "İsmet İnönü Ss",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "19",
+      "home_team": "Tekirdağ Basket Spor Kulübü U18",
+      "away_team": "Kapaklı Site Spor U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20270106-020",
+      "city": "Tekirdağ",
+      "date": "2027-01-06",
+      "time": "--:--",
+      "hall": "Çorlu Ss",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "20",
+      "home_team": "Çorlu Belediyesi Spor Kulübü U18",
+      "away_team": "Çerkezköy Voleybol Akademi Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20260926-021",
       "city": "Tekirdağ",
       "date": "2026-09-26",
       "time": "10:30",
@@ -1055,7 +1331,7 @@
       }
     },
     {
-      "id": "tekirdag-20260926-014",
+      "id": "tekirdag-20260926-022",
       "city": "Tekirdağ",
       "date": "2026-09-26",
       "time": "12:15",
@@ -1101,7 +1377,7 @@
       }
     },
     {
-      "id": "tekirdag-20260926-015",
+      "id": "tekirdag-20260926-023",
       "city": "Tekirdağ",
       "date": "2026-09-26",
       "time": "14:45",
@@ -1147,7 +1423,7 @@
       }
     },
     {
-      "id": "tekirdag-20260926-016",
+      "id": "tekirdag-20260926-024",
       "city": "Tekirdağ",
       "date": "2026-09-26",
       "time": "17:45",
@@ -1194,7 +1470,7 @@
       }
     },
     {
-      "id": "tekirdag-20261003-017",
+      "id": "tekirdag-20261003-025",
       "city": "Tekirdağ",
       "date": "2026-10-03",
       "time": "12:00",
@@ -1241,7 +1517,7 @@
       }
     },
     {
-      "id": "tekirdag-20261003-018",
+      "id": "tekirdag-20261003-026",
       "city": "Tekirdağ",
       "date": "2026-10-03",
       "time": "17:30",
@@ -1286,7 +1562,7 @@
       }
     },
     {
-      "id": "tekirdag-20261003-019",
+      "id": "tekirdag-20261003-027",
       "city": "Tekirdağ",
       "date": "2026-10-03",
       "time": "17:45",
@@ -1331,7 +1607,7 @@
       }
     },
     {
-      "id": "tekirdag-20261009-020",
+      "id": "tekirdag-20261009-028",
       "city": "Tekirdağ",
       "date": "2026-10-09",
       "time": "19:30",
@@ -1376,7 +1652,7 @@
       }
     },
     {
-      "id": "tekirdag-20261010-021",
+      "id": "tekirdag-20261010-029",
       "city": "Tekirdağ",
       "date": "2026-10-10",
       "time": "14:15",
@@ -1422,7 +1698,7 @@
       }
     },
     {
-      "id": "tekirdag-20261010-022",
+      "id": "tekirdag-20261010-030",
       "city": "Tekirdağ",
       "date": "2026-10-10",
       "time": "17:45",
@@ -1467,7 +1743,7 @@
       }
     },
     {
-      "id": "tekirdag-20261010-023",
+      "id": "tekirdag-20261010-031",
       "city": "Tekirdağ",
       "date": "2026-10-10",
       "time": "18:00",
@@ -1514,7 +1790,7 @@
       }
     },
     {
-      "id": "tekirdag-20261010-024",
+      "id": "tekirdag-20261010-032",
       "city": "Tekirdağ",
       "date": "2026-10-10",
       "time": "18:15",
@@ -1560,7 +1836,7 @@
       }
     },
     {
-      "id": "tekirdag-20261017-025",
+      "id": "tekirdag-20261017-033",
       "city": "Tekirdağ",
       "date": "2026-10-17",
       "time": "14:30",
@@ -1607,7 +1883,7 @@
       }
     },
     {
-      "id": "tekirdag-20261017-026",
+      "id": "tekirdag-20261017-034",
       "city": "Tekirdağ",
       "date": "2026-10-17",
       "time": "16:30",
@@ -1653,7 +1929,7 @@
       }
     },
     {
-      "id": "tekirdag-20261017-027",
+      "id": "tekirdag-20261017-035",
       "city": "Tekirdağ",
       "date": "2026-10-17",
       "time": "17:00",
@@ -1698,7 +1974,7 @@
       }
     },
     {
-      "id": "tekirdag-20261021-028",
+      "id": "tekirdag-20261021-036",
       "city": "Tekirdağ",
       "date": "2026-10-21",
       "time": "19:00",
@@ -1744,7 +2020,7 @@
       }
     },
     {
-      "id": "tekirdag-20261024-029",
+      "id": "tekirdag-20261024-037",
       "city": "Tekirdağ",
       "date": "2026-10-24",
       "time": "14:15",
@@ -1789,7 +2065,7 @@
       }
     },
     {
-      "id": "tekirdag-20261024-030",
+      "id": "tekirdag-20261024-038",
       "city": "Tekirdağ",
       "date": "2026-10-24",
       "time": "15:00",
@@ -1834,7 +2110,7 @@
       }
     },
     {
-      "id": "tekirdag-20261024-031",
+      "id": "tekirdag-20261024-039",
       "city": "Tekirdağ",
       "date": "2026-10-24",
       "time": "17:00",
@@ -1880,7 +2156,7 @@
       }
     },
     {
-      "id": "tekirdag-20261024-032",
+      "id": "tekirdag-20261024-040",
       "city": "Tekirdağ",
       "date": "2026-10-24",
       "time": "17:45",
@@ -1925,7 +2201,7 @@
       }
     },
     {
-      "id": "tekirdag-20261031-033",
+      "id": "tekirdag-20261031-041",
       "city": "Tekirdağ",
       "date": "2026-10-31",
       "time": "16:00",
@@ -1970,7 +2246,7 @@
       }
     },
     {
-      "id": "tekirdag-20261031-034",
+      "id": "tekirdag-20261031-042",
       "city": "Tekirdağ",
       "date": "2026-10-31",
       "time": "17:00",
@@ -2015,7 +2291,7 @@
       }
     },
     {
-      "id": "tekirdag-20261031-035",
+      "id": "tekirdag-20261031-043",
       "city": "Tekirdağ",
       "date": "2026-10-31",
       "time": "18:15",
@@ -2060,7 +2336,7 @@
       }
     },
     {
-      "id": "tekirdag-20261031-036",
+      "id": "tekirdag-20261031-044",
       "city": "Tekirdağ",
       "date": "2026-10-31",
       "time": "19:00",
@@ -2105,7 +2381,7 @@
       }
     },
     {
-      "id": "tekirdag-20261107-037",
+      "id": "tekirdag-20261107-045",
       "city": "Tekirdağ",
       "date": "2026-11-07",
       "time": "15:00",
@@ -2150,7 +2426,7 @@
       }
     },
     {
-      "id": "tekirdag-20261107-038",
+      "id": "tekirdag-20261107-046",
       "city": "Tekirdağ",
       "date": "2026-11-07",
       "time": "17:00",
@@ -2195,7 +2471,7 @@
       }
     },
     {
-      "id": "tekirdag-20261107-039",
+      "id": "tekirdag-20261107-047",
       "city": "Tekirdağ",
       "date": "2026-11-07",
       "time": "17:00",
@@ -2241,7 +2517,7 @@
       }
     },
     {
-      "id": "tekirdag-20261107-040",
+      "id": "tekirdag-20261107-048",
       "city": "Tekirdağ",
       "date": "2026-11-07",
       "time": "19:00",
@@ -2287,7 +2563,7 @@
       }
     },
     {
-      "id": "tekirdag-20260926-041",
+      "id": "tekirdag-20260926-049",
       "city": "Tekirdağ",
       "date": "2026-09-26",
       "time": "13:00",
@@ -2334,7 +2610,7 @@
       }
     },
     {
-      "id": "tekirdag-20260926-042",
+      "id": "tekirdag-20260926-050",
       "city": "Tekirdağ",
       "date": "2026-09-26",
       "time": "16:00",
@@ -2379,7 +2655,7 @@
       }
     },
     {
-      "id": "tekirdag-20260926-043",
+      "id": "tekirdag-20260926-051",
       "city": "Tekirdağ",
       "date": "2026-09-26",
       "time": "19:30",
@@ -2425,7 +2701,7 @@
       }
     },
     {
-      "id": "tekirdag-20261005-044",
+      "id": "tekirdag-20261005-052",
       "city": "Tekirdağ",
       "date": "2026-10-05",
       "time": "19:00",
@@ -2470,7 +2746,7 @@
       }
     },
     {
-      "id": "tekirdag-20261005-045",
+      "id": "tekirdag-20261005-053",
       "city": "Tekirdağ",
       "date": "2026-10-05",
       "time": "20:30",
@@ -2516,7 +2792,7 @@
       }
     },
     {
-      "id": "tekirdag-20261009-046",
+      "id": "tekirdag-20261009-054",
       "city": "Tekirdağ",
       "date": "2026-10-09",
       "time": "18:00",
@@ -2562,7 +2838,7 @@
       }
     },
     {
-      "id": "tekirdag-20261010-047",
+      "id": "tekirdag-20261010-055",
       "city": "Tekirdağ",
       "date": "2026-10-10",
       "time": "12:00",
@@ -2607,7 +2883,7 @@
       }
     },
     {
-      "id": "tekirdag-20261010-048",
+      "id": "tekirdag-20261010-056",
       "city": "Tekirdağ",
       "date": "2026-10-10",
       "time": "17:45",
@@ -2653,7 +2929,7 @@
       }
     },
     {
-      "id": "tekirdag-20261017-049",
+      "id": "tekirdag-20261017-057",
       "city": "Tekirdağ",
       "date": "2026-10-17",
       "time": "11:00",
@@ -2698,7 +2974,7 @@
       }
     },
     {
-      "id": "tekirdag-20261017-050",
+      "id": "tekirdag-20261017-058",
       "city": "Tekirdağ",
       "date": "2026-10-17",
       "time": "16:30",
@@ -2743,7 +3019,7 @@
       }
     },
     {
-      "id": "tekirdag-20261020-051",
+      "id": "tekirdag-20261020-059",
       "city": "Tekirdağ",
       "date": "2026-10-20",
       "time": "19:00",
@@ -2789,7 +3065,7 @@
       }
     },
     {
-      "id": "tekirdag-20261022-052",
+      "id": "tekirdag-20261022-060",
       "city": "Tekirdağ",
       "date": "2026-10-22",
       "time": "19:00",
@@ -2834,7 +3110,7 @@
       }
     },
     {
-      "id": "tekirdag-20261024-053",
+      "id": "tekirdag-20261024-061",
       "city": "Tekirdağ",
       "date": "2026-10-24",
       "time": "16:00",
@@ -2879,7 +3155,7 @@
       }
     },
     {
-      "id": "tekirdag-20261027-054",
+      "id": "tekirdag-20261027-062",
       "city": "Tekirdağ",
       "date": "2026-10-27",
       "time": "19:00",
@@ -2925,7 +3201,7 @@
       }
     },
     {
-      "id": "tekirdag-20261027-055",
+      "id": "tekirdag-20261027-063",
       "city": "Tekirdağ",
       "date": "2026-10-27",
       "time": "19:00",
@@ -2971,7 +3247,7 @@
       }
     },
     {
-      "id": "tekirdag-20261031-056",
+      "id": "tekirdag-20261031-064",
       "city": "Tekirdağ",
       "date": "2026-10-31",
       "time": "11:30",
@@ -3017,7 +3293,7 @@
       }
     },
     {
-      "id": "tekirdag-20261031-057",
+      "id": "tekirdag-20261031-065",
       "city": "Tekirdağ",
       "date": "2026-10-31",
       "time": "15:00",
@@ -3062,7 +3338,7 @@
       }
     },
     {
-      "id": "tekirdag-20261031-058",
+      "id": "tekirdag-20261031-066",
       "city": "Tekirdağ",
       "date": "2026-10-31",
       "time": "20:00",
@@ -3109,7 +3385,7 @@
       }
     },
     {
-      "id": "tekirdag-20261107-059",
+      "id": "tekirdag-20261107-067",
       "city": "Tekirdağ",
       "date": "2026-11-07",
       "time": "11:00",
@@ -3154,7 +3430,7 @@
       }
     },
     {
-      "id": "tekirdag-20261107-060",
+      "id": "tekirdag-20261107-068",
       "city": "Tekirdağ",
       "date": "2026-11-07",
       "time": "17:00",
@@ -3201,7 +3477,7 @@
       }
     },
     {
-      "id": "tekirdag-20261113-061",
+      "id": "tekirdag-20261113-069",
       "city": "Tekirdağ",
       "date": "2026-11-13",
       "time": "18:00",
@@ -3247,7 +3523,7 @@
       }
     },
     {
-      "id": "tekirdag-20260926-062",
+      "id": "tekirdag-20260926-070",
       "city": "Tekirdağ",
       "date": "2026-09-26",
       "time": "11:00",
@@ -3292,7 +3568,7 @@
       }
     },
     {
-      "id": "tekirdag-20260926-063",
+      "id": "tekirdag-20260926-071",
       "city": "Tekirdağ",
       "date": "2026-09-26",
       "time": "13:00",
@@ -3337,7 +3613,7 @@
       }
     },
     {
-      "id": "tekirdag-20260929-064",
+      "id": "tekirdag-20260929-072",
       "city": "Tekirdağ",
       "date": "2026-09-29",
       "time": "19:30",
@@ -3382,7 +3658,7 @@
       }
     },
     {
-      "id": "tekirdag-20261003-065",
+      "id": "tekirdag-20261003-073",
       "city": "Tekirdağ",
       "date": "2026-10-03",
       "time": "12:00",
@@ -3428,7 +3704,7 @@
       }
     },
     {
-      "id": "tekirdag-20261003-066",
+      "id": "tekirdag-20261003-074",
       "city": "Tekirdağ",
       "date": "2026-10-03",
       "time": "17:00",
@@ -3473,7 +3749,7 @@
       }
     },
     {
-      "id": "tekirdag-20261003-067",
+      "id": "tekirdag-20261003-075",
       "city": "Tekirdağ",
       "date": "2026-10-03",
       "time": "19:30",
@@ -3519,7 +3795,7 @@
       }
     },
     {
-      "id": "tekirdag-20261010-068",
+      "id": "tekirdag-20261010-076",
       "city": "Tekirdağ",
       "date": "2026-10-10",
       "time": "16:00",
@@ -3564,7 +3840,7 @@
       }
     },
     {
-      "id": "tekirdag-20261010-069",
+      "id": "tekirdag-20261010-077",
       "city": "Tekirdağ",
       "date": "2026-10-10",
       "time": "16:30",
@@ -3609,7 +3885,7 @@
       }
     },
     {
-      "id": "tekirdag-20261010-070",
+      "id": "tekirdag-20261010-078",
       "city": "Tekirdağ",
       "date": "2026-10-10",
       "time": "19:30",
@@ -3654,7 +3930,7 @@
       }
     },
     {
-      "id": "tekirdag-20261017-071",
+      "id": "tekirdag-20261017-079",
       "city": "Tekirdağ",
       "date": "2026-10-17",
       "time": "12:30",
@@ -3700,7 +3976,7 @@
       }
     },
     {
-      "id": "tekirdag-20261017-072",
+      "id": "tekirdag-20261017-080",
       "city": "Tekirdağ",
       "date": "2026-10-17",
       "time": "17:00",
@@ -3745,7 +4021,7 @@
       }
     },
     {
-      "id": "tekirdag-20261017-073",
+      "id": "tekirdag-20261017-081",
       "city": "Tekirdağ",
       "date": "2026-10-17",
       "time": "19:00",
@@ -3790,7 +4066,7 @@
       }
     },
     {
-      "id": "tekirdag-20261024-074",
+      "id": "tekirdag-20261024-082",
       "city": "Tekirdağ",
       "date": "2026-10-24",
       "time": "10:00",
@@ -3835,7 +4111,7 @@
       }
     },
     {
-      "id": "tekirdag-20261024-075",
+      "id": "tekirdag-20261024-083",
       "city": "Tekirdağ",
       "date": "2026-10-24",
       "time": "17:45",
@@ -3881,7 +4157,7 @@
       }
     },
     {
-      "id": "tekirdag-20261024-076",
+      "id": "tekirdag-20261024-084",
       "city": "Tekirdağ",
       "date": "2026-10-24",
       "time": "19:30",
@@ -3926,7 +4202,7 @@
       }
     },
     {
-      "id": "tekirdag-20261031-077",
+      "id": "tekirdag-20261031-085",
       "city": "Tekirdağ",
       "date": "2026-10-31",
       "time": "13:30",
@@ -3971,7 +4247,7 @@
       }
     },
     {
-      "id": "tekirdag-20261031-078",
+      "id": "tekirdag-20261031-086",
       "city": "Tekirdağ",
       "date": "2026-10-31",
       "time": "14:00",
@@ -4016,7 +4292,7 @@
       }
     },
     {
-      "id": "tekirdag-20261031-079",
+      "id": "tekirdag-20261031-087",
       "city": "Tekirdağ",
       "date": "2026-10-31",
       "time": "18:00",
@@ -4061,7 +4337,7 @@
       }
     },
     {
-      "id": "tekirdag-20261106-080",
+      "id": "tekirdag-20261106-088",
       "city": "Tekirdağ",
       "date": "2026-11-06",
       "time": "20:00",
@@ -4106,7 +4382,7 @@
       }
     },
     {
-      "id": "tekirdag-20261107-081",
+      "id": "tekirdag-20261107-089",
       "city": "Tekirdağ",
       "date": "2026-11-07",
       "time": "19:00",
@@ -4151,7 +4427,7 @@
       }
     },
     {
-      "id": "tekirdag-20261114-082",
+      "id": "tekirdag-20261114-090",
       "city": "Tekirdağ",
       "date": "2026-11-14",
       "time": "15:00",
@@ -4196,7 +4472,7 @@
       }
     },
     {
-      "id": "tekirdag-20261128-083",
+      "id": "tekirdag-20261128-091",
       "city": "Tekirdağ",
       "date": "2026-11-28",
       "time": "15:30",
@@ -4242,7 +4518,7 @@
       }
     },
     {
-      "id": "tekirdag-20261128-084",
+      "id": "tekirdag-20261128-092",
       "city": "Tekirdağ",
       "date": "2026-11-28",
       "time": "16:00",
@@ -4287,11 +4563,11 @@
       }
     },
     {
-      "id": "tekirdag-20261201-085",
+      "id": "tekirdag-20261201-093",
       "city": "Tekirdağ",
       "date": "2026-12-01",
       "time": "19:30",
-      "hall": "Çorlu Ss",
+      "hall": "Çorlu 100.Yıl S.S.",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -4328,84 +4604,16 @@
       }
     },
     {
-      "id": "tekirdag-20261205-086",
+      "id": "tekirdag-20261205-094",
       "city": "Tekirdağ",
       "date": "2026-12-05",
-      "time": "--:--",
-      "hall": "Çerkezköy S.S",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
-      "gender": "Kız",
-      "group": "Yarı Final D Grubu",
-      "match_no": "4",
-      "home_team": "Yıldızkent Fatih Korgancı Spor Kulübü U16",
-      "away_team": "Çorlu Belediyesi Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "tekirdag-20261205-087",
-      "city": "Tekirdağ",
-      "date": "2026-12-05",
-      "time": "--:--",
-      "hall": "Çerkezköy S.S",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
-      "gender": "Kız",
-      "group": "Yarı Final D Grubu",
-      "match_no": "5",
-      "home_team": "Kapaklı Site Spor U16",
-      "away_team": "Tekirdağ Basket Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "tekirdag-20261205-088",
-      "city": "Tekirdağ",
-      "date": "2026-12-05",
-      "time": "--:--",
+      "time": "13:00",
       "hall": "Ergene S.S.",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "Yarı Final D Grubu",
-      "match_no": "6",
+      "match_no": "4",
       "home_team": "Ergene Voleybol Spor Kulübü U16",
       "away_team": "Süleymanpaşa Spor Kulübü - B U16",
       "score": "- : -",
@@ -4430,7 +4638,381 @@
       }
     },
     {
-      "id": "tekirdag-20261128-089",
+      "id": "tekirdag-20261205-095",
+      "city": "Tekirdağ",
+      "date": "2026-12-05",
+      "time": "16:00",
+      "hall": "Çerkezköy S.S",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final D Grubu",
+      "match_no": "5",
+      "home_team": "Yıldızkent Fatih Korgancı Spor Kulübü U16",
+      "away_team": "Çorlu Belediyesi Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261205-096",
+      "city": "Tekirdağ",
+      "date": "2026-12-05",
+      "time": "18:00",
+      "hall": "Çerkezköy S.S",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final D Grubu",
+      "match_no": "6",
+      "home_team": "Kapaklı Site Spor U16",
+      "away_team": "Tekirdağ Basket Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261212-097",
+      "city": "Tekirdağ",
+      "date": "2026-12-12",
+      "time": "--:--",
+      "hall": "Çerkezköy S.S",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final D Grubu",
+      "match_no": "7",
+      "home_team": "Yıldızkent Fatih Korgancı Spor Kulübü U16",
+      "away_team": "Tekirdağ Basket Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261212-098",
+      "city": "Tekirdağ",
+      "date": "2026-12-12",
+      "time": "--:--",
+      "hall": "Çorlu Ss",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final D Grubu",
+      "match_no": "8",
+      "home_team": "Çorlu Belediyesi Spor Kulübü U16",
+      "away_team": "Ergene Voleybol Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261212-099",
+      "city": "Tekirdağ",
+      "date": "2026-12-12",
+      "time": "--:--",
+      "hall": "İsmet İnönü Ss",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final D Grubu",
+      "match_no": "9",
+      "home_team": "Süleymanpaşa Spor Kulübü - B U16",
+      "away_team": "Kapaklı Site Spor U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261219-100",
+      "city": "Tekirdağ",
+      "date": "2026-12-19",
+      "time": "--:--",
+      "hall": "Çerkezköy S.S",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final D Grubu",
+      "match_no": "10",
+      "home_team": "Kapaklı Site Spor U16",
+      "away_team": "Ergene Voleybol Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261219-101",
+      "city": "Tekirdağ",
+      "date": "2026-12-19",
+      "time": "--:--",
+      "hall": "İsmet İnönü Ss",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final D Grubu",
+      "match_no": "11",
+      "home_team": "Süleymanpaşa Spor Kulübü - B U16",
+      "away_team": "Yıldızkent Fatih Korgancı Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261222-102",
+      "city": "Tekirdağ",
+      "date": "2026-12-22",
+      "time": "--:--",
+      "hall": "Atatürk Ss",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final D Grubu",
+      "match_no": "12",
+      "home_team": "Tekirdağ Basket Spor Kulübü U16",
+      "away_team": "Çorlu Belediyesi Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261226-103",
+      "city": "Tekirdağ",
+      "date": "2026-12-26",
+      "time": "--:--",
+      "hall": "Çorlu Ss",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final D Grubu",
+      "match_no": "13",
+      "home_team": "Çorlu Belediyesi Spor Kulübü U16",
+      "away_team": "Kapaklı Site Spor U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261226-104",
+      "city": "Tekirdağ",
+      "date": "2026-12-26",
+      "time": "--:--",
+      "hall": "Ergene S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final D Grubu",
+      "match_no": "14",
+      "home_team": "Ergene Voleybol Spor Kulübü U16",
+      "away_team": "Yıldızkent Fatih Korgancı Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261226-105",
+      "city": "Tekirdağ",
+      "date": "2026-12-26",
+      "time": "--:--",
+      "hall": "İsmet İnönü Ss",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final D Grubu",
+      "match_no": "15",
+      "home_team": "Tekirdağ Basket Spor Kulübü U16",
+      "away_team": "Süleymanpaşa Spor Kulübü - B U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261128-106",
       "city": "Tekirdağ",
       "date": "2026-11-28",
       "time": "17:30",
@@ -4475,7 +5057,7 @@
       }
     },
     {
-      "id": "tekirdag-20261201-090",
+      "id": "tekirdag-20261201-107",
       "city": "Tekirdağ",
       "date": "2026-12-01",
       "time": "19:00",
@@ -4487,11 +5069,15 @@
       "match_no": "2",
       "home_team": "Çağdaş Spor Kulübü U16",
       "away_team": "Çorlu Yıldırım Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "28-26",
+        "25-16",
+        "25-22"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419776",
@@ -4516,9 +5102,9 @@
       }
     },
     {
-      "id": "tekirdag-20261203-091",
+      "id": "tekirdag-20261202-108",
       "city": "Tekirdağ",
-      "date": "2026-12-03",
+      "date": "2026-12-02",
       "time": "20:00",
       "hall": "Çorlu Ss",
       "category": "Yıldız Kızlar Süper Lig",
@@ -4528,39 +5114,36 @@
       "match_no": "3",
       "home_team": "Çorlu GSB Spor Kulübü U16",
       "away_team": "Çerkezköy Voleybol Akademi Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "18-25",
+        "2-25",
+        "18-25"
+      ],
+      "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "419777",
-        "url": "https://women.volleybox.net/tr/corlu-gsb-spor-kulubu-u16-cerkezkoy-voleybol-akademi-spor-kulubu-u16-c419777",
-        "host_name": "Çorlu GSB Spor Kulübü U16",
-        "guest_name": "Çerkezköy Voleybol Akademi Spor Kulübü U16",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-03",
-        "vb_time": "20:00",
-        "vb_hall": "Çorlu Spor Salonu",
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-03",
-          "vb_time": "20:00",
-          "vb_hall": "Çorlu Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
     {
-      "id": "tekirdag-20261205-092",
+      "id": "tekirdag-20261205-109",
       "city": "Tekirdağ",
       "date": "2026-12-05",
-      "time": "--:--",
+      "time": "18:00",
       "hall": "İsmet İnönü Ss",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -4591,17 +5174,119 @@
       }
     },
     {
-      "id": "tekirdag-20261205-093",
+      "id": "tekirdag-20261210-110",
       "city": "Tekirdağ",
-      "date": "2026-12-05",
-      "time": "--:--",
+      "date": "2026-12-10",
+      "time": "21:00",
       "hall": "İsmet İnönü Ss",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "Yarı Final E Grubu",
       "match_no": "5",
-      "home_team": "Tekirdağ Voleybol Akademi Spor Kulübü U16",
+      "home_team": "Çağdaş Spor Kulübü U16",
+      "away_team": "Çerkezköy Voleybol Akademi Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261211-111",
+      "city": "Tekirdağ",
+      "date": "2026-12-11",
+      "time": "20:30",
+      "hall": "Çorlu Ss",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final E Grubu",
+      "match_no": "6",
+      "home_team": "Çorlu Yıldırım Spor Kulübü U16",
+      "away_team": "Tekirdağ Voleybol Akademi Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261212-112",
+      "city": "Tekirdağ",
+      "date": "2026-12-12",
+      "time": "--:--",
+      "hall": "Çerkezköy S.S",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final E Grubu",
+      "match_no": "7",
+      "home_team": "Çerkezköy Voleybol Akademi Spor Kulübü U16",
+      "away_team": "Çorlu Yıldırım Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261212-113",
+      "city": "Tekirdağ",
+      "date": "2026-12-12",
+      "time": "--:--",
+      "hall": "İsmet İnönü Ss",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final E Grubu",
+      "match_no": "8",
+      "home_team": "Süleymanpaşa Spor Kulübü U16",
       "away_team": "Çorlu GSB Spor Kulübü U16",
       "score": "- : -",
       "home_score": null,
@@ -4625,18 +5310,188 @@
       }
     },
     {
-      "id": "tekirdag-20261210-094",
+      "id": "tekirdag-20261219-114",
       "city": "Tekirdağ",
-      "date": "2026-12-10",
-      "time": "20:00",
+      "date": "2026-12-19",
+      "time": "--:--",
       "hall": "Çerkezköy S.S",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "Yarı Final E Grubu",
-      "match_no": "6",
+      "match_no": "9",
       "home_team": "Çerkezköy Voleybol Akademi Spor Kulübü U16",
+      "away_team": "Süleymanpaşa Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261219-115",
+      "city": "Tekirdağ",
+      "date": "2026-12-19",
+      "time": "--:--",
+      "hall": "Çorlu Ss",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final E Grubu",
+      "match_no": "10",
+      "home_team": "Çorlu GSB Spor Kulübü U16",
       "away_team": "Çorlu Yıldırım Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261219-116",
+      "city": "Tekirdağ",
+      "date": "2026-12-19",
+      "time": "--:--",
+      "hall": "İsmet İnönü Ss",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final E Grubu",
+      "match_no": "11",
+      "home_team": "Çağdaş Spor Kulübü U16",
+      "away_team": "Tekirdağ Voleybol Akademi Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261224-117",
+      "city": "Tekirdağ",
+      "date": "2026-12-24",
+      "time": "--:--",
+      "hall": "Atatürk Ss",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final E Grubu",
+      "match_no": "12",
+      "home_team": "Tekirdağ Voleybol Akademi Spor Kulübü U16",
+      "away_team": "Çerkezköy Voleybol Akademi Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261226-118",
+      "city": "Tekirdağ",
+      "date": "2026-12-26",
+      "time": "--:--",
+      "hall": "Çorlu Ss",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final E Grubu",
+      "match_no": "13",
+      "home_team": "Çorlu GSB Spor Kulübü U16",
+      "away_team": "Çağdaş Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "tekirdag-20261226-119",
+      "city": "Tekirdağ",
+      "date": "2026-12-26",
+      "time": "--:--",
+      "hall": "Çorlu Ss",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final E Grubu",
+      "match_no": "14",
+      "home_team": "Çorlu Yıldırım Spor Kulübü U16",
+      "away_team": "Süleymanpaşa Spor Kulübü U16",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -4659,9 +5514,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:46.371282+00:00",
-  "last_success_at": "2026-11-29T14:31:46.371282+00:00",
-  "content_changed_at": "2026-11-29T14:31:46.371282+00:00",
-  "volleybox_synced_matches": 88,
-  "volleybox_sync_updated_at": "2026-11-29T17:40:29.092936"
+  "last_attempt_at": "2026-12-03T10:49:28.260295+00:00",
+  "last_success_at": "2026-12-03T10:49:28.260295+00:00",
+  "content_changed_at": "2026-12-03T10:49:28.260295+00:00",
+  "volleybox_synced_matches": 87,
+  "volleybox_sync_updated_at": "2026-12-03T10:51:11.847880"
 }

@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-29T17:31:18.989122",
+  "updated_at": "2026-12-03T10:48:57.547269",
   "city": "Gaziantep",
   "slug": "gaziantep",
   "title": "TVF Gaziantep Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 39,
+  "total_matches": 43,
   "source": "https://gaziantep.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -175,24 +175,24 @@
       },
       {
         "rank": 6,
-        "team": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U16",
-        "played": 6,
-        "won": 1,
-        "lost": 5,
-        "points": 3,
-        "sets_won": 5,
-        "sets_lost": 16,
+        "team": "Gaziantep Büyükşehir Belediyespor U16",
+        "played": 2,
+        "won": 2,
+        "lost": 0,
+        "points": 5,
+        "sets_won": 6,
+        "sets_lost": 3,
         "form": []
       },
       {
         "rank": 7,
-        "team": "Gaziantep Büyükşehir Belediyespor U16",
-        "played": 1,
+        "team": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U16",
+        "played": 7,
         "won": 1,
-        "lost": 0,
-        "points": 2,
-        "sets_won": 3,
-        "sets_lost": 2,
+        "lost": 6,
+        "points": 3,
+        "sets_won": 6,
+        "sets_lost": 19,
         "form": []
       },
       {
@@ -1041,7 +1041,7 @@
       "id": "gaziantep-20261205-019",
       "city": "Gaziantep",
       "date": "2026-12-05",
-      "time": "11:00",
+      "time": "09:30",
       "hall": "Yurt Ss",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
@@ -1079,7 +1079,41 @@
       }
     },
     {
-      "id": "gaziantep-20261017-020",
+      "id": "gaziantep-20261212-020",
+      "city": "Gaziantep",
+      "date": "2026-12-12",
+      "time": "09:30",
+      "hall": "Yurt Ss",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "20",
+      "home_team": "Antepia Spor Kulübü U18",
+      "away_team": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "gaziantep-20261017-021",
       "city": "Gaziantep",
       "date": "2026-10-17",
       "time": "09:30",
@@ -1124,7 +1158,7 @@
       }
     },
     {
-      "id": "gaziantep-20261017-021",
+      "id": "gaziantep-20261017-022",
       "city": "Gaziantep",
       "date": "2026-10-17",
       "time": "09:30",
@@ -1170,7 +1204,7 @@
       }
     },
     {
-      "id": "gaziantep-20261018-022",
+      "id": "gaziantep-20261018-023",
       "city": "Gaziantep",
       "date": "2026-10-18",
       "time": "09:30",
@@ -1215,7 +1249,7 @@
       }
     },
     {
-      "id": "gaziantep-20261018-023",
+      "id": "gaziantep-20261018-024",
       "city": "Gaziantep",
       "date": "2026-10-18",
       "time": "11:00",
@@ -1262,7 +1296,7 @@
       }
     },
     {
-      "id": "gaziantep-20261024-024",
+      "id": "gaziantep-20261024-025",
       "city": "Gaziantep",
       "date": "2026-10-24",
       "time": "09:30",
@@ -1308,7 +1342,7 @@
       }
     },
     {
-      "id": "gaziantep-20261024-025",
+      "id": "gaziantep-20261024-026",
       "city": "Gaziantep",
       "date": "2026-10-24",
       "time": "09:30",
@@ -1353,7 +1387,7 @@
       }
     },
     {
-      "id": "gaziantep-20261024-026",
+      "id": "gaziantep-20261024-027",
       "city": "Gaziantep",
       "date": "2026-10-24",
       "time": "11:00",
@@ -1400,7 +1434,7 @@
       }
     },
     {
-      "id": "gaziantep-20261114-027",
+      "id": "gaziantep-20261114-028",
       "city": "Gaziantep",
       "date": "2026-11-14",
       "time": "09:30",
@@ -1446,7 +1480,7 @@
       }
     },
     {
-      "id": "gaziantep-20261116-028",
+      "id": "gaziantep-20261116-029",
       "city": "Gaziantep",
       "date": "2026-11-16",
       "time": "11:00",
@@ -1491,7 +1525,7 @@
       }
     },
     {
-      "id": "gaziantep-20261116-029",
+      "id": "gaziantep-20261116-030",
       "city": "Gaziantep",
       "date": "2026-11-16",
       "time": "12:30",
@@ -1536,7 +1570,7 @@
       }
     },
     {
-      "id": "gaziantep-20261116-030",
+      "id": "gaziantep-20261116-031",
       "city": "Gaziantep",
       "date": "2026-11-16",
       "time": "14:00",
@@ -1581,7 +1615,7 @@
       }
     },
     {
-      "id": "gaziantep-20261118-031",
+      "id": "gaziantep-20261118-032",
       "city": "Gaziantep",
       "date": "2026-11-18",
       "time": "11:00",
@@ -1626,7 +1660,7 @@
       }
     },
     {
-      "id": "gaziantep-20261118-032",
+      "id": "gaziantep-20261118-033",
       "city": "Gaziantep",
       "date": "2026-11-18",
       "time": "12:30",
@@ -1671,7 +1705,7 @@
       }
     },
     {
-      "id": "gaziantep-20261120-033",
+      "id": "gaziantep-20261120-034",
       "city": "Gaziantep",
       "date": "2026-11-20",
       "time": "12:30",
@@ -1717,7 +1751,7 @@
       }
     },
     {
-      "id": "gaziantep-20261122-034",
+      "id": "gaziantep-20261122-035",
       "city": "Gaziantep",
       "date": "2026-11-22",
       "time": "09:30",
@@ -1762,7 +1796,7 @@
       }
     },
     {
-      "id": "gaziantep-20261122-035",
+      "id": "gaziantep-20261122-036",
       "city": "Gaziantep",
       "date": "2026-11-22",
       "time": "12:30",
@@ -1807,7 +1841,7 @@
       }
     },
     {
-      "id": "gaziantep-20261129-036",
+      "id": "gaziantep-20261129-037",
       "city": "Gaziantep",
       "date": "2026-11-29",
       "time": "11:00",
@@ -1819,11 +1853,16 @@
       "match_no": "17",
       "home_team": "Gaziantep Büyükşehir Belediyespor U16",
       "away_team": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-23",
+        "21-25",
+        "25-20",
+        "25-21"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419918",
@@ -1848,7 +1887,7 @@
       }
     },
     {
-      "id": "gaziantep-20261205-037",
+      "id": "gaziantep-20261205-038",
       "city": "Gaziantep",
       "date": "2026-12-05",
       "time": "09:30",
@@ -1889,7 +1928,7 @@
       }
     },
     {
-      "id": "gaziantep-20261205-038",
+      "id": "gaziantep-20261205-039",
       "city": "Gaziantep",
       "date": "2026-12-05",
       "time": "11:00",
@@ -1930,10 +1969,10 @@
       }
     },
     {
-      "id": "gaziantep-20261206-039",
+      "id": "gaziantep-20261206-040",
       "city": "Gaziantep",
       "date": "2026-12-06",
-      "time": "09:30",
+      "time": "11:00",
       "hall": "Yurt Ss",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -1969,11 +2008,113 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "gaziantep-20261212-041",
+      "city": "Gaziantep",
+      "date": "2026-12-12",
+      "time": "11:00",
+      "hall": "Dumlupınar Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "21",
+      "home_team": "Zeugma Spor Kulübü U16",
+      "away_team": "Gaziantep Büyükşehir Belediyespor U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "gaziantep-20261213-042",
+      "city": "Gaziantep",
+      "date": "2026-12-13",
+      "time": "11:00",
+      "hall": "Yurt Ss",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "22",
+      "home_team": "Zeugma Spor Kulübü - B U16",
+      "away_team": "Merinos SK - B U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "gaziantep-20261213-043",
+      "city": "Gaziantep",
+      "date": "2026-12-13",
+      "time": "12:30",
+      "hall": "Yurt Ss",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "23",
+      "home_team": "Merinos SK U16",
+      "away_team": "Anadolugücü Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:19.000952+00:00",
-  "last_success_at": "2026-11-29T14:31:19.000952+00:00",
-  "content_changed_at": "2026-11-29T14:31:19.000952+00:00",
+  "last_attempt_at": "2026-12-03T10:48:57.551588+00:00",
+  "last_success_at": "2026-12-03T10:48:57.551588+00:00",
+  "content_changed_at": "2026-12-03T10:48:57.551588+00:00",
   "volleybox_synced_matches": 39,
-  "volleybox_sync_updated_at": "2026-11-29T17:39:37.710409"
+  "volleybox_sync_updated_at": "2026-12-03T10:51:12.085880"
 }
