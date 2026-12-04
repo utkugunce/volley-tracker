@@ -7796,7 +7796,7 @@
       "internal_category": "Genç Kızlar Süper Lig",
       "city": "Mersin",
       "city_slug": "mersin",
-      "matched_as": "MEV Toros Spor Kulübü U18",
+      "matched_as": "VOLGEM Spor Kulübü U18",
       "volleybox_url": "https://women.volleybox.net/volgem-spor-kulubu-u18-t41948",
       "age_category": "U18",
       "confidence": "verified",
@@ -8239,7 +8239,7 @@
       "internal_category": "Yıldız Kızlar Süper Lig",
       "city": "Balıkesir",
       "city_slug": "balikesir",
-      "matched_as": "Balıkesir Büyükşehir Belediyespor Merkez U16",
+      "matched_as": "Balıkesir Büyükşehir Belediyespor U16",
       "volleybox_url": "https://women.volleybox.net/balkesir-buyuksehir-belediyespor-a-u16-t42292",
       "age_category": "U16",
       "confidence": "verified",
@@ -11885,7 +11885,7 @@
       "internal_category": "Yıldız Kızlar Süper Lig",
       "city": "Balıkesir",
       "city_slug": "balikesir",
-      "matched_as": "Balıkesir Voleybol Spor Kulübü U16",
+      "matched_as": "Balıkesir Voleybol Akademi Spor Kulübü U16",
       "volleybox_url": "https://women.volleybox.net/balkesir-voleybol-spor-kulubu-u16-t42297",
       "age_category": "U16",
       "confidence": "verified",
@@ -12153,7 +12153,7 @@
       "internal_category": "Yıldız Kızlar Süper Lig",
       "city": "Çanakkale",
       "city_slug": "canakkale",
-      "matched_as": "ÇOMÜ Spor Kulübü - B U16",
+      "matched_as": "Çanakkale Onsekiz Mart Üniversitesi Spor Kulübü - B U16",
       "volleybox_url": "https://women.volleybox.net/canakkale-onsekiz-mart-universitesi-spor-kulubu-u16-t54645",
       "age_category": "U16",
       "confidence": "verified",
@@ -18276,7 +18276,7 @@
       "internal_category": "Yıldız Kızlar Süper Lig",
       "city": "Balıkesir",
       "city_slug": "balikesir",
-      "matched_as": "Balıkesir Büyükşehir Belediyespor Merkez U16",
+      "matched_as": "Balıkesir Büyükşehir Belediyespor U16",
       "volleybox_url": "https://women.volleybox.net/balkesir-buyuksehir-belediyespor-a-u16-t42292",
       "age_category": "U16",
       "confidence": "verified",
@@ -19789,7 +19789,7 @@
     },
     {
       "internal_name": "Muğlatürk Fethiye Zirve Spor Kulübü",
-      "matched_as": "Muğlatürk Fethiye Zirve Spor Kulübü U16",
+      "matched_as": "Fethiye Zirve Spor Kulübü U16",
       "volleybox_url": "https://women.volleybox.net/fethiye-zirve-spor-kulubu-u16-t46267",
       "city": "Muğla",
       "city_slug": "mugla",
@@ -19799,7 +19799,9 @@
       "aliases": [
         "Muğlatürk Fethiye Zirve Spor Kulübü",
         "Fethiye Zirve",
-        "Fethiye Zirve Spor Kulübü"
+        "Fethiye Zirve Spor Kulübü",
+        "Muğlatürk Fethiye Zirve Spor Kulübü U16",
+        "Fethiye Zirve Spor Kulübü U16"
       ],
       "verified_at": "2026-10-22"
     },
@@ -25059,14 +25061,15 @@
       "internal_category": "Genç Kızlar Süper Lig",
       "city": "Mersin",
       "city_slug": "mersin",
-      "matched_as": "MEV Toros Spor Kulübü U18",
+      "matched_as": "VOLGEM Spor Kulübü U18",
       "volleybox_url": "https://women.volleybox.net/tr/volgem-spor-kulubu-u18-t41948",
       "age_category": "U18",
       "confidence": "verified",
       "verified_at": "2026-11-20",
       "aliases": [
         "MEV Toros Spor Kulübü",
-        "MEV Toros Spor Kulübü U18"
+        "MEV Toros Spor Kulübü U18",
+        "VOLGEM Spor Kulübü U18"
       ]
     },
     {
@@ -30365,6 +30368,17 @@
       "confidence": "verified",
       "season": "2026/27",
       "verified_at": "2026-11-26"
+    },
+    {
+      "internal_name": "Yıldız Kızlar Süper Lig",
+      "city": "Hatay",
+      "city_slug": "hatay",
+      "matched_as": "Hatay Süper Ligi U16 2026/27",
+      "volleybox_url": "",
+      "age_category": "U16",
+      "confidence": "verified",
+      "season": "2026/27",
+      "verified_at": "2026-12-04"
     }
   ],
   "tournaments": [
