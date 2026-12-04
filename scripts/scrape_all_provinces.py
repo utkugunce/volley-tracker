@@ -983,8 +983,8 @@ def scrape_single_city(city_info):
         target_kumes = [
             ("GKSL", "Genç Kızlar Süper Lig", "Genç"),
         ]
-    elif subdomain == "manisa":
-        # Manisa Genç Kızlar 1. Ligi okul sporları içerdiğinden hariç tutuldu
+    elif subdomain in ("manisa", "konya"):
+        # Manisa ve Konya Genç Kızlar 1. Ligi hariç tutuldu
         target_kumes = [
             ("GKSL", "Genç Kızlar Süper Lig", "Genç"),
             ("YKSL", "Yıldız Kızlar Süper Lig", "Yıldız"),
