@@ -183,7 +183,8 @@ describe("volleybox utility", () => {
       const userCorrections = [
         ["Dost Spor U18", "Genç Kızlar 1. Ligi", "İzmir", "t53583"],
         ["Volkan Güç Spor Kulübü - B U18", "Genç Kızlar Süper Lig", "İzmir", "t41256"],
-        ["Altınordu Voleybol - B U18", "Genç Kızlar Süper Lig", "İzmir", "t41238"],
+        ["Altınordu Voleybol U18", "Genç Kızlar Süper Lig", "İzmir", "t41238"],
+        ["Altınordu Voleybol - B U18", "Genç Kızlar 1. Ligi", "İzmir", "t41259"],
         ["KZY Bornova Spor Kulübü - B U18", "Genç Kızlar Süper Lig", "İzmir", "t53577"],
         ["Monza Spor Kulübü - B U18", "Genç Kızlar Süper Lig", "İzmir", "t44603"],
         ["İzmir Altınay Spor Kulübü U18", "Genç Kızlar Süper Lig", "İzmir", "t41236"],
