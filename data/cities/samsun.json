@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:31:45.148668",
+  "updated_at": "2026-12-04T14:45:29.101267",
   "city": "Samsun",
   "slug": "samsun",
   "title": "TVF Samsun Genç & Yıldız Kızlar Süper Lig",
@@ -1381,8 +1381,8 @@
         "url": "https://women.volleybox.net/tr/bafra-vera-spor-kulubu-u18-55-matasyon-spor-kulubu-u18-c402807",
         "host_name": "Bafra Vera Spor Kulübü U18",
         "guest_name": "55 Matasyon Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-11-27",
         "vb_time": "19:30",
         "vb_hall": "Bafra Spor Salonu",
@@ -1426,8 +1426,8 @@
         "url": "https://women.volleybox.net/tr/samsun-buyuksehir-belediyesi-spor-kulubu-u18-19-mays-genclik-ve-spor-u18-c402809",
         "host_name": "Samsun Büyükşehir Belediyesi Spor Kulübü U18",
         "guest_name": "19 Mayıs Gençlik Ve Spor U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-28",
         "vb_time": "15:00",
         "vb_hall": "Mustafa Dağıstanlı Spor Salonu",
@@ -1471,8 +1471,8 @@
         "url": "https://women.volleybox.net/tr/samsun-volley-team-u18-atakum-atlm-spor-kulubu-u18-c402810",
         "host_name": "Samsun Volley Team U18",
         "guest_name": "Atakum Atılım Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-11-28",
         "vb_time": "17:00",
         "vb_hall": "Mustafa Dağıstanlı Spor Salonu",
@@ -2753,9 +2753,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:45.165977+00:00",
-  "last_success_at": "2026-11-29T14:31:45.165977+00:00",
-  "content_changed_at": "2026-11-29T14:31:45.165977+00:00",
+  "last_attempt_at": "2026-12-04T11:45:29.226027+00:00",
+  "last_success_at": "2026-12-04T11:45:29.226027+00:00",
+  "content_changed_at": "2026-12-04T11:45:29.226027+00:00",
   "volleybox_synced_matches": 56,
-  "volleybox_sync_updated_at": "2026-11-29T17:40:25.719867"
+  "volleybox_sync_updated_at": "2026-12-04T15:00:07.788726"
 }

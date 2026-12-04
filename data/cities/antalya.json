@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:31:12.152078",
+  "updated_at": "2026-12-04T14:44:33.568934",
   "city": "Antalya",
   "slug": "antalya",
   "title": "TVF Antalya Genç & Yıldız Kızlar Süper Lig",
@@ -72,12 +72,12 @@
       {
         "rank": 4,
         "team": "07 Zenit Spor Kulübü U18",
-        "played": 5,
-        "won": 2,
+        "played": 6,
+        "won": 3,
         "lost": 3,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 10,
+        "points": 8,
+        "sets_won": 9,
+        "sets_lost": 12,
         "form": []
       },
       {
@@ -105,12 +105,12 @@
       {
         "rank": 7,
         "team": "Antalya Şimşek GSK U18",
-        "played": 5,
+        "played": 6,
         "won": 0,
-        "lost": 5,
+        "lost": 6,
         "points": 0,
-        "sets_won": 0,
-        "sets_lost": 15,
+        "sets_won": 2,
+        "sets_lost": 18,
         "form": []
       }
     ],
@@ -186,23 +186,23 @@
       {
         "rank": 1,
         "team": "07 Mega Spor Kulübü U16",
-        "played": 6,
-        "won": 6,
+        "played": 7,
+        "won": 7,
         "lost": 0,
-        "points": 18,
-        "sets_won": 18,
+        "points": 21,
+        "sets_won": 21,
         "sets_lost": 1,
         "form": []
       },
       {
         "rank": 2,
         "team": "Vera Spor Kulübü U16",
-        "played": 6,
+        "played": 7,
         "won": 5,
-        "lost": 1,
+        "lost": 2,
         "points": 14,
         "sets_won": 15,
-        "sets_lost": 5,
+        "sets_lost": 8,
         "form": []
       },
       {
@@ -276,11 +276,11 @@
       {
         "rank": 1,
         "team": "Akdeniz Bilgi Spor Kulübü U16",
-        "played": 6,
-        "won": 6,
+        "played": 7,
+        "won": 7,
         "lost": 0,
-        "points": 18,
-        "sets_won": 18,
+        "points": 21,
+        "sets_won": 21,
         "sets_lost": 2,
         "form": []
       },
@@ -298,16 +298,27 @@
       {
         "rank": 3,
         "team": "07 Anka Spor Kulübü U16",
-        "played": 6,
+        "played": 7,
         "won": 5,
-        "lost": 1,
+        "lost": 2,
         "points": 11,
         "sets_won": 16,
-        "sets_lost": 12,
+        "sets_lost": 15,
         "form": []
       },
       {
         "rank": 4,
+        "team": "Antalyaspor U16",
+        "played": 7,
+        "won": 4,
+        "lost": 3,
+        "points": 14,
+        "sets_won": 16,
+        "sets_lost": 11,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Antalya DSİ Spor Kulübü U16",
         "played": 7,
         "won": 4,
@@ -315,17 +326,6 @@
         "points": 13,
         "sets_won": 15,
         "sets_lost": 13,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "Antalyaspor U16",
-        "played": 6,
-        "won": 3,
-        "lost": 3,
-        "points": 11,
-        "sets_won": 13,
-        "sets_lost": 10,
         "form": []
       },
       {
@@ -353,12 +353,12 @@
       {
         "rank": 8,
         "team": "07 Alya Spor U16",
-        "played": 6,
+        "played": 7,
         "won": 0,
-        "lost": 6,
+        "lost": 7,
         "points": 1,
-        "sets_won": 4,
-        "sets_lost": 18,
+        "sets_won": 5,
+        "sets_lost": 21,
         "form": []
       }
     ],
@@ -1309,11 +1309,17 @@
       "match_no": "20",
       "home_team": "07 Zenit Spor Kulübü U18",
       "away_team": "Antalya Şimşek GSK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "22-25",
+        "25-21",
+        "25-23",
+        "24-26",
+        "15-7"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421984",
@@ -3121,8 +3127,8 @@
         "url": "https://women.volleybox.net/tr/sistem-egitim-spor-kulubu-u16-antalya-simsek-gsk-u16-c411622",
         "host_name": "Sistem Eğitim Spor Kulübü U16",
         "guest_name": "Antalya Şimşek GSK U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-28",
         "vb_time": "12:30",
         "vb_hall": "Döşemealtı Spor Salonu",
@@ -3151,11 +3157,15 @@
       "match_no": "25",
       "home_team": "07 Mega Spor Kulübü U16",
       "away_team": "Vera Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-22",
+        "25-17",
+        "25-16"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421985",
@@ -4479,8 +4489,8 @@
         "url": "https://women.volleybox.net/tr/antalya-ds-spor-kulubu-u16-07-anka-spor-kulubu-u16-c419857",
         "host_name": "Antalya DSİ Spor Kulübü U16",
         "guest_name": "07 Anka Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "2 - 3",
+        "has_score": true,
         "vb_date": "2026-11-28",
         "vb_time": "11:00",
         "vb_hall": "Döşemealtı Spor Salonu",
@@ -4509,11 +4519,15 @@
       "match_no": "27",
       "home_team": "07 Anka Spor Kulübü U16",
       "away_team": "Akdeniz Bilgi Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "13-25",
+        "15-25",
+        "21-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421958",
@@ -4550,11 +4564,16 @@
       "match_no": "28",
       "home_team": "07 Alya Spor U16",
       "away_team": "Antalyaspor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "25-18",
+        "7-25",
+        "15-25",
+        "11-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421982",
@@ -5260,9 +5279,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:12.289270+00:00",
-  "last_success_at": "2026-11-29T14:31:12.289270+00:00",
-  "content_changed_at": "2026-11-29T14:31:12.289270+00:00",
+  "last_attempt_at": "2026-12-04T11:44:33.620244+00:00",
+  "last_success_at": "2026-12-04T11:44:33.620244+00:00",
+  "content_changed_at": "2026-12-04T11:44:33.620244+00:00",
   "volleybox_synced_matches": 107,
-  "volleybox_sync_updated_at": "2026-11-29T17:39:23.600151"
+  "volleybox_sync_updated_at": "2026-12-04T14:58:11.392995"
 }

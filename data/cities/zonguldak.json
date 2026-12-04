@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-29T17:31:59.949850",
+  "updated_at": "2026-12-04T14:45:39.413635",
   "city": "Zonguldak",
   "slug": "zonguldak",
   "title": "TVF Zonguldak Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 7,
+  "total_matches": 9,
   "source": "https://zonguldak.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -421,7 +421,41 @@
       }
     },
     {
-      "id": "zonguldak-20261107-006",
+      "id": "zonguldak-20261204-006",
+      "city": "Zonguldak",
+      "date": "2026-12-04",
+      "time": "12:30",
+      "hall": "Çaycuma Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "3",
+      "home_team": "Çaycuma Spor Kulübü U18",
+      "away_team": "TOGA Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "zonguldak-20261107-007",
       "city": "Zonguldak",
       "date": "2026-11-07",
       "time": "14:00",
@@ -467,7 +501,7 @@
       }
     },
     {
-      "id": "zonguldak-20261122-007",
+      "id": "zonguldak-20261122-008",
       "city": "Zonguldak",
       "date": "2026-11-22",
       "time": "13:00",
@@ -510,11 +544,45 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "zonguldak-20261206-009",
+      "city": "Zonguldak",
+      "date": "2026-12-06",
+      "time": "14:30",
+      "hall": "F.Sporcu Fab.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "C Grubu",
+      "match_no": "3",
+      "home_team": "Zonguldak As Spor Kulübü U18",
+      "away_team": "Zonguldak GSİM Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:59.977023+00:00",
-  "last_success_at": "2026-11-29T14:31:59.977023+00:00",
-  "content_changed_at": "2026-11-29T14:31:59.977023+00:00",
+  "last_attempt_at": "2026-12-04T11:45:39.450874+00:00",
+  "last_success_at": "2026-12-04T11:45:39.450874+00:00",
+  "content_changed_at": "2026-12-04T11:45:39.450874+00:00",
   "volleybox_synced_matches": 7,
-  "volleybox_sync_updated_at": "2026-11-29T17:40:30.239875"
+  "volleybox_sync_updated_at": "2026-12-04T15:00:18.476672"
 }

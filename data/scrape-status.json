@@ -1,11 +1,11 @@
 {
-  "last_attempt_at": "2026-11-29T14:30:55.849854+00:00",
+  "last_attempt_at": "2026-12-04T11:44:12.868140+00:00",
   "last_success_at": "2026-11-29T14:32:04.034833+00:00",
-  "status": "success",
+  "status": "partial",
   "cities": [
     {
       "slug": "adana",
-      "status": "Aktif (16 Maç Mevcut)"
+      "status": "Aktif (20 Maç Mevcut)"
     },
     {
       "slug": "adiyaman",
@@ -13,7 +13,7 @@
     },
     {
       "slug": "afyon",
-      "status": "Aktif (21 Maç Mevcut)"
+      "status": "Aktif (24 Maç Mevcut)"
     },
     {
       "slug": "agri",
@@ -25,7 +25,7 @@
     },
     {
       "slug": "ankara",
-      "status": "Aktif (205 Maç Mevcut)"
+      "status": "Aktif (218 Maç Mevcut)"
     },
     {
       "slug": "antalya",
@@ -37,11 +37,11 @@
     },
     {
       "slug": "aydin",
-      "status": "Aktif (20 Maç Mevcut)"
+      "status": "Aktif (24 Maç Mevcut)"
     },
     {
       "slug": "balikesir",
-      "status": "Aktif (74 Maç Mevcut)"
+      "status": "Aktif (76 Maç Mevcut)"
     },
     {
       "slug": "bilecik",
@@ -65,11 +65,11 @@
     },
     {
       "slug": "bursa",
-      "status": "Aktif (107 Maç Mevcut)"
+      "status": "Aktif (111 Maç Mevcut)"
     },
     {
       "slug": "canakkale",
-      "status": "Aktif (60 Maç Mevcut)"
+      "status": "Aktif (66 Maç Mevcut)"
     },
     {
       "slug": "cankiri",
@@ -81,11 +81,11 @@
     },
     {
       "slug": "denizli",
-      "status": "Aktif (62 Maç Mevcut)"
+      "status": "Aktif (63 Maç Mevcut)"
     },
     {
       "slug": "diyarbakir",
-      "status": "Aktif (22 Maç Mevcut)"
+      "status": "Önbellek: Bağlantı Zaman Aşımı — Aktif (22 Maç Mevcut)"
     },
     {
       "slug": "edirne",
@@ -105,15 +105,15 @@
     },
     {
       "slug": "eskisehir",
-      "status": "Aktif (88 Maç Mevcut)"
+      "status": "Aktif (94 Maç Mevcut)"
     },
     {
       "slug": "gaziantep",
-      "status": "Aktif (39 Maç Mevcut)"
+      "status": "Aktif (43 Maç Mevcut)"
     },
     {
       "slug": "giresun",
-      "status": "Aktif (29 Maç Mevcut)"
+      "status": "Aktif (30 Maç Mevcut)"
     },
     {
       "slug": "gumushane",
@@ -125,7 +125,7 @@
     },
     {
       "slug": "hatay",
-      "status": "Aktif (57 Maç Mevcut)"
+      "status": "Aktif (143 Maç Mevcut)"
     },
     {
       "slug": "isparta",
@@ -133,15 +133,15 @@
     },
     {
       "slug": "mersin",
-      "status": "Aktif (28 Maç Mevcut)"
+      "status": "Aktif (30 Maç Mevcut)"
     },
     {
       "slug": "istanbul",
-      "status": "Aktif (202 Maç Mevcut)"
+      "status": "Aktif (216 Maç Mevcut)"
     },
     {
       "slug": "izmir",
-      "status": "Aktif (264 Maç Mevcut)"
+      "status": "Aktif (267 Maç Mevcut)"
     },
     {
       "slug": "kars",
@@ -169,7 +169,7 @@
     },
     {
       "slug": "konya",
-      "status": "Aktif (42 Maç Mevcut)"
+      "status": "Aktif (49 Maç Mevcut)"
     },
     {
       "slug": "kutahya",
@@ -181,7 +181,7 @@
     },
     {
       "slug": "manisa",
-      "status": "Aktif (45 Maç Mevcut)"
+      "status": "Aktif (49 Maç Mevcut)"
     },
     {
       "slug": "kahramanmaras",
@@ -193,7 +193,7 @@
     },
     {
       "slug": "mugla",
-      "status": "Aktif (49 Maç Mevcut)"
+      "status": "Aktif (60 Maç Mevcut)"
     },
     {
       "slug": "mus",
@@ -209,7 +209,7 @@
     },
     {
       "slug": "ordu",
-      "status": "Aktif (24 Maç Mevcut)"
+      "status": "Aktif (28 Maç Mevcut)"
     },
     {
       "slug": "rize",
@@ -217,7 +217,7 @@
     },
     {
       "slug": "sakarya",
-      "status": "Aktif (32 Maç Mevcut)"
+      "status": "Aktif (92 Maç Mevcut)"
     },
     {
       "slug": "samsun",
@@ -233,11 +233,11 @@
     },
     {
       "slug": "sivas",
-      "status": "Aktif (4 Maç Mevcut)"
+      "status": "Aktif (6 Maç Mevcut)"
     },
     {
       "slug": "tekirdag",
-      "status": "Aktif (94 Maç Mevcut)"
+      "status": "Aktif (119 Maç Mevcut)"
     },
     {
       "slug": "tokat",
@@ -245,7 +245,7 @@
     },
     {
       "slug": "trabzon",
-      "status": "Aktif (14 Maç Mevcut)"
+      "status": "Aktif (16 Maç Mevcut)"
     },
     {
       "slug": "tunceli",
@@ -269,11 +269,11 @@
     },
     {
       "slug": "zonguldak",
-      "status": "Aktif (7 Maç Mevcut)"
+      "status": "Aktif (9 Maç Mevcut)"
     },
     {
       "slug": "aksaray",
-      "status": "Aktif (42 Maç Mevcut)"
+      "status": "Aktif (51 Maç Mevcut)"
     },
     {
       "slug": "bayburt",
@@ -313,7 +313,7 @@
     },
     {
       "slug": "karabuk",
-      "status": "Fikstür Açıklanmadı"
+      "status": "Aktif (6 Maç Mevcut)"
     },
     {
       "slug": "kilis",

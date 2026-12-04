@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:31:08.304672",
+  "updated_at": "2026-12-04T14:44:24.718123",
   "city": "Bilecik",
   "slug": "bilecik",
   "title": "TVF Bilecik Genç & Yıldız Kızlar Süper Lig",
@@ -562,8 +562,8 @@
         "url": "https://women.volleybox.net/tr/lefke-akademi-spor-kulubu-u18-sogut-spor-u18-c406659",
         "host_name": "Lefke Akademi Spor Kulübü U18",
         "guest_name": "Söğüt Spor U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-11-28",
         "vb_time": "13:00",
         "vb_hall": "Osmaneli Spor Salonu",
@@ -607,8 +607,8 @@
         "url": "https://women.volleybox.net/tr/bozuyuk-belediyesi-egitim-spor-kulubu-u18-bayrkoy-spor-kulubu-u18-c406660",
         "host_name": "Bozüyük Belediyesi Eğitim Spor Kulübü U18",
         "guest_name": "Bayırköy Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-28",
         "vb_time": "16:00",
         "vb_hall": "Bozüyük Merkez Spor Salonu",
@@ -953,9 +953,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:08.324060+00:00",
-  "last_success_at": "2026-11-29T14:31:08.324060+00:00",
-  "content_changed_at": "2026-11-29T14:31:08.324060+00:00",
+  "last_attempt_at": "2026-12-04T11:44:24.740167+00:00",
+  "last_success_at": "2026-12-04T11:44:24.740167+00:00",
+  "content_changed_at": "2026-12-04T11:44:24.740167+00:00",
   "volleybox_synced_matches": 20,
-  "volleybox_sync_updated_at": "2026-11-29T17:39:27.319021"
+  "volleybox_sync_updated_at": "2026-12-04T14:58:18.171329"
 }

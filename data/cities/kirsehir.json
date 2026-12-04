@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:31:29.799173",
+  "updated_at": "2026-12-04T14:45:06.914800",
   "city": "Kırşehir",
   "slug": "kirsehir",
   "title": "TVF Kırşehir Genç & Yıldız Kızlar Süper Lig",
@@ -204,8 +204,8 @@
         "url": "https://women.volleybox.net/tr/krsehir-genclik-spor-kulubu-u18-krsehir-sehit-omer-halisdemir-spor-kulubu-u18-c401457",
         "host_name": "Kırşehir Gençlik Spor Kulübü U18",
         "guest_name": "Kırşehir Şehit Ömer Halisdemir Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "1 - 3",
+        "has_score": true,
         "vb_date": "2026-11-28",
         "vb_time": "10:00",
         "vb_hall": "Kırşehir Spor Salonu",
@@ -249,8 +249,8 @@
         "url": "https://women.volleybox.net/tr/lgim-spor-kulubu-u18-kzkozu-spor-kulubu-u18-c401458",
         "host_name": "İlgim Spor Kulübü U18",
         "guest_name": "Kızıközü Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-11-28",
         "vb_time": "11:30",
         "vb_hall": "Kırşehir Spor Salonu",
@@ -1770,9 +1770,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:29.809317+00:00",
-  "last_success_at": "2026-11-29T14:31:29.809317+00:00",
-  "content_changed_at": "2026-11-29T14:31:29.809317+00:00",
+  "last_attempt_at": "2026-12-04T11:45:07.004387+00:00",
+  "last_success_at": "2026-12-04T11:45:07.004387+00:00",
+  "content_changed_at": "2026-12-04T11:45:07.004387+00:00",
   "volleybox_synced_matches": 36,
-  "volleybox_sync_updated_at": "2026-11-29T17:40:03.422101"
+  "volleybox_sync_updated_at": "2026-12-04T14:59:25.657590"
 }

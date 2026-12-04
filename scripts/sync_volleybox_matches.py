@@ -331,8 +331,8 @@ def get_ascii_ca_bundle() -> Optional[str]:
     return None
 
 
-def get_cffi_client(target: str = "safari17_0"):
-    ca_bundle = get_ascii_ca_bundle()
+def get_cffi_client(target: str = "safari17_0", use_ca_bundle: bool = True):
+    ca_bundle = get_ascii_ca_bundle() if use_ca_bundle else None
     kwargs = {"impersonate": target}
     if ca_bundle:
         kwargs["verify"] = ca_bundle
@@ -354,17 +354,20 @@ def fetch_volleybox_tournament_matches(tournament_url: str) -> List[Dict[str, An
         if HAS_CURL_CFFI:
             resp = None
             last_err = None
-            for imp in ["safari17_0", "chrome124", "safari15_5", "chrome120"]:
-                try:
-                    if client:
-                        client.close()
-                    client = get_cffi_client(imp)
-                    resp = client.get(matches_url, timeout=15.0)
-                    if resp.status_code == 200:
-                        break
-                except Exception as ex:
-                    last_err = ex
-                    continue
+            for use_ca in (False, True):
+                for imp in ["safari17_0", "chrome124", "safari15_5", "chrome120"]:
+                    try:
+                        if client:
+                            client.close()
+                        client = get_cffi_client(imp, use_ca_bundle=use_ca)
+                        resp = client.get(matches_url, timeout=15.0)
+                        if resp.status_code == 200:
+                            break
+                    except Exception as ex:
+                        last_err = ex
+                        continue
+                if resp is not None and resp.status_code == 200:
+                    break
             if resp is None:
                 if last_err:
                     print(f"  [UYARI] Volleybox curl_cffi bağlantı hatası ({tournament_url.split('/')[-1]}): {last_err}")

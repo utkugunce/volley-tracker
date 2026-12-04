@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-29T17:31:31.612357",
+  "updated_at": "2026-12-04T14:45:11.211730",
   "city": "Manisa",
   "slug": "manisa",
   "title": "TVF Manisa Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 45,
+  "total_matches": 49,
   "source": "https://manisa.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -48,23 +48,23 @@
       {
         "rank": 2,
         "team": "Salihli Değerli Zamanlar Spor Kulübü U18",
-        "played": 6,
-        "won": 4,
+        "played": 7,
+        "won": 5,
         "lost": 2,
-        "points": 12,
-        "sets_won": 12,
-        "sets_lost": 6,
+        "points": 15,
+        "sets_won": 15,
+        "sets_lost": 7,
         "form": []
       },
       {
         "rank": 3,
         "team": "Akhisar İlçe Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 3,
-        "lost": 3,
+        "lost": 4,
         "points": 9,
-        "sets_won": 9,
-        "sets_lost": 9,
+        "sets_won": 10,
+        "sets_lost": 12,
         "form": []
       },
       {
@@ -105,67 +105,67 @@
       {
         "rank": 1,
         "team": "Turgutlu Belediyespor U18",
-        "played": 8,
-        "won": 8,
+        "played": 9,
+        "won": 9,
         "lost": 0,
-        "points": 23,
-        "sets_won": 24,
+        "points": 26,
+        "sets_won": 27,
         "sets_lost": 3,
         "form": []
       },
       {
         "rank": 2,
         "team": "Akhisargücü Spor Kulübü U18",
-        "played": 8,
-        "won": 6,
+        "played": 9,
+        "won": 7,
         "lost": 2,
-        "points": 19,
-        "sets_won": 20,
+        "points": 22,
+        "sets_won": 23,
         "sets_lost": 7,
         "form": []
       },
       {
         "rank": 3,
         "team": "Yunusemre Belediyespor U18",
-        "played": 8,
+        "played": 9,
         "won": 6,
-        "lost": 2,
+        "lost": 3,
         "points": 18,
         "sets_won": 18,
-        "sets_lost": 7,
+        "sets_lost": 10,
         "form": []
       },
       {
         "rank": 4,
         "team": "Soma Belediye Spor Kulübü U18",
-        "played": 8,
-        "won": 3,
+        "played": 9,
+        "won": 4,
         "lost": 5,
-        "points": 9,
-        "sets_won": 12,
+        "points": 12,
+        "sets_won": 15,
         "sets_lost": 15,
         "form": []
       },
       {
         "rank": 5,
         "team": "Sarıgöl Akademi Spor Kulübü U18",
-        "played": 8,
+        "played": 9,
         "won": 1,
-        "lost": 7,
+        "lost": 8,
         "points": 3,
         "sets_won": 3,
-        "sets_lost": 21,
+        "sets_lost": 24,
         "form": []
       },
       {
         "rank": 6,
         "team": "Soma İlçe Spor Kulübü U18",
-        "played": 8,
+        "played": 9,
         "won": 0,
-        "lost": 8,
+        "lost": 9,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 24,
+        "sets_lost": 27,
         "form": []
       }
     ]
@@ -948,11 +948,16 @@
       "match_no": "19",
       "home_team": "Akhisar İlçe Spor Kulübü U18",
       "away_team": "Salihli Değerli Zamanlar Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "25-13",
+        "18-25",
+        "21-25",
+        "21-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423783",
@@ -977,7 +982,41 @@
       }
     },
     {
-      "id": "manisa-20261006-019",
+      "id": "manisa-20261208-019",
+      "city": "Manisa",
+      "date": "2026-12-08",
+      "time": "19:00",
+      "hall": "Akhisar S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "20",
+      "home_team": "Akhisar İlçe Spor Kulübü U18",
+      "away_team": "Değerli Zamanlar Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "manisa-20261006-020",
       "city": "Manisa",
       "date": "2026-10-06",
       "time": "19:00",
@@ -1022,7 +1061,7 @@
       }
     },
     {
-      "id": "manisa-20261006-020",
+      "id": "manisa-20261006-021",
       "city": "Manisa",
       "date": "2026-10-06",
       "time": "20:30",
@@ -1067,7 +1106,7 @@
       }
     },
     {
-      "id": "manisa-20261007-021",
+      "id": "manisa-20261007-022",
       "city": "Manisa",
       "date": "2026-10-07",
       "time": "18:30",
@@ -1112,7 +1151,7 @@
       }
     },
     {
-      "id": "manisa-20261013-022",
+      "id": "manisa-20261013-023",
       "city": "Manisa",
       "date": "2026-10-13",
       "time": "18:30",
@@ -1159,7 +1198,7 @@
       }
     },
     {
-      "id": "manisa-20261013-023",
+      "id": "manisa-20261013-024",
       "city": "Manisa",
       "date": "2026-10-13",
       "time": "18:30",
@@ -1204,7 +1243,7 @@
       }
     },
     {
-      "id": "manisa-20261014-024",
+      "id": "manisa-20261014-025",
       "city": "Manisa",
       "date": "2026-10-14",
       "time": "19:00",
@@ -1249,7 +1288,7 @@
       }
     },
     {
-      "id": "manisa-20261020-025",
+      "id": "manisa-20261020-026",
       "city": "Manisa",
       "date": "2026-10-20",
       "time": "18:30",
@@ -1295,7 +1334,7 @@
       }
     },
     {
-      "id": "manisa-20261020-026",
+      "id": "manisa-20261020-027",
       "city": "Manisa",
       "date": "2026-10-20",
       "time": "20:30",
@@ -1340,7 +1379,7 @@
       }
     },
     {
-      "id": "manisa-20261021-027",
+      "id": "manisa-20261021-028",
       "city": "Manisa",
       "date": "2026-10-21",
       "time": "18:30",
@@ -1385,7 +1424,7 @@
       }
     },
     {
-      "id": "manisa-20261027-028",
+      "id": "manisa-20261027-029",
       "city": "Manisa",
       "date": "2026-10-27",
       "time": "19:00",
@@ -1430,7 +1469,7 @@
       }
     },
     {
-      "id": "manisa-20261027-029",
+      "id": "manisa-20261027-030",
       "city": "Manisa",
       "date": "2026-10-27",
       "time": "19:00",
@@ -1475,7 +1514,7 @@
       }
     },
     {
-      "id": "manisa-20261103-030",
+      "id": "manisa-20261103-031",
       "city": "Manisa",
       "date": "2026-11-03",
       "time": "19:00",
@@ -1521,7 +1560,7 @@
       }
     },
     {
-      "id": "manisa-20261103-031",
+      "id": "manisa-20261103-032",
       "city": "Manisa",
       "date": "2026-11-03",
       "time": "19:30",
@@ -1566,7 +1605,7 @@
       }
     },
     {
-      "id": "manisa-20261105-032",
+      "id": "manisa-20261105-033",
       "city": "Manisa",
       "date": "2026-11-05",
       "time": "20:30",
@@ -1611,7 +1650,7 @@
       }
     },
     {
-      "id": "manisa-20261111-033",
+      "id": "manisa-20261111-034",
       "city": "Manisa",
       "date": "2026-11-11",
       "time": "21:00",
@@ -1656,7 +1695,7 @@
       }
     },
     {
-      "id": "manisa-20261112-034",
+      "id": "manisa-20261112-035",
       "city": "Manisa",
       "date": "2026-11-12",
       "time": "18:00",
@@ -1702,7 +1741,7 @@
       }
     },
     {
-      "id": "manisa-20261112-035",
+      "id": "manisa-20261112-036",
       "city": "Manisa",
       "date": "2026-11-12",
       "time": "20:30",
@@ -1747,7 +1786,7 @@
       }
     },
     {
-      "id": "manisa-20261116-036",
+      "id": "manisa-20261116-037",
       "city": "Manisa",
       "date": "2026-11-16",
       "time": "15:00",
@@ -1792,7 +1831,7 @@
       }
     },
     {
-      "id": "manisa-20261117-037",
+      "id": "manisa-20261117-038",
       "city": "Manisa",
       "date": "2026-11-17",
       "time": "15:00",
@@ -1837,7 +1876,7 @@
       }
     },
     {
-      "id": "manisa-20261117-038",
+      "id": "manisa-20261117-039",
       "city": "Manisa",
       "date": "2026-11-17",
       "time": "17:00",
@@ -1883,7 +1922,7 @@
       }
     },
     {
-      "id": "manisa-20261119-039",
+      "id": "manisa-20261119-040",
       "city": "Manisa",
       "date": "2026-11-19",
       "time": "15:00",
@@ -1928,7 +1967,7 @@
       }
     },
     {
-      "id": "manisa-20261124-040",
+      "id": "manisa-20261124-041",
       "city": "Manisa",
       "date": "2026-11-24",
       "time": "19:00",
@@ -1973,7 +2012,7 @@
       }
     },
     {
-      "id": "manisa-20261124-041",
+      "id": "manisa-20261124-042",
       "city": "Manisa",
       "date": "2026-11-24",
       "time": "19:00",
@@ -2018,7 +2057,7 @@
       }
     },
     {
-      "id": "manisa-20261124-042",
+      "id": "manisa-20261124-043",
       "city": "Manisa",
       "date": "2026-11-24",
       "time": "19:00",
@@ -2063,7 +2102,7 @@
       }
     },
     {
-      "id": "manisa-20261201-043",
+      "id": "manisa-20261201-044",
       "city": "Manisa",
       "date": "2026-12-01",
       "time": "19:00",
@@ -2075,11 +2114,15 @@
       "match_no": "25",
       "home_team": "Yunusemre Belediyespor U18",
       "away_team": "Akhisargücü Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "22-25",
+        "16-25",
+        "17-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423784",
@@ -2104,7 +2147,7 @@
       }
     },
     {
-      "id": "manisa-20261201-044",
+      "id": "manisa-20261201-045",
       "city": "Manisa",
       "date": "2026-12-01",
       "time": "19:00",
@@ -2116,11 +2159,15 @@
       "match_no": "26",
       "home_team": "Sarıgöl Akademi Spor Kulübü U18",
       "away_team": "Turgutlu Belediyespor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "7-25",
+        "13-25",
+        "17-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423786",
@@ -2145,7 +2192,7 @@
       }
     },
     {
-      "id": "manisa-20261201-045",
+      "id": "manisa-20261201-046",
       "city": "Manisa",
       "date": "2026-12-01",
       "time": "19:00",
@@ -2157,11 +2204,15 @@
       "match_no": "27",
       "home_team": "Soma İlçe Spor Kulübü U18",
       "away_team": "Soma Belediye Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "22-25",
+        "7-25",
+        "10-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423785",
@@ -2184,11 +2235,113 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "manisa-20261208-047",
+      "city": "Manisa",
+      "date": "2026-12-08",
+      "time": "19:00",
+      "hall": "Vali Muzaffer Ecemiş S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "28",
+      "home_team": "Soma İlçe Spor Kulübü U18",
+      "away_team": "Sarıgöl Akademi Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "manisa-20261208-048",
+      "city": "Manisa",
+      "date": "2026-12-08",
+      "time": "20:30",
+      "hall": "Vali Muzaffer Ecemiş S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "29",
+      "home_team": "Soma Belediye Spor Kulübü U18",
+      "away_team": "Akhisargücü Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "manisa-20261209-049",
+      "city": "Manisa",
+      "date": "2026-12-09",
+      "time": "20:30",
+      "hall": "M.F.Zeyrek S.Kompleksi",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "30",
+      "home_team": "Turgutlu Belediyespor U18",
+      "away_team": "Yunusemre Belediyespor U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:31.625498+00:00",
-  "last_success_at": "2026-11-29T14:31:31.625498+00:00",
-  "content_changed_at": "2026-11-29T14:31:31.625498+00:00",
+  "last_attempt_at": "2026-12-04T11:45:11.233264+00:00",
+  "last_success_at": "2026-12-04T11:45:11.233264+00:00",
+  "content_changed_at": "2026-12-04T11:45:11.233264+00:00",
   "volleybox_synced_matches": 45,
-  "volleybox_sync_updated_at": "2026-11-29T17:40:21.013761"
+  "volleybox_sync_updated_at": "2026-12-04T14:59:58.078960"
 }

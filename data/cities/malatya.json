@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:31:34.145583",
+  "updated_at": "2026-12-04T14:45:14.727677",
   "city": "Malatya",
   "slug": "malatya",
   "title": "TVF Malatya Genç & Yıldız Kızlar Süper Lig",
@@ -22,7 +22,8 @@
     ],
     "halls": [
       "Tümü",
-      "Malatya Merkez Spor Salonu"
+      "Malatya Merkez Spor Salonu",
+      "Orduzu Spor Salonu"
     ]
   },
   "standings": {
@@ -30,38 +31,49 @@
       {
         "rank": 1,
         "team": "Malatya Voleybol Kulübü U18",
-        "played": 7,
-        "won": 7,
+        "played": 8,
+        "won": 8,
         "lost": 0,
-        "points": 21,
-        "sets_won": 21,
+        "points": 24,
+        "sets_won": 24,
         "sets_lost": 1,
         "form": []
       },
       {
         "rank": 2,
         "team": "Malatya Voleybol Kulübü - B U18",
-        "played": 9,
+        "played": 10,
         "won": 7,
-        "lost": 2,
+        "lost": 3,
         "points": 21,
         "sets_won": 21,
-        "sets_lost": 7,
+        "sets_lost": 10,
         "form": []
       },
       {
         "rank": 3,
         "team": "Nicer Hotel Voleybol Kulübü U18",
-        "played": 7,
-        "won": 5,
+        "played": 8,
+        "won": 6,
         "lost": 2,
-        "points": 15,
-        "sets_won": 16,
+        "points": 18,
+        "sets_won": 19,
         "sets_lost": 7,
         "form": []
       },
       {
         "rank": 4,
+        "team": "Malatya Gençlik Ve Spor Kulübü - B U18",
+        "played": 10,
+        "won": 4,
+        "lost": 6,
+        "points": 13,
+        "sets_won": 15,
+        "sets_lost": 19,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Malatya Gençlik Ve Spor Kulübü U18",
         "played": 8,
         "won": 4,
@@ -72,25 +84,14 @@
         "form": []
       },
       {
-        "rank": 5,
-        "team": "Malatya Gençlik Ve Spor Kulübü - B U18",
-        "played": 9,
-        "won": 3,
-        "lost": 6,
-        "points": 10,
-        "sets_won": 12,
-        "sets_lost": 18,
-        "form": []
-      },
-      {
         "rank": 6,
         "team": "91000 Dev Spor U18",
-        "played": 4,
+        "played": 5,
         "won": 3,
-        "lost": 1,
+        "lost": 2,
         "points": 9,
         "sets_won": 10,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "form": []
       },
       {
@@ -107,12 +108,12 @@
       {
         "rank": 8,
         "team": "Maldia Spor Kulübü U18",
-        "played": 8,
+        "played": 9,
         "won": 0,
-        "lost": 8,
+        "lost": 9,
         "points": 0,
-        "sets_won": 1,
-        "sets_lost": 24,
+        "sets_won": 2,
+        "sets_lost": 27,
         "form": []
       }
     ]
@@ -1321,8 +1322,8 @@
         "url": "https://women.volleybox.net/tr/maldia-spor-kulubu-u18-91000-dev-spor-u18-c420397",
         "host_name": "Maldia Spor Kulübü - B U18",
         "guest_name": "91000 Dev Spor U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-11-28",
         "vb_time": "10:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
@@ -1366,8 +1367,8 @@
         "url": "https://women.volleybox.net/tr/maldia-spor-kulubu-u18-malatya-voleybol-kulubu-b-u18-c420398",
         "host_name": "Maldia Spor Kulübü U18",
         "guest_name": "Malatya Voleybol Kulübü - B U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-11-28",
         "vb_time": "12:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
@@ -1413,8 +1414,8 @@
         "url": "https://women.volleybox.net/tr/malatya-genclik-ve-spor-kulubu-u18-malatya-genclik-ve-spor-kulubu-b-u18-c420399",
         "host_name": "Malatya Gençlik Ve Spor Kulübü U18",
         "guest_name": "Malatya Gençlik Ve Spor Kulübü - B U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 2",
+        "has_score": true,
         "vb_date": "2026-11-28",
         "vb_time": "14:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
@@ -1443,11 +1444,15 @@
       "match_no": "32",
       "home_team": "Malatya Voleybol Kulübü - B U18",
       "away_team": "Nicer Hotel Voleybol Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "15-25",
+        "17-25",
+        "22-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420400",
@@ -1484,11 +1489,15 @@
       "match_no": "33",
       "home_team": "91000 Dev Spor U18",
       "away_team": "Malatya Voleybol Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "22-25",
+        "18-25",
+        "21-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420401",
@@ -1525,11 +1534,16 @@
       "match_no": "34",
       "home_team": "Malatya Gençlik Ve Spor Kulübü - B U18",
       "away_team": "Maldia Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "20-25",
+        "25-13",
+        "25-17",
+        "25-13"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420402",
@@ -1554,11 +1568,11 @@
       }
     },
     {
-      "id": "malatya-20261205-033",
+      "id": "malatya-20261206-033",
       "city": "Malatya",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "time": "10:00",
-      "hall": "Malatya Merkez Spor Salonu",
+      "hall": "Orduzu Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
@@ -1583,23 +1597,23 @@
         "vb_time": "10:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
+          "has_diff": true,
+          "date_diff": true,
           "time_diff": false,
-          "hall_diff": false,
+          "hall_diff": true,
           "vb_date": "2026-12-05",
           "vb_time": "10:00",
           "vb_hall": "Malatya Merkez Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-06 / VB: 2026-12-05) | Salon Değişti (TVF: Orduzu Spor Salonu / VB: Malatya Merkez Spor Salonu)"
         }
       }
     },
     {
-      "id": "malatya-20261205-034",
+      "id": "malatya-20261206-034",
       "city": "Malatya",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "time": "12:00",
-      "hall": "Malatya Merkez Spor Salonu",
+      "hall": "Orduzu Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
@@ -1624,23 +1638,23 @@
         "vb_time": "12:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
+          "has_diff": true,
+          "date_diff": true,
           "time_diff": false,
-          "hall_diff": false,
+          "hall_diff": true,
           "vb_date": "2026-12-05",
           "vb_time": "12:00",
           "vb_hall": "Malatya Merkez Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-06 / VB: 2026-12-05) | Salon Değişti (TVF: Orduzu Spor Salonu / VB: Malatya Merkez Spor Salonu)"
         }
       }
     },
     {
-      "id": "malatya-20261205-035",
+      "id": "malatya-20261206-035",
       "city": "Malatya",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "time": "14:00",
-      "hall": "Malatya Merkez Spor Salonu",
+      "hall": "Orduzu Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
@@ -1665,14 +1679,14 @@
         "vb_time": "14:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
+          "has_diff": true,
+          "date_diff": true,
           "time_diff": false,
-          "hall_diff": false,
+          "hall_diff": true,
           "vb_date": "2026-12-05",
           "vb_time": "14:00",
           "vb_hall": "Malatya Merkez Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-06 / VB: 2026-12-05) | Salon Değişti (TVF: Orduzu Spor Salonu / VB: Malatya Merkez Spor Salonu)"
         }
       }
     },
@@ -1800,7 +1814,48 @@
       }
     },
     {
-      "id": "malatya-20261212-039",
+      "id": "malatya-20261210-039",
+      "city": "Malatya",
+      "date": "2026-12-10",
+      "time": "20:00",
+      "hall": "Malatya Merkez Spor Salonu",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "41",
+      "home_team": "Maldia Spor Kulübü - B U18",
+      "away_team": "Nicer Hotel Voleybol Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "420426",
+        "url": "https://women.volleybox.net/tr/maldia-spor-kulubu-u18-nicer-hotel-voleybol-kulubu-u18-c420426",
+        "host_name": "Maldia Spor Kulübü - B U18",
+        "guest_name": "Nicer Hotel Voleybol Kulübü U18",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-08",
+        "vb_time": "22:00",
+        "vb_hall": "Malatya Merkez Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2027-01-08",
+          "vb_time": "22:00",
+          "vb_hall": "Malatya Merkez Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2026-12-10 / VB: 2027-01-08) | Saat Değişti (TVF: 20:00 / VB: 22:00)"
+        }
+      }
+    },
+    {
+      "id": "malatya-20261212-040",
       "city": "Malatya",
       "date": "2026-12-12",
       "time": "10:00",
@@ -1809,7 +1864,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "41",
+      "match_no": "42",
       "home_team": "Maldia Spor Kulübü U18",
       "away_team": "Malatya Voleybol Kulübü U18",
       "score": "- : -",
@@ -1841,7 +1896,7 @@
       }
     },
     {
-      "id": "malatya-20261212-040",
+      "id": "malatya-20261212-041",
       "city": "Malatya",
       "date": "2026-12-12",
       "time": "12:00",
@@ -1850,7 +1905,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "42",
+      "match_no": "43",
       "home_team": "Malatya Voleybol Kulübü - B U18",
       "away_team": "91000 Dev Spor U18",
       "score": "- : -",
@@ -1882,16 +1937,16 @@
       }
     },
     {
-      "id": "malatya-20261214-041",
+      "id": "malatya-20261215-042",
       "city": "Malatya",
-      "date": "2026-12-14",
-      "time": "10:00",
+      "date": "2026-12-15",
+      "time": "18:00",
       "hall": "Malatya Merkez Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "43",
+      "match_no": "44",
       "home_team": "Nicer Hotel Voleybol Kulübü U18",
       "away_team": "Malatya Voleybol Kulübü - B U18",
       "score": "- : -",
@@ -1911,28 +1966,28 @@
         "vb_time": "10:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-14",
           "vb_time": "10:00",
           "vb_hall": "Malatya Merkez Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-15 / VB: 2026-12-14) | Saat Değişti (TVF: 18:00 / VB: 10:00)"
         }
       }
     },
     {
-      "id": "malatya-20261214-042",
+      "id": "malatya-20261215-043",
       "city": "Malatya",
-      "date": "2026-12-14",
-      "time": "12:00",
+      "date": "2026-12-15",
+      "time": "20:00",
       "hall": "Malatya Merkez Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "44",
+      "match_no": "45",
       "home_team": "Malatya Voleybol Kulübü U18",
       "away_team": "91000 Dev Spor U18",
       "score": "- : -",
@@ -1952,28 +2007,28 @@
         "vb_time": "12:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-14",
           "vb_time": "12:00",
           "vb_hall": "Malatya Merkez Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-15 / VB: 2026-12-14) | Saat Değişti (TVF: 20:00 / VB: 12:00)"
         }
       }
     },
     {
-      "id": "malatya-20261217-043",
+      "id": "malatya-20261217-044",
       "city": "Malatya",
       "date": "2026-12-17",
-      "time": "20:00",
+      "time": "18:00",
       "hall": "Malatya Merkez Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "45",
+      "match_no": "46",
       "home_team": "Malatya Gençlik Ve Spor Kulübü - B U18",
       "away_team": "91000 Dev Spor U18",
       "score": "- : -",
@@ -1993,28 +2048,28 @@
         "vb_time": "20:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-17",
           "vb_time": "20:00",
           "vb_hall": "Malatya Merkez Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 18:00 / VB: 20:00)"
         }
       }
     },
     {
-      "id": "malatya-20261221-044",
+      "id": "malatya-20261217-045",
       "city": "Malatya",
-      "date": "2026-12-21",
-      "time": "10:00",
+      "date": "2026-12-17",
+      "time": "20:00",
       "hall": "Malatya Merkez Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "46",
+      "match_no": "47",
       "home_team": "Malatya Gençlik Ve Spor Kulübü U18",
       "away_team": "Nicer Hotel Voleybol Kulübü U18",
       "score": "- : -",
@@ -2034,28 +2089,28 @@
         "vb_time": "10:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-21",
           "vb_time": "10:00",
           "vb_hall": "Malatya Merkez Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-17 / VB: 2026-12-21) | Saat Değişti (TVF: 20:00 / VB: 10:00)"
         }
       }
     },
     {
-      "id": "malatya-20270105-045",
+      "id": "malatya-20261219-046",
       "city": "Malatya",
-      "date": "2027-01-05",
-      "time": "18:00",
+      "date": "2026-12-19",
+      "time": "10:00",
       "hall": "Malatya Merkez Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "47",
+      "match_no": "48",
       "home_team": "Maldia Spor Kulübü - B U18",
       "away_team": "Malatya Voleybol Kulübü U18",
       "score": "- : -",
@@ -2075,28 +2130,28 @@
         "vb_time": "18:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-05",
           "vb_time": "18:00",
           "vb_hall": "Malatya Merkez Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-19 / VB: 2027-01-05) | Saat Değişti (TVF: 10:00 / VB: 18:00)"
         }
       }
     },
     {
-      "id": "malatya-20270105-046",
+      "id": "malatya-20261219-047",
       "city": "Malatya",
-      "date": "2027-01-05",
-      "time": "20:00",
+      "date": "2026-12-19",
+      "time": "12:00",
       "hall": "Malatya Merkez Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "48",
+      "match_no": "49",
       "home_team": "Malatya Gençlik Ve Spor Kulübü - B U18",
       "away_team": "Nicer Hotel Voleybol Kulübü U18",
       "score": "- : -",
@@ -2116,28 +2171,28 @@
         "vb_time": "20:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-05",
           "vb_time": "20:00",
           "vb_hall": "Malatya Merkez Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-19 / VB: 2027-01-05) | Saat Değişti (TVF: 12:00 / VB: 20:00)"
         }
       }
     },
     {
-      "id": "malatya-20270105-047",
+      "id": "malatya-20261219-048",
       "city": "Malatya",
-      "date": "2027-01-05",
-      "time": "22:00",
+      "date": "2026-12-19",
+      "time": "14:00",
       "hall": "Malatya Merkez Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "49",
+      "match_no": "50",
       "home_team": "91000 Dev Spor U18",
       "away_team": "Malatya Gençlik Ve Spor Kulübü U18",
       "score": "- : -",
@@ -2157,28 +2212,28 @@
         "vb_time": "22:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-05",
           "vb_time": "22:00",
           "vb_hall": "Malatya Merkez Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-19 / VB: 2027-01-05) | Saat Değişti (TVF: 14:00 / VB: 22:00)"
         }
       }
     },
     {
-      "id": "malatya-20270106-048",
+      "id": "malatya-20261222-049",
       "city": "Malatya",
-      "date": "2027-01-06",
+      "date": "2026-12-22",
       "time": "18:00",
       "hall": "Malatya Merkez Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "50",
+      "match_no": "51",
       "home_team": "Malatya Gençlik Ve Spor Kulübü - B U18",
       "away_team": "Malatya Voleybol Kulübü - B U18",
       "score": "- : -",
@@ -2198,28 +2253,28 @@
         "vb_time": "18:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
+          "has_diff": true,
+          "date_diff": true,
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-06",
           "vb_time": "18:00",
           "vb_hall": "Malatya Merkez Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-22 / VB: 2027-01-06)"
         }
       }
     },
     {
-      "id": "malatya-20270106-049",
+      "id": "malatya-20261222-050",
       "city": "Malatya",
-      "date": "2027-01-06",
+      "date": "2026-12-22",
       "time": "20:00",
       "hall": "Malatya Merkez Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "51",
+      "match_no": "52",
       "home_team": "Maldia Spor Kulübü - B U18",
       "away_team": "Malatya Gençlik Ve Spor Kulübü U18",
       "score": "- : -",
@@ -2239,28 +2294,28 @@
         "vb_time": "20:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
+          "has_diff": true,
+          "date_diff": true,
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-06",
           "vb_time": "20:00",
           "vb_hall": "Malatya Merkez Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-22 / VB: 2027-01-06)"
         }
       }
     },
     {
-      "id": "malatya-20270106-050",
+      "id": "malatya-20261224-051",
       "city": "Malatya",
-      "date": "2027-01-06",
-      "time": "22:00",
+      "date": "2026-12-24",
+      "time": "18:00",
       "hall": "Malatya Merkez Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "52",
+      "match_no": "53",
       "home_team": "91000 Dev Spor U18",
       "away_team": "Maldia Spor Kulübü U18",
       "score": "- : -",
@@ -2280,28 +2335,28 @@
         "vb_time": "22:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-06",
           "vb_time": "22:00",
           "vb_hall": "Malatya Merkez Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-24 / VB: 2027-01-06) | Saat Değişti (TVF: 18:00 / VB: 22:00)"
         }
       }
     },
     {
-      "id": "malatya-20270107-051",
+      "id": "malatya-20261224-052",
       "city": "Malatya",
-      "date": "2027-01-07",
-      "time": "18:00",
+      "date": "2026-12-24",
+      "time": "20:00",
       "hall": "Malatya Merkez Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "53",
+      "match_no": "54",
       "home_team": "Malatya Gençlik Ve Spor Kulübü U18",
       "away_team": "Malatya Voleybol Kulübü U18",
       "score": "- : -",
@@ -2321,28 +2376,28 @@
         "vb_time": "18:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-07",
           "vb_time": "18:00",
           "vb_hall": "Malatya Merkez Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-24 / VB: 2027-01-07) | Saat Değişti (TVF: 20:00 / VB: 18:00)"
         }
       }
     },
     {
-      "id": "malatya-20270107-052",
+      "id": "malatya-20261226-053",
       "city": "Malatya",
-      "date": "2027-01-07",
-      "time": "20:00",
+      "date": "2026-12-26",
+      "time": "10:00",
       "hall": "Malatya Merkez Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "54",
+      "match_no": "55",
       "home_team": "Maldia Spor Kulübü U18",
       "away_team": "Maldia Spor Kulübü - B U18",
       "score": "- : -",
@@ -2362,28 +2417,28 @@
         "vb_time": "20:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-07",
           "vb_time": "20:00",
           "vb_hall": "Malatya Merkez Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-26 / VB: 2027-01-07) | Saat Değişti (TVF: 10:00 / VB: 20:00)"
         }
       }
     },
     {
-      "id": "malatya-20270107-053",
+      "id": "malatya-20261226-054",
       "city": "Malatya",
-      "date": "2027-01-07",
-      "time": "22:00",
+      "date": "2026-12-26",
+      "time": "12:00",
       "hall": "Malatya Merkez Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "55",
+      "match_no": "56",
       "home_team": "Nicer Hotel Voleybol Kulübü U18",
       "away_team": "91000 Dev Spor U18",
       "score": "- : -",
@@ -2403,28 +2458,28 @@
         "vb_time": "22:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-07",
           "vb_time": "22:00",
           "vb_hall": "Malatya Merkez Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-26 / VB: 2027-01-07) | Saat Değişti (TVF: 12:00 / VB: 22:00)"
         }
       }
     },
     {
-      "id": "malatya-20270108-054",
+      "id": "malatya-20261229-055",
       "city": "Malatya",
-      "date": "2027-01-08",
+      "date": "2026-12-29",
       "time": "18:00",
       "hall": "Malatya Merkez Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "56",
+      "match_no": "57",
       "home_team": "Malatya Voleybol Kulübü U18",
       "away_team": "Maldia Spor Kulübü U18",
       "score": "- : -",
@@ -2444,28 +2499,28 @@
         "vb_time": "18:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
+          "has_diff": true,
+          "date_diff": true,
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-08",
           "vb_time": "18:00",
           "vb_hall": "Malatya Merkez Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-29 / VB: 2027-01-08)"
         }
       }
     },
     {
-      "id": "malatya-20270108-055",
+      "id": "malatya-20261229-056",
       "city": "Malatya",
-      "date": "2027-01-08",
+      "date": "2026-12-29",
       "time": "20:00",
       "hall": "Malatya Merkez Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "57",
+      "match_no": "58",
       "home_team": "91000 Dev Spor U18",
       "away_team": "Malatya Voleybol Kulübü - B U18",
       "score": "- : -",
@@ -2485,62 +2540,21 @@
         "vb_time": "20:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
+          "has_diff": true,
+          "date_diff": true,
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-08",
           "vb_time": "20:00",
           "vb_hall": "Malatya Merkez Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "malatya-20270108-056",
-      "city": "Malatya",
-      "date": "2027-01-08",
-      "time": "22:00",
-      "hall": "Malatya Merkez Spor Salonu",
-      "category": "Genç Kızlar 1. Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "1. Grup",
-      "match_no": "58",
-      "home_team": "Maldia Spor Kulübü - B U18",
-      "away_team": "Nicer Hotel Voleybol Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "420426",
-        "url": "https://women.volleybox.net/tr/maldia-spor-kulubu-u18-nicer-hotel-voleybol-kulubu-u18-c420426",
-        "host_name": "Maldia Spor Kulübü - B U18",
-        "guest_name": "Nicer Hotel Voleybol Kulübü U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2027-01-08",
-        "vb_time": "22:00",
-        "vb_hall": "Malatya Merkez Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-08",
-          "vb_time": "22:00",
-          "vb_hall": "Malatya Merkez Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-29 / VB: 2027-01-08)"
         }
       }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:34.157570+00:00",
-  "last_success_at": "2026-11-29T14:31:34.157570+00:00",
-  "content_changed_at": "2026-11-29T14:31:34.157570+00:00",
+  "last_attempt_at": "2026-12-04T11:45:14.751586+00:00",
+  "last_success_at": "2026-12-04T11:45:14.751586+00:00",
+  "content_changed_at": "2026-12-04T11:45:14.751586+00:00",
   "volleybox_synced_matches": 56,
-  "volleybox_sync_updated_at": "2026-11-29T17:40:19.958735"
+  "volleybox_sync_updated_at": "2026-12-04T14:59:55.803743"
 }

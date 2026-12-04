@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:31:50.087687",
+  "updated_at": "2026-12-04T14:45:31.916547",
   "city": "Tokat",
   "slug": "tokat",
   "title": "TVF Tokat Genç & Yıldız Kızlar Süper Lig",
@@ -31,45 +31,45 @@
       {
         "rank": 1,
         "team": "Tokat Özel Şehir Koleji Spor Kulübü U18",
-        "played": 2,
-        "won": 2,
+        "played": 3,
+        "won": 3,
         "lost": 0,
-        "points": 6,
-        "sets_won": 6,
+        "points": 9,
+        "sets_won": 9,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
-        "team": "Tokat Mektebim Spor Kulübü U18",
-        "played": 2,
+        "team": "Tokat Spor Lisesi U18",
+        "played": 4,
         "won": 2,
-        "lost": 0,
-        "points": 5,
+        "lost": 2,
+        "points": 6,
         "sets_won": 6,
-        "sets_lost": 2,
+        "sets_lost": 8,
         "form": []
       },
       {
         "rank": 3,
-        "team": "Tokat Spor Lisesi U18",
+        "team": "Tokat Mektebim Spor Kulübü U18",
         "played": 3,
-        "won": 1,
-        "lost": 2,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 7,
+        "won": 2,
+        "lost": 1,
+        "points": 5,
+        "sets_won": 6,
+        "sets_lost": 5,
         "form": []
       },
       {
         "rank": 4,
         "team": "Tokat Voleybol Akademisi SK U18",
-        "played": 3,
+        "played": 4,
         "won": 0,
-        "lost": 3,
+        "lost": 4,
         "points": 1,
-        "sets_won": 3,
-        "sets_lost": 9,
+        "sets_won": 4,
+        "sets_lost": 12,
         "form": []
       }
     ]
@@ -316,11 +316,16 @@
       "match_no": "6",
       "home_team": "Tokat Voleybol Akademisi SK U18",
       "away_team": "Tokat Spor Lisesi U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "27-25",
+        "20-25",
+        "15-25",
+        "9-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "415785",
@@ -357,11 +362,15 @@
       "match_no": "7",
       "home_team": "Tokat Özel Şehir Koleji Spor Kulübü U18",
       "away_team": "Tokat Mektebim Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "27-25",
+        "25-15",
+        "25-10"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "415786",
@@ -386,48 +395,7 @@
       }
     },
     {
-      "id": "tokat-20261204-008",
-      "city": "Tokat",
-      "date": "2026-12-04",
-      "time": "17:30",
-      "hall": "Merkez Spor Salonu",
-      "category": "Genç Kızlar 1. Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "Gurup Birinciliği",
-      "match_no": "8",
-      "home_team": "Tokat Mektebim Spor Kulübü U18",
-      "away_team": "Tokat Özel Şehir Koleji Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "415780",
-        "url": "https://women.volleybox.net/tr/tokat-mektebim-spor-kulubu-u18-tokat-ozel-sehir-koleji-spor-kulubu-u18-c415780",
-        "host_name": "Tokat Mektebim Spor Kulübü U18",
-        "guest_name": "Tokat Özel Şehir Koleji Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-04",
-        "vb_time": "17:30",
-        "vb_hall": "Tokat Merkez Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-04",
-          "vb_time": "17:30",
-          "vb_hall": "Tokat Merkez Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "tokat-20261206-009",
+      "id": "tokat-20261206-008",
       "city": "Tokat",
       "date": "2026-12-06",
       "time": "13:00",
@@ -436,7 +404,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "Gurup Birinciliği",
-      "match_no": "9",
+      "match_no": "8",
       "home_team": "Tokat Özel Şehir Koleji Spor Kulübü U18",
       "away_team": "Tokat Spor Lisesi U18",
       "score": "- : -",
@@ -468,7 +436,7 @@
       }
     },
     {
-      "id": "tokat-20261206-010",
+      "id": "tokat-20261206-009",
       "city": "Tokat",
       "date": "2026-12-06",
       "time": "14:30",
@@ -477,7 +445,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "Gurup Birinciliği",
-      "match_no": "10",
+      "match_no": "9",
       "home_team": "Tokat Mektebim Spor Kulübü U18",
       "away_team": "Tokat Voleybol Akademisi SK U18",
       "score": "- : -",
@@ -509,7 +477,7 @@
       }
     },
     {
-      "id": "tokat-20261213-011",
+      "id": "tokat-20261213-010",
       "city": "Tokat",
       "date": "2026-12-13",
       "time": "16:00",
@@ -518,7 +486,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "Gurup Birinciliği",
-      "match_no": "11",
+      "match_no": "10",
       "home_team": "Tokat Mektebim Spor Kulübü U18",
       "away_team": "Tokat Spor Lisesi U18",
       "score": "- : -",
@@ -550,7 +518,7 @@
       }
     },
     {
-      "id": "tokat-20261213-012",
+      "id": "tokat-20261213-011",
       "city": "Tokat",
       "date": "2026-12-13",
       "time": "17:30",
@@ -559,7 +527,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "Gurup Birinciliği",
-      "match_no": "12",
+      "match_no": "11",
       "home_team": "Tokat Voleybol Akademisi SK U18",
       "away_team": "Tokat Özel Şehir Koleji Spor Kulübü U18",
       "score": "- : -",
@@ -589,11 +557,52 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "tokat-20261215-012",
+      "city": "Tokat",
+      "date": "2026-12-15",
+      "time": "17:30",
+      "hall": "Merkez Spor Salonu",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Gurup Birinciliği",
+      "match_no": "12",
+      "home_team": "Tokat Mektebim Spor Kulübü U18",
+      "away_team": "Tokat Özel Şehir Koleji Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "415780",
+        "url": "https://women.volleybox.net/tr/tokat-mektebim-spor-kulubu-u18-tokat-ozel-sehir-koleji-spor-kulubu-u18-c415780",
+        "host_name": "Tokat Mektebim Spor Kulübü U18",
+        "guest_name": "Tokat Özel Şehir Koleji Spor Kulübü U18",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-04",
+        "vb_time": "17:30",
+        "vb_hall": "Tokat Merkez Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-04",
+          "vb_time": "17:30",
+          "vb_hall": "Tokat Merkez Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2026-12-15 / VB: 2026-12-04)"
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:50.097706+00:00",
-  "last_success_at": "2026-11-29T14:31:50.097706+00:00",
-  "content_changed_at": "2026-11-29T14:31:50.097706+00:00",
+  "last_attempt_at": "2026-12-04T11:45:31.933172+00:00",
+  "last_success_at": "2026-12-04T11:45:31.933172+00:00",
+  "content_changed_at": "2026-12-04T11:45:31.933172+00:00",
   "volleybox_synced_matches": 12,
-  "volleybox_sync_updated_at": "2026-11-29T17:40:29.168863"
+  "volleybox_sync_updated_at": "2026-12-04T15:00:16.345218"
 }

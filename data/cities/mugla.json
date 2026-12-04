@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-29T17:31:38.645930",
+  "updated_at": "2026-12-04T14:45:20.026396",
   "city": "Muğla",
   "slug": "mugla",
   "title": "TVF Muğla Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 49,
+  "total_matches": 60,
   "source": "https://mugla.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -38,33 +38,33 @@
       {
         "rank": 1,
         "team": "Bodrum İhtisasspor U18",
-        "played": 4,
-        "won": 4,
+        "played": 5,
+        "won": 5,
         "lost": 0,
-        "points": 12,
-        "sets_won": 12,
+        "points": 15,
+        "sets_won": 15,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
         "team": "Bodrum Doğuş Spor U18",
-        "played": 3,
+        "played": 4,
         "won": 2,
-        "lost": 1,
+        "lost": 2,
         "points": 6,
         "sets_won": 6,
-        "sets_lost": 4,
+        "sets_lost": 7,
         "form": []
       },
       {
         "rank": 3,
         "team": "Bodrum Belediyesi Bodrumspor U18",
-        "played": 2,
-        "won": 1,
+        "played": 3,
+        "won": 2,
         "lost": 1,
-        "points": 2,
-        "sets_won": 3,
+        "points": 5,
+        "sets_won": 6,
         "sets_lost": 5,
         "form": []
       },
@@ -82,12 +82,12 @@
       {
         "rank": 5,
         "team": "Bodrum İhtisasspor - B U18",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       }
     ],
@@ -106,23 +106,23 @@
       {
         "rank": 2,
         "team": "Yeşil Marmaris Spor Kulübü U18",
-        "played": 3,
-        "won": 2,
+        "played": 4,
+        "won": 3,
         "lost": 1,
-        "points": 5,
-        "sets_won": 6,
+        "points": 8,
+        "sets_won": 9,
         "sets_lost": 6,
         "form": []
       },
       {
         "rank": 3,
         "team": "1907 Marmaris Voleybol Spor Kulübü U18",
-        "played": 3,
+        "played": 4,
         "won": 1,
-        "lost": 2,
+        "lost": 3,
         "points": 4,
         "sets_won": 5,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       },
       {
@@ -152,23 +152,23 @@
       {
         "rank": 2,
         "team": "Muğla Büyükşehir Belediyesi Spor Kulübü U18",
-        "played": 3,
-        "won": 2,
+        "played": 4,
+        "won": 3,
         "lost": 1,
-        "points": 6,
-        "sets_won": 6,
+        "points": 9,
+        "sets_won": 9,
         "sets_lost": 3,
         "form": []
       },
       {
         "rank": 3,
         "team": "Milas Belediye Spor Kulübü U18",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       },
       {
@@ -818,11 +818,15 @@
       "match_no": "8",
       "home_team": "Bodrum Belediyesi Bodrumspor U18",
       "away_team": "Bodrum İhtisasspor - B U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-18",
+        "25-17",
+        "25-20"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423788",
@@ -859,11 +863,15 @@
       "match_no": "9",
       "home_team": "Bodrum İhtisasspor U18",
       "away_team": "Bodrum Doğuş Spor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-15",
+        "26-24",
+        "25-12"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423787",
@@ -888,7 +896,41 @@
       }
     },
     {
-      "id": "mugla-20261010-010",
+      "id": "mugla-20261206-010",
+      "city": "Muğla",
+      "date": "2026-12-06",
+      "time": "18:30",
+      "hall": "Bodrum Bitez Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "10",
+      "home_team": "Bodrum Belediyesi Bodrumspor U18",
+      "away_team": "Bodrum Doğuş Spor U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mugla-20261010-011",
       "city": "Muğla",
       "date": "2026-10-10",
       "time": "14:00",
@@ -933,7 +975,7 @@
       }
     },
     {
-      "id": "mugla-20261010-011",
+      "id": "mugla-20261010-012",
       "city": "Muğla",
       "date": "2026-10-10",
       "time": "17:00",
@@ -979,7 +1021,7 @@
       }
     },
     {
-      "id": "mugla-20261024-012",
+      "id": "mugla-20261024-013",
       "city": "Muğla",
       "date": "2026-10-24",
       "time": "14:30",
@@ -1024,7 +1066,7 @@
       }
     },
     {
-      "id": "mugla-20261024-013",
+      "id": "mugla-20261024-014",
       "city": "Muğla",
       "date": "2026-10-24",
       "time": "19:00",
@@ -1071,7 +1113,7 @@
       }
     },
     {
-      "id": "mugla-20261105-014",
+      "id": "mugla-20261105-015",
       "city": "Muğla",
       "date": "2026-11-05",
       "time": "19:00",
@@ -1116,7 +1158,7 @@
       }
     },
     {
-      "id": "mugla-20261108-015",
+      "id": "mugla-20261108-016",
       "city": "Muğla",
       "date": "2026-11-08",
       "time": "15:30",
@@ -1161,7 +1203,7 @@
       }
     },
     {
-      "id": "mugla-20261126-016",
+      "id": "mugla-20261126-017",
       "city": "Muğla",
       "date": "2026-11-26",
       "time": "19:00",
@@ -1206,7 +1248,7 @@
       }
     },
     {
-      "id": "mugla-20261129-017",
+      "id": "mugla-20261129-018",
       "city": "Muğla",
       "date": "2026-11-29",
       "time": "14:00",
@@ -1218,11 +1260,15 @@
       "match_no": "8",
       "home_team": "Yeşil Marmaris Spor Kulübü U18",
       "away_team": "1907 Marmaris Voleybol Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-20",
+        "25-23",
+        "25-16"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423789",
@@ -1247,7 +1293,41 @@
       }
     },
     {
-      "id": "mugla-20261007-018",
+      "id": "mugla-20261205-019",
+      "city": "Muğla",
+      "date": "2026-12-05",
+      "time": "18:00",
+      "hall": "Amiral Orhan Aydın Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "9",
+      "home_team": "1907 Marmaris Voleybol Spor Kulübü U18",
+      "away_team": "Marmaris Belediyesi GSK U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mugla-20261007-020",
       "city": "Muğla",
       "date": "2026-10-07",
       "time": "19:00",
@@ -1292,7 +1372,7 @@
       }
     },
     {
-      "id": "mugla-20261010-019",
+      "id": "mugla-20261010-021",
       "city": "Muğla",
       "date": "2026-10-10",
       "time": "14:30",
@@ -1334,7 +1414,7 @@
       }
     },
     {
-      "id": "mugla-20261024-020",
+      "id": "mugla-20261024-022",
       "city": "Muğla",
       "date": "2026-10-24",
       "time": "12:00",
@@ -1379,7 +1459,7 @@
       }
     },
     {
-      "id": "mugla-20261102-021",
+      "id": "mugla-20261102-023",
       "city": "Muğla",
       "date": "2026-11-02",
       "time": "18:00",
@@ -1421,7 +1501,7 @@
       }
     },
     {
-      "id": "mugla-20261109-022",
+      "id": "mugla-20261109-024",
       "city": "Muğla",
       "date": "2026-11-09",
       "time": "18:30",
@@ -1466,7 +1546,7 @@
       }
     },
     {
-      "id": "mugla-20261129-023",
+      "id": "mugla-20261129-025",
       "city": "Muğla",
       "date": "2026-11-29",
       "time": "13:00",
@@ -1478,11 +1558,15 @@
       "match_no": "6",
       "home_team": "Milas Belediye Spor Kulübü U18",
       "away_team": "Muğla Büyükşehir Belediyesi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "17-25",
+        "18-25",
+        "15-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423790",
@@ -1507,7 +1591,41 @@
       }
     },
     {
-      "id": "mugla-20261009-024",
+      "id": "mugla-20261209-026",
+      "city": "Muğla",
+      "date": "2026-12-09",
+      "time": "18:00",
+      "hall": "Milas B.Ş.B.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "C Grubu",
+      "match_no": "7",
+      "home_team": "Milas Belediye Spor Kulübü U18",
+      "away_team": "Muğla Sportif Akademi Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mugla-20261009-027",
       "city": "Muğla",
       "date": "2026-10-09",
       "time": "19:00",
@@ -1552,7 +1670,7 @@
       }
     },
     {
-      "id": "mugla-20261010-025",
+      "id": "mugla-20261010-028",
       "city": "Muğla",
       "date": "2026-10-10",
       "time": "18:00",
@@ -1597,7 +1715,7 @@
       }
     },
     {
-      "id": "mugla-20261023-026",
+      "id": "mugla-20261023-029",
       "city": "Muğla",
       "date": "2026-10-23",
       "time": "20:00",
@@ -1642,7 +1760,7 @@
       }
     },
     {
-      "id": "mugla-20261025-027",
+      "id": "mugla-20261025-030",
       "city": "Muğla",
       "date": "2026-10-25",
       "time": "12:30",
@@ -1687,7 +1805,7 @@
       }
     },
     {
-      "id": "mugla-20261108-028",
+      "id": "mugla-20261108-031",
       "city": "Muğla",
       "date": "2026-11-08",
       "time": "14:30",
@@ -1732,7 +1850,7 @@
       }
     },
     {
-      "id": "mugla-20261109-029",
+      "id": "mugla-20261109-032",
       "city": "Muğla",
       "date": "2026-11-09",
       "time": "19:00",
@@ -1777,7 +1895,41 @@
       }
     },
     {
-      "id": "mugla-20261018-030",
+      "id": "mugla-20261206-033",
+      "city": "Muğla",
+      "date": "2026-12-06",
+      "time": "12:30",
+      "hall": "Fethiye Beşkaza Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "D Grubu",
+      "match_no": "7",
+      "home_team": "Fethiye Voleybol Spor Kulübü U18",
+      "away_team": "Fethiye Anka Spor U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mugla-20261018-034",
       "city": "Muğla",
       "date": "2026-10-18",
       "time": "16:00",
@@ -1822,7 +1974,7 @@
       }
     },
     {
-      "id": "mugla-20261031-031",
+      "id": "mugla-20261031-035",
       "city": "Muğla",
       "date": "2026-10-31",
       "time": "17:30",
@@ -1867,7 +2019,7 @@
       }
     },
     {
-      "id": "mugla-20261113-032",
+      "id": "mugla-20261113-036",
       "city": "Muğla",
       "date": "2026-11-13",
       "time": "18:30",
@@ -1912,7 +2064,41 @@
       }
     },
     {
-      "id": "mugla-20261018-033",
+      "id": "mugla-20261205-037",
+      "city": "Muğla",
+      "date": "2026-12-05",
+      "time": "17:00",
+      "hall": "Fethiye Beşkaza Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "4",
+      "home_team": "Muğlatürk Fethiye Zirve Spor Kulübü U16",
+      "away_team": "Fethiye Anka Spor U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mugla-20261018-038",
       "city": "Muğla",
       "date": "2026-10-18",
       "time": "14:30",
@@ -1958,7 +2144,7 @@
       }
     },
     {
-      "id": "mugla-20261031-034",
+      "id": "mugla-20261031-039",
       "city": "Muğla",
       "date": "2026-10-31",
       "time": "13:00",
@@ -2003,7 +2189,7 @@
       }
     },
     {
-      "id": "mugla-20261114-035",
+      "id": "mugla-20261114-040",
       "city": "Muğla",
       "date": "2026-11-14",
       "time": "13:30",
@@ -2025,6 +2211,47 @@
       ],
       "status": "finished",
       "volleybox": {
+        "synced": true,
+        "match_id": "425683",
+        "url": "https://women.volleybox.net/tr/mugla-buyuksehir-belediyesi-spor-kulubu-b-u16-muglaspor-u16-c425683",
+        "host_name": "Muğla Büyükşehir Belediyesi Spor Kulübü - B U16",
+        "guest_name": "Muğlaspor U16",
+        "score": "3 - 0",
+        "has_score": true,
+        "vb_date": "2026-11-14",
+        "vb_time": "13:30",
+        "vb_hall": "Menteşe Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-14",
+          "vb_time": "13:30",
+          "vb_hall": "Menteşe Spor Salonu",
+          "details": null
+        }
+      }
+    },
+    {
+      "id": "mugla-20261206-041",
+      "city": "Muğla",
+      "date": "2026-12-06",
+      "time": "15:30",
+      "hall": "Menteşe Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "4",
+      "home_team": "Muğla Büyükşehir Belediyesi Spor Kulübü - B U16",
+      "away_team": "Muğla Sportif Akademi Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
         "synced": false,
         "match_id": null,
         "url": null,
@@ -2041,7 +2268,7 @@
       }
     },
     {
-      "id": "mugla-20261017-036",
+      "id": "mugla-20261017-042",
       "city": "Muğla",
       "date": "2026-10-17",
       "time": "17:30",
@@ -2086,7 +2313,7 @@
       }
     },
     {
-      "id": "mugla-20261101-037",
+      "id": "mugla-20261101-043",
       "city": "Muğla",
       "date": "2026-11-01",
       "time": "14:30",
@@ -2131,7 +2358,7 @@
       }
     },
     {
-      "id": "mugla-20261114-038",
+      "id": "mugla-20261114-044",
       "city": "Muğla",
       "date": "2026-11-14",
       "time": "17:30",
@@ -2177,7 +2404,41 @@
       }
     },
     {
-      "id": "mugla-20261017-039",
+      "id": "mugla-20261206-045",
+      "city": "Muğla",
+      "date": "2026-12-06",
+      "time": "15:00",
+      "hall": "Dalaman Atatürk Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "C Grubu",
+      "match_no": "4",
+      "home_team": "Dalaman Master Akademi Spor Kulübü U16",
+      "away_team": "Armutalan AZ 2024 Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mugla-20261017-046",
       "city": "Muğla",
       "date": "2026-10-17",
       "time": "15:00",
@@ -2222,7 +2483,7 @@
       }
     },
     {
-      "id": "mugla-20261101-040",
+      "id": "mugla-20261101-047",
       "city": "Muğla",
       "date": "2026-11-01",
       "time": "12:30",
@@ -2267,7 +2528,7 @@
       }
     },
     {
-      "id": "mugla-20261114-041",
+      "id": "mugla-20261114-048",
       "city": "Muğla",
       "date": "2026-11-14",
       "time": "14:30",
@@ -2312,7 +2573,41 @@
       }
     },
     {
-      "id": "mugla-20261018-042",
+      "id": "mugla-20261206-049",
+      "city": "Muğla",
+      "date": "2026-12-06",
+      "time": "15:30",
+      "hall": "Bodrum Bitez Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "D Grubu",
+      "match_no": "4",
+      "home_team": "Bodrum İhtisasspor U16",
+      "away_team": "Milas All Star Akademi Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mugla-20261018-050",
       "city": "Muğla",
       "date": "2026-10-18",
       "time": "13:00",
@@ -2357,7 +2652,7 @@
       }
     },
     {
-      "id": "mugla-20261031-043",
+      "id": "mugla-20261031-051",
       "city": "Muğla",
       "date": "2026-10-31",
       "time": "14:30",
@@ -2399,7 +2694,41 @@
       }
     },
     {
-      "id": "mugla-20261101-044",
+      "id": "mugla-20261206-052",
+      "city": "Muğla",
+      "date": "2026-12-06",
+      "time": "17:00",
+      "hall": "Menteşe Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "E Grubu",
+      "match_no": "3",
+      "home_team": "Muğla Sportif Akademi Spor Kulübü - B U16",
+      "away_team": "Muğla Büyükşehir Belediyesi Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mugla-20261101-053",
       "city": "Muğla",
       "date": "2026-11-01",
       "time": "17:30",
@@ -2444,7 +2773,41 @@
       }
     },
     {
-      "id": "mugla-20261017-045",
+      "id": "mugla-20261205-054",
+      "city": "Muğla",
+      "date": "2026-12-05",
+      "time": "12:00",
+      "hall": "Datça Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "F Grubu",
+      "match_no": "2",
+      "home_team": "DATÇA GENÇLİK VE SPOR KULÜBÜ",
+      "away_team": "Marmaris Belediyesi GSK U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mugla-20261017-055",
       "city": "Muğla",
       "date": "2026-10-17",
       "time": "12:00",
@@ -2489,7 +2852,7 @@
       }
     },
     {
-      "id": "mugla-20261017-046",
+      "id": "mugla-20261017-056",
       "city": "Muğla",
       "date": "2026-10-17",
       "time": "16:30",
@@ -2534,7 +2897,7 @@
       }
     },
     {
-      "id": "mugla-20261031-047",
+      "id": "mugla-20261031-057",
       "city": "Muğla",
       "date": "2026-10-31",
       "time": "18:00",
@@ -2579,7 +2942,7 @@
       }
     },
     {
-      "id": "mugla-20261101-048",
+      "id": "mugla-20261101-058",
       "city": "Muğla",
       "date": "2026-11-01",
       "time": "18:00",
@@ -2624,7 +2987,7 @@
       }
     },
     {
-      "id": "mugla-20261114-049",
+      "id": "mugla-20261114-059",
       "city": "Muğla",
       "date": "2026-11-14",
       "time": "11:30",
@@ -2667,11 +3030,45 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "mugla-20261208-060",
+      "city": "Muğla",
+      "date": "2026-12-08",
+      "time": "19:30",
+      "hall": "Bodrum Bitez Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "G Grubu",
+      "match_no": "6",
+      "home_team": "Bodrum Doğuş Spor U16",
+      "away_team": "Bodrum Belediyesi Bodrumspor U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-11-29T14:31:38.659164+00:00",
-  "last_success_at": "2026-11-29T14:31:38.659164+00:00",
-  "content_changed_at": "2026-11-29T14:31:38.659164+00:00",
-  "volleybox_synced_matches": 48,
-  "volleybox_sync_updated_at": "2026-11-29T17:40:22.608026"
+  "last_attempt_at": "2026-12-04T11:45:20.054383+00:00",
+  "last_success_at": "2026-12-04T11:45:20.054383+00:00",
+  "content_changed_at": "2026-12-04T11:45:20.054383+00:00",
+  "volleybox_synced_matches": 49,
+  "volleybox_sync_updated_at": "2026-12-04T15:00:01.768280"
 }
