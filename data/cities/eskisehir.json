@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:44:53.029461",
+  "updated_at": "2026-12-05T17:37:26.130156",
   "city": "Eskişehir",
   "slug": "eskisehir",
   "title": "TVF Eskişehir Genç & Yıldız Kızlar Süper Lig",
@@ -272,17 +272,28 @@
     "Genç Kızlar Süper Lig - Klasman A Grubu": [
       {
         "rank": 1,
-        "team": "Es Voleybol Akademi Spor Kulübü - B U18",
+        "team": "Es Voleybol Akademi Spor Kulübü U18",
         "played": 1,
         "won": 1,
         "lost": 0,
-        "points": 2,
+        "points": 3,
         "sets_won": 3,
-        "sets_lost": 2,
+        "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
+        "team": "Es Voleybol Akademi Spor Kulübü - B U18",
+        "played": 2,
+        "won": 1,
+        "lost": 1,
+        "points": 2,
+        "sets_won": 3,
+        "sets_lost": 5,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Eskişehir Türk Telekom Spor Kulübü U18",
         "played": 1,
         "won": 0,
@@ -290,17 +301,6 @@
         "points": 1,
         "sets_won": 2,
         "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Es Voleybol Akademi Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
         "form": []
       }
     ],
@@ -535,6 +535,17 @@
       },
       {
         "rank": 2,
+        "team": "Eskişehir DSİ Bentspor U16",
+        "played": 2,
+        "won": 1,
+        "lost": 1,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Esnova Spor Kulübü - B U16",
         "played": 2,
         "won": 1,
@@ -545,25 +556,14 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 4,
         "team": "Esnova Spor Kulübü U16",
-        "played": 1,
+        "played": 2,
         "won": 0,
-        "lost": 1,
+        "lost": 2,
         "points": 1,
         "sets_won": 2,
-        "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "Eskişehir DSİ Bentspor U16",
-        "played": 1,
-        "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "form": []
       }
     ],
@@ -571,45 +571,45 @@
       {
         "rank": 1,
         "team": "Şehir Koleji Eğitim Kültür SK U16",
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
+        "points": 6,
+        "sets_won": 6,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
         "team": "Anadolu Kolej Spor Kulübü U16",
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
+        "points": 6,
+        "sets_won": 6,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 3,
         "team": "Eskişehir Yıldız Spor Kulübü U16",
-        "played": 1,
+        "played": 2,
         "won": 0,
-        "lost": 1,
+        "lost": 2,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "form": []
       },
       {
         "rank": 4,
         "team": "Eskişehir Ata Spor Kulübü U16",
-        "played": 1,
+        "played": 2,
         "won": 0,
-        "lost": 1,
+        "lost": 2,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "form": []
       }
     ],
@@ -663,16 +663,27 @@
       {
         "rank": 1,
         "team": "Meryem Boz Spor Kulübü U16",
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
+        "points": 6,
+        "sets_won": 6,
         "sets_lost": 1,
         "form": []
       },
       {
         "rank": 2,
+        "team": "Eskişehir Türk Telekom Spor Kulübü - B U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Eskişehir Voleybol Spor Kulübü U16",
         "played": 1,
         "won": 1,
@@ -683,7 +694,7 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 4,
         "team": "Anadolu Üniversitesi Spor Kulübü U16",
         "played": 2,
         "won": 1,
@@ -694,7 +705,7 @@
         "form": []
       },
       {
-        "rank": 4,
+        "rank": 5,
         "team": "Eskişehir Ata Spor Kulübü - B U16",
         "played": 2,
         "won": 1,
@@ -705,36 +716,25 @@
         "form": []
       },
       {
-        "rank": 5,
+        "rank": 6,
         "team": "Eskişehir Türk Telekom Spor Kulübü U16",
-        "played": 1,
+        "played": 2,
         "won": 0,
-        "lost": 1,
+        "lost": 2,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 6,
-        "team": "Beyhan Rıfat Çıkılıoğlu Anadolu Lisesi Spor Kulübü U16",
-        "played": 1,
-        "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "form": []
       },
       {
         "rank": 7,
-        "team": "Eskişehir Türk Telekom Spor Kulübü - B U16",
-        "played": 0,
+        "team": "Beyhan Rıfat Çıkılıoğlu Anadolu Lisesi Spor Kulübü U16",
+        "played": 2,
         "won": 0,
-        "lost": 0,
+        "lost": 2,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 6,
         "form": []
       }
     ]
@@ -2236,11 +2236,15 @@
       "match_no": "2",
       "home_team": "Es Voleybol Akademi Spor Kulübü U18",
       "away_team": "Es Voleybol Akademi Spor Kulübü - B U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-15",
+        "25-22",
+        "25-12"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "425667",
@@ -4050,11 +4054,15 @@
       "match_no": "4",
       "home_team": "Eskişehir DSİ Bentspor U16",
       "away_team": "Esnova Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-12",
+        "25-17",
+        "25-10"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421974",
@@ -4214,25 +4222,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "419835",
-        "url": "https://women.volleybox.net/tr/eskisehir-yldz-spor-kulubu-u16-beyhan-rfat-ckloglu-anadolu-lisesi-spor-kulubu-u16-c419835",
-        "host_name": "Eskişehir Yıldız Spor Kulübü U16",
-        "guest_name": "Beyhan Rıfat Çıkılıoğlu Anadolu Lisesi Spor Kulübü U16",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-11-09",
-        "vb_time": "20:00",
-        "vb_hall": "Kemal Unakıtan Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-09",
-          "vb_time": "20:00",
-          "vb_hall": "Kemal Unakıtan Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -4249,11 +4250,15 @@
       "match_no": "3",
       "home_team": "Şehir Koleji Eğitim Kültür SK U16",
       "away_team": "Eskişehir Yıldız Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-11",
+        "25-12",
+        "25-14"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421998",
@@ -4290,11 +4295,15 @@
       "match_no": "4",
       "home_team": "Anadolu Kolej Spor Kulübü U16",
       "away_team": "Eskişehir Ata Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-8",
+        "25-18",
+        "25-10"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421997",
@@ -4832,11 +4841,15 @@
       "match_no": "5",
       "home_team": "Eskişehir Türk Telekom Spor Kulübü - B U16",
       "away_team": "Eskişehir Türk Telekom Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-16",
+        "25-20",
+        "25-7"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "425668",
@@ -4873,11 +4886,15 @@
       "match_no": "6",
       "home_team": "Beyhan Rıfat Çıkılıoğlu Anadolu Lisesi Spor Kulübü U16",
       "away_team": "Meryem Boz Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "7-25",
+        "23-25",
+        "19-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "425666",
@@ -4902,9 +4919,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-04T11:44:53.062538+00:00",
-  "last_success_at": "2026-12-04T11:44:53.062538+00:00",
-  "content_changed_at": "2026-12-04T11:44:53.062538+00:00",
-  "volleybox_synced_matches": 88,
-  "volleybox_sync_updated_at": "2026-12-04T14:58:37.071317"
+  "last_attempt_at": "2026-12-05T17:37:26.132979+00:00",
+  "last_success_at": "2026-12-05T17:37:26.132979+00:00",
+  "content_changed_at": "2026-12-05T17:37:26.132979+00:00",
+  "volleybox_synced_matches": 87,
+  "volleybox_sync_updated_at": "2026-12-05T17:40:11.497581"
 }
