@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04T14:45:29.101267",
+  "updated_at": "2026-12-06T17:33:53.584269",
   "city": "Samsun",
   "slug": "samsun",
   "title": "TVF Samsun Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 56,
+  "total_matches": 60,
   "source": "https://samsun.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -136,6 +136,17 @@
       },
       {
         "rank": 2,
+        "team": "Nova Spor Kulübü U18",
+        "played": 7,
+        "won": 5,
+        "lost": 2,
+        "points": 14,
+        "sets_won": 15,
+        "sets_lost": 9,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Vezirköprü Gençlik Spor Kulübü U18",
         "played": 7,
         "won": 5,
@@ -146,7 +157,7 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 4,
         "team": "Atakum Atılım Spor Kulübü - B U18",
         "played": 7,
         "won": 4,
@@ -157,25 +168,14 @@
         "form": []
       },
       {
-        "rank": 4,
-        "team": "Nova Spor Kulübü U18",
-        "played": 6,
-        "won": 4,
-        "lost": 2,
-        "points": 11,
-        "sets_won": 12,
-        "sets_lost": 9,
-        "form": []
-      },
-      {
         "rank": 5,
         "team": "Terme Gençlik Ve Spor İlçe Müdürlüğü SK U18",
-        "played": 6,
+        "played": 7,
         "won": 3,
-        "lost": 3,
+        "lost": 4,
         "points": 9,
         "sets_won": 10,
-        "sets_lost": 9,
+        "sets_lost": 12,
         "form": []
       },
       {
@@ -209,6 +209,96 @@
         "points": 0,
         "sets_won": 3,
         "sets_lost": 18,
+        "form": []
+      }
+    ],
+    "Genç Kızlar 1. Ligi - Yarı Final Grubu": [
+      {
+        "rank": 1,
+        "team": "Samsunspor U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Atakum Atılım Spor Kulübü U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Atakum Atılım Spor Kulübü - B U18",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Samsun Volley Team U18",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 5,
+        "team": "55 Matasyon Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 6,
+        "team": "Anadolu Voleybol Akademi SK - B U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 7,
+        "team": "Nova Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 8,
+        "team": "Vezirköprü Gençlik Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
         "form": []
       }
     ]
@@ -2724,11 +2814,15 @@
       "match_no": "28",
       "home_team": "Nova Spor Kulübü U18",
       "away_team": "Terme Gençlik Ve Spor İlçe Müdürlüğü SK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-19",
+        "25-23",
+        "25-17"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "403023",
@@ -2751,11 +2845,155 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "samsun-20261206-057",
+      "city": "Samsun",
+      "date": "2026-12-06",
+      "time": "11:00",
+      "hall": "Bahattin Ekinci Ss",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Yarı Final Grubu",
+      "match_no": "1",
+      "home_team": "Samsunspor U18",
+      "away_team": "Samsun Volley Team U18",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-13",
+        "25-8",
+        "25-16"
+      ],
+      "status": "finished",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "samsun-20261206-058",
+      "city": "Samsun",
+      "date": "2026-12-06",
+      "time": "13:00",
+      "hall": "Bahattin Ekinci Ss",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Yarı Final Grubu",
+      "match_no": "2",
+      "home_team": "Atakum Atılım Spor Kulübü U18",
+      "away_team": "Atakum Atılım Spor Kulübü - B U18",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-18",
+        "25-18",
+        "25-21"
+      ],
+      "status": "finished",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "samsun-20261206-059",
+      "city": "Samsun",
+      "date": "2026-12-06",
+      "time": "14:00",
+      "hall": "Atatürk Ss.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Yarı Final Grubu",
+      "match_no": "3",
+      "home_team": "Anadolu Voleybol Akademi SK - B U18",
+      "away_team": "Vezirköprü Gençlik Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "samsun-20261207-060",
+      "city": "Samsun",
+      "date": "2026-12-07",
+      "time": "20:00",
+      "hall": "Bahattin Ekinci Ss",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Yarı Final Grubu",
+      "match_no": "4",
+      "home_team": "Nova Spor Kulübü U18",
+      "away_team": "55 Matasyon Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-04T11:45:29.226027+00:00",
-  "last_success_at": "2026-12-04T11:45:29.226027+00:00",
-  "content_changed_at": "2026-12-04T11:45:29.226027+00:00",
+  "last_attempt_at": "2026-12-06T17:33:53.586589+00:00",
+  "last_success_at": "2026-12-06T17:33:53.586589+00:00",
+  "content_changed_at": "2026-12-06T17:33:53.586589+00:00",
   "volleybox_synced_matches": 56,
-  "volleybox_sync_updated_at": "2026-12-04T15:00:07.788726"
+  "volleybox_sync_updated_at": "2026-12-06T17:36:03.065743"
 }

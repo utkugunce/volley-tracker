@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:45:20.026396",
+  "updated_at": "2026-12-06T17:33:46.081038",
   "city": "Muğla",
   "slug": "mugla",
   "title": "TVF Muğla Genç & Yıldız Kızlar Süper Lig",
@@ -95,11 +95,11 @@
       {
         "rank": 1,
         "team": "Marmaris Belediyesi GSK U18",
-        "played": 4,
-        "won": 4,
+        "played": 5,
+        "won": 5,
         "lost": 0,
-        "points": 12,
-        "sets_won": 12,
+        "points": 15,
+        "sets_won": 15,
         "sets_lost": 0,
         "form": []
       },
@@ -117,12 +117,12 @@
       {
         "rank": 3,
         "team": "1907 Marmaris Voleybol Spor Kulübü U18",
-        "played": 4,
+        "played": 5,
         "won": 1,
-        "lost": 3,
+        "lost": 4,
         "points": 4,
         "sets_won": 5,
-        "sets_lost": 9,
+        "sets_lost": 12,
         "form": []
       },
       {
@@ -198,23 +198,23 @@
       {
         "rank": 2,
         "team": "Fethiye Voleybol Spor Kulübü U18",
-        "played": 3,
-        "won": 2,
+        "played": 4,
+        "won": 3,
         "lost": 1,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 3,
+        "points": 9,
+        "sets_won": 9,
+        "sets_lost": 4,
         "form": []
       },
       {
         "rank": 3,
         "team": "Fethiye Anka Spor U18",
-        "played": 3,
+        "played": 4,
         "won": 1,
-        "lost": 2,
+        "lost": 3,
         "points": 3,
-        "sets_won": 3,
-        "sets_lost": 6,
+        "sets_won": 4,
+        "sets_lost": 9,
         "form": []
       },
       {
@@ -233,11 +233,11 @@
       {
         "rank": 1,
         "team": "Fethiye Zirve Spor Kulübü U16",
-        "played": 2,
-        "won": 2,
+        "played": 3,
+        "won": 3,
         "lost": 0,
-        "points": 6,
-        "sets_won": 6,
+        "points": 9,
+        "sets_won": 9,
         "sets_lost": 0,
         "form": []
       },
@@ -255,12 +255,12 @@
       {
         "rank": 3,
         "team": "Fethiye Anka Spor U16",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       }
     ],
@@ -303,11 +303,11 @@
       {
         "rank": 1,
         "team": "Armutalan AZ 2024 Spor Kulübü U16",
-        "played": 2,
-        "won": 2,
+        "played": 3,
+        "won": 3,
         "lost": 0,
-        "points": 6,
-        "sets_won": 6,
+        "points": 9,
+        "sets_won": 9,
         "sets_lost": 0,
         "form": []
       },
@@ -325,12 +325,12 @@
       {
         "rank": 3,
         "team": "Dalaman Master Akademi Spor Kulübü U16",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       }
     ],
@@ -408,11 +408,11 @@
       {
         "rank": 1,
         "team": "Marmaris Belediyesi GSK U16",
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
+        "points": 6,
+        "sets_won": 6,
         "sets_lost": 0,
         "form": []
       },
@@ -430,12 +430,12 @@
       {
         "rank": 3,
         "team": "Datça Gençlik Ve Spor Kulübü U16",
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       }
     ],
@@ -1305,11 +1305,11 @@
       "match_no": "9",
       "home_team": "1907 Marmaris Voleybol Spor Kulübü U18",
       "away_team": "Marmaris Belediyesi GSK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
       "set_scores": [],
-      "status": "upcoming",
+      "status": "finished",
       "volleybox": {
         "synced": false,
         "match_id": null,
@@ -1907,11 +1907,16 @@
       "match_no": "7",
       "home_team": "Fethiye Voleybol Spor Kulübü U18",
       "away_team": "Fethiye Anka Spor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "18-25",
+        "25-20",
+        "27-25",
+        "27-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": false,
         "match_id": null,
@@ -2076,11 +2081,15 @@
       "match_no": "4",
       "home_team": "Fethiye Zirve Spor Kulübü U16",
       "away_team": "Fethiye Anka Spor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-9",
+        "25-13",
+        "25-17"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": false,
         "match_id": null,
@@ -2416,11 +2425,11 @@
       "match_no": "4",
       "home_team": "Dalaman Master Akademi Spor Kulübü U16",
       "away_team": "Armutalan AZ 2024 Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
       "set_scores": [],
-      "status": "upcoming",
+      "status": "finished",
       "volleybox": {
         "synced": false,
         "match_id": null,
@@ -2785,11 +2794,15 @@
       "match_no": "2",
       "home_team": "Datça Gençlik Ve Spor Kulübü U16",
       "away_team": "Marmaris Belediyesi GSK U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "12-25",
+        "11-25",
+        "13-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": false,
         "match_id": null,
@@ -3066,9 +3079,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-04T11:45:20.054383+00:00",
-  "last_success_at": "2026-12-04T11:45:20.054383+00:00",
-  "content_changed_at": "2026-12-04T11:45:20.054383+00:00",
+  "last_attempt_at": "2026-12-06T17:33:46.084179+00:00",
+  "last_success_at": "2026-12-06T17:33:46.084179+00:00",
+  "content_changed_at": "2026-12-06T17:33:46.084179+00:00",
   "volleybox_synced_matches": 49,
-  "volleybox_sync_updated_at": "2026-12-04T15:00:01.768280"
+  "volleybox_sync_updated_at": "2026-12-06T17:36:03.183997"
 }

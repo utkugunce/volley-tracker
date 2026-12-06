@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:45:08.404064",
+  "updated_at": "2026-12-06T17:33:32.895168",
   "city": "Kayseri",
   "slug": "kayseri",
   "title": "TVF Kayseri Genç & Yıldız Kızlar Süper Lig",
@@ -434,11 +434,11 @@
       {
         "rank": 1,
         "team": "Evola Spor Kulübü U16",
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
+        "points": 6,
+        "sets_won": 6,
         "sets_lost": 1,
         "form": []
       },
@@ -455,18 +455,18 @@
       },
       {
         "rank": 3,
-        "team": "KVK Voleybol Kulübü - B U16",
-        "played": 0,
+        "team": "Tomarza Belediye Spor Kulübü U16",
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       },
       {
         "rank": 4,
-        "team": "Tomarza Belediye Spor Kulübü U16",
+        "team": "KVK Voleybol Kulübü - B U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -3501,11 +3501,15 @@
       "match_no": "2",
       "home_team": "Evola Spor Kulübü U16",
       "away_team": "Tomarza Belediye Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-15",
+        "25-9",
+        "25-21"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420022",
@@ -3694,9 +3698,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-04T11:45:08.440468+00:00",
-  "last_success_at": "2026-12-04T11:45:08.440468+00:00",
-  "content_changed_at": "2026-12-04T11:45:08.440468+00:00",
+  "last_attempt_at": "2026-12-06T17:33:32.902395+00:00",
+  "last_success_at": "2026-12-06T17:33:32.902395+00:00",
+  "content_changed_at": "2026-12-06T17:33:32.902395+00:00",
   "volleybox_synced_matches": 72,
-  "volleybox_sync_updated_at": "2026-12-04T14:59:22.698617"
+  "volleybox_sync_updated_at": "2026-12-06T17:36:03.376777"
 }

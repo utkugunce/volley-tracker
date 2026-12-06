@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04T14:45:21.797869",
+  "updated_at": "2026-12-06T17:33:48.831556",
   "city": "Ordu",
   "slug": "ordu",
   "title": "TVF Ordu Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 28,
+  "total_matches": 32,
   "source": "https://ordu.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -1367,11 +1367,147 @@
           "has_diff": false
         }
       }
+    },
+    {
+      "id": "ordu-20261205-029",
+      "city": "Ordu",
+      "date": "2026-12-05",
+      "time": "15:00",
+      "hall": "Fatsa 75. Yıl Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Fatsa",
+      "match_no": "9",
+      "home_team": "Efor Gelişim Okulları SK U18",
+      "away_team": "Fatsa Büyük Ata Ortaokulu Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ordu-20261205-030",
+      "city": "Ordu",
+      "date": "2026-12-05",
+      "time": "16:30",
+      "hall": "Fatsa 75. Yıl Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Fatsa",
+      "match_no": "10",
+      "home_team": "Efor Gelişim Okulları SK - B U18",
+      "away_team": "Fatsa Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ordu-20261206-031",
+      "city": "Ordu",
+      "date": "2026-12-06",
+      "time": "15:00",
+      "hall": "Fatsa 75. Yıl Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Fatsa",
+      "match_no": "11",
+      "home_team": "Fatsa Spor Kulübü U18",
+      "away_team": "Efor Gelişim Okulları SK U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ordu-20261206-032",
+      "city": "Ordu",
+      "date": "2026-12-06",
+      "time": "16:30",
+      "hall": "Fatsa 75. Yıl Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Fatsa",
+      "match_no": "12",
+      "home_team": "Efor Gelişim Okulları SK - B U18",
+      "away_team": "Fatsa Büyük Ata Ortaokulu Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-04T11:45:21.821465+00:00",
-  "last_success_at": "2026-12-04T11:45:21.821465+00:00",
-  "content_changed_at": "2026-12-04T11:45:21.821465+00:00",
+  "last_attempt_at": "2026-12-06T17:33:48.834481+00:00",
+  "last_success_at": "2026-12-06T17:33:48.834481+00:00",
+  "content_changed_at": "2026-12-06T17:33:48.834481+00:00",
   "volleybox_synced_matches": 24,
-  "volleybox_sync_updated_at": "2026-12-04T15:00:02.393964"
+  "volleybox_sync_updated_at": "2026-12-06T17:36:03.203926"
 }

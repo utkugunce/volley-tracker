@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04T14:45:25.433156",
+  "updated_at": "2026-12-06T17:33:48.814703",
   "city": "Sakarya",
   "slug": "sakarya",
   "title": "TVF Sakarya Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 92,
+  "total_matches": 94,
   "source": "https://sakarya.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -23,6 +23,7 @@
     "halls": [
       "Tümü",
       "Akyazı Cevat Ayhan Ss",
+      "Atatürk Ss",
       "Hendek Spor Salonu",
       "Karasu Atatürk Spor Salonu",
       "Lütfü Yaman1",
@@ -132,6 +133,52 @@
         "points": 0,
         "sets_won": 0,
         "sets_lost": 24,
+        "form": []
+      }
+    ],
+    "Genç Kızlar Süper Lig - Yarı Final Grubu": [
+      {
+        "rank": 1,
+        "team": "Asaş Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Fener Akademi Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Sakarya Voleybol SK U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Serdivan Belediyesi Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
         "form": []
       }
     ],
@@ -1720,11 +1767,79 @@
       }
     },
     {
-      "id": "sakarya-20261215-033",
+      "id": "sakarya-20261207-033",
       "city": "Sakarya",
-      "date": "2026-12-15",
+      "date": "2026-12-07",
       "time": "18:30",
-      "hall": "Lütfü Yaman1",
+      "hall": "Atatürk Ss",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Yarı Final Grubu",
+      "match_no": "1",
+      "home_team": "Serdivan Belediyesi Spor Kulübü U18",
+      "away_team": "Asaş Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "sakarya-20261207-034",
+      "city": "Sakarya",
+      "date": "2026-12-07",
+      "time": "20:30",
+      "hall": "Atatürk Ss",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Yarı Final Grubu",
+      "match_no": "2",
+      "home_team": "Sakarya Voleybol SK U18",
+      "away_team": "Fener Akademi Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "sakarya-20261214-035",
+      "city": "Sakarya",
+      "date": "2026-12-14",
+      "time": "18:30",
+      "hall": "Yenikent Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -1754,7 +1869,7 @@
       }
     },
     {
-      "id": "sakarya-20261217-034",
+      "id": "sakarya-20261217-036",
       "city": "Sakarya",
       "date": "2026-12-17",
       "time": "18:30",
@@ -1788,7 +1903,7 @@
       }
     },
     {
-      "id": "sakarya-20261217-035",
+      "id": "sakarya-20261217-037",
       "city": "Sakarya",
       "date": "2026-12-17",
       "time": "20:30",
@@ -1822,7 +1937,7 @@
       }
     },
     {
-      "id": "sakarya-20261221-036",
+      "id": "sakarya-20261221-038",
       "city": "Sakarya",
       "date": "2026-12-21",
       "time": "19:00",
@@ -1856,7 +1971,7 @@
       }
     },
     {
-      "id": "sakarya-20261223-037",
+      "id": "sakarya-20261223-039",
       "city": "Sakarya",
       "date": "2026-12-23",
       "time": "18:30",
@@ -1890,7 +2005,7 @@
       }
     },
     {
-      "id": "sakarya-20261223-038",
+      "id": "sakarya-20261223-040",
       "city": "Sakarya",
       "date": "2026-12-23",
       "time": "20:30",
@@ -1924,7 +2039,7 @@
       }
     },
     {
-      "id": "sakarya-20270105-039",
+      "id": "sakarya-20270105-041",
       "city": "Sakarya",
       "date": "2027-01-05",
       "time": "18:30",
@@ -1958,7 +2073,7 @@
       }
     },
     {
-      "id": "sakarya-20270105-040",
+      "id": "sakarya-20270105-042",
       "city": "Sakarya",
       "date": "2027-01-05",
       "time": "20:30",
@@ -1992,7 +2107,7 @@
       }
     },
     {
-      "id": "sakarya-20270106-041",
+      "id": "sakarya-20270106-043",
       "city": "Sakarya",
       "date": "2027-01-06",
       "time": "18:30",
@@ -2026,7 +2141,7 @@
       }
     },
     {
-      "id": "sakarya-20270107-042",
+      "id": "sakarya-20270107-044",
       "city": "Sakarya",
       "date": "2027-01-07",
       "time": "18:30",
@@ -2060,7 +2175,7 @@
       }
     },
     {
-      "id": "sakarya-20270111-043",
+      "id": "sakarya-20270111-045",
       "city": "Sakarya",
       "date": "2027-01-11",
       "time": "18:30",
@@ -2094,7 +2209,7 @@
       }
     },
     {
-      "id": "sakarya-20270111-044",
+      "id": "sakarya-20270111-046",
       "city": "Sakarya",
       "date": "2027-01-11",
       "time": "20:30",
@@ -2128,7 +2243,7 @@
       }
     },
     {
-      "id": "sakarya-20270113-045",
+      "id": "sakarya-20270113-047",
       "city": "Sakarya",
       "date": "2027-01-13",
       "time": "18:30",
@@ -2162,7 +2277,7 @@
       }
     },
     {
-      "id": "sakarya-20270113-046",
+      "id": "sakarya-20270113-048",
       "city": "Sakarya",
       "date": "2027-01-13",
       "time": "20:30",
@@ -2196,7 +2311,7 @@
       }
     },
     {
-      "id": "sakarya-20270114-047",
+      "id": "sakarya-20270114-049",
       "city": "Sakarya",
       "date": "2027-01-14",
       "time": "19:00",
@@ -2230,7 +2345,7 @@
       }
     },
     {
-      "id": "sakarya-20270117-048",
+      "id": "sakarya-20270117-050",
       "city": "Sakarya",
       "date": "2027-01-17",
       "time": "18:30",
@@ -2264,7 +2379,7 @@
       }
     },
     {
-      "id": "sakarya-20270118-049",
+      "id": "sakarya-20270118-051",
       "city": "Sakarya",
       "date": "2027-01-18",
       "time": "18:30",
@@ -2298,7 +2413,7 @@
       }
     },
     {
-      "id": "sakarya-20270120-050",
+      "id": "sakarya-20270120-052",
       "city": "Sakarya",
       "date": "2027-01-20",
       "time": "20:30",
@@ -2332,7 +2447,7 @@
       }
     },
     {
-      "id": "sakarya-20270121-051",
+      "id": "sakarya-20270121-053",
       "city": "Sakarya",
       "date": "2027-01-21",
       "time": "18:30",
@@ -2366,7 +2481,7 @@
       }
     },
     {
-      "id": "sakarya-20270121-052",
+      "id": "sakarya-20270121-054",
       "city": "Sakarya",
       "date": "2027-01-21",
       "time": "19:00",
@@ -2400,7 +2515,7 @@
       }
     },
     {
-      "id": "sakarya-20270121-053",
+      "id": "sakarya-20270121-055",
       "city": "Sakarya",
       "date": "2027-01-21",
       "time": "20:30",
@@ -2434,7 +2549,7 @@
       }
     },
     {
-      "id": "sakarya-20270124-054",
+      "id": "sakarya-20270124-056",
       "city": "Sakarya",
       "date": "2027-01-24",
       "time": "18:30",
@@ -2468,7 +2583,7 @@
       }
     },
     {
-      "id": "sakarya-20270124-055",
+      "id": "sakarya-20270124-057",
       "city": "Sakarya",
       "date": "2027-01-24",
       "time": "19:00",
@@ -2502,7 +2617,7 @@
       }
     },
     {
-      "id": "sakarya-20270124-056",
+      "id": "sakarya-20270124-058",
       "city": "Sakarya",
       "date": "2027-01-24",
       "time": "20:30",
@@ -2536,7 +2651,7 @@
       }
     },
     {
-      "id": "sakarya-20270126-057",
+      "id": "sakarya-20270126-059",
       "city": "Sakarya",
       "date": "2027-01-26",
       "time": "18:30",
@@ -2570,7 +2685,7 @@
       }
     },
     {
-      "id": "sakarya-20270126-058",
+      "id": "sakarya-20270126-060",
       "city": "Sakarya",
       "date": "2027-01-26",
       "time": "20:30",
@@ -2604,7 +2719,7 @@
       }
     },
     {
-      "id": "sakarya-20270128-059",
+      "id": "sakarya-20270128-061",
       "city": "Sakarya",
       "date": "2027-01-28",
       "time": "18:30",
@@ -2638,7 +2753,7 @@
       }
     },
     {
-      "id": "sakarya-20270128-060",
+      "id": "sakarya-20270128-062",
       "city": "Sakarya",
       "date": "2027-01-28",
       "time": "20:30",
@@ -2672,7 +2787,7 @@
       }
     },
     {
-      "id": "sakarya-20270129-061",
+      "id": "sakarya-20270129-063",
       "city": "Sakarya",
       "date": "2027-01-29",
       "time": "19:00",
@@ -2706,7 +2821,7 @@
       }
     },
     {
-      "id": "sakarya-20270130-062",
+      "id": "sakarya-20270130-064",
       "city": "Sakarya",
       "date": "2027-01-30",
       "time": "18:30",
@@ -2740,7 +2855,7 @@
       }
     },
     {
-      "id": "sakarya-20261215-063",
+      "id": "sakarya-20261215-065",
       "city": "Sakarya",
       "date": "2026-12-15",
       "time": "18:30",
@@ -2774,7 +2889,7 @@
       }
     },
     {
-      "id": "sakarya-20261215-064",
+      "id": "sakarya-20261215-066",
       "city": "Sakarya",
       "date": "2026-12-15",
       "time": "20:30",
@@ -2808,7 +2923,7 @@
       }
     },
     {
-      "id": "sakarya-20261217-065",
+      "id": "sakarya-20261217-067",
       "city": "Sakarya",
       "date": "2026-12-17",
       "time": "16:00",
@@ -2842,7 +2957,7 @@
       }
     },
     {
-      "id": "sakarya-20261221-066",
+      "id": "sakarya-20261221-068",
       "city": "Sakarya",
       "date": "2026-12-21",
       "time": "18:30",
@@ -2876,7 +2991,7 @@
       }
     },
     {
-      "id": "sakarya-20261221-067",
+      "id": "sakarya-20261221-069",
       "city": "Sakarya",
       "date": "2026-12-21",
       "time": "20:30",
@@ -2910,7 +3025,7 @@
       }
     },
     {
-      "id": "sakarya-20261225-068",
+      "id": "sakarya-20261225-070",
       "city": "Sakarya",
       "date": "2026-12-25",
       "time": "18:30",
@@ -2944,7 +3059,7 @@
       }
     },
     {
-      "id": "sakarya-20261225-069",
+      "id": "sakarya-20261225-071",
       "city": "Sakarya",
       "date": "2026-12-25",
       "time": "20:30",
@@ -2978,7 +3093,7 @@
       }
     },
     {
-      "id": "sakarya-20261229-070",
+      "id": "sakarya-20261229-072",
       "city": "Sakarya",
       "date": "2026-12-29",
       "time": "18:30",
@@ -3012,7 +3127,7 @@
       }
     },
     {
-      "id": "sakarya-20261229-071",
+      "id": "sakarya-20261229-073",
       "city": "Sakarya",
       "date": "2026-12-29",
       "time": "20:30",
@@ -3046,7 +3161,7 @@
       }
     },
     {
-      "id": "sakarya-20270103-072",
+      "id": "sakarya-20270103-074",
       "city": "Sakarya",
       "date": "2027-01-03",
       "time": "18:30",
@@ -3080,7 +3195,7 @@
       }
     },
     {
-      "id": "sakarya-20270105-073",
+      "id": "sakarya-20270105-075",
       "city": "Sakarya",
       "date": "2027-01-05",
       "time": "18:30",
@@ -3114,7 +3229,7 @@
       }
     },
     {
-      "id": "sakarya-20270106-074",
+      "id": "sakarya-20270106-076",
       "city": "Sakarya",
       "date": "2027-01-06",
       "time": "19:00",
@@ -3148,7 +3263,7 @@
       }
     },
     {
-      "id": "sakarya-20270106-075",
+      "id": "sakarya-20270106-077",
       "city": "Sakarya",
       "date": "2027-01-06",
       "time": "20:30",
@@ -3182,7 +3297,7 @@
       }
     },
     {
-      "id": "sakarya-20270107-076",
+      "id": "sakarya-20270107-078",
       "city": "Sakarya",
       "date": "2027-01-07",
       "time": "19:00",
@@ -3216,7 +3331,7 @@
       }
     },
     {
-      "id": "sakarya-20270107-077",
+      "id": "sakarya-20270107-079",
       "city": "Sakarya",
       "date": "2027-01-07",
       "time": "20:30",
@@ -3250,7 +3365,7 @@
       }
     },
     {
-      "id": "sakarya-20270115-078",
+      "id": "sakarya-20270115-080",
       "city": "Sakarya",
       "date": "2027-01-15",
       "time": "18:30",
@@ -3284,7 +3399,7 @@
       }
     },
     {
-      "id": "sakarya-20270115-079",
+      "id": "sakarya-20270115-081",
       "city": "Sakarya",
       "date": "2027-01-15",
       "time": "20:30",
@@ -3318,7 +3433,7 @@
       }
     },
     {
-      "id": "sakarya-20270117-080",
+      "id": "sakarya-20270117-082",
       "city": "Sakarya",
       "date": "2027-01-17",
       "time": "18:30",
@@ -3352,7 +3467,7 @@
       }
     },
     {
-      "id": "sakarya-20270117-081",
+      "id": "sakarya-20270117-083",
       "city": "Sakarya",
       "date": "2027-01-17",
       "time": "20:30",
@@ -3386,7 +3501,7 @@
       }
     },
     {
-      "id": "sakarya-20270118-082",
+      "id": "sakarya-20270118-084",
       "city": "Sakarya",
       "date": "2027-01-18",
       "time": "20:30",
@@ -3396,40 +3511,6 @@
       "gender": "Kız",
       "group": "B Grubu",
       "match_no": "20",
-      "home_team": "Sakarya Gelişim Spor Kulübü - C U16",
-      "away_team": "Alaağaç Spor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "sakarya-20270120-083",
-      "city": "Sakarya",
-      "date": "2027-01-20",
-      "time": "18:30",
-      "hall": "Lütfü Yaman1",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
-      "gender": "Kız",
-      "group": "B Grubu",
-      "match_no": "21",
       "home_team": "Serdivan Belediyesi Spor Kulübü - B U16",
       "away_team": "Sakarya Gelişim Spor Kulübü - C U16",
       "score": "- : -",
@@ -3454,7 +3535,41 @@
       }
     },
     {
-      "id": "sakarya-20270120-084",
+      "id": "sakarya-20270120-085",
+      "city": "Sakarya",
+      "date": "2027-01-20",
+      "time": "18:30",
+      "hall": "Lütfü Yaman1",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "21",
+      "home_team": "Sakarya Gelişim Spor Kulübü - C U16",
+      "away_team": "Alaağaç Spor U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "sakarya-20270120-086",
       "city": "Sakarya",
       "date": "2027-01-20",
       "time": "19:00",
@@ -3488,7 +3603,7 @@
       }
     },
     {
-      "id": "sakarya-20270122-085",
+      "id": "sakarya-20270122-087",
       "city": "Sakarya",
       "date": "2027-01-22",
       "time": "18:30",
@@ -3522,7 +3637,7 @@
       }
     },
     {
-      "id": "sakarya-20270122-086",
+      "id": "sakarya-20270122-088",
       "city": "Sakarya",
       "date": "2027-01-22",
       "time": "19:00",
@@ -3556,7 +3671,7 @@
       }
     },
     {
-      "id": "sakarya-20270122-087",
+      "id": "sakarya-20270122-089",
       "city": "Sakarya",
       "date": "2027-01-22",
       "time": "20:30",
@@ -3590,7 +3705,7 @@
       }
     },
     {
-      "id": "sakarya-20270127-088",
+      "id": "sakarya-20270127-090",
       "city": "Sakarya",
       "date": "2027-01-27",
       "time": "18:30",
@@ -3624,7 +3739,7 @@
       }
     },
     {
-      "id": "sakarya-20270127-089",
+      "id": "sakarya-20270127-091",
       "city": "Sakarya",
       "date": "2027-01-27",
       "time": "20:30",
@@ -3658,7 +3773,7 @@
       }
     },
     {
-      "id": "sakarya-20270129-090",
+      "id": "sakarya-20270129-092",
       "city": "Sakarya",
       "date": "2027-01-29",
       "time": "18:30",
@@ -3692,7 +3807,7 @@
       }
     },
     {
-      "id": "sakarya-20270129-091",
+      "id": "sakarya-20270129-093",
       "city": "Sakarya",
       "date": "2027-01-29",
       "time": "19:00",
@@ -3726,7 +3841,7 @@
       }
     },
     {
-      "id": "sakarya-20270129-092",
+      "id": "sakarya-20270129-094",
       "city": "Sakarya",
       "date": "2027-01-29",
       "time": "20:30",
@@ -3760,9 +3875,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-04T11:45:25.456327+00:00",
-  "last_success_at": "2026-12-04T11:45:25.456327+00:00",
-  "content_changed_at": "2026-12-04T11:45:25.456327+00:00",
+  "last_attempt_at": "2026-12-06T17:33:48.818285+00:00",
+  "last_success_at": "2026-12-06T17:33:48.818285+00:00",
+  "content_changed_at": "2026-12-06T17:33:48.818285+00:00",
   "volleybox_synced_matches": 32,
-  "volleybox_sync_updated_at": "2026-12-04T15:00:04.548657"
+  "volleybox_sync_updated_at": "2026-12-06T17:36:03.080552"
 }
