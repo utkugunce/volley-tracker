@@ -1,25 +1,11 @@
 import { slugify } from "./slugify";
 
 /**
- * Canlıda geçici olarak gizlenen iller (datalar saklanır fakat sitede gösterilmez).
- * - kirikkale: Yalnızca kurumlar arası turnuva mevcut, resmi altyapı ligi yok
- * - usak: Yalnızca büyük kadınlar ligi turnuvası mevcut, resmi altyapı ligi yok
- * - nigde: Yalnızca kamu sporları turnuvası mevcut, resmi altyapı ligi yok
- * - erzurum: Yalnızca kamu sporları turnuvası mevcut, resmi altyapı ligi yok
- * - isparta: Genç ve yıldız kulüp turnuvası değil (Cumhuriyet Kupası)
- * - elazig: Yalnızca Midi Kızlar grubu mevcut, resmi U18/U16 ligi yok
- * - bayburt, ardahan: Verisi henüz açıklanmamış/boş iller
+ * Canlıda geçici olarak gizlenen iller.
+ * Tüm 81 il taramaya dahildir; resmi olmayan ligler (kurumlar, kamu, okul sporları,
+ * büyük kadınlar, midi, küçük vb.) tarayıcı seviyesinde anahtar kelimeyle filtrelenir.
  */
-export const HIDDEN_CITY_SLUGS = new Set<string>([
-  "kirikkale",
-  "usak",
-  "nigde",
-  "erzurum",
-  "isparta",
-  "elazig",
-  "bayburt",
-  "ardahan",
-]);
+export const HIDDEN_CITY_SLUGS = new Set<string>([]);
 
 /**
  * Bir ilin veya il slug'ının sitede gizli olup olmadığını kontrol eder.

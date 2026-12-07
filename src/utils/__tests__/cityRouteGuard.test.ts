@@ -70,16 +70,10 @@ describe("evaluateCityRoute — ENGELLENMELİ (gerçek 404)", () => {
     ["/lig", "unknown-city"], // aynı gerekçe
     ["/api", "unknown-city"],
     ["/auth", "unknown-city"],
-    ["/bayburt", "unknown-city"],
-    ["/usak", "unknown-city"],
-    ["/kirikkale", "unknown-city"],
-    ["/nigde", "unknown-city"],
-    ["/erzurum", "unknown-city"],
-    ["/isparta", "unknown-city"],
     ["/kadinlar-2-ligi", "unknown-city"],
     ["/sonuclar/xyz-gecersiz", "unknown-tab-city"],
     ["/fikstur/foobar", "unknown-tab-city"],
-    ["/puan-durumu/bayburt", "unknown-tab-city"],
+    ["/puan-durumu/gecersiz-il", "unknown-tab-city"],
     ["/gunun-maclari/olmayan-il", "unknown-tab-city"],
     ["/grup-durumu/xyz", "unknown-tab-city"],
   ];

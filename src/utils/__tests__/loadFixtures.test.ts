@@ -31,8 +31,14 @@ it("preserves known local scores then applies the manual correction last", async
   expect((await loadFixtures("afyon")).matches[0].home_score).toBe(2);
 });
 it("accepts standings-only cities and blocks hidden cities before remote access", async () => {
-  vi.mocked(getSupabaseFixturesCached).mockResolvedValue({ ...local, matches: [], standings: { league: [] } });
-  expect((await loadFixtures("afyon")).data_source).toBe("supabase");
-  await expect(loadFixtures("nigde")).rejects.toThrow("Hidden city");
-  expect(getSupabaseFixturesCached).toHaveBeenCalledTimes(1);
+  const { HIDDEN_CITY_SLUGS } = await import("@/utils/hiddenCities");
+  HIDDEN_CITY_SLUGS.add("nigde");
+  try {
+    vi.mocked(getSupabaseFixturesCached).mockResolvedValue({ ...local, matches: [], standings: { league: [] } });
+    expect((await loadFixtures("afyon")).data_source).toBe("supabase");
+    await expect(loadFixtures("nigde")).rejects.toThrow("Hidden city");
+    expect(getSupabaseFixturesCached).toHaveBeenCalledTimes(1);
+  } finally {
+    HIDDEN_CITY_SLUGS.delete("nigde");
+  }
 });

@@ -34,12 +34,6 @@ describe("proxy — şehir bekçisi gerçek 404 döner", () => {
     "/definitely-not-a-page-xyz",
     "/foobar-invalid-city",
     "/takim",
-    "/bayburt",
-    "/usak",
-    "/kirikkale",
-    "/nigde",
-    "/erzurum",
-    "/isparta",
     "/kadinlar-2-ligi",
     "/sonuclar/xyz-gecersiz",
     "/fikstur/foobar",
@@ -55,7 +49,7 @@ describe("proxy — şehir bekçisi gerçek 404 döner", () => {
   );
 
   it("rewrite hedefi sorgu dizesi taşımaz (cache anahtarı kirlenmez)", async () => {
-    const response = await proxy(req("/bayburt?utm_source=x"));
+    const response = await proxy(req("/olmayan-il-xyz?utm_source=x"));
     const rewrite = response.headers.get("x-middleware-rewrite") ?? "";
     expect(response.status).toBe(404);
     expect(rewrite).not.toContain("utm_source");

@@ -76,17 +76,34 @@ OFFICIAL_CITIES = {
     81: "Düzce"
 }
 
-# Bu slug'lar sitede gösterilmeyecek (veri yetersiz / geçici olarak devre dışı)
-EXCLUDED_SLUGS = {
-    "kirikkale", # Yalnızca kurumlar arası turnuva mevcut, resmi altyapı ligi yok
-    "usak",      # Yalnızca büyük kadınlar ligi turnuvası mevcut, resmi altyapı ligi yok
-    "nigde",     # Yalnızca kamu sporları turnuvası mevcut, resmi altyapı ligi yok
-    "erzurum",   # Yalnızca kamu sporları turnuvası mevcut, resmi altyapı ligi yok
-    "isparta",   # Genç ve yıldız kulüp turnuvası değil (Cumhuriyet Kupası)
-    "elazig",    # Yalnızca Midi Kızlar grubu mevcut, resmi U18/U16 ligi yok
-    "bayburt",   # Verisi henüz açıklanmamış/boş il
-    "ardahan",   # Verisi henüz açıklanmamış/boş il
-}
+# Gizli / devre dışı il kalmadı; resmi olmayan ligler aşağıda anahtar kelime filtresiyle elenir
+EXCLUDED_SLUGS = set()
+
+# Resmi kulüp altyapı ligi olmayan turnuvaları (okul/kamu/kurum/büyük kadınlar/midi/küçük vb.) elemek için gizli kelimeler
+EXCLUDED_TOURNAMENT_KEYWORDS = (
+    "kurumlar", "kurum", "kamu spor", "kamu",
+    "okul spor", "okullar", "okul",
+    "büyük kadın", "buyuk kadin", "büyük bayan", "buyuk bayan", "büyükler", "buyukler", "büyük erkek",
+    "a takım", "a takim",
+    "midi", "küçük", "kucuk", "minik",
+    "şirket", "sirket", "veteran", "master",
+    "özel turnuva", "ozel turnuva", "özel lig", "ozel lig",
+    "cumhuriyet kupa", "atatürk kupa", "ataturk kupa", "zafer kupa", "kupa",
+    "mahalli", "üniversite", "universite", "plaj", "beach",
+    "gelişim lig", "gelisim lig", "deneme", "test",
+)
+
+
+def is_excluded_tournament(text: str) -> bool:
+    """Turnuva/grup adında resmi olmayan kategori veya yaş grubu kelimesi geçiyorsa True döner."""
+    norm = (
+        (text or "")
+        .replace("İ", "i")
+        .replace("I", "ı")
+        .lower()
+        .replace("\u0307", "")
+    )
+    return any(kw in norm for kw in EXCLUDED_TOURNAMENT_KEYWORDS)
 
 # 2026-2027 sezonu başlangıç eşiği (öncesine ait maçlar eski sezon kabul edilir)
 CURRENT_SEASON_CUTOFF = "2026-08-01"
@@ -1033,13 +1050,8 @@ def scrape_single_city(city_info):
                             comps.append((val, txt))
 
         for c_val, c_text in comps:
-            # Kurumlar arası / kamu / özel şirket turnuvalarını filtrele (yalnızca TVF resmi altyapı ligleri)
-            lower_comp = c_text.lower()
-            if any(kw in lower_comp for kw in [
-                "kurumlar", "kurum", "kamu", "kamu spor", "okul spor", "okul",
-                "şirket", "sirket", "veteran", "özel turnuva", "ozel turnuva",
-                "cumhuriyet kupa", "kupa", "deneme", "test"
-            ]):
+            # Kurumlar arası / kamu / okul sporları / büyük kadınlar / midi / küçük / özel turnuvaları filtrele
+            if is_excluded_tournament(c_text):
                 continue
 
             if subdomain in ("manisa", "tekirdag") and ("1. lig" in cat_name.lower() or "gk1l" in kume_code.lower()):
