@@ -1,8 +1,8 @@
 {
   "updated_at": "2026-12-07T22:48:39.783702+03:00",
   "total_cities": 81,
-  "active_cities": 44,
-  "total_matches": 2756,
+  "active_cities": 46,
+  "total_matches": 2784,
   "cities": [
     {
       "ilid": "1",
@@ -229,11 +229,10 @@
       "name": "Elazığ",
       "slug": "elazig",
       "url": "elazig.voleyboliltemsilciligi.com",
-      "status": "Devre Dışı",
+      "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null,
-      "excluded": true
+      "data_file": null
     },
     {
       "ilid": "24",
@@ -250,11 +249,10 @@
       "name": "Erzurum",
       "slug": "erzurum",
       "url": "erzurum.voleyboliltemsilciligi.com",
-      "status": "Devre Dışı",
+      "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null,
-      "excluded": true
+      "data_file": null
     },
     {
       "ilid": "26",
@@ -321,11 +319,10 @@
       "name": "Isparta",
       "slug": "isparta",
       "url": "isparta.voleyboliltemsilciligi.com",
-      "status": "Devre Dışı",
+      "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null,
-      "excluded": true
+      "data_file": null
     },
     {
       "ilid": "33",
@@ -512,11 +509,10 @@
       "name": "Niğde",
       "slug": "nigde",
       "url": "nigde.voleyboliltemsilciligi.com",
-      "status": "Devre Dışı",
+      "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null,
-      "excluded": true
+      "data_file": null
     },
     {
       "ilid": "52",
@@ -643,11 +639,10 @@
       "name": "Uşak",
       "slug": "usak",
       "url": "usak.voleyboliltemsilciligi.com",
-      "status": "Devre Dışı",
-      "matches_count": 0,
-      "standings_count": 0,
-      "data_file": null,
-      "excluded": true
+      "status": "Aktif (6 Maç Mevcut)",
+      "matches_count": 6,
+      "standings_count": 1,
+      "data_file": "data/cities/usak.json"
     },
     {
       "ilid": "65",
@@ -694,11 +689,10 @@
       "name": "Bayburt",
       "slug": "bayburt",
       "url": "bayburt.voleyboliltemsilciligi.com",
-      "status": "Devre Dışı",
+      "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null,
-      "excluded": true
+      "data_file": null
     },
     {
       "ilid": "70",
@@ -715,11 +709,10 @@
       "name": "Kırıkkale",
       "slug": "kirikkale",
       "url": "kirikkale.voleyboliltemsilciligi.com",
-      "status": "Devre Dışı",
-      "matches_count": 0,
-      "standings_count": 0,
-      "data_file": null,
-      "excluded": true
+      "status": "Aktif (22 Maç Mevcut)",
+      "matches_count": 22,
+      "standings_count": 7,
+      "data_file": "data/cities/kirikkale.json"
     },
     {
       "ilid": "72",
@@ -756,11 +749,10 @@
       "name": "Ardahan",
       "slug": "ardahan",
       "url": "ardahan.voleyboliltemsilciligi.com",
-      "status": "Devre Dışı",
+      "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null,
-      "excluded": true
+      "data_file": null
     },
     {
       "ilid": "76",

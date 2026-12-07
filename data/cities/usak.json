@@ -1,0 +1,195 @@
+{
+  "updated_at": "2026-12-07T23:06:39.817563",
+  "city": "Uşak",
+  "slug": "usak",
+  "title": "TVF Uşak Genç & Yıldız Kızlar Süper Lig",
+  "total_matches": 6,
+  "source": "https://usak.voleyboliltemsilciligi.com",
+  "filters": {
+    "categories": [
+      "Tümü",
+      "Genç Kızlar Süper Lig",
+      "Genç Kızlar 1. Ligi",
+      "Yıldız Kızlar Süper Lig"
+    ],
+    "age_groups": [
+      "Tümü",
+      "Genç",
+      "Yıldız"
+    ],
+    "genders": [
+      "Kız"
+    ],
+    "halls": [
+      "Tümü",
+      "Kalfa S.S."
+    ]
+  },
+  "standings": {
+    "Genç Kızlar Süper Lig - Genç Kız Kulüp": [
+      {
+        "rank": 1,
+        "team": "AKTİF",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "BOZKUŞ",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "ROTA A",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "ROTA B",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      }
+    ]
+  },
+  "matches": [
+    {
+      "id": "usak-20261207-001",
+      "city": "Uşak",
+      "date": "2026-12-07",
+      "time": "18:30",
+      "hall": "Kalfa S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Genç Kız Kulüp",
+      "match_no": "1",
+      "home_team": "ROTA B",
+      "away_team": "AKTİF",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
+    },
+    {
+      "id": "usak-20261207-002",
+      "city": "Uşak",
+      "date": "2026-12-07",
+      "time": "20:00",
+      "hall": "Kalfa S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Genç Kız Kulüp",
+      "match_no": "2",
+      "home_team": "BOZKUŞ",
+      "away_team": "ROTA A",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
+    },
+    {
+      "id": "usak-20261209-003",
+      "city": "Uşak",
+      "date": "2026-12-09",
+      "time": "18:30",
+      "hall": "Kalfa S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Genç Kız Kulüp",
+      "match_no": "3",
+      "home_team": "AKTİF",
+      "away_team": "BOZKUŞ",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
+    },
+    {
+      "id": "usak-20261209-004",
+      "city": "Uşak",
+      "date": "2026-12-09",
+      "time": "20:00",
+      "hall": "Kalfa S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Genç Kız Kulüp",
+      "match_no": "4",
+      "home_team": "ROTA A",
+      "away_team": "ROTA B",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
+    },
+    {
+      "id": "usak-20261211-005",
+      "city": "Uşak",
+      "date": "2026-12-11",
+      "time": "18:30",
+      "hall": "Kalfa S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Genç Kız Kulüp",
+      "match_no": "5",
+      "home_team": "ROTA B",
+      "away_team": "BOZKUŞ",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
+    },
+    {
+      "id": "usak-20261211-006",
+      "city": "Uşak",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "hall": "Kalfa S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Genç Kız Kulüp",
+      "match_no": "6",
+      "home_team": "ROTA A",
+      "away_team": "AKTİF",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
+    }
+  ],
+  "last_attempt_at": "2026-12-07T20:06:39.817730+00:00",
+  "last_success_at": "2026-12-07T20:06:39.817730+00:00",
+  "content_changed_at": "2026-12-07T20:06:39.817730+00:00"
+}

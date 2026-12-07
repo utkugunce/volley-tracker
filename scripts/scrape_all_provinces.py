@@ -89,7 +89,7 @@ EXCLUDED_TOURNAMENT_KEYWORDS = (
     "şirket", "sirket", "veteran", "master",
     "özel turnuva", "ozel turnuva", "özel lig", "ozel lig",
     "cumhuriyet kupa", "atatürk kupa", "ataturk kupa", "zafer kupa", "kupa",
-    "mahalli", "üniversite", "universite", "plaj", "beach",
+    "üniversite", "universite", "plaj", "beach",
     "gelişim lig", "gelisim lig", "deneme", "test",
 )
 
