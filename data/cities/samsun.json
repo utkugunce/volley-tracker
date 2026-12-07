@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T22:48:25.555828",
+  "updated_at": "2026-12-07T22:15:26.714631",
   "city": "Samsun",
   "slug": "samsun",
   "title": "TVF Samsun Genç & Yıldız Kızlar Süper Lig",
@@ -2976,7 +2976,12 @@
       "score": "3 - 1",
       "home_score": 3,
       "away_score": 1,
-      "set_scores": [],
+      "set_scores": [
+        "13-25",
+        "25-18",
+        "25-23",
+        "25-23"
+      ],
       "status": "finished",
       "volleybox": {
         "synced": false,
@@ -2995,9 +3000,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-07T19:48:25.567074+00:00",
-  "last_success_at": "2026-12-07T19:48:25.567074+00:00",
-  "content_changed_at": "2026-12-07T19:48:25.567074+00:00",
+  "last_attempt_at": "2026-12-07T22:15:26.716375+00:00",
+  "last_success_at": "2026-12-07T22:15:26.716375+00:00",
+  "content_changed_at": "2026-12-07T22:15:26.716375+00:00",
   "volleybox_synced_matches": 56,
-  "volleybox_sync_updated_at": "2026-12-07T22:57:26.388080"
+  "volleybox_sync_updated_at": "2026-12-07T22:17:21.322360"
 }

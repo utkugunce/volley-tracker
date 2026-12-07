@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T22:48:09.044578",
+  "updated_at": "2026-12-07T22:15:12.052344",
   "city": "Eskişehir",
   "slug": "eskisehir",
   "title": "TVF Eskişehir Genç & Yıldız Kızlar Süper Lig",
@@ -4236,25 +4236,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "419835",
-        "url": "https://women.volleybox.net/tr/eskisehir-yldz-spor-kulubu-u16-beyhan-rfat-ckloglu-anadolu-lisesi-spor-kulubu-u16-c419835",
-        "host_name": "Eskişehir Yıldız Spor Kulübü U16",
-        "guest_name": "Beyhan Rıfat Çıkılıoğlu Anadolu Lisesi Spor Kulübü U16",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-11-09",
-        "vb_time": "20:00",
-        "vb_hall": "Kemal Unakıtan Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-09",
-          "vb_time": "20:00",
-          "vb_hall": "Kemal Unakıtan Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -4968,9 +4961,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-07T19:48:09.061625+00:00",
-  "last_success_at": "2026-12-07T19:48:09.061625+00:00",
-  "content_changed_at": "2026-12-07T19:48:09.061625+00:00",
-  "volleybox_synced_matches": 94,
-  "volleybox_sync_updated_at": "2026-12-07T22:56:49.448465"
+  "last_attempt_at": "2026-12-07T22:15:12.055154+00:00",
+  "last_success_at": "2026-12-07T22:15:12.055154+00:00",
+  "content_changed_at": "2026-12-07T22:15:12.055154+00:00",
+  "volleybox_synced_matches": 93,
+  "volleybox_sync_updated_at": "2026-12-07T22:17:21.082390"
 }
