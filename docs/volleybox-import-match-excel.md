@@ -64,6 +64,7 @@ Bu doküman, Volleybox (`volleybox.net` / `women.volleybox.net`) toplu maç içe
 
 ### `Round`
 - Volleybox'taki tur isimlendirmesiyle birebir aynı olmalıdır (`Turlar` → `Eklenmiş turlar` sekmesi kontrol edilmelidir).
+- **Önemli Operatör Kuralı:** Bir ligde mevcutların dışında yeni bir round/tur açıldığında (ör. Mersin `Final Grubu` → `Final Round`), Excel'e otomatik olarak tahminle eklemeden önce mutlaka kullanıcıya danışılmalıdır.
 - **Normal sezon haftaları:**
   - Genel şablon: `regular season - {n}{ek} round`
   - **Kritik Volleybox istisnası:** 12. ve 13. haftalar İngilizce kuralının aksine **`12nd`** ve **`13rd`** yazılır!

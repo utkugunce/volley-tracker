@@ -1080,6 +1080,10 @@ def scrape_single_city(city_info):
                         group_name = "B Grubu"
                     elif "merkez" in tr_comp or "merkez" in tr_grp:
                         group_name = "C Grubu"
+            elif subdomain == "mersin":
+                tr_grp = group_name.replace("İ", "i").replace("I", "ı").lower()
+                if "final" in tr_grp and "yarı" not in tr_grp and "yari" not in tr_grp:
+                    group_name = "Final Grubu"
             elif subdomain == "kirklareli":
                 # Kırklareli il temsilciliği tek grup olmasına rağmen sehven '1. Grup' yazmıştır
                 if group_name in ("1. Grup", "1.Grup", "1. grup", "Grup 1", "Grup 1.", "1. Grup ( Merkez )"):
