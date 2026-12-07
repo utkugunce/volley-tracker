@@ -763,8 +763,16 @@ export function buildVolleyboxExcelRows(
   for (const m of unsyncedMatches) {
     const effectiveCity = m.city || defaultCity || "";
     const effectiveCat = m.category || "Genç Kızlar Süper Lig";
+    const leagueMapping = getVolleyboxLeagueMapping(effectiveCat, effectiveCity);
     const tournament = getVolleyboxTournamentName(effectiveCat, effectiveCity);
-    if (!tournament) {
+    if (!tournament || !leagueMapping?.volleybox_url?.trim()) {
+      skippedCount += 1;
+      continue;
+    }
+
+    const homeMapping = getVolleyboxMapping(m.home_team, effectiveCat, undefined, effectiveCity);
+    const awayMapping = getVolleyboxMapping(m.away_team, effectiveCat, undefined, effectiveCity);
+    if (!homeMapping?.volleybox_url?.trim() || !awayMapping?.volleybox_url?.trim()) {
       skippedCount += 1;
       continue;
     }

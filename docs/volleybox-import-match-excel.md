@@ -106,7 +106,9 @@ Excel çıktısı **Volleybox Çalışma Masası** içindeki `unsynced` (*VB'ye 
   3. Salon `"Açıklanacak"` olmamalı (`!isUnannouncedHall(m.hall)`).
   4. Geçmiş tarihli olup henüz skoru girilmemiş olmamalı (`!isPastUnscoredMatch(m, todayStr)`), çünkü Volleybox skorsuz geçmiş maç girişine izin vermez.
 - **Satır üretiminde atlanma şartı (`buildVolleyboxExcelRows`):**
-  - `getVolleyboxTournamentName(category, city)` boş dönerse (`data/volleybox-mappings.json` → `leagues` içinde eşleşme yoksa) maç Excel'e yazılmaz ve `skippedCount` sayacına eklenir.
+  - `getVolleyboxTournamentName(category, city)` boş dönerse veya `leagueMapping.volleybox_url` yoksa (henüz Volleybox turnuva sayfası eklenmemiş yeni ligler), maç Excel'e yazılmaz ve `skippedCount` sayacına eklenir.
+  - Ev sahibi veya deplasman takımının `data/volleybox-mappings.json` içinde Volleybox profil URL'si (`volleybox_url`) yoksa da maç Excel'e alınmaz (`skippedCount` artar).
+  - **Yeni Lig Operasyon Kuralı:** TVF'de yeni bir lig açıldığında doğrudan Volleybox import Excel'ine alınmaz; önce kullanıcıya yeni ligin takımlarını içeren Excel gönderilip takım adları + Volleybox URL'leri istenir, `volleybox-mappings.json` güncellendikten sonra import Excel'ine dahil edilir.
   - **Canlı site notu:** Site maçları Supabase'ten okur ancak `volleybox-mappings.json` build anında bundle edilir. Yeni eklenen lig/takım eşleştirmeleri `main` dalına pushlanıp deploy alınmadıkça canlı sitedeki Excel indirmede o ilin maçları atlanır.
 
 ### 3.2. `Tournament` ve `Season` Çözümlemesi

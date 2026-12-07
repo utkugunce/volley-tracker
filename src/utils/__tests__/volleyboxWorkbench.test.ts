@@ -2,6 +2,7 @@
 import { describe, expect, it } from "vitest";
 import type { Match, StandingItem } from "@/types/fixture";
 import {
+  buildVolleyboxExcelRows,
   buildVolleyboxWorkbenchData,
   detectStandingsAnomalies,
   formatMatchForVolleyboxCopy,
@@ -317,5 +318,38 @@ describe("volleyboxWorkbench utility", () => {
       tvfPlayed: 2,
       calcPlayed: 1,
     });
+  });
+
+  it("buildVolleyboxExcelRows skips leagues without volleybox_url or matches with unmapped teams", () => {
+    const validMatch = makeMatch({
+      id: "m-valid",
+      city: "İstanbul",
+      category: "Genç Kızlar Süper Lig",
+      home_team: "VakıfBank U18",
+      away_team: "Fenerbahçe U18",
+    });
+    const noLeagueUrlMatch = makeMatch({
+      id: "m-hatay-no-url",
+      city: "Hatay",
+      category: "Yıldız Kızlar Süper Lig",
+      home_team: "2024 Rota Spor Kulübü U16",
+      away_team: "Anadolu Basketbol Spor Kulübü U16",
+    });
+    const unmappedTeamMatch = makeMatch({
+      id: "m-unmapped-team",
+      city: "İstanbul",
+      category: "Genç Kızlar Süper Lig",
+      home_team: "VakıfBank U18",
+      away_team: "Bilinmeyen Yeni Takım U18",
+    });
+
+    const { rows, skippedCount } = buildVolleyboxExcelRows(
+      [validMatch, noLeagueUrlMatch, unmappedTeamMatch],
+      [validMatch, noLeagueUrlMatch, unmappedTeamMatch]
+    );
+
+    expect(rows).toHaveLength(1);
+    expect(skippedCount).toBe(2);
+    expect(rows[0][3]).toBe("İstanbul Süper Ligi U18");
   });
 });
