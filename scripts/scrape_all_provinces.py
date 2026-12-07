@@ -145,6 +145,16 @@ def extract_group_name(c_text: str) -> str:
         bool(re.search(r"\bfinal\b", cleaned, flags=re.I))
     )
     is_klasman = bool(re.search(r"klasman", c_text, flags=re.I)) or bool(re.search(r"klasman", cleaned, flags=re.I))
+    is_second_round = bool(re.search(r"(?:2\.\s*tur|2nd\s*round|ikinci\s*tur)", c_text, flags=re.I))
+
+    if is_second_round and not is_yari_final and not is_final:
+        m = re.search(r"\b([A-Za-zÇĞİÖŞÜçğiöşü])\s*(?:Gr\.?|Grubu?|Gurubu)?$", cleaned, flags=re.I)
+        if m:
+            return f"2. Tur - {m.group(1).upper()} Grubu"
+        m_num = re.search(r"\b(\d+)\.?\s*(?:Grup|Gr\.?)?$", cleaned, flags=re.I)
+        if m_num:
+            return f"2. Tur - {m_num.group(1)}. Grup"
+        return "2. Tur"
 
     if is_yari_final:
         m = re.search(r"\b([A-Za-zÇĞİÖŞÜçğiöşü])\s*(?:Gr\.?|Grubu?|Gurubu)?$", cleaned, flags=re.I)

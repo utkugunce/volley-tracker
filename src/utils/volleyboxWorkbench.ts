@@ -647,6 +647,14 @@ export function mapGroupToVolleyboxRound(
     return "Play-Off";
   }
 
+  if (/\b(?:2\.\s*tur|2nd\s*round|ikinci\s*tur)\b/.test(grpLower)) {
+    const letterMatch = grpLower.match(/\b([a-x])\b(?:\s*grub[uı]?)?$/) || grpLower.match(/\b([a-x])\s+grub/);
+    if (letterMatch) return `2nd round - Group ${letterMatch[1].toUpperCase()}`;
+    const numMatch = grpLower.match(/\b(\d+)\s*\.?\s*(?:grup)?/);
+    if (numMatch) return `2nd round - Group ${numMatch[1]}`;
+    return "2nd round";
+  }
+
   if (isSingleGroup || !raw || grpLower === "gruplar" || grpLower === "tek grup" || grpLower === "normal sezon") {
     return "1st round";
   }
