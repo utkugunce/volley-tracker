@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:44:33.568934",
+  "updated_at": "2026-12-07T22:47:50.987623",
   "city": "Antalya",
   "slug": "antalya",
   "title": "TVF Antalya Genç & Yıldız Kızlar Süper Lig",
@@ -196,6 +196,17 @@
       },
       {
         "rank": 2,
+        "team": "Antalya Açı Koleji Spor Kulübü U16",
+        "played": 6,
+        "won": 5,
+        "lost": 1,
+        "points": 15,
+        "sets_won": 15,
+        "sets_lost": 5,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Vera Spor Kulübü U16",
         "played": 7,
         "won": 5,
@@ -206,24 +217,13 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "Antalya Açı Koleji Spor Kulübü U16",
-        "played": 5,
-        "won": 4,
-        "lost": 1,
-        "points": 12,
-        "sets_won": 12,
-        "sets_lost": 5,
-        "form": []
-      },
-      {
         "rank": 4,
         "team": "Elit Akdeniz Spor Kulübü U16",
-        "played": 6,
-        "won": 3,
+        "played": 7,
+        "won": 4,
         "lost": 3,
-        "points": 10,
-        "sets_won": 12,
+        "points": 13,
+        "sets_won": 15,
         "sets_lost": 9,
         "form": []
       },
@@ -241,23 +241,23 @@
       {
         "rank": 6,
         "team": "Sistem Eğitim Spor Kulübü U16",
-        "played": 6,
+        "played": 7,
         "won": 2,
-        "lost": 4,
+        "lost": 5,
         "points": 6,
         "sets_won": 8,
-        "sets_lost": 12,
+        "sets_lost": 15,
         "form": []
       },
       {
         "rank": 7,
         "team": "Kemer Sarp Spor Kulübü U16",
-        "played": 6,
+        "played": 7,
         "won": 2,
-        "lost": 4,
+        "lost": 5,
         "points": 5,
         "sets_won": 6,
-        "sets_lost": 14,
+        "sets_lost": 17,
         "form": []
       },
       {
@@ -3202,11 +3202,15 @@
       "match_no": "26",
       "home_team": "Kemer Sarp Spor Kulübü U16",
       "away_team": "Antalya Açı Koleji Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "16-25",
+        "13-25",
+        "12-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421977",
@@ -3243,11 +3247,15 @@
       "match_no": "27",
       "home_team": "Sistem Eğitim Spor Kulübü U16",
       "away_team": "Elit Akdeniz Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "10-25",
+        "17-25",
+        "17-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421981",
@@ -4534,8 +4542,8 @@
         "url": "https://women.volleybox.net/tr/07-anka-spor-kulubu-u16-akdeniz-bilgi-spor-kulubu-u16-c421958",
         "host_name": "07 Anka Spor Kulübü U16",
         "guest_name": "Akdeniz Bilgi Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-11-30",
         "vb_time": "19:00",
         "vb_hall": "Döşemealtı Spor Salonu",
@@ -5261,8 +5269,8 @@
         "url": "https://women.volleybox.net/tr/alanya-mask-spor-kulubu-u16-gazipasa-genclerbirligi-spor-kulubu-u16-c419863",
         "host_name": "Alanya MASK Spor Kulübü U16",
         "guest_name": "Gazipaşa Gençlerbirliği Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-29",
         "vb_time": "11:00",
         "vb_hall": "Alanya Atatürk Spor Salonu",
@@ -5279,9 +5287,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-04T11:44:33.620244+00:00",
-  "last_success_at": "2026-12-04T11:44:33.620244+00:00",
-  "content_changed_at": "2026-12-04T11:44:33.620244+00:00",
+  "last_attempt_at": "2026-12-07T19:47:51.001633+00:00",
+  "last_success_at": "2026-12-07T19:47:51.001633+00:00",
+  "content_changed_at": "2026-12-07T19:47:51.001633+00:00",
   "volleybox_synced_matches": 107,
-  "volleybox_sync_updated_at": "2026-12-04T14:58:11.392995"
+  "volleybox_sync_updated_at": "2026-12-07T22:56:39.895062"
 }

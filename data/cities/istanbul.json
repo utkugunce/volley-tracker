@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04T14:45:02.026832+03:00",
+  "updated_at": "2026-12-07T22:48:09.031072+03:00",
   "city": "İstanbul",
   "slug": "istanbul",
   "title": "TVF İstanbul Genç & Yıldız Ligleri",
-  "total_matches": 216,
+  "total_matches": 239,
   "source": "https://istanbul.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -27,7 +27,7 @@
     "halls": [
       "Tümü",
       "Başakşehir Spor Kompleksi",
-      "Başakşehir Öğrenci Yurdu Spor Salonu",
+      "Başakşehir Öğrenci Yurdu",
       "Güngören Belediyesi S.S",
       "Halkalı Ata 1. Salon",
       "Halkalı Ata 2. Spor Salonu",
@@ -53,6 +53,27 @@
     "Genç Kızlar Süper Lig - A Grubu": [
       {
         "rank": 1,
+        "team": "Beşiktaş U18",
+        "played": 7,
+        "won": 7,
+        "lost": 0,
+        "points": 21,
+        "sets_won": 21,
+        "sets_lost": 1,
+        "set_ratio": "21.000",
+        "points_won": 552,
+        "points_lost": 320,
+        "point_ratio": "1.725",
+        "form": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      {
+        "rank": 2,
         "team": "Eczacıbaşı U18",
         "played": 6,
         "won": 6,
@@ -73,28 +94,28 @@
         ]
       },
       {
-        "rank": 2,
-        "team": "Beşiktaş U18",
-        "played": 6,
-        "won": 6,
-        "lost": 0,
-        "points": 18,
-        "sets_won": 18,
-        "sets_lost": 1,
-        "set_ratio": "18.000",
-        "points_won": 477,
-        "points_lost": 295,
-        "point_ratio": "1.617",
+        "rank": 3,
+        "team": "Milan Atletik U18",
+        "played": 7,
+        "won": 5,
+        "lost": 2,
+        "points": 15,
+        "sets_won": 15,
+        "sets_lost": 6,
+        "set_ratio": "2.500",
+        "points_won": 481,
+        "points_lost": 417,
+        "point_ratio": "1.153",
         "form": [
           "W",
-          "W",
-          "W",
+          "L",
+          "L",
           "W",
           "W"
         ]
       },
       {
-        "rank": 3,
+        "rank": 4,
         "team": "ES Voleybol U18",
         "played": 6,
         "won": 4,
@@ -111,27 +132,6 @@
           "L",
           "W",
           "W",
-          "W"
-        ]
-      },
-      {
-        "rank": 4,
-        "team": "Milan Atletik U18",
-        "played": 6,
-        "won": 4,
-        "lost": 2,
-        "points": 12,
-        "sets_won": 12,
-        "sets_lost": 6,
-        "set_ratio": "2.000",
-        "points_won": 406,
-        "points_lost": 374,
-        "point_ratio": "1.086",
-        "form": [
-          "W",
-          "W",
-          "L",
-          "L",
           "W"
         ]
       },
@@ -200,27 +200,6 @@
       },
       {
         "rank": 8,
-        "team": "Bizimkent Voleybol Spor Kulübü U18",
-        "played": 6,
-        "won": 1,
-        "lost": 5,
-        "points": 3,
-        "sets_won": 4,
-        "sets_lost": 15,
-        "set_ratio": "0.267",
-        "points_won": 323,
-        "points_lost": 453,
-        "point_ratio": "0.713",
-        "form": [
-          "L",
-          "L",
-          "W",
-          "L",
-          "L"
-        ]
-      },
-      {
-        "rank": 9,
         "team": "Beylikdüzü Voleybol 2021 U18",
         "played": 6,
         "won": 1,
@@ -241,18 +220,39 @@
         ]
       },
       {
+        "rank": 9,
+        "team": "Bizimkent Voleybol Spor Kulübü U18",
+        "played": 7,
+        "won": 1,
+        "lost": 6,
+        "points": 3,
+        "sets_won": 4,
+        "sets_lost": 18,
+        "set_ratio": "0.222",
+        "points_won": 348,
+        "points_lost": 528,
+        "point_ratio": "0.659",
+        "form": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "L"
+        ]
+      },
+      {
         "rank": 10,
         "team": "Pegasus Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 0,
-        "lost": 6,
+        "lost": 7,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 18,
+        "sets_lost": 21,
         "set_ratio": "MIN",
-        "points_won": 206,
-        "points_lost": 450,
-        "point_ratio": "0.458",
+        "points_won": 249,
+        "points_lost": 525,
+        "point_ratio": "0.474",
         "form": [
           "L",
           "L",
@@ -412,38 +412,38 @@
       },
       {
         "rank": 8,
-        "team": "Ünsped Spor Kulübü U18",
+        "team": "Bahçelievler Belediyespor U18",
         "played": 6,
-        "won": 0,
-        "lost": 6,
-        "points": 1,
-        "sets_won": 4,
-        "sets_lost": 18,
-        "set_ratio": "0.222",
-        "points_won": 393,
-        "points_lost": 528,
-        "point_ratio": "0.744",
+        "won": 1,
+        "lost": 5,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 16,
+        "set_ratio": "0.188",
+        "points_won": 336,
+        "points_lost": 468,
+        "point_ratio": "0.718",
         "form": [
           "L",
           "L",
           "L",
           "L",
-          "L"
+          "W"
         ]
       },
       {
         "rank": 9,
-        "team": "Bahçelievler Belediyespor U18",
-        "played": 5,
+        "team": "Ünsped Spor Kulübü U18",
+        "played": 7,
         "won": 0,
-        "lost": 5,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 15,
-        "set_ratio": "MIN",
-        "points_won": 246,
-        "points_lost": 376,
-        "point_ratio": "0.654",
+        "lost": 7,
+        "points": 1,
+        "sets_won": 5,
+        "sets_lost": 21,
+        "set_ratio": "0.238",
+        "points_won": 485,
+        "points_lost": 618,
+        "point_ratio": "0.785",
         "form": [
           "L",
           "L",
@@ -457,17 +457,18 @@
       {
         "rank": 1,
         "team": "Ateş Spor Kulübü U18",
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 0,
-        "set_ratio": "MAX",
-        "points_won": 75,
-        "points_lost": 45,
-        "point_ratio": "1.667",
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 1,
+        "set_ratio": "6.000",
+        "points_won": 169,
+        "points_lost": 134,
+        "point_ratio": "1.261",
         "form": [
+          "W",
           "W"
         ]
       },
@@ -491,18 +492,19 @@
       {
         "rank": 3,
         "team": "Geleceğe Dönüş Spor Kulübü U18",
-        "played": 1,
+        "played": 2,
         "won": 1,
-        "lost": 0,
+        "lost": 1,
         "points": 3,
-        "sets_won": 3,
-        "sets_lost": 0,
-        "set_ratio": "MAX",
-        "points_won": 75,
-        "points_lost": 62,
-        "point_ratio": "1.210",
+        "sets_won": 4,
+        "sets_lost": 3,
+        "set_ratio": "1.333",
+        "points_won": 164,
+        "points_lost": 156,
+        "point_ratio": "1.051",
         "form": [
-          "W"
+          "W",
+          "L"
         ]
       },
       {
@@ -884,6 +886,24 @@
     "Genç Kızlar 1. Lig 2. Bölge - B Grubu": [
       {
         "rank": 1,
+        "team": "Anadolu Marmara SK U18",
+        "played": 2,
+        "won": 2,
+        "lost": 0,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 0,
+        "set_ratio": "MAX",
+        "points_won": 150,
+        "points_lost": 80,
+        "point_ratio": "1.875",
+        "form": [
+          "W",
+          "W"
+        ]
+      },
+      {
+        "rank": 2,
         "team": "Süreyyapaşa Gençlik Ve Spor Kulübü U18",
         "played": 2,
         "won": 2,
@@ -901,36 +921,20 @@
         ]
       },
       {
-        "rank": 2,
-        "team": "Anadolu Marmara SK U18",
-        "played": 1,
-        "won": 1,
-        "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 0,
-        "set_ratio": "MAX",
-        "points_won": 75,
-        "points_lost": 41,
-        "point_ratio": "1.829",
-        "form": [
-          "W"
-        ]
-      },
-      {
         "rank": 3,
         "team": "Pendik Akademi Voleybol Spor Kulübü U18",
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 1,
-        "set_ratio": "3.000",
-        "points_won": 96,
-        "points_lost": 70,
-        "point_ratio": "1.371",
+        "points": 5,
+        "sets_won": 6,
+        "sets_lost": 3,
+        "set_ratio": "2.000",
+        "points_won": 198,
+        "points_lost": 171,
+        "point_ratio": "1.158",
         "form": [
+          "W",
           "W"
         ]
       },
@@ -973,17 +977,18 @@
       {
         "rank": 6,
         "team": "Milan Atletik U18",
-        "played": 1,
+        "played": 2,
         "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
-        "set_ratio": "MIN",
-        "points_won": 65,
-        "points_lost": 80,
-        "point_ratio": "0.813",
+        "lost": 2,
+        "points": 1,
+        "sets_won": 2,
+        "sets_lost": 6,
+        "set_ratio": "0.333",
+        "points_won": 166,
+        "points_lost": 182,
+        "point_ratio": "0.912",
         "form": [
+          "L",
           "L"
         ]
       },
@@ -1008,17 +1013,18 @@
       {
         "rank": 8,
         "team": "Maç Sayısı Spor Kulübü U18",
-        "played": 1,
+        "played": 2,
         "won": 0,
-        "lost": 1,
+        "lost": 2,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "set_ratio": "MIN",
-        "points_won": 49,
-        "points_lost": 77,
-        "point_ratio": "0.636",
+        "points_won": 88,
+        "points_lost": 152,
+        "point_ratio": "0.579",
         "form": [
+          "L",
           "L"
         ]
       }
@@ -1729,6 +1735,27 @@
       },
       {
         "rank": 6,
+        "team": "Avcılar Yankı Spor Kulübü U18",
+        "played": 5,
+        "won": 2,
+        "lost": 3,
+        "points": 6,
+        "sets_won": 9,
+        "sets_lost": 12,
+        "set_ratio": "0.750",
+        "points_won": 436,
+        "points_lost": 450,
+        "point_ratio": "0.969",
+        "form": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "W"
+        ]
+      },
+      {
+        "rank": 7,
         "team": "FMV Işık Spor Kulübü U18",
         "played": 3,
         "won": 1,
@@ -1741,26 +1768,6 @@
         "points_lost": 268,
         "point_ratio": "0.873",
         "form": [
-          "L",
-          "L",
-          "W"
-        ]
-      },
-      {
-        "rank": 7,
-        "team": "Avcılar Yankı Spor Kulübü U18",
-        "played": 4,
-        "won": 1,
-        "lost": 3,
-        "points": 3,
-        "sets_won": 6,
-        "sets_lost": 11,
-        "set_ratio": "0.545",
-        "points_won": 337,
-        "points_lost": 379,
-        "point_ratio": "0.889",
-        "form": [
-          "L",
           "L",
           "L",
           "W"
@@ -1789,18 +1796,19 @@
       {
         "rank": 9,
         "team": "Beylikdüzü Beykent Spor Kulübü U18",
-        "played": 4,
+        "played": 5,
         "won": 1,
-        "lost": 3,
+        "lost": 4,
         "points": 3,
-        "sets_won": 4,
-        "sets_lost": 10,
-        "set_ratio": "0.400",
-        "points_won": 309,
-        "points_lost": 332,
-        "point_ratio": "0.931",
+        "sets_won": 5,
+        "sets_lost": 13,
+        "set_ratio": "0.385",
+        "points_won": 380,
+        "points_lost": 431,
+        "point_ratio": "0.882",
         "form": [
           "W",
+          "L",
           "L",
           "L",
           "L"
@@ -2347,6 +2355,26 @@
       },
       {
         "rank": 6,
+        "team": "Marmara Akademi Spor Kulübü U16",
+        "played": 4,
+        "won": 2,
+        "lost": 2,
+        "points": 7,
+        "sets_won": 9,
+        "sets_lost": 6,
+        "set_ratio": "1.500",
+        "points_won": 325,
+        "points_lost": 283,
+        "point_ratio": "1.148",
+        "form": [
+          "L",
+          "L",
+          "W",
+          "W"
+        ]
+      },
+      {
+        "rank": 7,
         "team": "Smaç SK U16",
         "played": 4,
         "won": 2,
@@ -2362,25 +2390,6 @@
           "L",
           "L",
           "W",
-          "W"
-        ]
-      },
-      {
-        "rank": 7,
-        "team": "Marmara Akademi Spor Kulübü U16",
-        "played": 3,
-        "won": 1,
-        "lost": 2,
-        "points": 4,
-        "sets_won": 6,
-        "sets_lost": 6,
-        "set_ratio": "1.000",
-        "points_won": 250,
-        "points_lost": 245,
-        "point_ratio": "1.020",
-        "form": [
-          "L",
-          "L",
           "W"
         ]
       },
@@ -2445,17 +2454,18 @@
       {
         "rank": 11,
         "team": "Pegasus Spor Kulübü U16",
-        "played": 4,
+        "played": 5,
         "won": 0,
-        "lost": 4,
+        "lost": 5,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 12,
+        "sets_lost": 15,
         "set_ratio": "MIN",
-        "points_won": 149,
-        "points_lost": 300,
-        "point_ratio": "0.497",
+        "points_won": 187,
+        "points_lost": 375,
+        "point_ratio": "0.499",
         "form": [
+          "L",
           "L",
           "L",
           "L",
@@ -2828,7 +2838,7 @@
       }
     },
     {
-      "id": "ist-20260914-146",
+      "id": "ist-20260914-161",
       "city": "İstanbul",
       "date": "2026-09-14",
       "time": "18:00",
@@ -2874,7 +2884,7 @@
       }
     },
     {
-      "id": "ist-20260914-147",
+      "id": "ist-20260914-162",
       "city": "İstanbul",
       "date": "2026-09-14",
       "time": "18:00",
@@ -2919,7 +2929,7 @@
       }
     },
     {
-      "id": "ist-20260914-194",
+      "id": "ist-20260914-215",
       "city": "İstanbul",
       "date": "2026-09-14",
       "time": "18:00",
@@ -2964,7 +2974,7 @@
       }
     },
     {
-      "id": "ist-20260914-148",
+      "id": "ist-20260914-163",
       "city": "İstanbul",
       "date": "2026-09-14",
       "time": "19:00",
@@ -3009,7 +3019,7 @@
       }
     },
     {
-      "id": "ist-20260914-149",
+      "id": "ist-20260914-164",
       "city": "İstanbul",
       "date": "2026-09-14",
       "time": "19:30",
@@ -3054,7 +3064,7 @@
       }
     },
     {
-      "id": "ist-20260914-169",
+      "id": "ist-20260914-188",
       "city": "İstanbul",
       "date": "2026-09-14",
       "time": "19:30",
@@ -3101,7 +3111,7 @@
       }
     },
     {
-      "id": "ist-20260915-195",
+      "id": "ist-20260915-216",
       "city": "İstanbul",
       "date": "2026-09-15",
       "time": "18:00",
@@ -3148,7 +3158,7 @@
       }
     },
     {
-      "id": "ist-20260915-196",
+      "id": "ist-20260915-217",
       "city": "İstanbul",
       "date": "2026-09-15",
       "time": "19:00",
@@ -3193,7 +3203,7 @@
       }
     },
     {
-      "id": "ist-20260915-150",
+      "id": "ist-20260915-165",
       "city": "İstanbul",
       "date": "2026-09-15",
       "time": "19:30",
@@ -3238,7 +3248,7 @@
       }
     },
     {
-      "id": "ist-20260915-170",
+      "id": "ist-20260915-189",
       "city": "İstanbul",
       "date": "2026-09-15",
       "time": "20:30",
@@ -3283,7 +3293,7 @@
       }
     },
     {
-      "id": "ist-20260916-171",
+      "id": "ist-20260916-190",
       "city": "İstanbul",
       "date": "2026-09-16",
       "time": "18:00",
@@ -3328,7 +3338,7 @@
       }
     },
     {
-      "id": "ist-20260916-197",
+      "id": "ist-20260916-218",
       "city": "İstanbul",
       "date": "2026-09-16",
       "time": "18:00",
@@ -3373,7 +3383,7 @@
       }
     },
     {
-      "id": "ist-20260916-172",
+      "id": "ist-20260916-191",
       "city": "İstanbul",
       "date": "2026-09-16",
       "time": "19:30",
@@ -3418,7 +3428,7 @@
       }
     },
     {
-      "id": "ist-20260917-125",
+      "id": "ist-20260917-139",
       "city": "İstanbul",
       "date": "2026-09-17",
       "time": "18:00",
@@ -3463,7 +3473,7 @@
       }
     },
     {
-      "id": "ist-20260917-126",
+      "id": "ist-20260917-140",
       "city": "İstanbul",
       "date": "2026-09-17",
       "time": "18:00",
@@ -3509,7 +3519,7 @@
       }
     },
     {
-      "id": "ist-20260917-173",
+      "id": "ist-20260917-192",
       "city": "İstanbul",
       "date": "2026-09-17",
       "time": "18:00",
@@ -3554,7 +3564,7 @@
       }
     },
     {
-      "id": "ist-20260917-127",
+      "id": "ist-20260917-141",
       "city": "İstanbul",
       "date": "2026-09-17",
       "time": "19:30",
@@ -3601,7 +3611,7 @@
       }
     },
     {
-      "id": "ist-20260917-128",
+      "id": "ist-20260917-142",
       "city": "İstanbul",
       "date": "2026-09-17",
       "time": "19:30",
@@ -3646,7 +3656,7 @@
       }
     },
     {
-      "id": "ist-20260917-129",
+      "id": "ist-20260917-143",
       "city": "İstanbul",
       "date": "2026-09-17",
       "time": "19:30",
@@ -3692,7 +3702,7 @@
       }
     },
     {
-      "id": "ist-20260917-198",
+      "id": "ist-20260917-219",
       "city": "İstanbul",
       "date": "2026-09-17",
       "time": "19:30",
@@ -3875,7 +3885,7 @@
       }
     },
     {
-      "id": "ist-20260922-070",
+      "id": "ist-20260922-072",
       "city": "İstanbul",
       "date": "2026-09-22",
       "time": "18:00",
@@ -3921,7 +3931,7 @@
       }
     },
     {
-      "id": "ist-20260922-100",
+      "id": "ist-20260922-114",
       "city": "İstanbul",
       "date": "2026-09-22",
       "time": "18:00",
@@ -3968,7 +3978,7 @@
       }
     },
     {
-      "id": "ist-20260922-101",
+      "id": "ist-20260922-115",
       "city": "İstanbul",
       "date": "2026-09-22",
       "time": "18:00",
@@ -4060,7 +4070,7 @@
       }
     },
     {
-      "id": "ist-20260922-102",
+      "id": "ist-20260922-116",
       "city": "İstanbul",
       "date": "2026-09-22",
       "time": "19:30",
@@ -4105,7 +4115,7 @@
       }
     },
     {
-      "id": "ist-20260922-111",
+      "id": "ist-20260922-125",
       "city": "İstanbul",
       "date": "2026-09-22",
       "time": "19:30",
@@ -4333,7 +4343,7 @@
       }
     },
     {
-      "id": "ist-20260926-075",
+      "id": "ist-20260926-080",
       "city": "İstanbul",
       "date": "2026-09-26",
       "time": "18:30",
@@ -4424,7 +4434,7 @@
       }
     },
     {
-      "id": "ist-20260927-112",
+      "id": "ist-20260927-126",
       "city": "İstanbul",
       "date": "2026-09-27",
       "time": "11:30",
@@ -4470,7 +4480,7 @@
       }
     },
     {
-      "id": "ist-20260928-174",
+      "id": "ist-20260928-193",
       "city": "İstanbul",
       "date": "2026-09-28",
       "time": "18:00",
@@ -4516,7 +4526,7 @@
       }
     },
     {
-      "id": "ist-20260928-175",
+      "id": "ist-20260928-194",
       "city": "İstanbul",
       "date": "2026-09-28",
       "time": "18:00",
@@ -4561,7 +4571,7 @@
       }
     },
     {
-      "id": "ist-20260928-130",
+      "id": "ist-20260928-144",
       "city": "İstanbul",
       "date": "2026-09-28",
       "time": "19:30",
@@ -4606,7 +4616,7 @@
       }
     },
     {
-      "id": "ist-20260928-176",
+      "id": "ist-20260928-195",
       "city": "İstanbul",
       "date": "2026-09-28",
       "time": "19:30",
@@ -4651,7 +4661,7 @@
       }
     },
     {
-      "id": "ist-20260928-199",
+      "id": "ist-20260928-220",
       "city": "İstanbul",
       "date": "2026-09-28",
       "time": "19:30",
@@ -4697,7 +4707,7 @@
       }
     },
     {
-      "id": "ist-20260929-151",
+      "id": "ist-20260929-166",
       "city": "İstanbul",
       "date": "2026-09-29",
       "time": "18:00",
@@ -4742,7 +4752,7 @@
       }
     },
     {
-      "id": "ist-20260929-200",
+      "id": "ist-20260929-221",
       "city": "İstanbul",
       "date": "2026-09-29",
       "time": "18:00",
@@ -4787,7 +4797,7 @@
       }
     },
     {
-      "id": "ist-20260929-152",
+      "id": "ist-20260929-167",
       "city": "İstanbul",
       "date": "2026-09-29",
       "time": "19:30",
@@ -4832,7 +4842,7 @@
       }
     },
     {
-      "id": "ist-20260929-153",
+      "id": "ist-20260929-168",
       "city": "İstanbul",
       "date": "2026-09-29",
       "time": "19:30",
@@ -4877,7 +4887,7 @@
       }
     },
     {
-      "id": "ist-20260929-201",
+      "id": "ist-20260929-222",
       "city": "İstanbul",
       "date": "2026-09-29",
       "time": "19:30",
@@ -4923,7 +4933,7 @@
       }
     },
     {
-      "id": "ist-20260930-177",
+      "id": "ist-20260930-196",
       "city": "İstanbul",
       "date": "2026-09-30",
       "time": "18:00",
@@ -4968,7 +4978,7 @@
       }
     },
     {
-      "id": "ist-20260930-202",
+      "id": "ist-20260930-223",
       "city": "İstanbul",
       "date": "2026-09-30",
       "time": "18:00",
@@ -5014,7 +5024,7 @@
       }
     },
     {
-      "id": "ist-20260930-116",
+      "id": "ist-20260930-130",
       "city": "İstanbul",
       "date": "2026-09-30",
       "time": "19:30",
@@ -5060,7 +5070,7 @@
       }
     },
     {
-      "id": "ist-20260930-154",
+      "id": "ist-20260930-169",
       "city": "İstanbul",
       "date": "2026-09-30",
       "time": "19:30",
@@ -5105,7 +5115,7 @@
       }
     },
     {
-      "id": "ist-20261001-131",
+      "id": "ist-20261001-145",
       "city": "İstanbul",
       "date": "2026-10-01",
       "time": "18:00",
@@ -5152,7 +5162,7 @@
       }
     },
     {
-      "id": "ist-20261001-203",
+      "id": "ist-20261001-224",
       "city": "İstanbul",
       "date": "2026-10-01",
       "time": "18:00",
@@ -5197,7 +5207,7 @@
       }
     },
     {
-      "id": "ist-20261001-155",
+      "id": "ist-20261001-170",
       "city": "İstanbul",
       "date": "2026-10-01",
       "time": "19:00",
@@ -5242,7 +5252,7 @@
       }
     },
     {
-      "id": "ist-20261001-132",
+      "id": "ist-20261001-146",
       "city": "İstanbul",
       "date": "2026-10-01",
       "time": "19:30",
@@ -5287,7 +5297,7 @@
       }
     },
     {
-      "id": "ist-20261001-178",
+      "id": "ist-20261001-197",
       "city": "İstanbul",
       "date": "2026-10-01",
       "time": "19:30",
@@ -5332,7 +5342,7 @@
       }
     },
     {
-      "id": "ist-20261003-117",
+      "id": "ist-20261003-131",
       "city": "İstanbul",
       "date": "2026-10-03",
       "time": "18:00",
@@ -5377,7 +5387,7 @@
       }
     },
     {
-      "id": "ist-20261005-103",
+      "id": "ist-20261005-117",
       "city": "İstanbul",
       "date": "2026-10-05",
       "time": "18:00",
@@ -5423,7 +5433,7 @@
       }
     },
     {
-      "id": "ist-20261005-118",
+      "id": "ist-20261005-132",
       "city": "İstanbul",
       "date": "2026-10-05",
       "time": "18:00",
@@ -5470,7 +5480,7 @@
       }
     },
     {
-      "id": "ist-20261005-133",
+      "id": "ist-20261005-147",
       "city": "İstanbul",
       "date": "2026-10-05",
       "time": "18:00",
@@ -5515,7 +5525,7 @@
       }
     },
     {
-      "id": "ist-20261005-104",
+      "id": "ist-20261005-118",
       "city": "İstanbul",
       "date": "2026-10-05",
       "time": "19:30",
@@ -5562,7 +5572,7 @@
       }
     },
     {
-      "id": "ist-20261005-105",
+      "id": "ist-20261005-119",
       "city": "İstanbul",
       "date": "2026-10-05",
       "time": "19:30",
@@ -5607,7 +5617,7 @@
       }
     },
     {
-      "id": "ist-20261005-134",
+      "id": "ist-20261005-148",
       "city": "İstanbul",
       "date": "2026-10-05",
       "time": "19:30",
@@ -5970,7 +5980,7 @@
       }
     },
     {
-      "id": "ist-20261006-119",
+      "id": "ist-20261006-133",
       "city": "İstanbul",
       "date": "2026-10-06",
       "time": "19:30",
@@ -6061,7 +6071,7 @@
       }
     },
     {
-      "id": "ist-20261007-113",
+      "id": "ist-20261007-127",
       "city": "İstanbul",
       "date": "2026-10-07",
       "time": "18:00",
@@ -6152,7 +6162,7 @@
       }
     },
     {
-      "id": "ist-20261012-135",
+      "id": "ist-20261012-149",
       "city": "İstanbul",
       "date": "2026-10-12",
       "time": "18:00",
@@ -6198,7 +6208,7 @@
       }
     },
     {
-      "id": "ist-20261012-136",
+      "id": "ist-20261012-150",
       "city": "İstanbul",
       "date": "2026-10-12",
       "time": "19:30",
@@ -6243,7 +6253,7 @@
       }
     },
     {
-      "id": "ist-20261012-179",
+      "id": "ist-20261012-198",
       "city": "İstanbul",
       "date": "2026-10-12",
       "time": "19:30",
@@ -6288,7 +6298,7 @@
       }
     },
     {
-      "id": "ist-20261013-156",
+      "id": "ist-20261013-171",
       "city": "İstanbul",
       "date": "2026-10-13",
       "time": "18:00",
@@ -6334,7 +6344,7 @@
       }
     },
     {
-      "id": "ist-20261013-204",
+      "id": "ist-20261013-225",
       "city": "İstanbul",
       "date": "2026-10-13",
       "time": "18:00",
@@ -6379,7 +6389,7 @@
       }
     },
     {
-      "id": "ist-20261013-205",
+      "id": "ist-20261013-226",
       "city": "İstanbul",
       "date": "2026-10-13",
       "time": "18:00",
@@ -6424,7 +6434,7 @@
       }
     },
     {
-      "id": "ist-20261013-157",
+      "id": "ist-20261013-172",
       "city": "İstanbul",
       "date": "2026-10-13",
       "time": "19:30",
@@ -6469,7 +6479,7 @@
       }
     },
     {
-      "id": "ist-20261013-180",
+      "id": "ist-20261013-199",
       "city": "İstanbul",
       "date": "2026-10-13",
       "time": "19:30",
@@ -6515,7 +6525,7 @@
       }
     },
     {
-      "id": "ist-20261013-206",
+      "id": "ist-20261013-227",
       "city": "İstanbul",
       "date": "2026-10-13",
       "time": "19:30",
@@ -6560,7 +6570,7 @@
       }
     },
     {
-      "id": "ist-20261014-207",
+      "id": "ist-20261014-228",
       "city": "İstanbul",
       "date": "2026-10-14",
       "time": "18:00",
@@ -6605,7 +6615,7 @@
       }
     },
     {
-      "id": "ist-20261014-158",
+      "id": "ist-20261014-173",
       "city": "İstanbul",
       "date": "2026-10-14",
       "time": "19:30",
@@ -6650,7 +6660,7 @@
       }
     },
     {
-      "id": "ist-20261014-181",
+      "id": "ist-20261014-200",
       "city": "İstanbul",
       "date": "2026-10-14",
       "time": "19:30",
@@ -6695,7 +6705,7 @@
       }
     },
     {
-      "id": "ist-20261018-159",
+      "id": "ist-20261018-174",
       "city": "İstanbul",
       "date": "2026-10-18",
       "time": "18:00",
@@ -6742,7 +6752,7 @@
       }
     },
     {
-      "id": "ist-20261018-096",
+      "id": "ist-20261018-109",
       "city": "İstanbul",
       "date": "2026-10-18",
       "time": "18:30",
@@ -6787,7 +6797,7 @@
       }
     },
     {
-      "id": "ist-20261018-076",
+      "id": "ist-20261018-081",
       "city": "İstanbul",
       "date": "2026-10-18",
       "time": "19:00",
@@ -6832,7 +6842,7 @@
       }
     },
     {
-      "id": "ist-20261018-077",
+      "id": "ist-20261018-082",
       "city": "İstanbul",
       "date": "2026-10-18",
       "time": "20:00",
@@ -6877,7 +6887,7 @@
       }
     },
     {
-      "id": "ist-20261018-084",
+      "id": "ist-20261018-091",
       "city": "İstanbul",
       "date": "2026-10-18",
       "time": "20:30",
@@ -6968,7 +6978,7 @@
       }
     },
     {
-      "id": "ist-20261020-071",
+      "id": "ist-20261020-073",
       "city": "İstanbul",
       "date": "2026-10-20",
       "time": "18:00",
@@ -7013,7 +7023,7 @@
       }
     },
     {
-      "id": "ist-20261020-072",
+      "id": "ist-20261020-074",
       "city": "İstanbul",
       "date": "2026-10-20",
       "time": "19:30",
@@ -7058,7 +7068,7 @@
       }
     },
     {
-      "id": "ist-20261020-137",
+      "id": "ist-20261020-151",
       "city": "İstanbul",
       "date": "2026-10-20",
       "time": "19:30",
@@ -7103,7 +7113,7 @@
       }
     },
     {
-      "id": "ist-20261021-160",
+      "id": "ist-20261021-175",
       "city": "İstanbul",
       "date": "2026-10-21",
       "time": "18:00",
@@ -7148,7 +7158,7 @@
       }
     },
     {
-      "id": "ist-20261021-138",
+      "id": "ist-20261021-152",
       "city": "İstanbul",
       "date": "2026-10-21",
       "time": "19:30",
@@ -7194,7 +7204,7 @@
       }
     },
     {
-      "id": "ist-20261022-092",
+      "id": "ist-20261022-101",
       "city": "İstanbul",
       "date": "2026-10-22",
       "time": "18:00",
@@ -7239,7 +7249,7 @@
       }
     },
     {
-      "id": "ist-20261022-182",
+      "id": "ist-20261022-201",
       "city": "İstanbul",
       "date": "2026-10-22",
       "time": "18:00",
@@ -7285,7 +7295,7 @@
       }
     },
     {
-      "id": "ist-20261022-093",
+      "id": "ist-20261022-102",
       "city": "İstanbul",
       "date": "2026-10-22",
       "time": "18:30",
@@ -7331,7 +7341,7 @@
       }
     },
     {
-      "id": "ist-20261022-097",
+      "id": "ist-20261022-110",
       "city": "İstanbul",
       "date": "2026-10-22",
       "time": "19:30",
@@ -7377,7 +7387,7 @@
       }
     },
     {
-      "id": "ist-20261022-094",
+      "id": "ist-20261022-103",
       "city": "İstanbul",
       "date": "2026-10-22",
       "time": "20:00",
@@ -7422,7 +7432,7 @@
       }
     },
     {
-      "id": "ist-20261023-106",
+      "id": "ist-20261023-120",
       "city": "İstanbul",
       "date": "2026-10-23",
       "time": "18:00",
@@ -7467,7 +7477,7 @@
       }
     },
     {
-      "id": "ist-20261023-073",
+      "id": "ist-20261023-075",
       "city": "İstanbul",
       "date": "2026-10-23",
       "time": "21:00",
@@ -7513,7 +7523,7 @@
       }
     },
     {
-      "id": "ist-20261024-139",
+      "id": "ist-20261024-153",
       "city": "İstanbul",
       "date": "2026-10-24",
       "time": "15:30",
@@ -7559,7 +7569,7 @@
       }
     },
     {
-      "id": "ist-20261026-120",
+      "id": "ist-20261026-134",
       "city": "İstanbul",
       "date": "2026-10-26",
       "time": "18:00",
@@ -7967,7 +7977,7 @@
       }
     },
     {
-      "id": "ist-20261029-114",
+      "id": "ist-20261029-128",
       "city": "İstanbul",
       "date": "2026-10-29",
       "time": "13:00",
@@ -8014,7 +8024,7 @@
       }
     },
     {
-      "id": "ist-20261030-121",
+      "id": "ist-20261030-135",
       "city": "İstanbul",
       "date": "2026-10-30",
       "time": "18:00",
@@ -8059,7 +8069,7 @@
       }
     },
     {
-      "id": "ist-20261030-107",
+      "id": "ist-20261030-121",
       "city": "İstanbul",
       "date": "2026-10-30",
       "time": "19:30",
@@ -8104,7 +8114,7 @@
       }
     },
     {
-      "id": "ist-20261031-078",
+      "id": "ist-20261031-083",
       "city": "İstanbul",
       "date": "2026-10-31",
       "time": "18:30",
@@ -8151,7 +8161,7 @@
       }
     },
     {
-      "id": "ist-20261102-122",
+      "id": "ist-20261102-136",
       "city": "İstanbul",
       "date": "2026-11-02",
       "time": "18:00",
@@ -8196,7 +8206,7 @@
       }
     },
     {
-      "id": "ist-20261102-108",
+      "id": "ist-20261102-122",
       "city": "İstanbul",
       "date": "2026-11-02",
       "time": "19:30",
@@ -8558,7 +8568,7 @@
       }
     },
     {
-      "id": "ist-20261105-085",
+      "id": "ist-20261105-092",
       "city": "İstanbul",
       "date": "2026-11-05",
       "time": "19:30",
@@ -8603,7 +8613,7 @@
       }
     },
     {
-      "id": "ist-20261106-086",
+      "id": "ist-20261106-093",
       "city": "İstanbul",
       "date": "2026-11-06",
       "time": "19:30",
@@ -8648,7 +8658,7 @@
       }
     },
     {
-      "id": "ist-20261108-109",
+      "id": "ist-20261108-123",
       "city": "İstanbul",
       "date": "2026-11-08",
       "time": "16:30",
@@ -8738,7 +8748,7 @@
       }
     },
     {
-      "id": "ist-20261108-115",
+      "id": "ist-20261108-129",
       "city": "İstanbul",
       "date": "2026-11-08",
       "time": "18:00",
@@ -8783,7 +8793,7 @@
       }
     },
     {
-      "id": "ist-20261109-087",
+      "id": "ist-20261109-094",
       "city": "İstanbul",
       "date": "2026-11-09",
       "time": "19:30",
@@ -8828,7 +8838,7 @@
       }
     },
     {
-      "id": "ist-20261110-208",
+      "id": "ist-20261110-229",
       "city": "İstanbul",
       "date": "2026-11-10",
       "time": "19:00",
@@ -8918,7 +8928,7 @@
       }
     },
     {
-      "id": "ist-20261110-209",
+      "id": "ist-20261110-230",
       "city": "İstanbul",
       "date": "2026-11-10",
       "time": "19:30",
@@ -8963,7 +8973,7 @@
       }
     },
     {
-      "id": "ist-20261111-161",
+      "id": "ist-20261111-176",
       "city": "İstanbul",
       "date": "2026-11-11",
       "time": "18:00",
@@ -9009,7 +9019,7 @@
       }
     },
     {
-      "id": "ist-20261111-183",
+      "id": "ist-20261111-202",
       "city": "İstanbul",
       "date": "2026-11-11",
       "time": "18:00",
@@ -9054,7 +9064,7 @@
       }
     },
     {
-      "id": "ist-20261111-184",
+      "id": "ist-20261111-203",
       "city": "İstanbul",
       "date": "2026-11-11",
       "time": "18:00",
@@ -9099,7 +9109,7 @@
       }
     },
     {
-      "id": "ist-20261111-162",
+      "id": "ist-20261111-177",
       "city": "İstanbul",
       "date": "2026-11-11",
       "time": "19:30",
@@ -9144,7 +9154,7 @@
       }
     },
     {
-      "id": "ist-20261111-210",
+      "id": "ist-20261111-231",
       "city": "İstanbul",
       "date": "2026-11-11",
       "time": "19:30",
@@ -9189,7 +9199,7 @@
       }
     },
     {
-      "id": "ist-20261112-163",
+      "id": "ist-20261112-178",
       "city": "İstanbul",
       "date": "2026-11-12",
       "time": "18:00",
@@ -9234,7 +9244,7 @@
       }
     },
     {
-      "id": "ist-20261112-164",
+      "id": "ist-20261112-179",
       "city": "İstanbul",
       "date": "2026-11-12",
       "time": "18:00",
@@ -9279,7 +9289,7 @@
       }
     },
     {
-      "id": "ist-20261112-185",
+      "id": "ist-20261112-204",
       "city": "İstanbul",
       "date": "2026-11-12",
       "time": "19:00",
@@ -9324,7 +9334,7 @@
       }
     },
     {
-      "id": "ist-20261112-165",
+      "id": "ist-20261112-180",
       "city": "İstanbul",
       "date": "2026-11-12",
       "time": "19:30",
@@ -9369,7 +9379,7 @@
       }
     },
     {
-      "id": "ist-20261114-095",
+      "id": "ist-20261114-104",
       "city": "İstanbul",
       "date": "2026-11-14",
       "time": "20:00",
@@ -9415,7 +9425,7 @@
       }
     },
     {
-      "id": "ist-20261115-211",
+      "id": "ist-20261115-232",
       "city": "İstanbul",
       "date": "2026-11-15",
       "time": "18:00",
@@ -9460,7 +9470,7 @@
       }
     },
     {
-      "id": "ist-20261117-123",
+      "id": "ist-20261117-137",
       "city": "İstanbul",
       "date": "2026-11-17",
       "time": "11:30",
@@ -9507,7 +9517,7 @@
       }
     },
     {
-      "id": "ist-20261117-186",
+      "id": "ist-20261117-205",
       "city": "İstanbul",
       "date": "2026-11-17",
       "time": "11:30",
@@ -9552,7 +9562,7 @@
       }
     },
     {
-      "id": "ist-20261117-079",
+      "id": "ist-20261117-084",
       "city": "İstanbul",
       "date": "2026-11-17",
       "time": "13:00",
@@ -9599,7 +9609,7 @@
       }
     },
     {
-      "id": "ist-20261117-110",
+      "id": "ist-20261117-124",
       "city": "İstanbul",
       "date": "2026-11-17",
       "time": "13:00",
@@ -9644,7 +9654,7 @@
       }
     },
     {
-      "id": "ist-20261117-212",
+      "id": "ist-20261117-233",
       "city": "İstanbul",
       "date": "2026-11-17",
       "time": "15:00",
@@ -9689,7 +9699,7 @@
       }
     },
     {
-      "id": "ist-20261117-140",
+      "id": "ist-20261117-154",
       "city": "İstanbul",
       "date": "2026-11-17",
       "time": "17:00",
@@ -9734,7 +9744,7 @@
       }
     },
     {
-      "id": "ist-20261117-187",
+      "id": "ist-20261117-206",
       "city": "İstanbul",
       "date": "2026-11-17",
       "time": "17:00",
@@ -9780,7 +9790,7 @@
       }
     },
     {
-      "id": "ist-20261118-141",
+      "id": "ist-20261118-155",
       "city": "İstanbul",
       "date": "2026-11-18",
       "time": "10:00",
@@ -9872,7 +9882,7 @@
       }
     },
     {
-      "id": "ist-20261118-142",
+      "id": "ist-20261118-156",
       "city": "İstanbul",
       "date": "2026-11-18",
       "time": "11:30",
@@ -9963,7 +9973,7 @@
       }
     },
     {
-      "id": "ist-20261118-143",
+      "id": "ist-20261118-157",
       "city": "İstanbul",
       "date": "2026-11-18",
       "time": "15:00",
@@ -10147,7 +10157,7 @@
       }
     },
     {
-      "id": "ist-20261119-080",
+      "id": "ist-20261119-085",
       "city": "İstanbul",
       "date": "2026-11-19",
       "time": "11:30",
@@ -10193,7 +10203,7 @@
       }
     },
     {
-      "id": "ist-20261119-088",
+      "id": "ist-20261119-095",
       "city": "İstanbul",
       "date": "2026-11-19",
       "time": "13:00",
@@ -10284,7 +10294,7 @@
       }
     },
     {
-      "id": "ist-20261119-089",
+      "id": "ist-20261119-096",
       "city": "İstanbul",
       "date": "2026-11-19",
       "time": "15:00",
@@ -10375,7 +10385,7 @@
       }
     },
     {
-      "id": "ist-20261120-124",
+      "id": "ist-20261120-138",
       "city": "İstanbul",
       "date": "2026-11-20",
       "time": "10:00",
@@ -10466,7 +10476,7 @@
       }
     },
     {
-      "id": "ist-20261121-081",
+      "id": "ist-20261121-086",
       "city": "İstanbul",
       "date": "2026-11-21",
       "time": "19:30",
@@ -10511,7 +10521,7 @@
       }
     },
     {
-      "id": "ist-20261122-098",
+      "id": "ist-20261122-111",
       "city": "İstanbul",
       "date": "2026-11-22",
       "time": "19:00",
@@ -10556,7 +10566,7 @@
       }
     },
     {
-      "id": "ist-20261122-099",
+      "id": "ist-20261122-112",
       "city": "İstanbul",
       "date": "2026-11-22",
       "time": "20:30",
@@ -10601,7 +10611,7 @@
       }
     },
     {
-      "id": "ist-20261124-074",
+      "id": "ist-20261124-076",
       "city": "İstanbul",
       "date": "2026-11-24",
       "time": "18:00",
@@ -10647,7 +10657,7 @@
       }
     },
     {
-      "id": "ist-20261124-188",
+      "id": "ist-20261124-207",
       "city": "İstanbul",
       "date": "2026-11-24",
       "time": "18:00",
@@ -10692,7 +10702,7 @@
       }
     },
     {
-      "id": "ist-20261124-189",
+      "id": "ist-20261124-208",
       "city": "İstanbul",
       "date": "2026-11-24",
       "time": "18:00",
@@ -10782,7 +10792,7 @@
       }
     },
     {
-      "id": "ist-20261126-166",
+      "id": "ist-20261126-181",
       "city": "İstanbul",
       "date": "2026-11-26",
       "time": "18:00",
@@ -10872,7 +10882,7 @@
       }
     },
     {
-      "id": "ist-20261126-190",
+      "id": "ist-20261126-209",
       "city": "İstanbul",
       "date": "2026-11-26",
       "time": "19:30",
@@ -10919,7 +10929,7 @@
       }
     },
     {
-      "id": "ist-20261129-082",
+      "id": "ist-20261129-087",
       "city": "İstanbul",
       "date": "2026-11-29",
       "time": "18:30",
@@ -10946,8 +10956,8 @@
         "url": "https://women.volleybox.net/tr/tuzla-new-spor-kulubu-u18-kartal-yldzlar-spor-kulubu-u18-c421514",
         "host_name": "Tuzla New Spor Kulübü U18",
         "guest_name": "Kartal Yıldızları Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-29",
         "vb_time": "18:30",
         "vb_hall": "Tuzla Kafkale Spor Salonu",
@@ -10991,8 +11001,8 @@
         "url": "https://women.volleybox.net/tr/es-voleybol-u18-bizimkent-voleybol-spor-kulubu-u18-c421515",
         "host_name": "ES Voleybol U18",
         "guest_name": "Bizimkent Voleybol Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-29",
         "vb_time": "20:00",
         "vb_hall": "Kovan Spor Kültürü Merkezi",
@@ -11009,7 +11019,7 @@
       }
     },
     {
-      "id": "ist-20261129-083",
+      "id": "ist-20261129-088",
       "city": "İstanbul",
       "date": "2026-11-29",
       "time": "20:00",
@@ -11038,8 +11048,8 @@
         "url": "https://women.volleybox.net/tr/stanbul-marmara-spor-kulubu-u18-marmara-elit-spor-kulubu-u18-c421516",
         "host_name": "İstanbul Marmara Spor Kulübü U18",
         "guest_name": "Marmara Elit Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "2 - 3",
+        "has_score": true,
         "vb_date": "2026-11-29",
         "vb_time": "20:00",
         "vb_hall": "Tuzla Kafkale Spor Salonu",
@@ -11083,8 +11093,8 @@
         "url": "https://women.volleybox.net/tr/vakfbank-u18-unsped-spor-kulubu-u18-c424028",
         "host_name": "VakıfBank U18",
         "guest_name": "Ünsped Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-01",
         "vb_time": "18:00",
         "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
@@ -11101,7 +11111,7 @@
       }
     },
     {
-      "id": "ist-20261201-167",
+      "id": "ist-20261201-182",
       "city": "İstanbul",
       "date": "2026-12-01",
       "time": "18:00",
@@ -11129,8 +11139,8 @@
         "url": "https://women.volleybox.net/tr/bahcelievler-belediyespor-u16-robert-spor-kulubu-u16-c424020",
         "host_name": "Bahçelievler Belediyespor U16",
         "guest_name": "Roberteam Spor U16",
-        "score": null,
-        "has_score": false,
+        "score": "1 - 3",
+        "has_score": true,
         "vb_date": "2026-12-01",
         "vb_time": "18:00",
         "vb_hall": "Tozkoparan Spor Salonu",
@@ -11174,8 +11184,8 @@
         "url": "https://women.volleybox.net/tr/milan-atletik-u18-umraniye-belediyesi-spor-kulubu-u18-c424027",
         "host_name": "Milan Atletik U18",
         "guest_name": "Ümraniye Belediyesi Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-01",
         "vb_time": "19:30",
         "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
@@ -11192,7 +11202,7 @@
       }
     },
     {
-      "id": "ist-20261201-213",
+      "id": "ist-20261201-234",
       "city": "İstanbul",
       "date": "2026-12-01",
       "time": "19:30",
@@ -11219,8 +11229,8 @@
         "url": "https://women.volleybox.net/tr/smac-sk-u16-eyupsultan-belediyesi-sk-b-u16-c424019",
         "host_name": "Smaç SK U16",
         "guest_name": "Eyüpsultan Belediyesi SK - B U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-01",
         "vb_time": "19:30",
         "vb_hall": "Tozkoparan Spor Salonu",
@@ -11282,7 +11292,7 @@
       }
     },
     {
-      "id": "ist-20261202-168",
+      "id": "ist-20261202-183",
       "city": "İstanbul",
       "date": "2026-12-02",
       "time": "18:00",
@@ -11372,7 +11382,7 @@
       }
     },
     {
-      "id": "ist-20261202-191",
+      "id": "ist-20261202-210",
       "city": "İstanbul",
       "date": "2026-12-02",
       "time": "19:30",
@@ -11417,7 +11427,7 @@
       }
     },
     {
-      "id": "ist-20261203-192",
+      "id": "ist-20261203-211",
       "city": "İstanbul",
       "date": "2026-12-03",
       "time": "18:00",
@@ -11463,7 +11473,7 @@
       }
     },
     {
-      "id": "ist-20261203-214",
+      "id": "ist-20261203-235",
       "city": "İstanbul",
       "date": "2026-12-03",
       "time": "19:30",
@@ -11475,11 +11485,15 @@
       "match_no": "21",
       "home_team": "Marmara Akademi Spor Kulübü U16",
       "away_team": "Pegasus Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-10",
+        "25-13",
+        "25-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "424023",
@@ -11504,7 +11518,7 @@
       }
     },
     {
-      "id": "ist-20261204-090",
+      "id": "ist-20261204-097",
       "city": "İstanbul",
       "date": "2026-12-04",
       "time": "18:00",
@@ -11516,11 +11530,17 @@
       "match_no": "7",
       "home_team": "Milan Atletik U18",
       "away_team": "Pendik Akademi Voleybol Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "2 - 3",
+      "home_score": 2,
+      "away_score": 3,
+      "set_scores": [
+        "16-25",
+        "25-16",
+        "25-20",
+        "24-26",
+        "11-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "424022",
@@ -11545,7 +11565,7 @@
       }
     },
     {
-      "id": "ist-20261204-091",
+      "id": "ist-20261204-098",
       "city": "İstanbul",
       "date": "2026-12-04",
       "time": "19:30",
@@ -11557,11 +11577,15 @@
       "match_no": "8",
       "home_team": "Anadolu Marmara SK U18",
       "away_team": "Maç Sayısı Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-13",
+        "25-17",
+        "25-9"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "424021",
@@ -11598,33 +11622,44 @@
       "match_no": "31",
       "home_team": "Bizimkent Voleybol Spor Kulübü U18",
       "away_team": "Beşiktaş U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "9-25",
+        "10-25",
+        "6-25"
+      ],
+      "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426958",
+        "url": "https://women.volleybox.net/tr/bizimkent-voleybol-spor-kulubu-u18-besiktas-u18-c426958",
+        "host_name": "Bizimkent Voleybol Spor Kulübü U18",
+        "guest_name": "Beşiktaş U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-07",
+        "vb_time": "18:00",
+        "vb_hall": "Halkalı Ata Sporları Merkezi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-07",
+          "vb_time": "18:00",
+          "vb_hall": "Halkalı Ata Sporları Merkezi",
+          "details": null
         }
       }
     },
     {
-      "id": "ist-20261207-144",
+      "id": "ist-20261207-158",
       "city": "İstanbul",
       "date": "2026-12-07",
       "time": "18:00",
-      "hall": "Başakşehir Öğrenci Yurdu Spor Salonu",
+      "hall": "Başakşehir Öğrenci Yurdu",
       "category": "Genç Kızlar 1. Lig 5. Bölge",
       "age_group": "Genç",
       "gender": "Kız",
@@ -11632,24 +11667,36 @@
       "match_no": "20",
       "home_team": "Avcılar Yankı Spor Kulübü U18",
       "away_team": "Beylikdüzü Beykent Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "24-26",
+        "25-12",
+        "25-16",
+        "25-17"
+      ],
+      "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426959",
+        "url": "https://women.volleybox.net/tr/avclar-yank-spor-kulubu-u18-beylikduzu-beykent-spor-kulubu-u18-c426959",
+        "host_name": "Avcılar Yankı Spor Kulübü U18",
+        "guest_name": "Beylikdüzü Beykent Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-07",
+        "vb_time": "18:00",
+        "vb_hall": "Başakşehir Öğrenci Yurdu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-07",
+          "vb_time": "18:00",
+          "vb_hall": "Başakşehir Öğrenci Yurdu Spor Salonu",
+          "details": null
         }
       }
     },
@@ -11666,24 +11713,36 @@
       "match_no": "30",
       "home_team": "Ünsped Spor Kulübü U18",
       "away_team": "Bahçelievler Belediyespor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "24-26",
+        "23-25",
+        "25-14",
+        "20-25"
+      ],
+      "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426957",
+        "url": "https://women.volleybox.net/tr/unsped-spor-kulubu-u18-bahcelievler-belediyespor-u18-c426957",
+        "host_name": "Ünsped Spor Kulübü U18",
+        "guest_name": "Bahçelievler Belediyespor U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-07",
+        "vb_time": "18:15",
+        "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-07",
+          "vb_time": "18:15",
+          "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
+          "details": null
         }
       }
     },
@@ -11700,24 +11759,35 @@
       "match_no": "32",
       "home_team": "Pegasus Spor Kulübü U18",
       "away_team": "Milan Atletik U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "9-25",
+        "18-25",
+        "16-25"
+      ],
+      "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426955",
+        "url": "https://women.volleybox.net/tr/pegasus-spor-kulubu-u18-milan-atletik-u18-c426955",
+        "host_name": "Pegasus Spor Kulübü U18",
+        "guest_name": "Milan Atletik U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-07",
+        "vb_time": "19:30",
+        "vb_hall": "Halkalı Ata Sporları Merkezi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-07",
+          "vb_time": "19:30",
+          "vb_hall": "Halkalı Ata Sporları Merkezi",
+          "details": null
         }
       }
     },
@@ -11734,24 +11804,36 @@
       "match_no": "6",
       "home_team": "Geleceğe Dönüş Spor Kulübü U18",
       "away_team": "Ateş Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "25-18",
+        "17-25",
+        "24-26",
+        "23-25"
+      ],
+      "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426956",
+        "url": "https://women.volleybox.net/tr/gelecege-donus-spor-kulubu-u18-ates-spor-kulubu-u18-c426956",
+        "host_name": "Geleceğe Dönüş Spor Kulübü U18",
+        "guest_name": "Ateş Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-07",
+        "vb_time": "19:30",
+        "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-07",
+          "vb_time": "19:30",
+          "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
+          "details": null
         }
       }
     },
@@ -11774,18 +11856,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426952",
+        "url": "https://women.volleybox.net/tr/es-voleybol-u18-yesilyurt-spor-kulubu-u18-c426952",
+        "host_name": "ES Voleybol U18",
+        "guest_name": "Yeşilyurt Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-08",
+        "vb_time": "18:00",
+        "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-08",
+          "vb_time": "18:00",
+          "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
+          "details": null
         }
       }
     },
@@ -11808,23 +11897,30 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426953",
+        "url": "https://women.volleybox.net/tr/eyupsultan-belediyesi-sk-u18-galatasaray-u18-c426953",
+        "host_name": "Eyüpsultan Belediyesi SK U18",
+        "guest_name": "Galatasaray U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-08",
+        "vb_time": "18:00",
+        "vb_hall": "Halkalı Ata Sporları Merkezi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-08",
+          "vb_time": "18:00",
+          "vb_hall": "Halkalı Ata Sporları Merkezi",
+          "details": null
         }
       }
     },
     {
-      "id": "ist-20261208-145",
+      "id": "ist-20261208-159",
       "city": "İstanbul",
       "date": "2026-12-08",
       "time": "18:00",
@@ -11842,18 +11938,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426954",
+        "url": "https://women.volleybox.net/tr/fmv-isk-spor-kulubu-u18-halic-akademi-sk-u18-c426954",
+        "host_name": "FMV Işık Spor Kulübü U18",
+        "guest_name": "Haliç Akademi SK U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-08",
+        "vb_time": "18:00",
+        "vb_hall": "Tozkoparan Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-08",
+          "vb_time": "18:00",
+          "vb_hall": "Tozkoparan Spor Salonu",
+          "details": null
         }
       }
     },
@@ -11876,18 +11979,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426949",
+        "url": "https://women.volleybox.net/tr/eczacbas-u18-silivri-cagrbey-sk-u18-c426949",
+        "host_name": "Eczacıbaşı U18",
+        "guest_name": "Silivri Çağrıbey SK U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-08",
+        "vb_time": "19:30",
+        "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-08",
+          "vb_time": "19:30",
+          "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
+          "details": null
         }
       }
     },
@@ -11910,23 +12020,30 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426950",
+        "url": "https://women.volleybox.net/tr/bb-spor-kulubu-u18-vakfbank-u18-c426950",
+        "host_name": "İBB Spor Kulübü U18",
+        "guest_name": "VakıfBank U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-08",
+        "vb_time": "19:30",
+        "vb_hall": "Halkalı Ata Sporları Merkezi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-08",
+          "vb_time": "19:30",
+          "vb_hall": "Halkalı Ata Sporları Merkezi",
+          "details": null
         }
       }
     },
     {
-      "id": "ist-20261208-193",
+      "id": "ist-20261208-212",
       "city": "İstanbul",
       "date": "2026-12-08",
       "time": "19:30",
@@ -11944,34 +12061,41 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426951",
+        "url": "https://women.volleybox.net/tr/saryer-belediyesi-spor-kulubu-u16-fenerbahce-u16-c426951",
+        "host_name": "Sarıyer Belediyesi Spor Kulübü U16",
+        "guest_name": "Fenerbahçe U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-08",
+        "vb_time": "19:30",
+        "vb_hall": "Tozkoparan Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-08",
+          "vb_time": "19:30",
+          "vb_hall": "Tozkoparan Spor Salonu",
+          "details": null
         }
       }
     },
     {
-      "id": "ist-20261209-215",
+      "id": "ist-20261209-160",
       "city": "İstanbul",
       "date": "2026-12-09",
-      "time": "18:00",
-      "hall": "Halkalı Ata 3. Spor Salonu",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
+      "time": "19:30",
+      "hall": "Tozkoparan Spor Salonu",
+      "category": "Genç Kızlar 1. Lig 5. Bölge",
+      "age_group": "Genç",
       "gender": "Kız",
-      "group": "C Grubu",
+      "group": "Tek Grup",
       "match_no": "22",
-      "home_team": "Eyüpsultan Belediyesi SK - B U16",
-      "away_team": "Marmara Akademi Spor Kulübü U16",
+      "home_team": "Kuzey Işıkları SK U18",
+      "away_team": "Bağcılar Evren Spor U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -11994,7 +12118,7 @@
       }
     },
     {
-      "id": "ist-20261209-216",
+      "id": "ist-20261209-236",
       "city": "İstanbul",
       "date": "2026-12-09",
       "time": "19:30",
@@ -12003,9 +12127,533 @@
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "C Grubu",
+      "match_no": "22",
+      "home_team": "Eyüpsultan Belediyesi SK - B U16",
+      "away_team": "Marmara Akademi Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "426948",
+        "url": "https://women.volleybox.net/tr/eyupsultan-belediyesi-sk-b-u16-marmara-akademi-atletik-spor-kulubu-u16-c426948",
+        "host_name": "Eyüpsultan Belediyesi SK - B U16",
+        "guest_name": "Marmara Akademi Atletik Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-09",
+        "vb_time": "18:00",
+        "vb_hall": "Halkalı Ata Sporları Merkezi",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": false,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2026-12-09",
+          "vb_time": "18:00",
+          "vb_hall": "Halkalı Ata Sporları Merkezi",
+          "details": "Saat Değişti (TVF: 19:30 / VB: 18:00)"
+        }
+      }
+    },
+    {
+      "id": "ist-20261210-184",
+      "city": "İstanbul",
+      "date": "2026-12-10",
+      "time": "18:00",
+      "hall": "Halkalı Ata 3. Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "24",
+      "home_team": "Silivri Çağrıbey SK U16",
+      "away_team": "Beşiktaş U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ist-20261210-237",
+      "city": "İstanbul",
+      "date": "2026-12-10",
+      "time": "18:00",
+      "hall": "TVF 50. Yıl Deniz Esinduy",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "C Grubu",
       "match_no": "23",
-      "home_team": "Türk Hava Yolları SK - B U16",
-      "away_team": "İBB Spor Kulübü U16",
+      "home_team": "Eczacıbaşı - B U16",
+      "away_team": "Ünsped Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ist-20261210-185",
+      "city": "İstanbul",
+      "date": "2026-12-10",
+      "time": "19:30",
+      "hall": "TVF 50. Yıl Deniz Esinduy",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "25",
+      "home_team": "Milan Atletik U16",
+      "away_team": "Eczacıbaşı U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ist-20261210-238",
+      "city": "İstanbul",
+      "date": "2026-12-10",
+      "time": "19:30",
+      "hall": "Halkalı Ata 3. Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "C Grubu",
+      "match_no": "24",
+      "home_team": "İBB Spor Kulübü U16",
+      "away_team": "Fenerbahçe - B U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ist-20261211-213",
+      "city": "İstanbul",
+      "date": "2026-12-11",
+      "time": "18:00",
+      "hall": "Halkalı Ata 2. Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "26",
+      "home_team": "Eyüpsultan Belediyesi SK U16",
+      "away_team": "Başakşehir Belediyesi SK U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ist-20261211-239",
+      "city": "İstanbul",
+      "date": "2026-12-11",
+      "time": "18:00",
+      "hall": "TVF 50. Yıl Deniz Esinduy",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "C Grubu",
+      "match_no": "25",
+      "home_team": "VakıfBank U16",
+      "away_team": "ES Voleybol U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ist-20261211-186",
+      "city": "İstanbul",
+      "date": "2026-12-11",
+      "time": "19:30",
+      "hall": "TVF 50. Yıl Deniz Esinduy",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "26",
+      "home_team": "Tuzla Rekor Spor Kulübü U16",
+      "away_team": "Galatasaray U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ist-20261211-187",
+      "city": "İstanbul",
+      "date": "2026-12-11",
+      "time": "19:30",
+      "hall": "Halkalı Ata 2. Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "27",
+      "home_team": "Robert Spor Kulübü U16",
+      "away_team": "Türk Hava Yolları SK - A U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ist-20261212-105",
+      "city": "İstanbul",
+      "date": "2026-12-12",
+      "time": "17:00",
+      "hall": "TVF 50. Yıl Deniz Esinduy",
+      "category": "Genç Kızlar 1. Lig 3. Bölge",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "5",
+      "home_team": "Dev Anadolu Yıldızları U18",
+      "away_team": "Alfa Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ist-20261212-214",
+      "city": "İstanbul",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "hall": "Prof. Dr. Nabi Avcı",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "27",
+      "home_team": "Ümraniye Belediyesi Spor Kulübü U16",
+      "away_team": "Bizimkent Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "424008",
+        "url": "https://women.volleybox.net/tr/umraniye-belediyesi-spor-kulubu-u16-bizimkent-spor-kulubu-u16-c424008",
+        "host_name": "Ümraniye Belediyesi Spor Kulübü U16",
+        "guest_name": "Bizimkent Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-05",
+        "vb_time": "18:00",
+        "vb_hall": "Prof. Dr. Nabi Avcı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-05",
+          "vb_time": "18:00",
+          "vb_hall": "Prof. Dr. Nabi Avcı Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2026-12-12 / VB: 2026-12-05)"
+        }
+      }
+    },
+    {
+      "id": "ist-20261212-089",
+      "city": "İstanbul",
+      "date": "2026-12-12",
+      "time": "18:30",
+      "hall": "Tuzla Kafkale Spor Salonu",
+      "category": "Genç Kızlar 1. Lig 2. Bölge",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "10",
+      "home_team": "2014 Maltepe Spor Kulübü U18",
+      "away_team": "Tuzla Mercan Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ist-20261212-070",
+      "city": "İstanbul",
+      "date": "2026-12-12",
+      "time": "19:00",
+      "hall": "TVF 50. Yıl Deniz Esinduy",
+      "category": "Genç Kızlar 1. Lig 1. Bölge",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "7",
+      "home_team": "Mavi Yıldızlar Spor Kulübü U18",
+      "away_team": "Beylerbeyi Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ist-20261212-090",
+      "city": "İstanbul",
+      "date": "2026-12-12",
+      "time": "19:00",
+      "hall": "İbb Hasandoğan Spor Salon",
+      "category": "Genç Kızlar 1. Lig 2. Bölge",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "11",
+      "home_team": "Marmara Elit Spor Kulübü U18",
+      "away_team": "İstanbul Anadolu Olimpik SK U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ist-20261212-099",
+      "city": "İstanbul",
+      "date": "2026-12-12",
+      "time": "20:00",
+      "hall": "Tuzla Kafkale Spor Salonu",
+      "category": "Genç Kızlar 1. Lig 2. Bölge",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "9",
+      "home_team": "Maç Sayısı Spor Kulübü U18",
+      "away_team": "Pendik Güzelyalı Voleybol Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ist-20261212-106",
+      "city": "İstanbul",
+      "date": "2026-12-12",
+      "time": "20:30",
+      "hall": "İbb Hasandoğan Spor Salon",
+      "category": "Genç Kızlar 1. Lig 3. Bölge",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "6",
+      "home_team": "Ataşehir Yıldızları U18",
+      "away_team": "Anadolu Smaç Spor U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -12046,6 +12694,81 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
+        "synced": true,
+        "match_id": "426946",
+        "url": "https://women.volleybox.net/tr/fenerbahce-u18-turk-hava-yollar-sk-u18-c426946",
+        "host_name": "Fenerbahçe U18",
+        "guest_name": "Türk Hava Yolları SK U18",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-13",
+        "vb_time": "13:30",
+        "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-13",
+          "vb_time": "13:30",
+          "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
+          "details": null
+        }
+      }
+    },
+    {
+      "id": "ist-20261213-077",
+      "city": "İstanbul",
+      "date": "2026-12-13",
+      "time": "15:00",
+      "hall": "TVF 50. Yıl Deniz Esinduy",
+      "category": "Genç Kızlar 1. Lig 1. Bölge",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "6",
+      "home_team": "Blok Akademi Spor Kulübü U18",
+      "away_team": "Beykoz Voleybol Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ist-20261213-078",
+      "city": "İstanbul",
+      "date": "2026-12-13",
+      "time": "17:00",
+      "hall": "TVF 50. Yıl Deniz Esinduy",
+      "category": "Genç Kızlar 1. Lig 1. Bölge",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "7",
+      "home_team": "Başarır Performans Spor Kulübü U18",
+      "away_team": "Dev Ataşehir Spor U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
         "synced": false,
         "match_id": null,
         "url": null,
@@ -12080,6 +12803,217 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
+        "synced": true,
+        "match_id": "426945",
+        "url": "https://women.volleybox.net/tr/umraniye-belediyesi-spor-kulubu-u18-beylikduzu-voleybol-2021-u18-c426945",
+        "host_name": "Ümraniye Belediyesi Spor Kulübü U18",
+        "guest_name": "Beylikdüzü Voleybol 2021 U18",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-13",
+        "vb_time": "18:00",
+        "vb_hall": "Prof. Dr. Nabi Avcı Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-13",
+          "vb_time": "18:00",
+          "vb_hall": "Prof. Dr. Nabi Avcı Spor Salonu",
+          "details": null
+        }
+      }
+    },
+    {
+      "id": "ist-20261213-113",
+      "city": "İstanbul",
+      "date": "2026-12-13",
+      "time": "18:30",
+      "hall": "Tuzla Kafkale Spor Salonu",
+      "category": "Genç Kızlar 1. Lig 3. Bölge",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "5",
+      "home_team": "Çekmeköy İstanbul SK - B U18",
+      "away_team": "Balkan Yeşilbağlar Spor U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ist-20261213-071",
+      "city": "İstanbul",
+      "date": "2026-12-13",
+      "time": "19:00",
+      "hall": "TVF 50. Yıl Deniz Esinduy",
+      "category": "Genç Kızlar 1. Lig 1. Bölge",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "8",
+      "home_team": "Alp Voleybol Kulübü U18",
+      "away_team": "Çengelköy Voleybol Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ist-20261213-107",
+      "city": "İstanbul",
+      "date": "2026-12-13",
+      "time": "19:00",
+      "hall": "İbb Hasandoğan Spor Salon",
+      "category": "Genç Kızlar 1. Lig 3. Bölge",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "7",
+      "home_team": "İstanbul Anka Spor U18",
+      "away_team": "İstanbul Vadi Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ist-20261213-079",
+      "city": "İstanbul",
+      "date": "2026-12-13",
+      "time": "19:30",
+      "hall": "Prof. Dr. Nabi Avcı",
+      "category": "Genç Kızlar 1. Lig 1. Bölge",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "8",
+      "home_team": "Kuzey Yıldızları Spor Kulübü U18",
+      "away_team": "Tuzla Rekor Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ist-20261213-108",
+      "city": "İstanbul",
+      "date": "2026-12-13",
+      "time": "20:00",
+      "hall": "Tuzla Kafkale Spor Salonu",
+      "category": "Genç Kızlar 1. Lig 3. Bölge",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "8",
+      "home_team": "Çekmeköy İstanbul SK U18",
+      "away_team": "Ekol Spor Kulubü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ist-20261213-100",
+      "city": "İstanbul",
+      "date": "2026-12-13",
+      "time": "20:30",
+      "hall": "İbb Hasandoğan Spor Salon",
+      "category": "Genç Kızlar 1. Lig 2. Bölge",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "10",
+      "home_team": "Süreyyapaşa Gençlik Ve Spor Kulübü U18",
+      "away_team": "Anadolu Marmara SK U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
         "synced": false,
         "match_id": null,
         "url": null,
@@ -12096,9 +13030,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-04T11:45:02.173552+00:00",
-  "last_success_at": "2026-12-04T11:45:02.173552+00:00",
-  "content_changed_at": "2026-12-04T11:45:02.173552+00:00",
-  "volleybox_synced_matches": 201,
-  "volleybox_sync_updated_at": "2026-12-04T14:58:51.926415"
+  "last_attempt_at": "2026-12-07T19:48:09.053318+00:00",
+  "last_success_at": "2026-12-07T19:48:09.053318+00:00",
+  "content_changed_at": "2026-12-07T19:48:09.053318+00:00",
+  "volleybox_synced_matches": 216,
+  "volleybox_sync_updated_at": "2026-12-07T22:56:54.973392"
 }

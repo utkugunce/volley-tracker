@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:45:11.211730",
+  "updated_at": "2026-12-07T22:48:16.386048",
   "city": "Manisa",
   "slug": "manisa",
   "title": "TVF Manisa Genç & Yıldız Kızlar Süper Lig",
@@ -1000,18 +1000,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426976",
+        "url": "https://women.volleybox.net/tr/akhisar-lce-spor-kulubu-u18-degerli-zamanlar-spor-kulubu-u18-c426976",
+        "host_name": "Akhisar İlçe Spor Kulübü U18",
+        "guest_name": "Değerli Zamanlar Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-08",
+        "vb_time": "19:00",
+        "vb_hall": "Akhisar Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-08",
+          "vb_time": "19:00",
+          "vb_hall": "Akhisar Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2255,18 +2262,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426977",
+        "url": "https://women.volleybox.net/tr/soma-lce-spor-kulubu-u18-sargol-akademi-spor-kulubu-u18-c426977",
+        "host_name": "Soma İlçe Spor Kulübü U18",
+        "guest_name": "Sarıgöl Akademi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-08",
+        "vb_time": "19:00",
+        "vb_hall": "Vali Muzaffer Ecemiş Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-08",
+          "vb_time": "19:00",
+          "vb_hall": "Vali Muzaffer Ecemiş Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2289,18 +2303,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426975",
+        "url": "https://women.volleybox.net/tr/soma-belediye-spor-kulubu-u18-akhisargucu-spor-kulubu-u18-c426975",
+        "host_name": "Soma Belediye Spor Kulübü U18",
+        "guest_name": "Akhisargücü Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-08",
+        "vb_time": "20:30",
+        "vb_hall": "Vali Muzaffer Ecemiş Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-08",
+          "vb_time": "20:30",
+          "vb_hall": "Vali Muzaffer Ecemiş Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2323,25 +2344,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426974",
+        "url": "https://women.volleybox.net/tr/turgutlu-belediyespor-u18-yunusemre-belediyespor-u18-c426974",
+        "host_name": "Turgutlu Belediyespor U18",
+        "guest_name": "Yunusemre Belediyespor U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-09",
+        "vb_time": "20:30",
+        "vb_hall": "Turgutlu Belediyesi Mimar Ferdi Zeyrek Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-09",
+          "vb_time": "20:30",
+          "vb_hall": "Turgutlu Belediyesi Mimar Ferdi Zeyrek Spor Kompleksi",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-04T11:45:11.233264+00:00",
-  "last_success_at": "2026-12-04T11:45:11.233264+00:00",
-  "content_changed_at": "2026-12-04T11:45:11.233264+00:00",
-  "volleybox_synced_matches": 45,
-  "volleybox_sync_updated_at": "2026-12-04T14:59:58.078960"
+  "last_attempt_at": "2026-12-07T19:48:16.395753+00:00",
+  "last_success_at": "2026-12-07T19:48:16.395753+00:00",
+  "content_changed_at": "2026-12-07T19:48:16.395753+00:00",
+  "volleybox_synced_matches": 49,
+  "volleybox_sync_updated_at": "2026-12-07T22:57:21.817026"
 }

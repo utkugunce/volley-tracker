@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04T14:45:46.856102",
+  "updated_at": "2026-12-07T22:48:36.620172",
   "city": "Karabük",
   "slug": "karabuk",
   "title": "TVF Karabük Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 6,
+  "total_matches": 10,
   "source": "https://karabuk.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -22,7 +22,8 @@
     ],
     "halls": [
       "Tümü",
-      "Safranbolu"
+      "Safranbolu",
+      "Yenişehir"
     ]
   },
   "standings": {
@@ -108,7 +109,7 @@
     "Genç Kızlar 1. Ligi - Yerel Lig Midi Kızlar": [
       {
         "rank": 1,
-        "team": "Karabük Bahçeşehir Koleji Spor Kulübü",
+        "team": "Karabük Bahçeşehir Koleji Spor Kulübü U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -119,7 +120,7 @@
       },
       {
         "rank": 2,
-        "team": "Karabük Gençlik Ve Spor İl Müdürlüğü Spor Kulübü A",
+        "team": "Karabük Gençlik ve Spor İl Müdürlüğü Spor Kulübü U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -130,7 +131,7 @@
       },
       {
         "rank": 3,
-        "team": "Karabük Gençlik Ve Spor İl Müdürlüğü Spor Kulübü B",
+        "team": "Karabük Gençlik ve Spor İl Müdürlüğü Spor Kulübü - B U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -141,7 +142,7 @@
       },
       {
         "rank": 4,
-        "team": "Karabük Yurdum Spor Kulübü",
+        "team": "Karabük Yurdum Spor Kulübü U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -152,7 +153,7 @@
       },
       {
         "rank": 5,
-        "team": "Safranbolu Gençlik Merkezi Spor Kulübü",
+        "team": "Safranbolu Gençlik Merkezi Spor Kulübü U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -163,7 +164,7 @@
       },
       {
         "rank": 6,
-        "team": "Tarihi Kent Spor Kulübü A",
+        "team": "Tarihi Kent Spor Kulübü U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -174,7 +175,7 @@
       },
       {
         "rank": 7,
-        "team": "Tarihi Kent Spor Kulübü B",
+        "team": "Tarihi Kent Spor Kulübü - B U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -468,11 +469,147 @@
           "has_diff": false
         }
       }
+    },
+    {
+      "id": "karabuk-20261221-007",
+      "city": "Karabük",
+      "date": "2026-12-21",
+      "time": "17:30",
+      "hall": "Safranbolu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Yerel Lig Midi Kızlar",
+      "match_no": "7",
+      "home_team": "Tarihi Kent Spor Kulübü - B U18",
+      "away_team": "Tarihi Kent Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "karabuk-20261221-008",
+      "city": "Karabük",
+      "date": "2026-12-21",
+      "time": "19:00",
+      "hall": "Safranbolu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Yerel Lig Midi Kızlar",
+      "match_no": "8",
+      "home_team": "Karabük Yurdum Spor Kulübü U18",
+      "away_team": "Karabük Gençlik ve Spor İl Müdürlüğü Spor Kulübü - B U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "karabuk-20261222-009",
+      "city": "Karabük",
+      "date": "2026-12-22",
+      "time": "17:30",
+      "hall": "Yenişehir",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Yerel Lig Midi Kızlar",
+      "match_no": "9",
+      "home_team": "Karabük Gençlik ve Spor İl Müdürlüğü Spor Kulübü U18",
+      "away_team": "Karabük Bahçeşehir Koleji Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "karabuk-20261222-010",
+      "city": "Karabük",
+      "date": "2026-12-22",
+      "time": "19:00",
+      "hall": "Yenişehir",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Yerel Lig Midi Kızlar",
+      "match_no": "10",
+      "home_team": "Safranbolu Gençlik Merkezi Spor Kulübü U18",
+      "away_team": "Karabük Yurdum Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-04T11:45:46.856704+00:00",
-  "last_success_at": "2026-12-04T11:45:46.856704+00:00",
-  "content_changed_at": "2026-12-04T11:45:46.856704+00:00",
+  "last_attempt_at": "2026-12-07T19:48:36.627738+00:00",
+  "last_success_at": "2026-12-07T19:48:36.627738+00:00",
+  "content_changed_at": "2026-12-07T19:48:36.627738+00:00",
   "volleybox_synced_matches": 0,
-  "volleybox_sync_updated_at": "2026-12-04T14:59:19.042967"
+  "volleybox_sync_updated_at": "2026-12-07T22:57:05.218983"
 }

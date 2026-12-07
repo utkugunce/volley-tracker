@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:45:39.413635",
+  "updated_at": "2026-12-07T22:48:33.096322",
   "city": "Zonguldak",
   "slug": "zonguldak",
   "title": "TVF Zonguldak Genç & Yıldız Kızlar Süper Lig",
@@ -29,6 +29,41 @@
     ]
   },
   "standings": {
+    "Genç Kızlar Süper Lig - Final A Grubu": [
+      {
+        "rank": 1,
+        "team": "Çaycuma Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "MEC Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Zonguldak As Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      }
+    ],
     "Genç Kızlar Süper Lig - A Grubu": [
       {
         "rank": 1,
@@ -68,11 +103,11 @@
       {
         "rank": 1,
         "team": "Çaycuma Spor Kulübü U18",
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
+        "points": 6,
+        "sets_won": 6,
         "sets_lost": 1,
         "form": []
       },
@@ -90,12 +125,12 @@
       {
         "rank": 3,
         "team": "TOGA Spor Kulübü U18",
-        "played": 1,
+        "played": 2,
         "won": 0,
-        "lost": 1,
+        "lost": 2,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "form": []
       }
     ],
@@ -114,23 +149,58 @@
       {
         "rank": 2,
         "team": "Zonguldak As Spor Kulübü U18",
-        "played": 1,
-        "won": 0,
+        "played": 2,
+        "won": 1,
         "lost": 1,
-        "points": 0,
-        "sets_won": 1,
+        "points": 3,
+        "sets_won": 4,
         "sets_lost": 3,
         "form": []
       },
       {
         "rank": 3,
         "team": "Zonguldak GSİM Spor Kulübü U18",
-        "played": 1,
+        "played": 2,
         "won": 0,
-        "lost": 1,
+        "lost": 2,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 3,
+        "sets_lost": 6,
+        "form": []
+      }
+    ],
+    "Genç Kızlar Süper Lig - Final B Grubu": [
+      {
+        "rank": 1,
+        "team": "Devrek MSA Voleybol Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Karadeniz Ereğli Voleybol Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Karadeniz Ereğli Voleybol Spor Kulübü - B U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
         "form": []
       }
     ],
@@ -433,11 +503,16 @@
       "match_no": "3",
       "home_team": "Çaycuma Spor Kulübü U18",
       "away_team": "TOGA Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-0",
+        "25-0",
+        "25-0"
+      ],
+      "status": "finished",
+      "forfeit": true,
       "volleybox": {
         "synced": false,
         "match_id": null,
@@ -558,31 +633,42 @@
       "match_no": "3",
       "home_team": "Zonguldak As Spor Kulübü U18",
       "away_team": "Zonguldak GSİM Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-18",
+        "25-23",
+        "25-20"
+      ],
+      "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "427085",
+        "url": "https://women.volleybox.net/tr/zonguldak-as-spor-kulubu-u18-zonguldak-gsm-spor-kulubu-u18-c427085",
+        "host_name": "Zonguldak As Spor Kulübü U18",
+        "guest_name": "Zonguldak GSİM Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-06",
+        "vb_time": "14:30",
+        "vb_hall": "Fener Sporcu Fabrikası Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-06",
+          "vb_time": "14:30",
+          "vb_hall": "Fener Sporcu Fabrikası Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-04T11:45:39.450874+00:00",
-  "last_success_at": "2026-12-04T11:45:39.450874+00:00",
-  "content_changed_at": "2026-12-04T11:45:39.450874+00:00",
-  "volleybox_synced_matches": 7,
-  "volleybox_sync_updated_at": "2026-12-04T15:00:18.476672"
+  "last_attempt_at": "2026-12-07T19:48:33.104303+00:00",
+  "last_success_at": "2026-12-07T19:48:33.104303+00:00",
+  "content_changed_at": "2026-12-07T19:48:33.104303+00:00",
+  "volleybox_synced_matches": 8,
+  "volleybox_sync_updated_at": "2026-12-07T22:57:30.244876"
 }

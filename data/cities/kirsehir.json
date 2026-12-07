@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04T14:45:06.914800",
+  "updated_at": "2026-12-07T22:48:13.930662",
   "city": "Kırşehir",
   "slug": "kirsehir",
   "title": "TVF Kırşehir Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 36,
+  "total_matches": 28,
   "source": "https://kirsehir.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -295,8 +295,8 @@
         "url": "https://women.volleybox.net/tr/krsehir-akademi-spor-kulubu-u18-krsehir-asya-spor-kulubu-u18-c401459",
         "host_name": "Kırşehir Akademi Spor Kulübü U18",
         "guest_name": "Kırşehir Asya Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-29",
         "vb_time": "10:00",
         "vb_hall": "Kırşehir Spor Salonu",
@@ -340,8 +340,8 @@
         "url": "https://women.volleybox.net/tr/kzkozu-spor-kulubu-u18-krsehir-genclik-spor-kulubu-u18-c401460",
         "host_name": "Kızıközü Spor Kulübü U18",
         "guest_name": "Kırşehir Gençlik Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-11-29",
         "vb_time": "11:30",
         "vb_hall": "Kırşehir Spor Salonu",
@@ -358,335 +358,7 @@
       }
     },
     {
-      "id": "kirsehir-20261205-005",
-      "city": "Kırşehir",
-      "date": "2026-12-05",
-      "time": "10:00",
-      "hall": "Kırşehir S.S",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "1. Grup",
-      "match_no": "5",
-      "home_team": "Kırşehir Asya Spor Kulübü U18",
-      "away_team": "Kırşehir Şehit Ömer Halisdemir Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "401461",
-        "url": "https://women.volleybox.net/tr/krsehir-asya-spor-kulubu-u18-krsehir-sehit-omer-halisdemir-spor-kulubu-u18-c401461",
-        "host_name": "Kırşehir Asya Spor Kulübü U18",
-        "guest_name": "Kırşehir Şehit Ömer Halisdemir Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-05",
-        "vb_time": "10:00",
-        "vb_hall": "Kırşehir Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-05",
-          "vb_time": "10:00",
-          "vb_hall": "Kırşehir Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "kirsehir-20261205-006",
-      "city": "Kırşehir",
-      "date": "2026-12-05",
-      "time": "11:30",
-      "hall": "Kırşehir S.S",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "1. Grup",
-      "match_no": "6",
-      "home_team": "İlgim Spor Kulübü U18",
-      "away_team": "Kırşehir Akademi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "401462",
-        "url": "https://women.volleybox.net/tr/lgim-spor-kulubu-u18-krsehir-akademi-spor-kulubu-u18-c401462",
-        "host_name": "İlgim Spor Kulübü U18",
-        "guest_name": "Kırşehir Akademi Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-05",
-        "vb_time": "11:30",
-        "vb_hall": "Kırşehir Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-05",
-          "vb_time": "11:30",
-          "vb_hall": "Kırşehir Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "kirsehir-20261206-007",
-      "city": "Kırşehir",
-      "date": "2026-12-06",
-      "time": "10:00",
-      "hall": "Kırşehir S.S",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "1. Grup",
-      "match_no": "7",
-      "home_team": "Kırşehir Gençlik Spor Kulübü U18",
-      "away_team": "Kırşehir Asya Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "401463",
-        "url": "https://women.volleybox.net/tr/krsehir-genclik-spor-kulubu-u18-krsehir-asya-spor-kulubu-u18-c401463",
-        "host_name": "Kırşehir Gençlik Spor Kulübü U18",
-        "guest_name": "Kırşehir Asya Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-06",
-        "vb_time": "10:00",
-        "vb_hall": "Kırşehir Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-06",
-          "vb_time": "10:00",
-          "vb_hall": "Kırşehir Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "kirsehir-20261206-008",
-      "city": "Kırşehir",
-      "date": "2026-12-06",
-      "time": "11:30",
-      "hall": "Kırşehir S.S",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "1. Grup",
-      "match_no": "8",
-      "home_team": "Kızıközü Spor Kulübü U18",
-      "away_team": "Kırşehir Akademi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "401464",
-        "url": "https://women.volleybox.net/tr/kzkozu-spor-kulubu-u18-krsehir-akademi-spor-kulubu-u18-c401464",
-        "host_name": "Kızıközü Spor Kulübü U18",
-        "guest_name": "Kırşehir Akademi Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-06",
-        "vb_time": "11:30",
-        "vb_hall": "Kırşehir Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-06",
-          "vb_time": "11:30",
-          "vb_hall": "Kırşehir Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "kirsehir-20261212-009",
-      "city": "Kırşehir",
-      "date": "2026-12-12",
-      "time": "10:00",
-      "hall": "Kırşehir S.S",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "1. Grup",
-      "match_no": "9",
-      "home_team": "Kırşehir Şehit Ömer Halisdemir Spor Kulübü U18",
-      "away_team": "İlgim Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "401465",
-        "url": "https://women.volleybox.net/tr/krsehir-sehit-omer-halisdemir-spor-kulubu-u18-lgim-spor-kulubu-u18-c401465",
-        "host_name": "Kırşehir Şehit Ömer Halisdemir Spor Kulübü U18",
-        "guest_name": "İlgim Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-12",
-        "vb_time": "10:00",
-        "vb_hall": "Kırşehir Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-12",
-          "vb_time": "10:00",
-          "vb_hall": "Kırşehir Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "kirsehir-20261212-010",
-      "city": "Kırşehir",
-      "date": "2026-12-12",
-      "time": "11:30",
-      "hall": "Kırşehir S.S",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "1. Grup",
-      "match_no": "10",
-      "home_team": "Kırşehir Akademi Spor Kulübü U18",
-      "away_team": "Kırşehir Gençlik Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "401466",
-        "url": "https://women.volleybox.net/tr/krsehir-akademi-spor-kulubu-u18-krsehir-genclik-spor-kulubu-u18-c401466",
-        "host_name": "Kırşehir Akademi Spor Kulübü U18",
-        "guest_name": "Kırşehir Gençlik Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-12",
-        "vb_time": "11:30",
-        "vb_hall": "Kırşehir Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-12",
-          "vb_time": "11:30",
-          "vb_hall": "Kırşehir Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "kirsehir-20261213-011",
-      "city": "Kırşehir",
-      "date": "2026-12-13",
-      "time": "10:00",
-      "hall": "Kırşehir S.S",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "1. Grup",
-      "match_no": "11",
-      "home_team": "İlgim Spor Kulübü U18",
-      "away_team": "Kırşehir Asya Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "401467",
-        "url": "https://women.volleybox.net/tr/lgim-spor-kulubu-u18-krsehir-asya-spor-kulubu-u18-c401467",
-        "host_name": "İlgim Spor Kulübü U18",
-        "guest_name": "Kırşehir Asya Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-13",
-        "vb_time": "10:00",
-        "vb_hall": "Kırşehir Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-13",
-          "vb_time": "10:00",
-          "vb_hall": "Kırşehir Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "kirsehir-20261213-012",
-      "city": "Kırşehir",
-      "date": "2026-12-13",
-      "time": "11:30",
-      "hall": "Kırşehir S.S",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "1. Grup",
-      "match_no": "12",
-      "home_team": "Kırşehir Şehit Ömer Halisdemir Spor Kulübü U18",
-      "away_team": "Kızıközü Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "401468",
-        "url": "https://women.volleybox.net/tr/krsehir-sehit-omer-halisdemir-spor-kulubu-u18-kzkozu-spor-kulubu-u18-c401468",
-        "host_name": "Kırşehir Şehit Ömer Halisdemir Spor Kulübü U18",
-        "guest_name": "Kızıközü Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-13",
-        "vb_time": "11:30",
-        "vb_hall": "Kırşehir Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-13",
-          "vb_time": "11:30",
-          "vb_hall": "Kırşehir Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "kirsehir-20261219-013",
+      "id": "kirsehir-20261219-005",
       "city": "Kırşehir",
       "date": "2026-12-19",
       "time": "10:00",
@@ -695,7 +367,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "13",
+      "match_no": "5",
       "home_team": "Kırşehir Akademi Spor Kulübü U18",
       "away_team": "Kırşehir Şehit Ömer Halisdemir Spor Kulübü U18",
       "score": "- : -",
@@ -727,7 +399,7 @@
       }
     },
     {
-      "id": "kirsehir-20261219-014",
+      "id": "kirsehir-20261219-006",
       "city": "Kırşehir",
       "date": "2026-12-19",
       "time": "11:30",
@@ -736,7 +408,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "14",
+      "match_no": "6",
       "home_team": "Kırşehir Asya Spor Kulübü U18",
       "away_team": "Kızıközü Spor Kulübü U18",
       "score": "- : -",
@@ -768,7 +440,7 @@
       }
     },
     {
-      "id": "kirsehir-20261220-015",
+      "id": "kirsehir-20261220-007",
       "city": "Kırşehir",
       "date": "2026-12-20",
       "time": "10:00",
@@ -777,7 +449,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "15",
+      "match_no": "7",
       "home_team": "Kırşehir Gençlik Spor Kulübü U18",
       "away_team": "İlgim Spor Kulübü U18",
       "score": "- : -",
@@ -809,7 +481,7 @@
       }
     },
     {
-      "id": "kirsehir-20261017-016",
+      "id": "kirsehir-20261017-008",
       "city": "Kırşehir",
       "date": "2026-10-17",
       "time": "10:00",
@@ -855,7 +527,7 @@
       }
     },
     {
-      "id": "kirsehir-20261017-017",
+      "id": "kirsehir-20261017-009",
       "city": "Kırşehir",
       "date": "2026-10-17",
       "time": "11:30",
@@ -902,7 +574,7 @@
       }
     },
     {
-      "id": "kirsehir-20261018-018",
+      "id": "kirsehir-20261018-010",
       "city": "Kırşehir",
       "date": "2026-10-18",
       "time": "10:00",
@@ -948,7 +620,7 @@
       }
     },
     {
-      "id": "kirsehir-20261018-019",
+      "id": "kirsehir-20261018-011",
       "city": "Kırşehir",
       "date": "2026-10-18",
       "time": "11:30",
@@ -994,7 +666,7 @@
       }
     },
     {
-      "id": "kirsehir-20261024-020",
+      "id": "kirsehir-20261024-012",
       "city": "Kırşehir",
       "date": "2026-10-24",
       "time": "10:00",
@@ -1040,7 +712,7 @@
       }
     },
     {
-      "id": "kirsehir-20261024-021",
+      "id": "kirsehir-20261024-013",
       "city": "Kırşehir",
       "date": "2026-10-24",
       "time": "11:30",
@@ -1085,7 +757,7 @@
       }
     },
     {
-      "id": "kirsehir-20261025-022",
+      "id": "kirsehir-20261025-014",
       "city": "Kırşehir",
       "date": "2026-10-25",
       "time": "10:00",
@@ -1130,7 +802,7 @@
       }
     },
     {
-      "id": "kirsehir-20261025-023",
+      "id": "kirsehir-20261025-015",
       "city": "Kırşehir",
       "date": "2026-10-25",
       "time": "11:30",
@@ -1175,7 +847,7 @@
       }
     },
     {
-      "id": "kirsehir-20261031-024",
+      "id": "kirsehir-20261031-016",
       "city": "Kırşehir",
       "date": "2026-10-31",
       "time": "10:00",
@@ -1222,7 +894,7 @@
       }
     },
     {
-      "id": "kirsehir-20261031-025",
+      "id": "kirsehir-20261031-017",
       "city": "Kırşehir",
       "date": "2026-10-31",
       "time": "11:30",
@@ -1267,7 +939,7 @@
       }
     },
     {
-      "id": "kirsehir-20261101-026",
+      "id": "kirsehir-20261101-018",
       "city": "Kırşehir",
       "date": "2026-11-01",
       "time": "10:00",
@@ -1312,7 +984,7 @@
       }
     },
     {
-      "id": "kirsehir-20261101-027",
+      "id": "kirsehir-20261101-019",
       "city": "Kırşehir",
       "date": "2026-11-01",
       "time": "11:30",
@@ -1359,7 +1031,7 @@
       }
     },
     {
-      "id": "kirsehir-20261107-028",
+      "id": "kirsehir-20261107-020",
       "city": "Kırşehir",
       "date": "2026-11-07",
       "time": "10:00",
@@ -1405,7 +1077,7 @@
       }
     },
     {
-      "id": "kirsehir-20261107-029",
+      "id": "kirsehir-20261107-021",
       "city": "Kırşehir",
       "date": "2026-11-07",
       "time": "11:30",
@@ -1451,7 +1123,7 @@
       }
     },
     {
-      "id": "kirsehir-20261108-030",
+      "id": "kirsehir-20261108-022",
       "city": "Kırşehir",
       "date": "2026-11-08",
       "time": "10:00",
@@ -1498,7 +1170,7 @@
       }
     },
     {
-      "id": "kirsehir-20261108-031",
+      "id": "kirsehir-20261108-023",
       "city": "Kırşehir",
       "date": "2026-11-08",
       "time": "11:30",
@@ -1543,7 +1215,7 @@
       }
     },
     {
-      "id": "kirsehir-20261114-032",
+      "id": "kirsehir-20261114-024",
       "city": "Kırşehir",
       "date": "2026-11-14",
       "time": "10:00",
@@ -1588,7 +1260,7 @@
       }
     },
     {
-      "id": "kirsehir-20261114-033",
+      "id": "kirsehir-20261114-025",
       "city": "Kırşehir",
       "date": "2026-11-14",
       "time": "11:30",
@@ -1634,7 +1306,7 @@
       }
     },
     {
-      "id": "kirsehir-20261115-034",
+      "id": "kirsehir-20261115-026",
       "city": "Kırşehir",
       "date": "2026-11-15",
       "time": "10:00",
@@ -1679,7 +1351,7 @@
       }
     },
     {
-      "id": "kirsehir-20261115-035",
+      "id": "kirsehir-20261115-027",
       "city": "Kırşehir",
       "date": "2026-11-15",
       "time": "11:30",
@@ -1724,7 +1396,7 @@
       }
     },
     {
-      "id": "kirsehir-20261121-036",
+      "id": "kirsehir-20261121-028",
       "city": "Kırşehir",
       "date": "2026-11-21",
       "time": "10:00",
@@ -1770,9 +1442,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-04T11:45:07.004387+00:00",
-  "last_success_at": "2026-12-04T11:45:07.004387+00:00",
-  "content_changed_at": "2026-12-04T11:45:07.004387+00:00",
-  "volleybox_synced_matches": 36,
-  "volleybox_sync_updated_at": "2026-12-04T14:59:25.657590"
+  "last_attempt_at": "2026-12-07T19:48:13.949103+00:00",
+  "last_success_at": "2026-12-07T19:48:13.949103+00:00",
+  "content_changed_at": "2026-12-07T19:48:13.949103+00:00",
+  "volleybox_synced_matches": 28,
+  "volleybox_sync_updated_at": "2026-12-07T22:57:07.201741"
 }

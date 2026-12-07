@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:45:29.068628",
+  "updated_at": "2026-12-07T22:48:23.074771",
   "city": "Sivas",
   "slug": "sivas",
   "title": "TVF Sivas Genç & Yıldız Kızlar Süper Lig",
@@ -312,18 +312,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "427056",
+        "url": "https://women.volleybox.net/tr/pars-akademi-spor-kulubu-u18-sivas-yurdum-genclik-spor-kulubu-u18-c427056",
+        "host_name": "Pars Akademi Spor Kulübü U18",
+        "guest_name": "Sivas Yurdum Gençlik Spor Kulübü U18",
+        "score": "3 - 0",
+        "has_score": true,
+        "vb_date": "2026-11-30",
+        "vb_time": "10:00",
+        "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-30",
+          "vb_time": "10:00",
+          "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
+          "details": null
         }
       }
     },
@@ -350,25 +357,32 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "427055",
+        "url": "https://women.volleybox.net/tr/sivas-genclik-spor-kulubu-u18-sivas-l-ozel-darespor-u18-c427055",
+        "host_name": "Sivas Gençlik Spor Kulübü U18",
+        "guest_name": "Sivas İl Özel İdarespor U18",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-11-30",
+        "vb_time": "11:30",
+        "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-30",
+          "vb_time": "11:30",
+          "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-04T11:45:29.085318+00:00",
-  "last_success_at": "2026-12-04T11:45:29.085318+00:00",
-  "content_changed_at": "2026-12-04T11:45:29.085318+00:00",
-  "volleybox_synced_matches": 0,
-  "volleybox_sync_updated_at": "2026-12-04T15:00:07.816816"
+  "last_attempt_at": "2026-12-07T19:48:23.104823+00:00",
+  "last_success_at": "2026-12-07T19:48:23.104823+00:00",
+  "content_changed_at": "2026-12-07T19:48:23.104823+00:00",
+  "volleybox_synced_matches": 2,
+  "volleybox_sync_updated_at": "2026-12-07T22:57:26.396793"
 }

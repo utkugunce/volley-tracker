@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:44:15.690201",
+  "updated_at": "2026-12-07T22:47:42.548173",
   "city": "Adana",
   "slug": "adana",
   "title": "TVF Adana Genç & Yıldız Kızlar Süper Lig",
@@ -860,18 +860,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426803",
+        "url": "https://women.volleybox.net/tr/kamp-voleybol-spor-kulubu-u18-atem-spor-kulubu-u18-c426803",
+        "host_name": "Kamp Voleybol Spor Kulübü U18",
+        "guest_name": "ATEM Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-08",
+        "vb_time": "18:00",
+        "vb_hall": "Yüreğir Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-08",
+          "vb_time": "18:00",
+          "vb_hall": "Yüreğir Spor Salonu",
+          "details": null
         }
       }
     },
@@ -894,18 +901,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426802",
+        "url": "https://women.volleybox.net/tr/adana-buyuksehir-belediyespor-kulubu-u18-sehit-ahmet-mehmet-oruc-spor-lisesi-sk-u18-c426802",
+        "host_name": "Adana Büyükşehir Belediyespor Kulübü U18",
+        "guest_name": "Şehit Ahmet Mehmet Oruç Spor Lisesi SK U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-08",
+        "vb_time": "19:30",
+        "vb_hall": "Yüreğir Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-08",
+          "vb_time": "19:30",
+          "vb_hall": "Yüreğir Spor Salonu",
+          "details": null
         }
       }
     },
@@ -928,18 +942,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426801",
+        "url": "https://women.volleybox.net/tr/adana-tenis-dag-ve-su-sporlar-kulubu-u18-yp-spor-kulubu-u18-c426801",
+        "host_name": "Adana Tenis Dağ ve Su Sporları Kulübü U18",
+        "guest_name": "YP Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-10",
+        "vb_time": "18:00",
+        "vb_hall": "Menderes Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-10",
+          "vb_time": "18:00",
+          "vb_hall": "Menderes Spor Salonu",
+          "details": null
         }
       }
     },
@@ -962,25 +983,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426800",
+        "url": "https://women.volleybox.net/tr/adana-sporcu-egitim-merkezi-spor-kulubu-u18-cukurova-efes-spor-kulubu-u18-c426800",
+        "host_name": "Adana Sporcu Eğitim Merkezi Spor Kulübü U18",
+        "guest_name": "Çukurova Efes Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-10",
+        "vb_time": "19:30",
+        "vb_hall": "Menderes Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-10",
+          "vb_time": "19:30",
+          "vb_hall": "Menderes Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-04T11:44:15.706187+00:00",
-  "last_success_at": "2026-12-04T11:44:15.706187+00:00",
-  "content_changed_at": "2026-12-04T11:44:15.706187+00:00",
-  "volleybox_synced_matches": 16,
-  "volleybox_sync_updated_at": "2026-12-04T14:57:43.900663"
+  "last_attempt_at": "2026-12-07T19:47:42.557765+00:00",
+  "last_success_at": "2026-12-07T19:47:42.557765+00:00",
+  "content_changed_at": "2026-12-07T19:47:42.557765+00:00",
+  "volleybox_synced_matches": 20,
+  "volleybox_sync_updated_at": "2026-12-07T22:56:10.030317"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:44:50.043689",
+  "updated_at": "2026-12-07T22:47:59.789803",
   "city": "Gaziantep",
   "slug": "gaziantep",
   "title": "TVF Gaziantep Genç & Yıldız Kızlar Süper Lig",
@@ -22,7 +22,7 @@
     ],
     "halls": [
       "Tümü",
-      "Gaziantep Dumlupınar Spor Salonu",
+      "Dumlupınar Spor Salonu",
       "Yurt Ss"
     ]
   },
@@ -30,17 +30,28 @@
     "Genç Kızlar Süper Lig - 1. Grup": [
       {
         "rank": 1,
-        "team": "Gaziantep Büyükşehir Belediyespor U18",
+        "team": "Antepia Spor Kulübü U18",
         "played": 4,
         "won": 4,
         "lost": 0,
-        "points": 11,
+        "points": 12,
         "sets_won": 12,
-        "sets_lost": 4,
+        "sets_lost": 1,
         "form": []
       },
       {
         "rank": 2,
+        "team": "Gaziantep Büyükşehir Belediyespor U18",
+        "played": 5,
+        "won": 4,
+        "lost": 1,
+        "points": 11,
+        "sets_won": 13,
+        "sets_lost": 7,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Anadolugücü Spor Kulübü U18",
         "played": 7,
         "won": 3,
@@ -48,17 +59,6 @@
         "points": 10,
         "sets_won": 11,
         "sets_lost": 13,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Antepia Spor Kulübü U18",
-        "played": 3,
-        "won": 3,
-        "lost": 0,
-        "points": 9,
-        "sets_won": 9,
-        "sets_lost": 0,
         "form": []
       },
       {
@@ -132,16 +132,27 @@
       {
         "rank": 2,
         "team": "Anadolugücü Spor Kulübü U16",
-        "played": 3,
+        "played": 4,
         "won": 3,
-        "lost": 0,
+        "lost": 1,
         "points": 9,
-        "sets_won": 9,
-        "sets_lost": 1,
+        "sets_won": 10,
+        "sets_lost": 4,
         "form": []
       },
       {
         "rank": 3,
+        "team": "Zeugma Spor Kulübü - B U16",
+        "played": 4,
+        "won": 3,
+        "lost": 1,
+        "points": 9,
+        "sets_won": 9,
+        "sets_lost": 4,
+        "form": []
+      },
+      {
+        "rank": 4,
         "team": "Antepia Spor Kulübü U16",
         "played": 3,
         "won": 2,
@@ -152,7 +163,7 @@
         "form": []
       },
       {
-        "rank": 4,
+        "rank": 5,
         "team": "Merinos SK U16",
         "played": 2,
         "won": 2,
@@ -160,17 +171,6 @@
         "points": 6,
         "sets_won": 6,
         "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "Zeugma Spor Kulübü - B U16",
-        "played": 3,
-        "won": 2,
-        "lost": 1,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 3,
         "form": []
       },
       {
@@ -225,7 +225,7 @@
       "city": "Gaziantep",
       "date": "2026-10-10",
       "time": "09:30",
-      "hall": "Gaziantep Dumlupınar Spor Salonu",
+      "hall": "Dumlupınar Spor Salonu",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -252,7 +252,7 @@
         "has_score": true,
         "vb_date": "2026-10-10",
         "vb_time": "09:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -260,7 +260,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-10",
           "vb_time": "09:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -406,7 +406,7 @@
       "city": "Gaziantep",
       "date": "2026-10-11",
       "time": "12:30",
-      "hall": "Gaziantep Dumlupınar Spor Salonu",
+      "hall": "Dumlupınar Spor Salonu",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -434,7 +434,7 @@
         "has_score": true,
         "vb_date": "2026-10-11",
         "vb_time": "12:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -442,7 +442,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-11",
           "vb_time": "12:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -452,7 +452,7 @@
       "city": "Gaziantep",
       "date": "2026-10-17",
       "time": "12:30",
-      "hall": "Gaziantep Dumlupınar Spor Salonu",
+      "hall": "Dumlupınar Spor Salonu",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -479,7 +479,7 @@
         "has_score": true,
         "vb_date": "2026-10-17",
         "vb_time": "12:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -487,7 +487,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-17",
           "vb_time": "12:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -497,7 +497,7 @@
       "city": "Gaziantep",
       "date": "2026-10-31",
       "time": "09:30",
-      "hall": "Gaziantep Dumlupınar Spor Salonu",
+      "hall": "Dumlupınar Spor Salonu",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -525,7 +525,7 @@
         "has_score": true,
         "vb_date": "2026-10-31",
         "vb_time": "09:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -533,7 +533,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-31",
           "vb_time": "09:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -543,7 +543,7 @@
       "city": "Gaziantep",
       "date": "2026-10-31",
       "time": "11:00",
-      "hall": "Gaziantep Dumlupınar Spor Salonu",
+      "hall": "Dumlupınar Spor Salonu",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -570,7 +570,7 @@
         "has_score": true,
         "vb_date": "2026-10-31",
         "vb_time": "11:00",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -578,7 +578,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-31",
           "vb_time": "11:00",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -588,7 +588,7 @@
       "city": "Gaziantep",
       "date": "2026-11-01",
       "time": "09:30",
-      "hall": "Gaziantep Dumlupınar Spor Salonu",
+      "hall": "Dumlupınar Spor Salonu",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -616,7 +616,7 @@
         "has_score": true,
         "vb_date": "2026-11-01",
         "vb_time": "09:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -624,7 +624,7 @@
           "hall_diff": false,
           "vb_date": "2026-11-01",
           "vb_time": "09:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -679,7 +679,7 @@
       "city": "Gaziantep",
       "date": "2026-11-07",
       "time": "09:30",
-      "hall": "Gaziantep Dumlupınar Spor Salonu",
+      "hall": "Dumlupınar Spor Salonu",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -707,7 +707,7 @@
         "has_score": true,
         "vb_date": "2026-11-07",
         "vb_time": "09:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -715,7 +715,7 @@
           "hall_diff": false,
           "vb_date": "2026-11-07",
           "vb_time": "09:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -725,7 +725,7 @@
       "city": "Gaziantep",
       "date": "2026-11-08",
       "time": "12:30",
-      "hall": "Gaziantep Dumlupınar Spor Salonu",
+      "hall": "Dumlupınar Spor Salonu",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -752,7 +752,7 @@
         "has_score": true,
         "vb_date": "2026-11-08",
         "vb_time": "12:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -760,7 +760,7 @@
           "hall_diff": false,
           "vb_date": "2026-11-08",
           "vb_time": "12:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -1050,11 +1050,16 @@
       "match_no": "19",
       "home_team": "Antepia Spor Kulübü U18",
       "away_team": "Gaziantep Büyükşehir Belediyespor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "15-25",
+        "25-20",
+        "30-28",
+        "25-22"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419908",
@@ -1067,14 +1072,14 @@
         "vb_time": "11:00",
         "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-05",
           "vb_time": "11:00",
           "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
-          "details": "Saat Değişti (TVF: 09:30 / VB: 11:00)"
+          "details": null
         }
       }
     },
@@ -1097,18 +1102,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426858",
+        "url": "https://women.volleybox.net/tr/antepia-spor-kulubu-u18-gaziantep-voleybol-gelisim-2023-spor-kulubu-u18-c426858",
+        "host_name": "Antepia Spor Kulübü U18",
+        "guest_name": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-12",
+        "vb_time": "09:30",
+        "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-12",
+          "vb_time": "09:30",
+          "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1117,7 +1129,7 @@
       "city": "Gaziantep",
       "date": "2026-10-17",
       "time": "09:30",
-      "hall": "Gaziantep Dumlupınar Spor Salonu",
+      "hall": "Dumlupınar Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -1144,7 +1156,7 @@
         "has_score": true,
         "vb_date": "2026-10-17",
         "vb_time": "09:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -1152,7 +1164,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-17",
           "vb_time": "09:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -1208,7 +1220,7 @@
       "city": "Gaziantep",
       "date": "2026-10-18",
       "time": "09:30",
-      "hall": "Gaziantep Dumlupınar Spor Salonu",
+      "hall": "Dumlupınar Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -1235,7 +1247,7 @@
         "has_score": true,
         "vb_date": "2026-10-18",
         "vb_time": "09:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -1243,7 +1255,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-18",
           "vb_time": "09:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -1282,7 +1294,7 @@
         "has_score": true,
         "vb_date": "2026-10-18",
         "vb_time": "11:00",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -1290,7 +1302,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-18",
           "vb_time": "11:00",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -1300,7 +1312,7 @@
       "city": "Gaziantep",
       "date": "2026-10-24",
       "time": "09:30",
-      "hall": "Gaziantep Dumlupınar Spor Salonu",
+      "hall": "Dumlupınar Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -1328,7 +1340,7 @@
         "has_score": true,
         "vb_date": "2026-10-24",
         "vb_time": "09:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -1336,7 +1348,7 @@
           "hall_diff": false,
           "vb_date": "2026-10-24",
           "vb_time": "09:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -1484,7 +1496,7 @@
       "city": "Gaziantep",
       "date": "2026-11-16",
       "time": "11:00",
-      "hall": "Gaziantep Dumlupınar Spor Salonu",
+      "hall": "Dumlupınar Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -1511,7 +1523,7 @@
         "has_score": true,
         "vb_date": "2026-11-16",
         "vb_time": "11:00",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -1519,7 +1531,7 @@
           "hall_diff": false,
           "vb_date": "2026-11-16",
           "vb_time": "11:00",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -1529,7 +1541,7 @@
       "city": "Gaziantep",
       "date": "2026-11-16",
       "time": "12:30",
-      "hall": "Gaziantep Dumlupınar Spor Salonu",
+      "hall": "Dumlupınar Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -1556,7 +1568,7 @@
         "has_score": true,
         "vb_date": "2026-11-16",
         "vb_time": "12:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -1564,7 +1576,7 @@
           "hall_diff": false,
           "vb_date": "2026-11-16",
           "vb_time": "12:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -1800,7 +1812,7 @@
       "city": "Gaziantep",
       "date": "2026-11-22",
       "time": "12:30",
-      "hall": "Gaziantep Dumlupınar Spor Salonu",
+      "hall": "Dumlupınar Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -1827,7 +1839,7 @@
         "has_score": true,
         "vb_date": "2026-11-22",
         "vb_time": "12:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -1835,7 +1847,7 @@
           "hall_diff": false,
           "vb_date": "2026-11-22",
           "vb_time": "12:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -1869,8 +1881,8 @@
         "url": "https://women.volleybox.net/tr/gaziantep-buyuksehir-belediyespor-u16-gaziantep-voleybol-gelisim-2023-spor-kulubu-u16-c419918",
         "host_name": "Gaziantep Büyükşehir Belediyespor U16",
         "guest_name": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-11-29",
         "vb_time": "11:00",
         "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
@@ -1891,7 +1903,7 @@
       "city": "Gaziantep",
       "date": "2026-12-05",
       "time": "09:30",
-      "hall": "Gaziantep Dumlupınar Spor Salonu",
+      "hall": "Dumlupınar Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -1914,7 +1926,7 @@
         "has_score": false,
         "vb_date": "2026-12-05",
         "vb_time": "09:30",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -1922,7 +1934,7 @@
           "hall_diff": false,
           "vb_date": "2026-12-05",
           "vb_time": "09:30",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -1932,7 +1944,7 @@
       "city": "Gaziantep",
       "date": "2026-12-05",
       "time": "11:00",
-      "hall": "Gaziantep Dumlupınar Spor Salonu",
+      "hall": "Dumlupınar Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -1955,7 +1967,7 @@
         "has_score": false,
         "vb_date": "2026-12-05",
         "vb_time": "11:00",
-        "vb_hall": "Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -1963,7 +1975,7 @@
           "hall_diff": false,
           "vb_date": "2026-12-05",
           "vb_time": "11:00",
-          "vb_hall": "Dumlupınar Spor Salonu",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
           "details": null
         }
       }
@@ -1981,11 +1993,16 @@
       "match_no": "20",
       "home_team": "Anadolugücü Spor Kulübü U16",
       "away_team": "Zeugma Spor Kulübü - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "25-20",
+        "22-25",
+        "15-25",
+        "15-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419921",
@@ -1998,14 +2015,14 @@
         "vb_time": "09:30",
         "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-06",
           "vb_time": "09:30",
           "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
-          "details": "Saat Değişti (TVF: 11:00 / VB: 09:30)"
+          "details": null
         }
       }
     },
@@ -2014,7 +2031,7 @@
       "city": "Gaziantep",
       "date": "2026-12-12",
       "time": "11:00",
-      "hall": "Gaziantep Dumlupınar Spor Salonu",
+      "hall": "Dumlupınar Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -2028,18 +2045,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426857",
+        "url": "https://women.volleybox.net/tr/zeugma-spor-kulubu-u16-gaziantep-buyuksehir-belediyespor-u16-c426857",
+        "host_name": "Zeugma Spor Kulübü U16",
+        "guest_name": "Gaziantep Büyükşehir Belediyespor U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-12",
+        "vb_time": "11:00",
+        "vb_hall": "Dumlupınar Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-12",
+          "vb_time": "11:00",
+          "vb_hall": "Dumlupınar Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2062,18 +2086,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426856",
+        "url": "https://women.volleybox.net/tr/zeugma-spor-kulubu-b-u16-merinos-sk-b-u16-c426856",
+        "host_name": "Zeugma Spor Kulübü - B U16",
+        "guest_name": "Merinos SK - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-13",
+        "vb_time": "11:00",
+        "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-13",
+          "vb_time": "11:00",
+          "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2096,25 +2127,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "426855",
+        "url": "https://women.volleybox.net/tr/merinos-sk-u16-anadolugucu-spor-kulubu-u16-c426855",
+        "host_name": "Merinos SK U16",
+        "guest_name": "Anadolugücü Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-13",
+        "vb_time": "12:30",
+        "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-13",
+          "vb_time": "12:30",
+          "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-04T11:44:50.071396+00:00",
-  "last_success_at": "2026-12-04T11:44:50.071396+00:00",
-  "content_changed_at": "2026-12-04T11:44:50.071396+00:00",
-  "volleybox_synced_matches": 39,
-  "volleybox_sync_updated_at": "2026-12-04T14:58:38.322898"
+  "last_attempt_at": "2026-12-07T19:47:59.803702+00:00",
+  "last_success_at": "2026-12-07T19:47:59.803702+00:00",
+  "content_changed_at": "2026-12-07T19:47:59.803702+00:00",
+  "volleybox_synced_matches": 43,
+  "volleybox_sync_updated_at": "2026-12-07T22:56:49.915265"
 }
