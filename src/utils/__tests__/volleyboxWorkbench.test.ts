@@ -329,8 +329,8 @@ describe("volleyboxWorkbench utility", () => {
       away_team: "Fenerbahçe U18",
     });
     const noLeagueUrlMatch = makeMatch({
-      id: "m-hatay-no-url",
-      city: "Hatay",
+      id: "m-no-league-url",
+      city: "Bayburt",
       category: "Yıldız Kızlar Süper Lig",
       home_team: "2024 Rota Spor Kulübü U16",
       away_team: "Anadolu Basketbol Spor Kulübü U16",
