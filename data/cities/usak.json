@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:16:31.163679",
+  "updated_at": "2026-12-08T21:01:30.587302",
   "city": "Uşak",
   "slug": "usak",
   "title": "TVF Uşak Genç & Yıldız Kızlar Süper Lig",
@@ -91,7 +91,22 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "usak-20261207-002",
@@ -110,7 +125,22 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "usak-20261209-003",
@@ -277,7 +307,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T18:16:31.164828+00:00",
-  "last_success_at": "2026-12-08T18:16:31.164828+00:00",
-  "content_changed_at": "2026-12-08T18:16:31.164828+00:00"
+  "last_attempt_at": "2026-12-08T21:01:30.587645+00:00",
+  "last_success_at": "2026-12-08T21:01:30.587645+00:00",
+  "content_changed_at": "2026-12-08T18:16:31.164828+00:00",
+  "volleybox_synced_matches": 4,
+  "volleybox_sync_updated_at": "2026-12-08T21:04:25.335380"
 }

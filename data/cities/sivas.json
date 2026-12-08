@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:16:27.605384",
+  "updated_at": "2026-12-08T21:01:11.621421",
   "city": "Sivas",
   "slug": "sivas",
   "title": "TVF Sivas Genç & Yıldız Kızlar Süper Lig",
@@ -170,7 +170,22 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "sivas-20261128-002",
@@ -189,7 +204,22 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "sivas-20261129-003",
@@ -208,7 +238,22 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "sivas-20261129-004",
@@ -227,7 +272,22 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "sivas-20261130-005",
@@ -320,7 +380,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T18:16:27.607135+00:00",
-  "last_success_at": "2026-12-08T18:16:27.607135+00:00",
-  "content_changed_at": "2026-12-08T18:16:27.607135+00:00"
+  "last_attempt_at": "2026-12-08T21:01:11.621810+00:00",
+  "last_success_at": "2026-12-08T21:01:11.621810+00:00",
+  "content_changed_at": "2026-12-08T18:16:27.607135+00:00",
+  "volleybox_synced_matches": 2,
+  "volleybox_sync_updated_at": "2026-12-08T21:04:24.842081"
 }

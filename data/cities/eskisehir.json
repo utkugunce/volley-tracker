@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:16:13.136504",
+  "updated_at": "2026-12-08T21:00:53.413505",
   "city": "Eskişehir",
   "slug": "eskisehir",
   "title": "TVF Eskişehir Genç & Yıldız Kızlar Süper Lig",
@@ -238,23 +238,23 @@
       {
         "rank": 2,
         "team": "Eskişehir Çağdaş Kolejliler Spor Kulübü U18",
-        "played": 2,
-        "won": 1,
+        "played": 3,
+        "won": 2,
         "lost": 1,
-        "points": 3,
-        "sets_won": 3,
+        "points": 6,
+        "sets_won": 6,
         "sets_lost": 3,
         "form": []
       },
       {
         "rank": 3,
         "team": "Anadolu Kolej Spor Kulübü U18",
-        "played": 2,
+        "played": 3,
         "won": 1,
-        "lost": 1,
+        "lost": 2,
         "points": 3,
         "sets_won": 3,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "form": []
       },
       {
@@ -2234,11 +2234,15 @@
       "match_no": "6",
       "home_team": "Eskişehir Çağdaş Kolejliler Spor Kulübü U18",
       "away_team": "Anadolu Kolej Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "28-26",
+        "25-19",
+        "27-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "425664",
@@ -4322,25 +4326,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "419835",
-        "url": "https://women.volleybox.net/tr/eskisehir-yldz-spor-kulubu-u16-beyhan-rfat-ckloglu-anadolu-lisesi-spor-kulubu-u16-c419835",
-        "host_name": "Eskişehir Yıldız Spor Kulübü U16",
-        "guest_name": "Beyhan Rıfat Çıkılıoğlu Anadolu Lisesi Spor Kulübü U16",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-11-09",
-        "vb_time": "20:00",
-        "vb_hall": "Kemal Unakıtan Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-09",
-          "vb_time": "20:00",
-          "vb_hall": "Kemal Unakıtan Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -5054,9 +5051,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T18:16:13.145770+00:00",
-  "last_success_at": "2026-12-08T18:16:13.145770+00:00",
-  "content_changed_at": "2026-12-08T18:16:13.145770+00:00",
-  "volleybox_synced_matches": 96,
-  "volleybox_sync_updated_at": "2026-12-08T21:25:36.596329"
+  "last_attempt_at": "2026-12-08T21:00:53.426057+00:00",
+  "last_success_at": "2026-12-08T21:00:53.426057+00:00",
+  "content_changed_at": "2026-12-08T21:00:53.426057+00:00",
+  "volleybox_synced_matches": 95,
+  "volleybox_sync_updated_at": "2026-12-08T21:04:24.863193"
 }
