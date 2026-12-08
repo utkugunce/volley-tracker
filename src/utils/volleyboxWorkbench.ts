@@ -661,7 +661,9 @@ export function mapGroupToVolleyboxRound(
     return "1st round";
   }
 
-  const grpLetterMatch = grpLower.match(/^([a-x])\s*(?:grubu|grup)?$/) || grpLower.match(/\b([a-x])\s+grubu?\b/);
+  const grpLetterMatch =
+    grpLower.match(/^([a-x])\s*(?:grubu?|grup|grb\.?|gr\.?)?$/) ||
+    grpLower.match(/\b([a-x])\s+(?:grubu?|grup|grb\.?|gr\.?)(?:\s|$|\.)/);
   if (grpLetterMatch) {
     return `Group ${grpLetterMatch[1].toUpperCase()}`;
   }

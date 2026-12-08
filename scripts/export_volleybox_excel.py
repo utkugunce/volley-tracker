@@ -241,8 +241,11 @@ def map_group_to_volleybox_round(
     if is_single_group or not raw_grp or grp_lower in ("gruplar", "tek grup", "normal sezon"):
         return "1st round"
 
-    # 7. Harfli gruplar (A Grubu .. X Grubu)
-    m_grp_letter = re.match(r"^([a-x])\s*(?:grubu|grup)?$", grp_lower) or re.search(r"\b([a-x])\s+grubu?\b", grp_lower)
+    # 7. Harfli gruplar (A Grubu .. X Grubu, A Grb., Samandağ D Grb.)
+    m_grp_letter = (
+        re.match(r"^([a-x])\s*(?:grubu?|grup|grb\.?|gr\.?)?$", grp_lower)
+        or re.search(r"\b([a-x])\s+(?:grubu?|grup|grb\.?|gr\.?)(?:\s|$|\.)", grp_lower)
+    )
     if m_grp_letter:
         return f"Group {m_grp_letter.group(1).upper()}"
 

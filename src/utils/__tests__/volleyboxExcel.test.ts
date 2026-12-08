@@ -18,6 +18,9 @@ describe("Volleybox Excel exporter", () => {
   it("maps Turkish groups to official Volleybox Round options", () => {
     expect(mapGroupToVolleyboxRound("1. Grup", "Genç Kızlar Süper Lig", true)).toBe("1st round");
     expect(mapGroupToVolleyboxRound("B Grubu", "Genç Kızlar Süper Lig", false)).toBe("Group B");
+    expect(mapGroupToVolleyboxRound("A Grb.", "Yıldız Kızlar Süper Lig", false)).toBe("Group A");
+    expect(mapGroupToVolleyboxRound("Samandağ D Grb.", "Yıldız Kızlar Süper Lig", false)).toBe("Group D");
+    expect(mapGroupToVolleyboxRound("Erzin G Grb.", "Yıldız Kızlar Süper Lig", false)).toBe("Group G");
     expect(mapGroupToVolleyboxRound("Yarı Final A Grubu", "Genç Kızlar Süper Lig", false)).toBe("Semi Final - Group A");
     expect(mapGroupToVolleyboxRound("Final", "Genç Kızlar Süper Lig", false)).toBe("final");
     expect(mapGroupToVolleyboxRound("Final Grubu", "Genç Kızlar Süper Lig", false)).toBe("Final Round");
