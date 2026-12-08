@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:39:11.940691",
+  "updated_at": "2026-12-08T16:50:36.294024",
   "city": "Kırıkkale",
   "slug": "kirikkale",
   "title": "TVF Kırıkkale Genç & Yıldız Kızlar Süper Lig",
@@ -22,8 +22,8 @@
     ],
     "halls": [
       "Tümü",
-      "Yeni Spor Salonu",
-      "Kırıkkale Yenişehir Spor Salonu"
+      "Kırıkkale Yenişehir Spor Salonu",
+      "Yeni Spor Salonu"
     ]
   },
   "standings": {
@@ -304,18 +304,25 @@
       "set_scores": [],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428139",
+        "url": "https://women.volleybox.net/tr/krkkale-spor-lisesi-sk-u18-krkkale-akademi-spor-kulubu-u18-c428139",
+        "host_name": "Kırıkkale Spor Lisesi SK U18",
+        "guest_name": "Kırıkkale Akademi Spor Kulübü U18",
+        "score": "3 - 0",
+        "has_score": true,
+        "vb_date": "2026-11-04",
+        "vb_time": "17:30",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-04",
+          "vb_time": "17:30",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -338,18 +345,25 @@
       "set_scores": [],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428137",
+        "url": "https://women.volleybox.net/tr/krkkale-spor-lisesi-sk-u18-krkkale-gsm-sk-b-u18-c428137",
+        "host_name": "Kırıkkale Spor Lisesi SK U18",
+        "guest_name": "Kırıkkale GSİM SK - B U18",
+        "score": "3 - 2",
+        "has_score": true,
+        "vb_date": "2026-11-07",
+        "vb_time": "14:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-07",
+          "vb_time": "14:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -372,18 +386,25 @@
       "set_scores": [],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428135",
+        "url": "https://women.volleybox.net/tr/krkkale-gsm-sk-b-u18-krkkale-akademi-spor-kulubu-u18-c428135",
+        "host_name": "Kırıkkale GSİM SK - B U18",
+        "guest_name": "Kırıkkale Akademi Spor Kulübü U18",
+        "score": "3 - 0",
+        "has_score": true,
+        "vb_date": "2026-11-14",
+        "vb_time": "14:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-14",
+          "vb_time": "14:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -406,18 +427,25 @@
       "set_scores": [],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428138",
+        "url": "https://women.volleybox.net/tr/krkkale-gsm-sk-u18-krkkale-yurdum-spor-u18-c428138",
+        "host_name": "Kırıkkale GSİM SK U18",
+        "guest_name": "Kırıkkale Yurdum Spor U18",
+        "score": "3 - 0",
+        "has_score": true,
+        "vb_date": "2026-11-04",
+        "vb_time": "19:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-04",
+          "vb_time": "19:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -440,18 +468,25 @@
       "set_scores": [],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428136",
+        "url": "https://women.volleybox.net/tr/krkkale-gsm-sk-u18-krkkale-barosu-spor-kulubu-u18-c428136",
+        "host_name": "Kırıkkale GSİM SK U18",
+        "guest_name": "Kırıkkale Barosu Spor Kulübü U18",
+        "score": "3 - 0",
+        "has_score": true,
+        "vb_date": "2026-11-07",
+        "vb_time": "16:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-07",
+          "vb_time": "16:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -474,18 +509,25 @@
       "set_scores": [],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428134",
+        "url": "https://women.volleybox.net/tr/krkkale-yurdum-spor-u18-krkkale-barosu-spor-kulubu-u18-c428134",
+        "host_name": "Kırıkkale Yurdum Spor U18",
+        "guest_name": "Kırıkkale Barosu Spor Kulübü U18",
+        "score": "1 - 3",
+        "has_score": true,
+        "vb_date": "2026-11-14",
+        "vb_time": "16:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-14",
+          "vb_time": "16:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -508,18 +550,25 @@
       "set_scores": [],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428133",
+        "url": "https://women.volleybox.net/tr/krkkale-spor-lisesi-sk-u18-krkkale-barosu-spor-kulubu-u18-c428133",
+        "host_name": "Kırıkkale Spor Lisesi SK U18",
+        "guest_name": "Kırıkkale Barosu Spor Kulübü U18",
+        "score": "3 - 0",
+        "has_score": true,
+        "vb_date": "2026-11-19",
+        "vb_time": "14:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-19",
+          "vb_time": "14:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -542,18 +591,25 @@
       "set_scores": [],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428132",
+        "url": "https://women.volleybox.net/tr/krkkale-gsm-sk-b-u18-krkkale-gsm-sk-u18-c428132",
+        "host_name": "Kırıkkale GSİM SK - B U18",
+        "guest_name": "Kırıkkale GSİM SK U18",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-11-19",
+        "vb_time": "16:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-19",
+          "vb_time": "16:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -576,18 +632,25 @@
       "set_scores": [],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428131",
+        "url": "https://women.volleybox.net/tr/krkkale-barosu-spor-kulubu-u18-krkkale-gsm-sk-b-u18-c428131",
+        "host_name": "Kırıkkale Barosu Spor Kulübü U18",
+        "guest_name": "Kırıkkale GSİM SK - B U18",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-11-21",
+        "vb_time": "14:00",
+        "vb_hall": "Kırıkkale Yenişehir Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-21",
+          "vb_time": "14:00",
+          "vb_hall": "Kırıkkale Yenişehir Spor Salonu",
+          "details": null
         }
       }
     },
@@ -610,18 +673,25 @@
       "set_scores": [],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428130",
+        "url": "https://women.volleybox.net/tr/krkkale-spor-lisesi-sk-u18-krkkale-gsm-sk-u18-c428130",
+        "host_name": "Kırıkkale Spor Lisesi SK U18",
+        "guest_name": "Kırıkkale GSİM SK U18",
+        "score": "2 - 3",
+        "has_score": true,
+        "vb_date": "2026-11-21",
+        "vb_time": "16:00",
+        "vb_hall": "Kırıkkale Yenişehir Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-21",
+          "vb_time": "16:00",
+          "vb_hall": "Kırıkkale Yenişehir Spor Salonu",
+          "details": null
         }
       }
     },
@@ -644,18 +714,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428129",
+        "url": "https://women.volleybox.net/tr/krkkale-spor-lisesi-sk-u16-krkkale-yurdum-spor-u16-c428129",
+        "host_name": "Kırıkkale Spor Lisesi SK U16",
+        "guest_name": "Kırıkkale Yurdum Spor U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-08",
+        "vb_time": "17:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-08",
+          "vb_time": "17:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -678,18 +755,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428128",
+        "url": "https://women.volleybox.net/tr/krkkale-barosu-spor-kulubu-u16-krkkale-gsm-sk-u16-c428128",
+        "host_name": "Kırıkkale Barosu Spor Kulübü U16",
+        "guest_name": "Kırıkkale GSİM SK U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-08",
+        "vb_time": "19:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-08",
+          "vb_time": "19:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -712,18 +796,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428125",
+        "url": "https://women.volleybox.net/tr/krkkale-spor-lisesi-sk-u16-krkkale-gsm-sk-u16-c428125",
+        "host_name": "Kırıkkale Spor Lisesi SK U16",
+        "guest_name": "Kırıkkale GSİM SK U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-13",
+        "vb_time": "14:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-13",
+          "vb_time": "14:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -746,18 +837,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428124",
+        "url": "https://women.volleybox.net/tr/krkkale-yurdum-spor-u16-krkkale-barosu-spor-kulubu-u16-c428124",
+        "host_name": "Kırıkkale Yurdum Spor U16",
+        "guest_name": "Kırıkkale Barosu Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-13",
+        "vb_time": "16:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-13",
+          "vb_time": "16:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -780,18 +878,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428121",
+        "url": "https://women.volleybox.net/tr/krkkale-spor-lisesi-sk-u16-krkkale-barosu-spor-kulubu-u16-c428121",
+        "host_name": "Kırıkkale Spor Lisesi SK U16",
+        "guest_name": "Kırıkkale Barosu Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-19",
+        "vb_time": "14:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-19",
+          "vb_time": "14:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -814,18 +919,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428120",
+        "url": "https://women.volleybox.net/tr/krkkale-gsm-sk-u16-krkkale-yurdum-spor-u16-c428120",
+        "host_name": "Kırıkkale GSİM SK U16",
+        "guest_name": "Kırıkkale Yurdum Spor U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-19",
+        "vb_time": "16:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-19",
+          "vb_time": "16:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -848,18 +960,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428126",
+        "url": "https://women.volleybox.net/tr/krkkale-barosu-spor-kulubu-b-u16-krkkale-guzel-sanatlar-lisesi-spor-kulubu-u16-c428126",
+        "host_name": "Kırıkkale Barosu Spor Kulübü - B U16",
+        "guest_name": "Kırıkkale Güzel Sanatlar Lisesi Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-12",
+        "vb_time": "14:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-12",
+          "vb_time": "14:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -882,18 +1001,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428127",
+        "url": "https://women.volleybox.net/tr/krkkale-gsm-sk-b-u16-krkkale-akademi-spor-kulubu-u16-c428127",
+        "host_name": "Kırıkkale GSİM SK - B U16",
+        "guest_name": "Kırıkkale Akademi Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-12",
+        "vb_time": "14:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-12",
+          "vb_time": "14:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -916,18 +1042,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428123",
+        "url": "https://women.volleybox.net/tr/krkkale-guzel-sanatlar-lisesi-spor-kulubu-u16-krkkale-gsm-sk-b-u16-c428123",
+        "host_name": "Kırıkkale Güzel Sanatlar Lisesi Spor Kulübü U16",
+        "guest_name": "Kırıkkale GSİM SK - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-15",
+        "vb_time": "17:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-15",
+          "vb_time": "17:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -950,18 +1083,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428122",
+        "url": "https://women.volleybox.net/tr/krkkale-barosu-spor-kulubu-b-u16-krkkale-akademi-spor-kulubu-u16-c428122",
+        "host_name": "Kırıkkale Barosu Spor Kulübü - B U16",
+        "guest_name": "Kırıkkale Akademi Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-15",
+        "vb_time": "19:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-15",
+          "vb_time": "19:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -984,18 +1124,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428119",
+        "url": "https://women.volleybox.net/tr/krkkale-barosu-spor-kulubu-b-u16-krkkale-gsm-sk-b-u16-c428119",
+        "host_name": "Kırıkkale Barosu Spor Kulübü - B U16",
+        "guest_name": "Kırıkkale GSİM SK - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-20",
+        "vb_time": "14:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-20",
+          "vb_time": "14:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1018,25 +1165,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428118",
+        "url": "https://women.volleybox.net/tr/krkkale-akademi-spor-kulubu-u16-krkkale-guzel-sanatlar-lisesi-spor-kulubu-u16-c428118",
+        "host_name": "Kırıkkale Akademi Spor Kulübü U16",
+        "guest_name": "Kırıkkale Güzel Sanatlar Lisesi Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-20",
+        "vb_time": "16:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-20",
+          "vb_time": "16:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T12:39:11.941648+00:00",
-  "last_success_at": "2026-12-08T12:39:11.941648+00:00",
-  "content_changed_at": "2026-12-08T12:39:11.941648+00:00",
-  "volleybox_synced_matches": 0,
-  "volleybox_sync_updated_at": "2026-12-08T15:47:12.857200"
+  "last_attempt_at": "2026-12-08T13:50:36.302644+00:00",
+  "last_success_at": "2026-12-08T13:50:36.302644+00:00",
+  "content_changed_at": "2026-12-08T13:50:36.302644+00:00",
+  "volleybox_synced_matches": 22,
+  "volleybox_sync_updated_at": "2026-12-08T16:58:57.527385"
 }

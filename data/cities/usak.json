@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:39:05.659116",
+  "updated_at": "2026-12-08T16:50:28.625941",
   "city": "Uşak",
   "slug": "usak",
   "title": "TVF Uşak Genç & Yıldız Kızlar Süper Lig",
@@ -161,18 +161,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428165",
+        "url": "https://women.volleybox.net/tr/usak-aktif-spor-kulubu-u18-bozkus-spor-kulubu-u18-c428165",
+        "host_name": "Uşak Aktif Spor Kulübü U18",
+        "guest_name": "Bozkuş Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-09",
+        "vb_time": "18:30",
+        "vb_hall": "Uşak Kalfa Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-09",
+          "vb_time": "18:30",
+          "vb_hall": "Uşak Kalfa Spor Salonu",
+          "details": null
         }
       }
     },
@@ -195,18 +202,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428164",
+        "url": "https://women.volleybox.net/tr/usak-rota-spor-kulubu-u18-usak-rota-spor-kulubu-b-u18-c428164",
+        "host_name": "Uşak Rota Spor Kulübü U18",
+        "guest_name": "Uşak Rota Spor Kulübü - B U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-09",
+        "vb_time": "20:00",
+        "vb_hall": "Uşak Kalfa Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-09",
+          "vb_time": "20:00",
+          "vb_hall": "Uşak Kalfa Spor Salonu",
+          "details": null
         }
       }
     },
@@ -229,18 +243,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428163",
+        "url": "https://women.volleybox.net/tr/usak-rota-spor-kulubu-b-u18-bozkus-spor-kulubu-u18-c428163",
+        "host_name": "Uşak Rota Spor Kulübü - B U18",
+        "guest_name": "Bozkuş Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-11",
+        "vb_time": "18:30",
+        "vb_hall": "Uşak Kalfa Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-11",
+          "vb_time": "18:30",
+          "vb_hall": "Uşak Kalfa Spor Salonu",
+          "details": null
         }
       }
     },
@@ -263,25 +284,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428162",
+        "url": "https://women.volleybox.net/tr/usak-rota-spor-kulubu-u18-usak-aktif-spor-kulubu-u18-c428162",
+        "host_name": "Uşak Rota Spor Kulübü U18",
+        "guest_name": "Uşak Aktif Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-11",
+        "vb_time": "20:00",
+        "vb_hall": "Uşak Kalfa Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-11",
+          "vb_time": "20:00",
+          "vb_hall": "Uşak Kalfa Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T12:39:05.659770+00:00",
-  "last_success_at": "2026-12-08T12:39:05.659770+00:00",
-  "content_changed_at": "2026-12-08T12:39:05.659770+00:00",
-  "volleybox_synced_matches": 0,
-  "volleybox_sync_updated_at": "2026-12-08T15:47:30.569225"
+  "last_attempt_at": "2026-12-08T13:50:28.627713+00:00",
+  "last_success_at": "2026-12-08T13:50:28.627713+00:00",
+  "content_changed_at": "2026-12-08T13:50:28.627713+00:00",
+  "volleybox_synced_matches": 4,
+  "volleybox_sync_updated_at": "2026-12-08T16:59:22.030848"
 }

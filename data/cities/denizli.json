@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:38:35.481063",
+  "updated_at": "2026-12-08T16:49:57.557182",
   "city": "Denizli",
   "slug": "denizli",
   "title": "TVF Denizli Genç & Yıldız Kızlar Süper Lig",
@@ -1658,18 +1658,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428107",
+        "url": "https://women.volleybox.net/tr/denizli-tutku-gsk-u18-yesil-civril-belediyespor-u18-c428107",
+        "host_name": "Denizli Tutku GSK U18",
+        "guest_name": "Yeşil Çivril Belediyespor U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-17",
+        "vb_time": "18:30",
+        "vb_hall": "Hacı Ahmet Paralı Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-17",
+          "vb_time": "18:30",
+          "vb_hall": "Hacı Ahmet Paralı Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1815,18 +1822,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428106",
+        "url": "https://women.volleybox.net/tr/yesil-civril-belediyespor-u18-denizli-aile-ve-sosyal-hizmetler-spor-kulubu-u18-c428106",
+        "host_name": "Yeşil Çivril Belediyespor U18",
+        "guest_name": "Denizli Aile ve Sosyal Hizmetler Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-26",
+        "vb_time": "13:00",
+        "vb_hall": "Çivril Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "13:00",
+          "vb_hall": "Çivril Spor Salonu",
+          "details": null
         }
       }
     },
@@ -3835,9 +3849,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T12:38:35.484543+00:00",
-  "last_success_at": "2026-12-08T12:38:35.484543+00:00",
-  "content_changed_at": "2026-12-08T12:38:35.484543+00:00",
-  "volleybox_synced_matches": 79,
-  "volleybox_sync_updated_at": "2026-12-08T15:46:54.029947"
+  "last_attempt_at": "2026-12-08T13:49:57.586879+00:00",
+  "last_success_at": "2026-12-08T13:49:57.586879+00:00",
+  "content_changed_at": "2026-12-08T13:49:57.586879+00:00",
+  "volleybox_synced_matches": 81,
+  "volleybox_sync_updated_at": "2026-12-08T16:58:36.315712"
 }

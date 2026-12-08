@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:38:47.524814",
+  "updated_at": "2026-12-08T16:50:11.860207",
   "city": "Kocaeli",
   "slug": "kocaeli",
   "title": "TVF Kocaeli Genç & Yıldız Kızlar Süper Lig",
@@ -6452,18 +6452,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428151",
+        "url": "https://women.volleybox.net/tr/nicomedia-akademi-spor-kulubu-u18-darca-cnaralt-genclik-ve-spor-kulubu-u18-c428151",
+        "host_name": "Nicomedia Akademi Spor Kulübü U18",
+        "guest_name": "Darıca Çınaraltı Gençlik ve Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-13",
+        "vb_time": "13:00",
+        "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-13",
+          "vb_time": "13:00",
+          "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6486,18 +6493,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428150",
+        "url": "https://women.volleybox.net/tr/siyah-kugular-spor-kulubu-u18-gebze-genclik-voleybol-kulubu-u18-c428150",
+        "host_name": "Siyah Kuğular Spor Kulübü U18",
+        "guest_name": "Gebze Gençlik Voleybol Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-13",
+        "vb_time": "14:00",
+        "vb_hall": "Başiskele Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-13",
+          "vb_time": "14:00",
+          "vb_hall": "Başiskele Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6520,18 +6534,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428145",
+        "url": "https://women.volleybox.net/tr/darca-cnaralt-genclik-ve-spor-kulubu-u18-siyah-kugular-spor-kulubu-u18-c428145",
+        "host_name": "Darıca Çınaraltı Gençlik ve Spor Kulübü U18",
+        "guest_name": "Siyah Kuğular Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-16",
+        "vb_time": "19:00",
+        "vb_hall": "Darıca Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-16",
+          "vb_time": "19:00",
+          "vb_hall": "Darıca Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6554,18 +6575,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428144",
+        "url": "https://women.volleybox.net/tr/gebze-genclik-voleybol-kulubu-u18-nicomedia-akademi-spor-kulubu-u18-c428144",
+        "host_name": "Gebze Gençlik Voleybol Kulübü U18",
+        "guest_name": "Nicomedia Akademi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-18",
+        "vb_time": "20:00",
+        "vb_hall": "Gebze Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-18",
+          "vb_time": "20:00",
+          "vb_hall": "Gebze Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6588,18 +6616,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428142",
+        "url": "https://women.volleybox.net/tr/siyah-kugular-spor-kulubu-u18-nicomedia-akademi-spor-kulubu-u18-c428142",
+        "host_name": "Siyah Kuğular Spor Kulübü U18",
+        "guest_name": "Nicomedia Akademi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-22",
+        "vb_time": "18:30",
+        "vb_hall": "Başiskele Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-22",
+          "vb_time": "18:30",
+          "vb_hall": "Başiskele Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6622,18 +6657,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428140",
+        "url": "https://women.volleybox.net/tr/gebze-genclik-voleybol-kulubu-u18-darca-cnaralt-genclik-ve-spor-kulubu-u18-c428140",
+        "host_name": "Gebze Gençlik Voleybol Kulübü U18",
+        "guest_name": "Darıca Çınaraltı Gençlik ve Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-22",
+        "vb_time": "18:30",
+        "vb_hall": "Gebze Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-22",
+          "vb_time": "18:30",
+          "vb_hall": "Gebze Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6656,18 +6698,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428149",
+        "url": "https://women.volleybox.net/tr/kocaeli-voleybol-akademi-spor-kulubu-u18-cayrova-belediyesi-egitim-sk-u18-c428149",
+        "host_name": "Kocaeli Voleybol Akademi Spor Kulübü U18",
+        "guest_name": "Çayırova Belediyesi Eğitim SK U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-13",
+        "vb_time": "14:30",
+        "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-13",
+          "vb_time": "14:30",
+          "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6690,18 +6739,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428148",
+        "url": "https://women.volleybox.net/tr/zmit-spor-u18-darca-yldz-spor-kulubu-u18-c428148",
+        "host_name": "İzmit Spor U18",
+        "guest_name": "Darıca Yıldız Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-13",
+        "vb_time": "16:00",
+        "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-13",
+          "vb_time": "16:00",
+          "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6724,18 +6780,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428147",
+        "url": "https://women.volleybox.net/tr/darca-yldz-spor-kulubu-u18-kocaeli-voleybol-akademi-spor-kulubu-u18-c428147",
+        "host_name": "Darıca Yıldız Spor Kulübü U18",
+        "guest_name": "Kocaeli Voleybol Akademi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-14",
+        "vb_time": "20:30",
+        "vb_hall": "Darıca Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-14",
+          "vb_time": "20:30",
+          "vb_hall": "Darıca Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6758,18 +6821,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428146",
+        "url": "https://women.volleybox.net/tr/cayrova-belediyesi-egitim-sk-u18-zmit-spor-u18-c428146",
+        "host_name": "Çayırova Belediyesi Eğitim SK U18",
+        "guest_name": "İzmit Spor U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-15",
+        "vb_time": "19:00",
+        "vb_hall": "Çayırova Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-15",
+          "vb_time": "19:00",
+          "vb_hall": "Çayırova Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6792,18 +6862,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428141",
+        "url": "https://women.volleybox.net/tr/darca-yldz-spor-kulubu-u18-cayrova-belediyesi-egitim-sk-u18-c428141",
+        "host_name": "Darıca Yıldız Spor Kulübü U18",
+        "guest_name": "Çayırova Belediyesi Eğitim SK U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-22",
+        "vb_time": "18:30",
+        "vb_hall": "Darıca Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-22",
+          "vb_time": "18:30",
+          "vb_hall": "Darıca Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6826,25 +6903,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428143",
+        "url": "https://women.volleybox.net/tr/kocaeli-voleybol-akademi-spor-kulubu-u18-zmit-spor-u18-c428143",
+        "host_name": "Kocaeli Voleybol Akademi Spor Kulübü U18",
+        "guest_name": "İzmit Spor U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-22",
+        "vb_time": "18:30",
+        "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-22",
+          "vb_time": "18:30",
+          "vb_hall": "Şampiyon Hasan Gemici Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T12:38:47.529738+00:00",
-  "last_success_at": "2026-12-08T12:38:47.529738+00:00",
-  "content_changed_at": "2026-12-08T12:38:47.529738+00:00",
-  "volleybox_synced_matches": 133,
-  "volleybox_sync_updated_at": "2026-12-08T15:47:21.322289"
+  "last_attempt_at": "2026-12-08T13:50:11.868017+00:00",
+  "last_success_at": "2026-12-08T13:50:11.868017+00:00",
+  "content_changed_at": "2026-12-08T13:50:11.868017+00:00",
+  "volleybox_synced_matches": 145,
+  "volleybox_sync_updated_at": "2026-12-08T16:59:07.433128"
 }
