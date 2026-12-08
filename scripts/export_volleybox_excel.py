@@ -184,6 +184,7 @@ def map_group_to_volleybox_round(
     category: str = "",
     is_single_group: bool = False,
     is_third_place: bool = False,
+    is_single_match_group: bool = False,
 ) -> str:
     """
     TVF grup/aşama bilgisini Volleybox Excel şablonundaki resmi Round adına dönüştürür.
@@ -223,6 +224,8 @@ def map_group_to_volleybox_round(
         m_num = re.search(r"\b(\d+)\s*\.?\s*grup", grp_lower)
         if m_num:
             return f"Final - Group {m_num.group(1)}"
+        if is_single_match_group:
+            return "final"
         if "grup" in grp_lower or "grub" in grp_lower or "round" in grp_lower:
             return "Final Round"
         return "final"
@@ -349,11 +352,18 @@ def build_excel_rows(
             home_sets_cell: Optional[int] = int(h_sets) if has_score else None
             away_sets_cell: Optional[int] = int(a_sets) if has_score else None
 
+            group_key = str(it.get("group") or "").strip().lower()
+            is_single_match_group = sum(
+                1 for other in items
+                if str(other.get("category") or "") == cat
+                and str(other.get("group") or "").strip().lower() == group_key
+            ) == 1
             vb_round = map_group_to_volleybox_round(
                 str(it.get("group") or ""),
                 category=cat,
                 is_single_group=bool(it.get("is_single_group")),
                 is_third_place=bool(it.get("is_third_place")),
+                is_single_match_group=is_single_match_group,
             )
 
             arena = resolve_arena_name(

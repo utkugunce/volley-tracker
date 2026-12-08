@@ -21,6 +21,7 @@ describe("Volleybox Excel exporter", () => {
     expect(mapGroupToVolleyboxRound("Yarı Final A Grubu", "Genç Kızlar Süper Lig", false)).toBe("Semi Final - Group A");
     expect(mapGroupToVolleyboxRound("Final", "Genç Kızlar Süper Lig", false)).toBe("final");
     expect(mapGroupToVolleyboxRound("Final Grubu", "Genç Kızlar Süper Lig", false)).toBe("Final Round");
+    expect(mapGroupToVolleyboxRound("Final Grubu", "Genç Kızlar Süper Lig", false, true)).toBe("final");
     expect(mapGroupToVolleyboxRound("12. Hafta", "Vodafone Sultanlar Ligi", false)).toBe("regular season - 12nd round");
   });
 

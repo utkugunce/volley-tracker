@@ -604,7 +604,8 @@ function vbOrdinal(n: number): string {
 export function mapGroupToVolleyboxRound(
   group?: string,
   category?: string,
-  isSingleGroup = false
+  isSingleGroup = false,
+  isSingleMatchGroup = false
 ): string {
   const raw = (group || "").trim();
   const grpLower = trLower(raw);
@@ -637,6 +638,7 @@ export function mapGroupToVolleyboxRound(
     }
     const numMatch = grpLower.match(/\b(\d+)\s*\.?\s*grup/);
     if (numMatch) return `Final - Group ${numMatch[1]}`;
+    if (isSingleMatchGroup) return "final";
     if (grpLower.includes("grup") || grpLower.includes("grub") || grpLower.includes("round")) return "Final Round";
     return "final";
   }
@@ -745,15 +747,20 @@ export function buildVolleyboxExcelRows(
 ): { rows: XlsxCellValue[][]; skippedCount: number } {
   const resolveArena = buildArenaResolver(allMatches, defaultCity);
 
-  // Detect single-group tournaments so Round maps to "1st round"
+  // Detect single-group tournaments so Round maps to "1st round",
+  // and count matches per (city, category, group) so single-match finals map to "final".
   const groupsByTournament = new Map<string, Set<string>>();
+  const groupMatchCounts = new Map<string, number>();
   for (const m of allMatches) {
     const c = m.city || defaultCity || "";
     const cat = m.category || "";
     const key = `${trLower(c)}:::${trLower(cat)}`;
     if (!groupsByTournament.has(key)) groupsByTournament.set(key, new Set());
     if (m.group && m.group.trim()) {
-      groupsByTournament.get(key)!.add(trLower(m.group.trim()));
+      const gLower = trLower(m.group.trim());
+      groupsByTournament.get(key)!.add(gLower);
+      const gCountKey = `${key}:::${gLower}`;
+      groupMatchCounts.set(gCountKey, (groupMatchCounts.get(gCountKey) || 0) + 1);
     }
   }
 
@@ -788,7 +795,9 @@ export function buildVolleyboxExcelRows(
     const season = getVolleyboxTournamentSeason(effectiveCat, effectiveCity);
     const homeTeam = getResolvedVolleyboxTeamName(m.home_team, effectiveCat, effectiveCity);
     const awayTeam = getResolvedVolleyboxTeamName(m.away_team, effectiveCat, effectiveCity);
-    const round = mapGroupToVolleyboxRound(m.group, effectiveCat, isSingleGroup);
+    const gCountKey = `${trLower(effectiveCity)}:::${trLower(effectiveCat)}:::${trLower((m.group || "").trim())}`;
+    const isSingleMatchGroup = groupMatchCounts.get(gCountKey) === 1;
+    const round = mapGroupToVolleyboxRound(m.group, effectiveCat, isSingleGroup, isSingleMatchGroup);
     const arena = resolveArena(m.hall, effectiveCity);
 
     let homeSets: number | null = null;

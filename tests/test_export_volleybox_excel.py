@@ -16,6 +16,7 @@ def test_map_group_to_volleybox_round():
     assert exp.map_group_to_volleybox_round("Yarı Final A Grubu") == "Semi Final - Group A"
     assert exp.map_group_to_volleybox_round("Yarı Final") == "Semi Final"
     assert exp.map_group_to_volleybox_round("Final Grubu") == "Final Round"
+    assert exp.map_group_to_volleybox_round("Final Grubu", is_single_match_group=True) == "final"
     assert exp.map_group_to_volleybox_round("Final") == "final"
     assert exp.map_group_to_volleybox_round("Final", is_third_place=True) == "3rd place match"
     assert exp.map_group_to_volleybox_round("12. Hafta", category="Vodafone Sultanlar Ligi") == "regular season - 12nd round"
