@@ -122,6 +122,8 @@ def clean_str(s: str) -> str:
 
 def extract_group_name(c_text: str) -> str:
     cleaned = clean_str(c_text)
+    # Tek harf veya sayısal grup etiketini parantezden çıkar (örn. "Yarın Final (F)" -> "Yarın Final F")
+    cleaned = re.sub(r"\s*\(([A-Za-zÇĞİÖŞÜçğiöşü]|\d+)\)\s*$", r" \1", cleaned).strip()
     # Parantez içindeki bölge eklerini temizle (örn. "( Merkez )", "( Körfez )", "( Marmara )")
     cleaned = re.sub(r"\s*\([^)]*\)\s*$", "", cleaned).strip()
     # Sezon ve yıl ifadelerini baştan temizle (örn. "2026 - 2027 Voleybol Sezonu ...", "2026-2027 Sezonu ...")
@@ -137,8 +139,8 @@ def extract_group_name(c_text: str) -> str:
     cleaned = re.sub(r"^[A-Za-zÇĞİÖŞÜçğiöşü\s]+İl\s+Birinciliği\s*", "", cleaned, flags=re.I).strip()
     cleaned = re.sub(r"^[-–—\s]+", "", cleaned).strip()
     is_yari_final = (
-        bool(re.search(r"y(?:ar[ıi]|\.)\s*final|y-final", c_text, flags=re.I)) or
-        bool(re.search(r"y(?:ar[ıi]|\.)\s*final|y-final", cleaned, flags=re.I))
+        bool(re.search(r"y(?:ar[ıi]n?|\.)\s*final|y-final", c_text, flags=re.I)) or
+        bool(re.search(r"y(?:ar[ıi]n?|\.)\s*final|y-final", cleaned, flags=re.I))
     )
     is_final = not is_yari_final and (
         bool(re.search(r"\bfinal\b", c_text, flags=re.I)) or

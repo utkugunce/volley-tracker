@@ -22,9 +22,13 @@ export function formatGroupName(rawGroup?: string, city?: string): string {
     return "Tek Grup";
   }
 
-  // Yarı Final / Y.Final Kontrolü (örn: "Y.Final-B Gr", "Yarı Final - B Grubu", "Yarı Final B Grubu", "Y.Final B")
-  const isYariFinal = /y(?:ar[ıi]|\.)\s*final/i.test(g) || /y-final/i.test(g);
+  // Yarı Final / Y.Final Kontrolü (örn: "Y.Final-B Gr", "Yarı Final - B Grubu", "Yarı Final B Grubu", "Y.Final B", "Yarın Final (F)")
+  const isYariFinal = /y(?:ar[ıi]n?|\.)\s*final/i.test(g) || /y-final/i.test(g);
   if (isYariFinal) {
+    const parenLetterMatch = g.match(/\(([A-Za-zÇĞİÖŞÜçğiöşü])\)\s*$/iu);
+    if (parenLetterMatch) {
+      return `Yarı Final ${parenLetterMatch[1].toLocaleUpperCase("tr-TR")} Grubu`;
+    }
     const letterMatch = g.match(/(?<!\p{L})([A-Za-zÇĞİÖŞÜçğiöşü])(?:\s*(?:Gr\.?|Grubu?|Gurubu|Grb\.?))?$/iu);
     if (letterMatch) {
       const letter = letterMatch[1].toLocaleUpperCase("tr-TR");

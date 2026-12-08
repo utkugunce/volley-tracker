@@ -8,6 +8,8 @@ def test_extract_group_name_yari_final():
     assert extract_group_name("Genç Kızlar Süper Lig - Yarı Final - B Grubu") == "Yarı Final B Grubu"
     assert extract_group_name("Yarı Final A Grubu") == "Yarı Final A Grubu"
     assert extract_group_name("Genç Kızlar - Y-Final B") == "Yarı Final B Grubu"
+    assert extract_group_name("Yıldız Kızlar Süper Lig Yarın Final (F)") == "Yarı Final F Grubu"
+    assert extract_group_name("Yıldız Kızlar Süper Lig Yarın Final (G)") == "Yarı Final G Grubu"
 
 
 def test_extract_group_name_final():
