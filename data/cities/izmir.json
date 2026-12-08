@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T22:48:11.015318",
+  "updated_at": "2026-12-08T12:13:55.803587",
   "city": "İzmir",
   "slug": "izmir",
   "title": "TVF İzmir Genç & Yıldız Kızlar Süper Lig",
@@ -319,23 +319,23 @@
       {
         "rank": 6,
         "team": "İzmir Altınay Spor Kulübü U18",
+        "played": 5,
+        "won": 1,
+        "lost": 4,
+        "points": 4,
+        "sets_won": 7,
+        "sets_lost": 13,
+        "form": []
+      },
+      {
+        "rank": 7,
+        "team": "Volkan Güç Spor Kulübü - B U18",
         "played": 4,
         "won": 0,
         "lost": 4,
         "points": 1,
         "sets_won": 4,
         "sets_lost": 12,
-        "form": []
-      },
-      {
-        "rank": 7,
-        "team": "Volkan Güç Spor Kulübü - B U18",
-        "played": 3,
-        "won": 0,
-        "lost": 3,
-        "points": 1,
-        "sets_won": 3,
-        "sets_lost": 9,
         "form": []
       }
     ],
@@ -3683,10 +3683,10 @@
         "url": "https://women.volleybox.net/tr/parla-voleybol-kulubu-u18-altnordu-voleybol-u18-c421525",
         "host_name": "Parla Voleybol Kulübü U18",
         "guest_name": "Altınordu Voleybol U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 2",
+        "has_score": true,
         "vb_date": "2026-12-07",
-        "vb_time": null,
+        "vb_time": "18:30",
         "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -3694,7 +3694,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-07",
-          "vb_time": null,
+          "vb_time": "18:30",
           "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
           "details": null
         }
@@ -3713,11 +3713,16 @@
       "match_no": "14",
       "home_team": "Volkan Güç Spor Kulübü - B U18",
       "away_team": "İzmir Altınay Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "23-25",
+        "25-23",
+        "19-25",
+        "22-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421524",
@@ -5883,10 +5888,10 @@
         "url": "https://women.volleybox.net/tr/bal-spor-kulubu-u18-zege-spor-kulubu-u18-c425681",
         "host_name": "Bal Spor Kulübü U18",
         "guest_name": "İZEGE Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-07",
-        "vb_time": null,
+        "vb_time": "20:00",
         "vb_hall": "Menemen Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -5894,7 +5899,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-07",
-          "vb_time": null,
+          "vb_time": "20:00",
           "vb_hall": "Menemen Spor Salonu",
           "details": null
         }
@@ -11985,10 +11990,10 @@
         "url": "https://women.volleybox.net/tr/goztepe-sk-u16-gelisim-koleji-sk-u16-c419997",
         "host_name": "Göztepe SK U16",
         "guest_name": "Gelişim Koleji SK U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-02",
-        "vb_time": null,
+        "vb_time": "18:30",
         "vb_hall": "Gaziemir Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -11996,7 +12001,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-02",
-          "vb_time": null,
+          "vb_time": "18:30",
           "vb_hall": "Gaziemir Spor Salonu",
           "details": null
         }
@@ -12030,10 +12035,10 @@
         "url": "https://women.volleybox.net/tr/karsyaka-sk-u16-ab-voleybol-akademi-u16-c419998",
         "host_name": "Karşıyaka SK U16",
         "guest_name": "AB Voleybol Akademi U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-03",
-        "vb_time": null,
+        "vb_time": "20:00",
         "vb_hall": "Halkapınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -12041,7 +12046,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-03",
-          "vb_time": null,
+          "vb_time": "20:00",
           "vb_hall": "Halkapınar Spor Salonu",
           "details": null
         }
@@ -12626,10 +12631,10 @@
         "url": "https://women.volleybox.net/tr/rota-koleji-sk-u16-dokuz-eylul-voleybol-u16-c421520",
         "host_name": "Rota Koleji SK U16",
         "guest_name": "Dokuz Eylül Voleybol U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-03",
-        "vb_time": null,
+        "vb_time": "18:30",
         "vb_hall": "Gaziemir Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -12637,7 +12642,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-03",
-          "vb_time": null,
+          "vb_time": "18:30",
           "vb_hall": "Gaziemir Spor Salonu",
           "details": null
         }
@@ -12672,10 +12677,10 @@
         "url": "https://women.volleybox.net/tr/zmir-altnay-spor-kulubu-u16-parla-voleybol-kulubu-u16-c421521",
         "host_name": "İzmir Altınay Spor Kulübü U16",
         "guest_name": "Parla Voleybol Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "1 - 3",
+        "has_score": true,
         "vb_date": "2026-12-03",
-        "vb_time": null,
+        "vb_time": "20:00",
         "vb_hall": "Gaziemir Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -12683,7 +12688,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-03",
-          "vb_time": null,
+          "vb_time": "20:00",
           "vb_hall": "Gaziemir Spor Salonu",
           "details": null
         }
@@ -12718,10 +12723,10 @@
         "url": "https://women.volleybox.net/tr/alfa-karsyaka-voleybol-spor-kulubu-u16-ozay-voleybol-spor-kulubu-u16-c421523",
         "host_name": "Alfa Karşıyaka Voleybol Spor Kulübü U16",
         "guest_name": "Özay Voleybol Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-06",
-        "vb_time": null,
+        "vb_time": "16:00",
         "vb_hall": "Halkapınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -12729,7 +12734,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-06",
-          "vb_time": null,
+          "vb_time": "16:00",
           "vb_hall": "Halkapınar Spor Salonu",
           "details": null
         }
@@ -13130,10 +13135,10 @@
         "url": "https://women.volleybox.net/tr/forza-spor-kulubu-u16-alfa-gaziemir-voleybol-spor-kulubu-u16-c421519",
         "host_name": "Forza Spor Kulübü U16",
         "guest_name": "Alfa Gaziemir Voleybol Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-03",
-        "vb_time": null,
+        "vb_time": "18:30",
         "vb_hall": "Karabağlar İzmir Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -13141,7 +13146,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-03",
-          "vb_time": null,
+          "vb_time": "18:30",
           "vb_hall": "Karabağlar İzmir Spor Salonu",
           "details": null
         }
@@ -13177,10 +13182,10 @@
         "url": "https://women.volleybox.net/tr/arkas-spor-kulubu-u16-goztepe-sk-b-u16-c421518",
         "host_name": "Arkas Spor Kulübü U16",
         "guest_name": "Göztepe SK - B U16",
-        "score": null,
-        "has_score": false,
+        "score": "2 - 3",
+        "has_score": true,
         "vb_date": "2026-12-03",
-        "vb_time": null,
+        "vb_time": "20:00",
         "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -13188,7 +13193,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-03",
-          "vb_time": null,
+          "vb_time": "20:00",
           "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
           "details": null
         }
@@ -13318,9 +13323,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-07T19:48:11.050996+00:00",
-  "last_success_at": "2026-12-07T19:48:11.050996+00:00",
-  "content_changed_at": "2026-12-07T19:48:11.050996+00:00",
+  "last_attempt_at": "2026-12-08T09:13:55.825437+00:00",
+  "last_success_at": "2026-12-08T09:13:55.825437+00:00",
+  "content_changed_at": "2026-12-08T09:13:55.825437+00:00",
   "volleybox_synced_matches": 267,
-  "volleybox_sync_updated_at": "2026-12-07T22:57:05.027614"
+  "volleybox_sync_updated_at": "2026-12-08T12:22:29.351544"
 }

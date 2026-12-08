@@ -1,7 +1,7 @@
 {
-  "last_attempt_at": "2026-12-07T19:47:39.091703+00:00",
+  "last_attempt_at": "2026-12-08T09:13:28.897601+00:00",
   "last_success_at": "2026-12-07T19:48:39.805077+00:00",
-  "status": "success",
+  "status": "partial",
   "cities": [
     {
       "slug": "adana",
@@ -93,7 +93,7 @@
     },
     {
       "slug": "elazig",
-      "status": "Devre Dışı"
+      "status": "Fikstür Açıklanmadı"
     },
     {
       "slug": "erzincan",
@@ -101,7 +101,7 @@
     },
     {
       "slug": "erzurum",
-      "status": "Devre Dışı"
+      "status": "Fikstür Açıklanmadı"
     },
     {
       "slug": "eskisehir",
@@ -125,11 +125,11 @@
     },
     {
       "slug": "hatay",
-      "status": "Aktif (145 Maç Mevcut)"
+      "status": "Aktif (146 Maç Mevcut)"
     },
     {
       "slug": "isparta",
-      "status": "Devre Dışı"
+      "status": "Fikstür Açıklanmadı"
     },
     {
       "slug": "mersin",
@@ -205,7 +205,7 @@
     },
     {
       "slug": "nigde",
-      "status": "Devre Dışı"
+      "status": "Fikstür Açıklanmadı"
     },
     {
       "slug": "ordu",
@@ -257,7 +257,7 @@
     },
     {
       "slug": "usak",
-      "status": "Devre Dışı"
+      "status": "Aktif (6 Maç Mevcut)"
     },
     {
       "slug": "van",
@@ -277,7 +277,7 @@
     },
     {
       "slug": "bayburt",
-      "status": "Devre Dışı"
+      "status": "Fikstür Açıklanmadı"
     },
     {
       "slug": "karaman",
@@ -285,7 +285,7 @@
     },
     {
       "slug": "kirikkale",
-      "status": "Devre Dışı"
+      "status": "Aktif (22 Maç Mevcut)"
     },
     {
       "slug": "batman",
@@ -301,7 +301,7 @@
     },
     {
       "slug": "ardahan",
-      "status": "Devre Dışı"
+      "status": "Fikstür Açıklanmadı"
     },
     {
       "slug": "igdir",
@@ -313,7 +313,7 @@
     },
     {
       "slug": "karabuk",
-      "status": "Aktif (10 Maç Mevcut)"
+      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (10 Maç Mevcut)"
     },
     {
       "slug": "kilis",

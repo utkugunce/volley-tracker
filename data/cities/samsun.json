@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T22:48:25.555828",
+  "updated_at": "2026-12-08T12:14:11.960443",
   "city": "Samsun",
   "slug": "samsun",
   "title": "TVF Samsun Genç & Yıldız Kızlar Süper Lig",
@@ -2829,8 +2829,8 @@
         "url": "https://women.volleybox.net/tr/nova-spor-kulubu-u18-terme-genclik-ve-spor-lce-mudurlugu-sk-u18-c403023",
         "host_name": "Nova Spor Kulübü U18",
         "guest_name": "Terme Gençlik Ve Spor İlçe Müdürlüğü SK U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-05",
         "vb_time": "13:00",
         "vb_hall": "Bahattin Ekinci Spor Salonu",
@@ -2939,9 +2939,9 @@
       "home_score": 0,
       "away_score": 3,
       "set_scores": [
-        "12-25",
+        "13-25",
         "15-25",
-        "13-25"
+        "12-25"
       ],
       "status": "finished",
       "volleybox": {
@@ -2976,7 +2976,12 @@
       "score": "3 - 1",
       "home_score": 3,
       "away_score": 1,
-      "set_scores": [],
+      "set_scores": [
+        "13-25",
+        "25-18",
+        "25-23",
+        "25-23"
+      ],
       "status": "finished",
       "volleybox": {
         "synced": false,
@@ -2995,9 +3000,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-07T19:48:25.567074+00:00",
-  "last_success_at": "2026-12-07T19:48:25.567074+00:00",
-  "content_changed_at": "2026-12-07T19:48:25.567074+00:00",
+  "last_attempt_at": "2026-12-08T09:14:12.090871+00:00",
+  "last_success_at": "2026-12-08T09:14:12.090871+00:00",
+  "content_changed_at": "2026-12-08T09:14:12.090871+00:00",
   "volleybox_synced_matches": 56,
-  "volleybox_sync_updated_at": "2026-12-07T22:57:26.388080"
+  "volleybox_sync_updated_at": "2026-12-08T12:22:57.617774"
 }
