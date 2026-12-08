@@ -29244,6 +29244,561 @@
         "Saraçhane 54 Spor Kulübü",
         "Saraçhane 54 Spor Kulübü U16"
       ]
+    },
+    {
+      "internal_name": "Demir Spor Kulübü A",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "city": "Çankırı",
+      "city_slug": "cankiri",
+      "matched_as": "Çankırı Demirspor U18",
+      "volleybox_url": "https://women.volleybox.net/cankr-demirspor-u18-t43745",
+      "age_category": "U18",
+      "confidence": "verified",
+      "aliases": [
+        "Demir Spor Kulübü A",
+        "Çankırı Demirspor U18"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Demir Spor Kulübü B",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "city": "Çankırı",
+      "city_slug": "cankiri",
+      "matched_as": "Çankırı Demirspor - B U18",
+      "volleybox_url": "https://women.volleybox.net/cankr-demirspor-u18-t56740",
+      "age_category": "U18",
+      "confidence": "verified",
+      "aliases": [
+        "Demir Spor Kulübü B",
+        "Çankırı Demirspor - B U18"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "ZİRVE SPOR KULÜBÜ A",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "city": "Çankırı",
+      "city_slug": "cankiri",
+      "matched_as": "Çankırı Zirve Spor Kulübü U18",
+      "volleybox_url": "https://women.volleybox.net/cankr-zirve-spor-kulubu-a-u18-t43748",
+      "age_category": "U18",
+      "confidence": "verified",
+      "aliases": [
+        "ZİRVE SPOR KULÜBÜ A",
+        "Çankırı Zirve Spor Kulübü U18"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "ÇANKIRI ZİRVE SOR KULÜBÜ B",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "city": "Çankırı",
+      "city_slug": "cankiri",
+      "matched_as": "Çankırı Zirve Spor Kulübü - B U18",
+      "volleybox_url": "https://women.volleybox.net/cankr-zirve-spor-kulubu-b-u18-t43749",
+      "age_category": "U18",
+      "confidence": "verified",
+      "aliases": [
+        "ÇANKIRI ZİRVE SOR KULÜBÜ B",
+        "Çankırı Zirve Spor Kulübü - B U18"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "GENÇLİK SPOR İL MÜDÜRLÜĞÜ SK (B)",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "city": "Kırıkkale",
+      "city_slug": "kirikkale",
+      "matched_as": "Kırıkkale GSİM SK - B U18",
+      "volleybox_url": "https://women.volleybox.net/krkkale-gsm-sk-u18-t56744",
+      "age_category": "U18",
+      "confidence": "verified",
+      "aliases": [
+        "GENÇLİK SPOR İL MÜDÜRLÜĞÜ SK (B)",
+        "Kırıkkale GSİM SK - B U18"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Gençlik Spor İl Müdürlüğü SK (A)",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "city": "Kırıkkale",
+      "city_slug": "kirikkale",
+      "matched_as": "Kırıkkale GSİM SK U18",
+      "volleybox_url": "https://women.volleybox.net/krkkale-gsm-sk-u18-t44542",
+      "age_category": "U18",
+      "confidence": "verified",
+      "aliases": [
+        "Gençlik Spor İl Müdürlüğü SK (A)",
+        "Kırıkkale GSİM SK U18"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "KIRIKKALE AKADEMİ SK.",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "city": "Kırıkkale",
+      "city_slug": "kirikkale",
+      "matched_as": "Kırıkkale Akademi Spor Kulübü U18",
+      "volleybox_url": "https://women.volleybox.net/krkkale-akademi-spor-kulubu-u18-t56745",
+      "age_category": "U18",
+      "confidence": "verified",
+      "aliases": [
+        "KIRIKKALE AKADEMİ SK.",
+        "Kırıkkale Akademi Spor Kulübü U18"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "KIRIKKALE BAROSU SK.",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "city": "Kırıkkale",
+      "city_slug": "kirikkale",
+      "matched_as": "Kırıkkale Barosu Spor Kulübü U18",
+      "volleybox_url": "https://women.volleybox.net/kirikkale-barosu-spor-kulubu-u18-t140685",
+      "age_category": "U18",
+      "confidence": "verified",
+      "aliases": [
+        "KIRIKKALE BAROSU SK.",
+        "Kırıkkale Barosu Spor Kulübü U18"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "KIRIKKALE SPOR LİSESİ SK",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "city": "Kırıkkale",
+      "city_slug": "kirikkale",
+      "matched_as": "Kırıkkale Spor Lisesi SK U18",
+      "volleybox_url": "https://women.volleybox.net/kirikkale-spor-lisesi-sk-u18-t140700",
+      "age_category": "U18",
+      "confidence": "verified",
+      "aliases": [
+        "KIRIKKALE SPOR LİSESİ SK",
+        "Kırıkkale Spor Lisesi SK U18"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "KIRIKKALE YURDUM SK.",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "city": "Kırıkkale",
+      "city_slug": "kirikkale",
+      "matched_as": "Kırıkkale Yurdum Spor U18",
+      "volleybox_url": "https://women.volleybox.net/kirikkale-yurdum-spor-u18-t140673",
+      "age_category": "U18",
+      "confidence": "verified",
+      "aliases": [
+        "KIRIKKALE YURDUM SK.",
+        "Kırıkkale Yurdum Spor U18"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Gençlik Ve Spor İl Müdürlüğü S.K. (A)",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Kırıkkale",
+      "city_slug": "kirikkale",
+      "matched_as": "Kırıkkale GSİM SK U16",
+      "volleybox_url": "https://women.volleybox.net/krkkale-gsm-sk-u16-t45682",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Gençlik Ve Spor İl Müdürlüğü S.K. (A)",
+        "Kırıkkale GSİM SK U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Gençlik Ve Spor İl Müdürlüğü S.K. (B)",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Kırıkkale",
+      "city_slug": "kirikkale",
+      "matched_as": "Kırıkkale GSİM SK - B U16",
+      "volleybox_url": "https://women.volleybox.net/krkkale-gsm-sk-u16-t56746",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Gençlik Ve Spor İl Müdürlüğü S.K. (B)",
+        "Kırıkkale GSİM SK - B U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Kırıkkale Akademi S.K.",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Kırıkkale",
+      "city_slug": "kirikkale",
+      "matched_as": "Kırıkkale Akademi Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/krkkale-akademi-spor-kulubu-u16-t56748",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Kırıkkale Akademi S.K.",
+        "Kırıkkale Akademi Spor Kulübü U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Kırıkkale Barosu Spor Kulübü (A)",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Kırıkkale",
+      "city_slug": "kirikkale",
+      "matched_as": "Kırıkkale Barosu Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/kirikkale-barosu-spor-kulubu-u16-t140686",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Kırıkkale Barosu Spor Kulübü (A)",
+        "Kırıkkale Barosu Spor Kulübü U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Kırıkkale Barosu Spor Kulübü (B)",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Kırıkkale",
+      "city_slug": "kirikkale",
+      "matched_as": "Kırıkkale Barosu Spor Kulübü - B U16",
+      "volleybox_url": "https://women.volleybox.net/krkkale-barosu-spor-kulubu-u16-t56749",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Kırıkkale Barosu Spor Kulübü (B)",
+        "Kırıkkale Barosu Spor Kulübü - B U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Kırıkkale Güzel Sanatlar Lisesi S.K.",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Kırıkkale",
+      "city_slug": "kirikkale",
+      "matched_as": "Kırıkkale Güzel Sanatlar Lisesi Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/krkkale-guzel-sanatlar-lisesi-spor-kulubu-u16-t56750",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Kırıkkale Güzel Sanatlar Lisesi S.K.",
+        "Kırıkkale Güzel Sanatlar Lisesi Spor Kulübü U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Kırıkkale Spor Lisesi S.K.",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Kırıkkale",
+      "city_slug": "kirikkale",
+      "matched_as": "Kırıkkale Spor Lisesi SK U16",
+      "volleybox_url": "https://women.volleybox.net/kirikkale-spor-lisesi-sk-a-u16-t140702",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Kırıkkale Spor Lisesi S.K.",
+        "Kırıkkale Spor Lisesi SK U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Kırıkkale Yurdum S.K.",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Kırıkkale",
+      "city_slug": "kirikkale",
+      "matched_as": "Kırıkkale Yurdum Spor U16",
+      "volleybox_url": "https://women.volleybox.net/krkkale-yurdum-spor-u16-t56747",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Kırıkkale Yurdum S.K.",
+        "Kırıkkale Yurdum Spor U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "AKTİF",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "city": "Uşak",
+      "city_slug": "usak",
+      "matched_as": "Uşak Aktif Spor Kulübü U18",
+      "volleybox_url": "https://women.volleybox.net/usak-aktif-spor-kulubu-u18-t56751",
+      "age_category": "U18",
+      "confidence": "verified",
+      "aliases": [
+        "AKTİF",
+        "Uşak Aktif Spor Kulübü U18"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "BOZKUŞ",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "city": "Uşak",
+      "city_slug": "usak",
+      "matched_as": "Bozkuş Spor Kulübü U18",
+      "volleybox_url": "https://women.volleybox.net/bozkus-spor-kulubu-u18-t56752",
+      "age_category": "U18",
+      "confidence": "verified",
+      "aliases": [
+        "BOZKUŞ",
+        "Bozkuş Spor Kulübü U18"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "ROTA A",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "city": "Uşak",
+      "city_slug": "usak",
+      "matched_as": "Uşak Rota Spor Kulübü U18",
+      "volleybox_url": "https://women.volleybox.net/usak-rota-spor-kulubu-u18-t56753",
+      "age_category": "U18",
+      "confidence": "verified",
+      "aliases": [
+        "ROTA A",
+        "Uşak Rota Spor Kulübü U18"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "ROTA B",
+      "internal_category": "Genç Kızlar Süper Lig",
+      "city": "Uşak",
+      "city_slug": "usak",
+      "matched_as": "Uşak Rota Spor Kulübü - B U18",
+      "volleybox_url": "https://women.volleybox.net/usak-rota-spor-kulubu-u18-t56754",
+      "age_category": "U18",
+      "confidence": "verified",
+      "aliases": [
+        "ROTA B",
+        "Uşak Rota Spor Kulübü - B U18"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Araklı Belediyesi Spor Kulübü",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Trabzon",
+      "city_slug": "trabzon",
+      "matched_as": "Araklı Belediyesi Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/arakl-belediyesi-spor-kulubu-u16-t56755",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Araklı Belediyesi Spor Kulübü",
+        "Araklı Belediyesi Spor Kulübü U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Beşikdüzü Doğa Ve Yelken",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Trabzon",
+      "city_slug": "trabzon",
+      "matched_as": "Beşikdüzü Yelken Ve Doğa Sporları Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/besikduzu-yelken-ve-doga-sporlar-kulubu-u16-t56760",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Beşikdüzü Doğa Ve Yelken",
+        "Beşikdüzü Yelken Ve Doğa Sporları Kulübü U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Beşikdüzü Spor Kulübü",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Trabzon",
+      "city_slug": "trabzon",
+      "matched_as": "Beşikdüzü Spor U16",
+      "volleybox_url": "https://women.volleybox.net/besikduzu-spor-u16-t56761",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Beşikdüzü Spor Kulübü",
+        "Beşikdüzü Spor U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Bordo Mavi 61 A",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Trabzon",
+      "city_slug": "trabzon",
+      "matched_as": "Bordo Mavi 61 GSK U16",
+      "volleybox_url": "https://women.volleybox.net/bordo-mavi-61-gsk-u16-t45158",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Bordo Mavi 61 A",
+        "Bordo Mavi 61 GSK U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Bordo Mavi 61 B",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Trabzon",
+      "city_slug": "trabzon",
+      "matched_as": "Bordo Mavi 61 GSK - B U16",
+      "volleybox_url": "https://women.volleybox.net/bordo-mavi-61-gsk-u16-t56756",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Bordo Mavi 61 B",
+        "Bordo Mavi 61 GSK - B U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Bordo Mavim Spor Kulübü",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Trabzon",
+      "city_slug": "trabzon",
+      "matched_as": "Bordo Mavim Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/bordo-mavim-spor-kulubu-u16-t45160",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Bordo Mavim Spor Kulübü",
+        "Bordo Mavim Spor Kulübü U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Coşkun Karadeniz A",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Trabzon",
+      "city_slug": "trabzon",
+      "matched_as": "Coşkun Karadeniz SK U16",
+      "volleybox_url": "https://women.volleybox.net/coskun-karadeniz-sk-a-u16-t24017",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Coşkun Karadeniz A",
+        "Coşkun Karadeniz SK U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Coşkun Karadeniz B",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Trabzon",
+      "city_slug": "trabzon",
+      "matched_as": "Coşkun Karadeniz SK - B U16",
+      "volleybox_url": "https://women.volleybox.net/coskun-karadeniz-sk-b-u16-t24016",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Coşkun Karadeniz B",
+        "Coşkun Karadeniz SK - B U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Ender Karşıyaka Spor Kulübü",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Trabzon",
+      "city_slug": "trabzon",
+      "matched_as": "Ender Karşıyaka Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/ender-karsyaka-spor-kulubu-u16-t45156",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Ender Karşıyaka Spor Kulübü",
+        "Ender Karşıyaka Spor Kulübü U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Revup A",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Trabzon",
+      "city_slug": "trabzon",
+      "matched_as": "REVUP Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/revup-spor-kulubu-u16-t56758",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Revup A",
+        "REVUP Spor Kulübü U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Trabzon Gençlik Ve Spor",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Trabzon",
+      "city_slug": "trabzon",
+      "matched_as": "Trabzon Gençlik ve Spor Hizmetleri Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/trabzon-genclik-ve-spor-kulubu-u16-t56763",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Trabzon Gençlik Ve Spor",
+        "Trabzon Gençlik ve Spor Hizmetleri Kulübü U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Trabzon Karadeniz S.K.",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Trabzon",
+      "city_slug": "trabzon",
+      "matched_as": "Trabzon Karadenizspor U16",
+      "volleybox_url": "https://women.volleybox.net/trabzon-karadenizspor-u16-t8114",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Trabzon Karadeniz S.K.",
+        "Trabzon Karadenizspor U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "İskofya Spor A",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Trabzon",
+      "city_slug": "trabzon",
+      "matched_as": "İskofya Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/skofya-spor-kulubu-u16-t45157",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "İskofya Spor A",
+        "İskofya Spor Kulübü U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "İskofya Spor B",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Trabzon",
+      "city_slug": "trabzon",
+      "matched_as": "İskofya Spor Kulübü - B U16",
+      "volleybox_url": "https://women.volleybox.net/skofya-spor-kulubu-u16-t56757",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "İskofya Spor B",
+        "İskofya Spor Kulübü - B U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "İskofya Spor C",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Trabzon",
+      "city_slug": "trabzon",
+      "matched_as": "İskofya Spor Kulübü - C U16",
+      "volleybox_url": "https://women.volleybox.net/skofya-spor-kulubu-u16-t56764",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "İskofya Spor C",
+        "İskofya Spor Kulübü - C U16"
+      ],
+      "verified_at": "2026-12-08"
     }
   ],
   "leagues": [
