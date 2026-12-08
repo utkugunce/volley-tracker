@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T20:41:43.268976",
+  "updated_at": "2026-12-08T21:16:13.136504",
   "city": "Eskişehir",
   "slug": "eskisehir",
   "title": "TVF Eskişehir Genç & Yıldız Kızlar Süper Lig",
@@ -1933,18 +1933,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428196",
+        "url": "https://women.volleybox.net/tr/anadolu-universitesi-spor-kulubu-u18-eskisehir-ata-spor-kulubu-u18-c428196",
+        "host_name": "Anadolu Üniversitesi Spor Kulübü U18",
+        "guest_name": "Eskişehir Ata Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-15",
+        "vb_time": "18:30",
+        "vb_hall": "Kemal Unakıtan Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-15",
+          "vb_time": "18:30",
+          "vb_hall": "Kemal Unakıtan Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1967,18 +1974,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428195",
+        "url": "https://women.volleybox.net/tr/sehir-koleji-egitim-kultur-sk-u18-eskisehir-ds-bentspor-u18-c428195",
+        "host_name": "Şehir Koleji Eğitim Kültür SK U18",
+        "guest_name": "Eskişehir DSİ Bentspor U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-15",
+        "vb_time": "20:00",
+        "vb_hall": "Kemal Unakıtan Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-15",
+          "vb_time": "20:00",
+          "vb_hall": "Kemal Unakıtan Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2190,8 +2204,8 @@
         "url": "https://women.volleybox.net/tr/meryem-boz-spor-kulubu-u18-eskisehir-peyman-sk-u18-c425665",
         "host_name": "Meryem Boz Spor Kulübü U18",
         "guest_name": "Eskişehir Peyman SK U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-08",
         "vb_time": "18:30",
         "vb_hall": "Kemal Unakıtan Spor Salonu",
@@ -5040,9 +5054,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T17:41:43.373997+00:00",
-  "last_success_at": "2026-12-08T17:41:43.373997+00:00",
-  "content_changed_at": "2026-12-08T17:41:43.373997+00:00",
-  "volleybox_synced_matches": 94,
-  "volleybox_sync_updated_at": "2026-12-08T20:50:58.093493"
+  "last_attempt_at": "2026-12-08T18:16:13.145770+00:00",
+  "last_success_at": "2026-12-08T18:16:13.145770+00:00",
+  "content_changed_at": "2026-12-08T18:16:13.145770+00:00",
+  "volleybox_synced_matches": 96,
+  "volleybox_sync_updated_at": "2026-12-08T21:25:36.596329"
 }

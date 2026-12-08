@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T20:42:06.126265",
+  "updated_at": "2026-12-08T21:16:39.381629",
   "city": "Aksaray",
   "slug": "aksaray",
   "title": "TVF Aksaray Genç & Yıldız Kızlar Süper Lig",
@@ -2438,18 +2438,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428194",
+        "url": "https://women.volleybox.net/tr/aksaray-yldz-spor-kulubu-u18-mba-aksaray-anka-spor-kulubu-u18-c428194",
+        "host_name": "Aksaray Yıldız Spor Kulübü U18",
+        "guest_name": "MBA Aksaray Anka Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-12",
+        "vb_time": "16:30",
+        "vb_hall": "Dağılgan Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-12",
+          "vb_time": "16:30",
+          "vb_hall": "Dağılgan Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2472,18 +2479,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428193",
+        "url": "https://women.volleybox.net/tr/mba-aksaray-anka-spor-kulubu-c-u18-kuzeyboru-maxipipe-spor-kulubu-u18-c428193",
+        "host_name": "MBA Aksaray Anka Spor Kulübü - C U18",
+        "guest_name": "Kuzeyboru Maxipipe Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-12",
+        "vb_time": "19:30",
+        "vb_hall": "Dağılgan Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-12",
+          "vb_time": "19:30",
+          "vb_hall": "Dağılgan Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2506,25 +2520,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428192",
+        "url": "https://women.volleybox.net/tr/kuzeyboru-u18-kuzeyboru-maxipipe-spor-kulubu-u18-c428192",
+        "host_name": "Kuzeyboru U18",
+        "guest_name": "Kuzeyboru Maxipipe Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-13",
+        "vb_time": "18:30",
+        "vb_hall": "Dağılgan Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-13",
+          "vb_time": "18:30",
+          "vb_hall": "Dağılgan Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T17:42:06.143523+00:00",
-  "last_success_at": "2026-12-08T17:42:06.143523+00:00",
-  "content_changed_at": "2026-12-08T17:42:06.143523+00:00",
-  "volleybox_synced_matches": 51,
-  "volleybox_sync_updated_at": "2026-12-08T20:50:40.202814"
+  "last_attempt_at": "2026-12-08T18:16:39.391446+00:00",
+  "last_success_at": "2026-12-08T18:16:39.391446+00:00",
+  "content_changed_at": "2026-12-08T18:16:39.391446+00:00",
+  "volleybox_synced_matches": 54,
+  "volleybox_sync_updated_at": "2026-12-08T21:25:05.501269"
 }
