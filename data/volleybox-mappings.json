@@ -29814,6 +29814,66 @@
         "Akçaabat Belediyesi SK U16"
       ],
       "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Demir Spor Kulübü A",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Çankırı",
+      "city_slug": "cankiri",
+      "matched_as": "Çankırı Demirspor U16",
+      "volleybox_url": "https://women.volleybox.net/cankr-demirspor-u16-t45191",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Demir Spor Kulübü A",
+        "Çankırı Demirspor U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Demir Spor Kulübü B",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Çankırı",
+      "city_slug": "cankiri",
+      "matched_as": "Çankırı Demirspor - B U16",
+      "volleybox_url": "https://women.volleybox.net/cankr-demirspor-u16-t56766",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Demir Spor Kulübü B",
+        "Çankırı Demirspor - B U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "ZİRVE SPOR KULÜBÜ A",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Çankırı",
+      "city_slug": "cankiri",
+      "matched_as": "Çankırı Zirve Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/cankr-zirve-spor-kulubu-a-u16-t44371",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "ZİRVE SPOR KULÜBÜ A",
+        "Çankırı Zirve Spor Kulübü U16"
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "ÇANKIRI ZİRVE SOR KULÜBÜ B",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Çankırı",
+      "city_slug": "cankiri",
+      "matched_as": "Çankırı Zirve Spor Kulübü - B U16",
+      "volleybox_url": "https://women.volleybox.net/cankr-zirve-spor-kulubu-b-u16-t44372",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "ÇANKIRI ZİRVE SOR KULÜBÜ B",
+        "Çankırı Zirve Spor Kulübü - B U16"
+      ],
+      "verified_at": "2026-12-08"
     }
   ],
   "leagues": [
@@ -31014,6 +31074,17 @@
       "city_slug": "trabzon",
       "matched_as": "Trabzon Süper Ligi U16 2026/27",
       "volleybox_url": "https://women.volleybox.net/women-trabzon-super-ligi-u16-2026-27-o52344",
+      "age_category": "U16",
+      "confidence": "verified",
+      "season": "2026/27",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Yıldız Kızlar Süper Lig",
+      "city": "Çankırı",
+      "city_slug": "cankiri",
+      "matched_as": "Çankırı Süper Ligi U16 2026/27",
+      "volleybox_url": "https://women.volleybox.net/women-cankr-super-ligi-u16-2026-27-o52345",
       "age_category": "U16",
       "confidence": "verified",
       "season": "2026/27",
