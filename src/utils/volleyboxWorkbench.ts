@@ -605,7 +605,8 @@ export function mapGroupToVolleyboxRound(
   group?: string,
   category?: string,
   isSingleGroup = false,
-  isSingleMatchGroup = false
+  isSingleMatchGroup = false,
+  city?: string
 ): string {
   const raw = (group || "").trim();
   const grpLower = trLower(raw);
@@ -620,6 +621,13 @@ export function mapGroupToVolleyboxRound(
   }
 
   if (/\b(?:yar[ıi]\s*final|semi[\s-]*final)\b/.test(grpLower)) {
+    const cityLower = trLower(city || "");
+    if (cityLower.includes("bursa") && catLower.includes("yıldız")) {
+      const bursaLetterMatch = grpLower.match(/\b([fg])\b(?:\s*grub[uı]?)?$/) || grpLower.match(/\b([fg])\s+grub/);
+      if (bursaLetterMatch) {
+        return bursaLetterMatch[1] === "f" ? "Semi Final - Group A" : "Semi Final - Group B";
+      }
+    }
     const letterMatch = grpLower.match(/\b([a-e])\b(?:\s*grub[uı]?)?$/) || grpLower.match(/\b([a-e])\s+grub/);
     if (letterMatch) return `Semi Final - Group ${letterMatch[1].toUpperCase()}`;
     const numMatch = grpLower.match(/\b([1-4])\s*\.?\s*(?:grup)?/);
@@ -647,6 +655,14 @@ export function mapGroupToVolleyboxRound(
     const letterMatch = grpLower.match(/\b([a-p])\s*\.?\s*(?:grup)?/);
     if (letterMatch) return `Playoff Group ${letterMatch[1].toUpperCase()}`;
     return "Play-Off";
+  }
+
+  if (/\bklasman\b/.test(grpLower)) {
+    const letterMatch = grpLower.match(/\b([a-x])\b(?:\s*grub[uı]?)?$/) || grpLower.match(/\b([a-x])\s+grub/);
+    if (letterMatch) return `Classification - Group ${letterMatch[1].toUpperCase()}`;
+    const numMatch = grpLower.match(/\b(\d+)\s*\.?\s*(?:grup)?/);
+    if (numMatch) return `Classification - Group ${numMatch[1]}`;
+    return "Classification";
   }
 
   if (/\b(?:2\.\s*tur|2nd\s*round|ikinci\s*tur)\b/.test(grpLower)) {
@@ -799,7 +815,7 @@ export function buildVolleyboxExcelRows(
     const awayTeam = getResolvedVolleyboxTeamName(m.away_team, effectiveCat, effectiveCity);
     const gCountKey = `${trLower(effectiveCity)}:::${trLower(effectiveCat)}:::${trLower((m.group || "").trim())}`;
     const isSingleMatchGroup = groupMatchCounts.get(gCountKey) === 1;
-    const round = mapGroupToVolleyboxRound(m.group, effectiveCat, isSingleGroup, isSingleMatchGroup);
+    const round = mapGroupToVolleyboxRound(m.group, effectiveCat, isSingleGroup, isSingleMatchGroup, effectiveCity);
     const arena = resolveArena(m.hall, effectiveCity);
 
     let homeSets: number | null = null;

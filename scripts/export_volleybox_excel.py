@@ -185,6 +185,7 @@ def map_group_to_volleybox_round(
     is_single_group: bool = False,
     is_third_place: bool = False,
     is_single_match_group: bool = False,
+    city: str = "",
 ) -> str:
     """
     TVF grup/aşama bilgisini Volleybox Excel şablonundaki resmi Round adına dönüştürür.
@@ -204,6 +205,11 @@ def map_group_to_volleybox_round(
 
     # 2. Yarı Final
     if re.search(r"\b(?:yar[ıi]\s*final|semi[\s\-]*final)\b", grp_lower):
+        city_lower = (city or "").replace("İ", "i").replace("I", "ı").lower()
+        if "bursa" in city_lower and "yıldız" in cat_lower:
+            m_bursa = re.search(r"\b([fg])\b(?:\s*grub[uı]?)?$", grp_lower) or re.search(r"\b([fg])\s+grub", grp_lower)
+            if m_bursa:
+                return "Semi Final - Group A" if m_bursa.group(1) == "f" else "Semi Final - Group B"
         m_letter = re.search(r"\b([a-e])\b(?:\s*grub[uı]?)?$", grp_lower) or re.search(r"\b([a-e])\s+grub", grp_lower)
         if m_letter:
             return f"Semi Final - Group {m_letter.group(1).upper()}"
@@ -236,6 +242,16 @@ def map_group_to_volleybox_round(
         if m_letter:
             return f"Playoff Group {m_letter.group(1).upper()}"
         return "Play-Off"
+
+    # 5b. Klasman
+    if re.search(r"\bklasman\b", grp_lower):
+        m_letter = re.search(r"\b([a-x])\b(?:\s*grub[uı]?)?$", grp_lower) or re.search(r"\b([a-x])\s+grub", grp_lower)
+        if m_letter:
+            return f"Classification - Group {m_letter.group(1).upper()}"
+        m_num = re.search(r"\b(\d+)\s*\.?\s*(?:grup)?", grp_lower)
+        if m_num:
+            return f"Classification - Group {m_num.group(1)}"
+        return "Classification"
 
     # 6. Tek gruplu il turnuvaları
     if is_single_group or not raw_grp or grp_lower in ("gruplar", "tek grup", "normal sezon"):
@@ -367,6 +383,7 @@ def build_excel_rows(
                 is_single_group=bool(it.get("is_single_group")),
                 is_third_place=bool(it.get("is_third_place")),
                 is_single_match_group=is_single_match_group,
+                city=str(it.get("city") or ""),
             )
 
             arena = resolve_arena_name(
