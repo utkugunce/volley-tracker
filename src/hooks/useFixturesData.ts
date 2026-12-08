@@ -113,6 +113,7 @@ export function useFixturesData({
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const fullDataRequestRef = useRef<Promise<boolean> | null>(null);
+  const autoRequestedFullRef = useRef(false);
 
   // İlk veriyi istemci önbelleğine yaz
   useEffect(() => {
@@ -170,6 +171,14 @@ export function useFixturesData({
     fullDataRequestRef.current = request;
     return request;
   }, [currentCitySlug, data?.matches?.length, isPartialData]);
+
+  // Kısmi SSR verisiyle açılan anasayfada 81 il tam verisini ilk render sonrası arka planda otomatik yükle
+  useEffect(() => {
+    if (isPartialData && !autoRequestedFullRef.current) {
+      autoRequestedFullRef.current = true;
+      void ensureFullData();
+    }
+  }, [isPartialData, ensureFullData]);
 
   /** İl verisini önbellekten (anında) ya da API'den yükler. */
   const loadCityData = useCallback(async (slug: string) => {

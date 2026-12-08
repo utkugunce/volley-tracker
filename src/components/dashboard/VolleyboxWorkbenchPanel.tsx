@@ -299,8 +299,8 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
               onClick={onEnsureFullData}
               className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-primary text-primary-fg hover:bg-primary-hover text-[11px] font-bold transition-colors cursor-pointer"
             >
-              <Database size={12} />
-              <span>81 İl Tam Veriyi Yükle</span>
+              <Database size={12} className="animate-pulse" />
+              <span>81 İl Tam Verisi Yükleniyor...</span>
             </button>
           )}
         </div>
