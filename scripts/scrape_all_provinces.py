@@ -466,6 +466,8 @@ def apply_volleybox_names(matches: list, standings: dict, city_name: str = ""):
                 return "PTT Spor U16"
         # Denizli Genç Kızlar Süper Lig (U18)
         if ("denizli" in ct or not ct) and ("genc" in gs or "u18" in gs or "gk" in gs):
+            if "civril" in rt:
+                return "Yeşil Çivril Belediyespor U18"
             if "buyuksehir" in rt or "belediye" in rt:
                 return "Denizli Büyükşehir Belediyespor U18"
             if "pars" in rt:
@@ -478,8 +480,6 @@ def apply_volleybox_names(matches: list, standings: dict, city_name: str = ""):
                 return "Denizli Merkez Akademi Spor Kulübü U18"
             if "tutku" in rt:
                 return "Denizli Tutku GSK U18"
-            if "civril" in rt:
-                return "Yeşil Çivril Belediyespor U18"
             if "aile" in rt:
                 return "Denizli Aile ve Sosyal Hizmetler Spor Kulübü U18"
             if "honaz" in rt or "adil akan" in rt:
