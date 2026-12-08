@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T12:14:11.960443",
+  "updated_at": "2026-12-08T15:38:58.891931",
   "city": "Samsun",
   "slug": "samsun",
   "title": "TVF Samsun Genç & Yıldız Kızlar Süper Lig",
@@ -2869,18 +2869,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428038",
+        "url": "https://women.volleybox.net/tr/samsunspor-u18-samsun-volley-team-u18-c428038",
+        "host_name": "Samsunspor U18",
+        "guest_name": "Samsun Volley Team U18",
+        "score": "3 - 0",
+        "has_score": true,
+        "vb_date": "2026-12-06",
+        "vb_time": "11:00",
+        "vb_hall": "Bahattin Ekinci Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-06",
+          "vb_time": "11:00",
+          "vb_hall": "Bahattin Ekinci Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2907,18 +2914,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428037",
+        "url": "https://women.volleybox.net/tr/atakum-atlm-spor-kulubu-u18-atakum-atlm-spor-kulubu-b-u18-c428037",
+        "host_name": "Atakum Atılım Spor Kulübü U18",
+        "guest_name": "Atakum Atılım Spor Kulübü - B U18",
+        "score": "3 - 0",
+        "has_score": true,
+        "vb_date": "2026-12-06",
+        "vb_time": "13:00",
+        "vb_hall": "Bahattin Ekinci Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-06",
+          "vb_time": "13:00",
+          "vb_hall": "Bahattin Ekinci Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2945,18 +2959,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428036",
+        "url": "https://women.volleybox.net/tr/anadolu-voleybol-akademi-sk-b-u18-vezirkopru-genclik-spor-kulubu-u18-c428036",
+        "host_name": "Anadolu Voleybol Akademi SK - B U18",
+        "guest_name": "Vezirköprü Gençlik Spor Kulübü U18",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-12-06",
+        "vb_time": "14:00",
+        "vb_hall": "Samsun Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-06",
+          "vb_time": "14:00",
+          "vb_hall": "Samsun Atatürk Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2984,25 +3005,32 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428043",
+        "url": "https://women.volleybox.net/tr/nova-spor-kulubu-u18-55-matasyon-spor-kulubu-u18-c428043",
+        "host_name": "Nova Spor Kulübü U18",
+        "guest_name": "55 Matasyon Spor Kulübü U18",
+        "score": "3 - 1",
+        "has_score": true,
+        "vb_date": "2026-12-07",
+        "vb_time": "20:00",
+        "vb_hall": "Bahattin Ekinci Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-07",
+          "vb_time": "20:00",
+          "vb_hall": "Bahattin Ekinci Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T09:14:12.090871+00:00",
-  "last_success_at": "2026-12-08T09:14:12.090871+00:00",
-  "content_changed_at": "2026-12-08T09:14:12.090871+00:00",
-  "volleybox_synced_matches": 56,
-  "volleybox_sync_updated_at": "2026-12-08T12:22:57.617774"
+  "last_attempt_at": "2026-12-08T12:38:58.916305+00:00",
+  "last_success_at": "2026-12-08T12:38:58.916305+00:00",
+  "content_changed_at": "2026-12-08T12:38:58.916305+00:00",
+  "volleybox_synced_matches": 60,
+  "volleybox_sync_updated_at": "2026-12-08T15:47:27.617393"
 }

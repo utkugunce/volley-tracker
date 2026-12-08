@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T12:13:55.803587",
+  "updated_at": "2026-12-08T15:38:45.023234",
   "city": "İzmir",
   "slug": "izmir",
   "title": "TVF İzmir Genç & Yıldız Kızlar Süper Lig",
@@ -3773,7 +3773,7 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-08",
-        "vb_time": null,
+        "vb_time": "18:30",
         "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -3781,7 +3781,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-08",
-          "vb_time": null,
+          "vb_time": "18:30",
           "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
           "details": null
         }
@@ -4647,7 +4647,7 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-08",
-        "vb_time": null,
+        "vb_time": "20:00",
         "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -4655,7 +4655,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-08",
-          "vb_time": null,
+          "vb_time": "20:00",
           "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
           "details": null
         }
@@ -4687,18 +4687,18 @@
         "guest_name": "Özay Voleybol Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-08",
-        "vb_time": null,
+        "vb_date": "2026-12-09",
+        "vb_time": "20:00",
         "vb_hall": "Halkapınar Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-08",
-          "vb_time": null,
+          "vb_date": "2026-12-09",
+          "vb_time": "20:00",
           "vb_hall": "Halkapınar Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-09 / VB: 2026-12-08)"
+          "details": null
         }
       }
     },
@@ -8040,18 +8040,18 @@
         "guest_name": "Smyrna Voleybol Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-13",
+        "vb_date": "2026-12-11",
         "vb_time": null,
         "vb_hall": "Gaziemir Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-13",
+          "vb_date": "2026-12-11",
           "vb_time": null,
           "vb_hall": "Gaziemir Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-11 / VB: 2026-12-13)"
+          "details": null
         }
       }
     },
@@ -8163,18 +8163,18 @@
         "guest_name": "Güzelyalı Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-13",
+        "vb_date": "2026-12-17",
         "vb_time": null,
         "vb_hall": "Gaziemir Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-13",
+          "vb_date": "2026-12-17",
           "vb_time": null,
           "vb_hall": "Gaziemir Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-17 / VB: 2026-12-13)"
+          "details": null
         }
       }
     },
@@ -13323,9 +13323,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T09:13:55.825437+00:00",
-  "last_success_at": "2026-12-08T09:13:55.825437+00:00",
-  "content_changed_at": "2026-12-08T09:13:55.825437+00:00",
+  "last_attempt_at": "2026-12-08T12:38:45.032095+00:00",
+  "last_success_at": "2026-12-08T12:38:45.032095+00:00",
+  "content_changed_at": "2026-12-08T12:38:45.032095+00:00",
   "volleybox_synced_matches": 267,
-  "volleybox_sync_updated_at": "2026-12-08T12:22:29.351544"
+  "volleybox_sync_updated_at": "2026-12-08T15:47:11.501447"
 }

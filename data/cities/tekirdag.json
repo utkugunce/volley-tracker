@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T12:14:14.394515",
+  "updated_at": "2026-12-08T15:39:00.476046",
   "city": "Tekirdağ",
   "slug": "tekirdag",
   "title": "TVF Tekirdağ Genç & Yıldız Kızlar Süper Lig",
@@ -999,7 +999,7 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-08",
-        "vb_time": null,
+        "vb_time": "19:30",
         "vb_hall": "Çorlu Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -1007,7 +1007,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-08",
-          "vb_time": null,
+          "vb_time": "19:30",
           "vb_hall": "Çorlu Spor Salonu",
           "details": null
         }
@@ -5413,18 +5413,18 @@
         "guest_name": "Çorlu Yıldırım Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-10",
-        "vb_time": "20:00",
+        "vb_date": "2026-12-12",
+        "vb_time": "18:00",
         "vb_hall": "Çerkezköy Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-10",
-          "vb_time": "20:00",
+          "vb_date": "2026-12-12",
+          "vb_time": "18:00",
           "vb_hall": "Çerkezköy Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-12 / VB: 2026-12-10) | Saat Değişti (TVF: 18:00 / VB: 20:00)"
+          "details": null
         }
       }
     },
@@ -5495,18 +5495,18 @@
         "guest_name": "Tekirdağ Voleybol Akademi Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-11",
-        "vb_time": "20:30",
+        "vb_date": "2026-12-14",
+        "vb_time": "18:00",
         "vb_hall": "Çorlu Spor Salonu",
         "discrepancy": {
           "has_diff": true,
-          "date_diff": true,
+          "date_diff": false,
           "time_diff": true,
           "hall_diff": false,
-          "vb_date": "2026-12-11",
-          "vb_time": "20:30",
+          "vb_date": "2026-12-14",
+          "vb_time": "18:00",
           "vb_hall": "Çorlu Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-14 / VB: 2026-12-11) | Saat Değişti (TVF: 19:00 / VB: 20:30)"
+          "details": "Saat Değişti (TVF: 19:00 / VB: 18:00)"
         }
       }
     },
@@ -5798,9 +5798,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T09:14:14.450469+00:00",
-  "last_success_at": "2026-12-08T09:14:14.450469+00:00",
-  "content_changed_at": "2026-12-08T09:14:14.450469+00:00",
+  "last_attempt_at": "2026-12-08T12:39:00.480929+00:00",
+  "last_success_at": "2026-12-08T12:39:00.480929+00:00",
+  "content_changed_at": "2026-12-08T12:39:00.480929+00:00",
   "volleybox_synced_matches": 120,
-  "volleybox_sync_updated_at": "2026-12-08T12:23:03.196592"
+  "volleybox_sync_updated_at": "2026-12-08T15:47:30.449412"
 }

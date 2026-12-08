@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T12:13:38.262664",
+  "updated_at": "2026-12-08T15:38:28.421699",
   "city": "Ankara",
   "slug": "ankara",
   "title": "TVF Ankara Genç & Yıldız Kızlar Süper Lig",
@@ -4447,17 +4447,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-16",
-        "vb_time": "19:30",
+        "vb_time": "18:00",
         "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-16",
-          "vb_time": "19:30",
+          "vb_time": "18:00",
           "vb_hall": "Batıkent Spor Salonu",
-          "details": "Saat Değişti (TVF: 18:00 / VB: 19:30)"
+          "details": null
         }
       }
     },
@@ -4529,17 +4529,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-16",
-        "vb_time": "18:00",
+        "vb_time": "19:30",
         "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-16",
-          "vb_time": "18:00",
+          "vb_time": "19:30",
           "vb_hall": "Batıkent Spor Salonu",
-          "details": "Saat Değişti (TVF: 19:30 / VB: 18:00)"
+          "details": null
         }
       }
     },
@@ -10832,18 +10832,18 @@
         "guest_name": "DHMİ Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-21",
+        "vb_date": "2026-12-22",
         "vb_time": "19:30",
         "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-21",
+          "vb_date": "2026-12-22",
           "vb_time": "19:30",
           "vb_hall": "Batıkent Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-22 / VB: 2026-12-21)"
+          "details": null
         }
       }
     },
@@ -11477,8 +11477,8 @@
         "url": "https://women.volleybox.net/tr/ufuk-universitesi-uc-pas-spor-kulubu-u16-blue-wolves-spor-kulubu-u16-c425654",
         "host_name": "Ufuk Üniversitesi Üç Pas Spor Kulübü U16",
         "guest_name": "Blue Wolves Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-07",
         "vb_time": "19:30",
         "vb_hall": "Batıkent Spor Salonu",
@@ -11643,18 +11643,18 @@
         "guest_name": "İlbank - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-21",
+        "vb_date": "2026-12-22",
         "vb_time": "18:00",
         "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-21",
+          "vb_date": "2026-12-22",
           "vb_time": "18:00",
           "vb_hall": "Batıkent Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-22 / VB: 2026-12-21)"
+          "details": null
         }
       }
     },
@@ -11700,9 +11700,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T09:13:38.294384+00:00",
-  "last_success_at": "2026-12-08T09:13:38.294384+00:00",
-  "content_changed_at": "2026-12-08T09:13:38.294384+00:00",
+  "last_attempt_at": "2026-12-08T12:38:28.430500+00:00",
+  "last_success_at": "2026-12-08T12:38:28.430500+00:00",
+  "content_changed_at": "2026-12-08T12:38:28.430500+00:00",
   "volleybox_synced_matches": 218,
-  "volleybox_sync_updated_at": "2026-12-08T12:21:45.771107"
+  "volleybox_sync_updated_at": "2026-12-08T15:46:45.463523"
 }

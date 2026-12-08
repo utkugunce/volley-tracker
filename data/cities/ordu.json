@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T12:14:11.484757",
+  "updated_at": "2026-12-08T15:38:58.009303",
   "city": "Ordu",
   "slug": "ordu",
   "title": "TVF Ordu Genç & Yıldız Kızlar Süper Lig",
@@ -1487,18 +1487,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428035",
+        "url": "https://women.volleybox.net/tr/fatsa-spor-kulubu-u18-efor-gelisim-okullar-sk-u18-c428035",
+        "host_name": "Fatsa Spor Kulübü U18",
+        "guest_name": "Efor Gelişim Okulları SK U18",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-12-06",
+        "vb_time": "15:00",
+        "vb_hall": "Fatsa 75. Yıl Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-06",
+          "vb_time": "15:00",
+          "vb_hall": "Fatsa 75. Yıl Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1525,25 +1532,32 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428034",
+        "url": "https://women.volleybox.net/tr/efor-gelisim-okullar-sk-b-u18-fatsa-buyuk-ata-ortaokulu-spor-kulubu-u18-c428034",
+        "host_name": "Efor Gelişim Okulları SK - B U18",
+        "guest_name": "Fatsa Büyük Ata Ortaokulu Spor Kulübü U18",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-12-06",
+        "vb_time": "16:30",
+        "vb_hall": "Fatsa 75. Yıl Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-06",
+          "vb_time": "16:30",
+          "vb_hall": "Fatsa 75. Yıl Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T09:14:11.497966+00:00",
-  "last_success_at": "2026-12-08T09:14:11.497966+00:00",
-  "content_changed_at": "2026-12-08T09:14:11.497966+00:00",
-  "volleybox_synced_matches": 28,
-  "volleybox_sync_updated_at": "2026-12-08T12:22:53.100734"
+  "last_attempt_at": "2026-12-08T12:38:58.011484+00:00",
+  "last_success_at": "2026-12-08T12:38:58.011484+00:00",
+  "content_changed_at": "2026-12-08T12:38:58.011484+00:00",
+  "volleybox_synced_matches": 30,
+  "volleybox_sync_updated_at": "2026-12-08T15:47:25.064911"
 }

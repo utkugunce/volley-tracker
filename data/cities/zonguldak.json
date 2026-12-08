@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T12:14:22.358878",
+  "updated_at": "2026-12-08T15:39:10.093270",
   "city": "Zonguldak",
   "slug": "zonguldak",
   "title": "TVF Zonguldak Genç & Yıldız Kızlar Süper Lig",
@@ -514,18 +514,25 @@
       "status": "finished",
       "forfeit": true,
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428031",
+        "url": "https://women.volleybox.net/tr/caycuma-spor-kulubu-u18-toga-spor-kulubu-u18-c428031",
+        "host_name": "Çaycuma Spor Kulübü U18",
+        "guest_name": "TOGA Spor Kulübü U18",
+        "score": "3 - 0",
+        "has_score": true,
+        "vb_date": "2026-12-04",
+        "vb_time": "12:30",
+        "vb_hall": "Çaycuma Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-04",
+          "vb_time": "12:30",
+          "vb_hall": "Çaycuma Spor Salonu",
+          "details": null
         }
       }
     },
@@ -666,9 +673,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T09:14:22.372456+00:00",
-  "last_success_at": "2026-12-08T09:14:22.372456+00:00",
-  "content_changed_at": "2026-12-08T09:14:22.372456+00:00",
-  "volleybox_synced_matches": 8,
-  "volleybox_sync_updated_at": "2026-12-08T12:23:04.473450"
+  "last_attempt_at": "2026-12-08T12:39:10.094216+00:00",
+  "last_success_at": "2026-12-08T12:39:10.094216+00:00",
+  "content_changed_at": "2026-12-08T12:39:10.094216+00:00",
+  "volleybox_synced_matches": 9,
+  "volleybox_sync_updated_at": "2026-12-08T15:47:31.064809"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T12:13:41.237164",
+  "updated_at": "2026-12-08T15:38:39.127253",
   "city": "Çanakkale",
   "slug": "canakkale",
   "title": "TVF Çanakkale Genç & Yıldız Kızlar Süper Lig",
@@ -3362,17 +3362,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-14",
-        "vb_time": "18:30",
+        "vb_time": "20:00",
         "vb_hall": "Çanakkale Gençlik ve Sporcu Kamp Eğitim Merkezi",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-14",
-          "vb_time": "18:30",
+          "vb_time": "20:00",
           "vb_hall": "Çanakkale Gençlik ve Sporcu Kamp Eğitim Merkezi",
-          "details": "Saat Değişti (TVF: 20:00 / VB: 18:30)"
+          "details": null
         }
       }
     },
@@ -3418,9 +3418,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T09:13:41.247274+00:00",
-  "last_success_at": "2026-12-08T09:13:41.247274+00:00",
-  "content_changed_at": "2026-12-08T09:13:41.247274+00:00",
+  "last_attempt_at": "2026-12-08T12:38:39.129859+00:00",
+  "last_success_at": "2026-12-08T12:38:39.129859+00:00",
+  "content_changed_at": "2026-12-08T12:38:39.129859+00:00",
   "volleybox_synced_matches": 66,
-  "volleybox_sync_updated_at": "2026-12-08T12:21:59.647087"
+  "volleybox_sync_updated_at": "2026-12-08T15:46:53.058029"
 }

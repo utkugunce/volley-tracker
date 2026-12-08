@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T12:14:16.443711",
+  "updated_at": "2026-12-08T15:39:02.507637",
   "city": "Trabzon",
   "slug": "trabzon",
   "title": "TVF Trabzon Genç & Yıldız Kızlar Süper Lig",
@@ -173,7 +173,7 @@
     "Yıldız Kızlar Süper Lig - A Grubu": [
       {
         "rank": 1,
-        "team": "Araklı Belediyesi Spor Kulübü",
+        "team": "Araklı Belediyesi Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -184,7 +184,7 @@
       },
       {
         "rank": 2,
-        "team": "Bordo Mavi 61 B",
+        "team": "Bordo Mavi 61 GSK - B U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -195,7 +195,7 @@
       },
       {
         "rank": 3,
-        "team": "İskofya Spor A",
+        "team": "İskofya Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -206,7 +206,7 @@
       },
       {
         "rank": 4,
-        "team": "Revup A",
+        "team": "REVUP Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -230,7 +230,7 @@
       },
       {
         "rank": 2,
-        "team": "Beşikdüzü Doğa Ve Yelken",
+        "team": "Beşikdüzü Yelken Ve Doğa Sporları Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -241,7 +241,7 @@
       },
       {
         "rank": 3,
-        "team": "Beşikdüzü Spor Kulübü",
+        "team": "Beşikdüzü Spor U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -252,7 +252,7 @@
       },
       {
         "rank": 4,
-        "team": "Coşkun Karadeniz A",
+        "team": "Coşkun Karadeniz SK U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -265,7 +265,7 @@
     "Yıldız Kızlar Süper Lig - C Grubu": [
       {
         "rank": 1,
-        "team": "Bordo Mavi 61 A",
+        "team": "Bordo Mavi 61 GSK U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -276,7 +276,7 @@
       },
       {
         "rank": 2,
-        "team": "İskofya Spor B",
+        "team": "İskofya Spor Kulübü - B U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -287,7 +287,7 @@
       },
       {
         "rank": 3,
-        "team": "Trabzon Gençlik Ve Spor",
+        "team": "Trabzon Gençlik ve Spor Hizmetleri Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -298,7 +298,7 @@
       },
       {
         "rank": 4,
-        "team": "Trabzon Karadeniz S.K.",
+        "team": "Trabzon Karadenizspor U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -311,7 +311,7 @@
     "Yıldız Kızlar Süper Lig - D Grubu": [
       {
         "rank": 1,
-        "team": "Bordo Mavim Spor Kulübü",
+        "team": "Bordo Mavim Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -322,7 +322,7 @@
       },
       {
         "rank": 2,
-        "team": "Coşkun Karadeniz B",
+        "team": "Coşkun Karadeniz SK - B U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -333,7 +333,7 @@
       },
       {
         "rank": 3,
-        "team": "Ender Karşıyaka Spor Kulübü",
+        "team": "Ender Karşıyaka Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -344,7 +344,7 @@
       },
       {
         "rank": 4,
-        "team": "İskofya Spor C",
+        "team": "İskofya Spor Kulübü - C U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -1090,8 +1090,8 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "1",
-      "home_team": "İskofya Spor A",
-      "away_team": "Revup A",
+      "home_team": "İskofya Spor Kulübü U16",
+      "away_team": "REVUP Spor Kulübü U16",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -1124,8 +1124,8 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "2",
-      "home_team": "Araklı Belediyesi Spor Kulübü",
-      "away_team": "Bordo Mavi 61 B",
+      "home_team": "Araklı Belediyesi Spor Kulübü U16",
+      "away_team": "Bordo Mavi 61 GSK - B U16",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -1158,8 +1158,8 @@
       "gender": "Kız",
       "group": "B Grubu",
       "match_no": "1",
-      "home_team": "Beşikdüzü Doğa Ve Yelken",
-      "away_team": "Beşikdüzü Spor Kulübü",
+      "home_team": "Beşikdüzü Yelken Ve Doğa Sporları Kulübü U16",
+      "away_team": "Beşikdüzü Spor U16",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -1193,7 +1193,7 @@
       "group": "B Grubu",
       "match_no": "2",
       "home_team": "Akçaabat Belediyesi S.K.",
-      "away_team": "Coşkun Karadeniz A",
+      "away_team": "Coşkun Karadeniz SK U16",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -1226,8 +1226,8 @@
       "gender": "Kız",
       "group": "C Grubu",
       "match_no": "1",
-      "home_team": "Trabzon Karadeniz S.K.",
-      "away_team": "Trabzon Gençlik Ve Spor",
+      "home_team": "Trabzon Karadenizspor U16",
+      "away_team": "Trabzon Gençlik ve Spor Hizmetleri Kulübü U16",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -1260,8 +1260,8 @@
       "gender": "Kız",
       "group": "C Grubu",
       "match_no": "2",
-      "home_team": "İskofya Spor B",
-      "away_team": "Bordo Mavi 61 A",
+      "home_team": "İskofya Spor Kulübü - B U16",
+      "away_team": "Bordo Mavi 61 GSK U16",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -1294,8 +1294,8 @@
       "gender": "Kız",
       "group": "D Grubu",
       "match_no": "1",
-      "home_team": "Bordo Mavim Spor Kulübü",
-      "away_team": "Ender Karşıyaka Spor Kulübü",
+      "home_team": "Bordo Mavim Spor Kulübü U16",
+      "away_team": "Ender Karşıyaka Spor Kulübü U16",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -1328,8 +1328,8 @@
       "gender": "Kız",
       "group": "D Grubu",
       "match_no": "2",
-      "home_team": "Coşkun Karadeniz B",
-      "away_team": "İskofya Spor C",
+      "home_team": "Coşkun Karadeniz SK - B U16",
+      "away_team": "İskofya Spor Kulübü - C U16",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -1352,9 +1352,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T09:14:16.452442+00:00",
-  "last_success_at": "2026-12-08T09:14:16.452442+00:00",
-  "content_changed_at": "2026-12-08T09:14:16.452442+00:00",
+  "last_attempt_at": "2026-12-08T12:39:02.508949+00:00",
+  "last_success_at": "2026-12-08T12:39:02.508949+00:00",
+  "content_changed_at": "2026-12-08T12:39:02.508949+00:00",
   "volleybox_synced_matches": 16,
-  "volleybox_sync_updated_at": "2026-12-08T12:23:03.457380"
+  "volleybox_sync_updated_at": "2026-12-08T15:47:30.566654"
 }

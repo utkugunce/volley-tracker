@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T12:14:06.270888",
+  "updated_at": "2026-12-08T15:38:52.824512",
   "city": "Muğla",
   "slug": "mugla",
   "title": "TVF Muğla Genç & Yıldız Kızlar Süper Lig",
@@ -3140,8 +3140,8 @@
       "gender": "Kız",
       "group": "G Grubu",
       "match_no": "6",
-      "home_team": "Bodrum Belediyesi Bodrumspor U16",
-      "away_team": "Bodrum Doğuş Spor U16",
+      "home_team": "Bodrum Doğuş Spor U16",
+      "away_team": "Bodrum Belediyesi Bodrumspor U16",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -3156,24 +3156,24 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-08",
-        "vb_time": "19:30",
+        "vb_time": "17:30",
         "vb_hall": "Bodrum Bitez Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-08",
-          "vb_time": "19:30",
+          "vb_time": "17:30",
           "vb_hall": "Bodrum Bitez Spor Salonu",
-          "details": "Saat Değişti (TVF: 17:30 / VB: 19:30)"
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T09:14:06.285651+00:00",
-  "last_success_at": "2026-12-08T09:14:06.285651+00:00",
-  "content_changed_at": "2026-12-08T09:14:06.285651+00:00",
+  "last_attempt_at": "2026-12-08T12:38:52.827101+00:00",
+  "last_success_at": "2026-12-08T12:38:52.827101+00:00",
+  "content_changed_at": "2026-12-08T12:38:52.827101+00:00",
   "volleybox_synced_matches": 60,
-  "volleybox_sync_updated_at": "2026-12-08T12:22:52.688415"
+  "volleybox_sync_updated_at": "2026-12-08T15:47:24.753622"
 }

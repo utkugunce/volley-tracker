@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T12:13:40.172858",
+  "updated_at": "2026-12-08T15:38:33.296345",
   "city": "Çankırı",
   "slug": "cankiri",
   "title": "TVF Çankırı Genç & Yıldız Kızlar Süper Lig",
@@ -26,98 +26,6 @@
     ]
   },
   "standings": {
-    "Genç Kızlar Süper Lig - 1. Grup": [
-      {
-        "rank": 1,
-        "team": "ÇANKIRI ZİRVE SOR KULÜBÜ B",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 2,
-        "team": "Demir Spor Kulübü A",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Demir Spor Kulübü B",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "ZİRVE SPOR KULÜBÜ A",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      }
-    ],
-    "Genç Kızlar 1. Ligi - 1. Grup": [
-      {
-        "rank": 1,
-        "team": "ÇANKIRI ZİRVE SOR KULÜBÜ B",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 2,
-        "team": "Demir Spor Kulübü A",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Demir Spor Kulübü B",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "ZİRVE SPOR KULÜBÜ A",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      }
-    ],
     "Yıldız Kızlar Süper Lig - 1. Grup": [
       {
         "rank": 1,
@@ -172,8 +80,8 @@
       "date": "2026-12-11",
       "time": "18:30",
       "hall": "H.F.G.S.S",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
       "gender": "Kız",
       "group": "1. Grup",
       "match_no": "1",
@@ -206,8 +114,8 @@
       "date": "2026-12-11",
       "time": "20:30",
       "hall": "H.F.G.S.S",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
       "gender": "Kız",
       "group": "1. Grup",
       "match_no": "2",
@@ -240,8 +148,8 @@
       "date": "2026-12-12",
       "time": "10:00",
       "hall": "H.F.G.S.S",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
       "gender": "Kız",
       "group": "1. Grup",
       "match_no": "3",
@@ -274,8 +182,8 @@
       "date": "2026-12-12",
       "time": "12:00",
       "hall": "H.F.G.S.S",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
       "gender": "Kız",
       "group": "1. Grup",
       "match_no": "4",
@@ -308,8 +216,8 @@
       "date": "2026-12-13",
       "time": "10:00",
       "hall": "H.F.G.S.S",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
       "gender": "Kız",
       "group": "1. Grup",
       "match_no": "5",
@@ -342,8 +250,8 @@
       "date": "2026-12-13",
       "time": "12:00",
       "hall": "H.F.G.S.S",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
       "gender": "Kız",
       "group": "1. Grup",
       "match_no": "6",
@@ -371,9 +279,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T09:13:40.185840+00:00",
-  "last_success_at": "2026-12-08T09:13:40.185840+00:00",
-  "content_changed_at": "2026-12-08T09:13:40.185840+00:00",
+  "last_attempt_at": "2026-12-08T12:38:33.297029+00:00",
+  "last_success_at": "2026-12-08T12:38:33.297029+00:00",
+  "content_changed_at": "2026-12-08T12:38:33.297029+00:00",
   "volleybox_synced_matches": 0,
-  "volleybox_sync_updated_at": "2026-12-08T12:21:59.654413"
+  "volleybox_sync_updated_at": "2026-12-08T15:46:53.061741"
 }

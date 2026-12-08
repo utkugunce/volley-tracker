@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T12:14:20.737587",
+  "updated_at": "2026-12-08T15:39:10.810925",
   "city": "Aksaray",
   "slug": "aksaray",
   "title": "TVF Aksaray Genç & Yıldız Kızlar Süper Lig",
@@ -2274,8 +2274,8 @@
         "url": "https://women.volleybox.net/tr/kuzeyboru-maxipipe-spor-kulubu-u18-mba-aksaray-anka-spor-kulubu-b-u18-c426813",
         "host_name": "Kuzeyboru Maxipipe Spor Kulübü U18",
         "guest_name": "MBA Aksaray Anka Spor Kulübü - B U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-07",
         "vb_time": "18:30",
         "vb_hall": "Aksaray Merkez Spor Salonu",
@@ -2320,8 +2320,8 @@
         "url": "https://women.volleybox.net/tr/kuzeyboru-maxipipe-spor-kulubu-u18-eskil-tuzgolu-spor-kulubu-u18-c426812",
         "host_name": "Kuzeyboru Maxipipe Spor Kulübü U18",
         "guest_name": "Eskil Tuzgölü Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-07",
         "vb_time": "20:00",
         "vb_hall": "Aksaray Merkez Spor Salonu",
@@ -2404,25 +2404,25 @@
         "guest_name": "MBA Aksaray Anka Spor Kulübü - C U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-10",
+        "vb_date": "2026-12-11",
         "vb_time": "20:00",
         "vb_hall": "Dağılgan Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-10",
+          "vb_date": "2026-12-11",
           "vb_time": "20:00",
           "vb_hall": "Dağılgan Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-11 / VB: 2026-12-10)"
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T09:14:20.750228+00:00",
-  "last_success_at": "2026-12-08T09:14:20.750228+00:00",
-  "content_changed_at": "2026-12-08T09:14:20.750228+00:00",
+  "last_attempt_at": "2026-12-08T12:39:10.813114+00:00",
+  "last_success_at": "2026-12-08T12:39:10.813114+00:00",
+  "content_changed_at": "2026-12-08T12:39:10.813114+00:00",
   "volleybox_synced_matches": 51,
-  "volleybox_sync_updated_at": "2026-12-08T12:21:34.399526"
+  "volleybox_sync_updated_at": "2026-12-08T15:46:39.670640"
 }
