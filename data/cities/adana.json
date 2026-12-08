@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:49:48.016439",
+  "updated_at": "2026-12-08T20:41:19.037248",
   "city": "Adana",
   "slug": "adana",
   "title": "TVF Adana Genç & Yıldız Kızlar Süper Lig",
@@ -28,6 +28,17 @@
     "Genç Kızlar Süper Lig - A Grubu": [
       {
         "rank": 1,
+        "team": "ATEM Spor Kulübü U18",
+        "played": 5,
+        "won": 4,
+        "lost": 1,
+        "points": 13,
+        "sets_won": 14,
+        "sets_lost": 4,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "Adana Tenis Dağ ve Su Sporları Kulübü U18",
         "played": 4,
         "won": 4,
@@ -35,17 +46,6 @@
         "points": 12,
         "sets_won": 12,
         "sets_lost": 1,
-        "form": []
-      },
-      {
-        "rank": 2,
-        "team": "ATEM Spor Kulübü U18",
-        "played": 4,
-        "won": 3,
-        "lost": 1,
-        "points": 10,
-        "sets_won": 11,
-        "sets_lost": 3,
         "form": []
       },
       {
@@ -84,12 +84,12 @@
       {
         "rank": 6,
         "team": "Kamp Voleybol Spor Kulübü U18",
-        "played": 4,
+        "played": 5,
         "won": 1,
-        "lost": 3,
+        "lost": 4,
         "points": 3,
-        "sets_won": 4,
-        "sets_lost": 9,
+        "sets_won": 5,
+        "sets_lost": 12,
         "form": []
       },
       {
@@ -854,11 +854,16 @@
       "match_no": "17",
       "home_team": "Kamp Voleybol Spor Kulübü U18",
       "away_team": "ATEM Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "25-22",
+        "22-25",
+        "13-25",
+        "19-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426803",
@@ -1006,9 +1011,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T13:49:48.041413+00:00",
-  "last_success_at": "2026-12-08T13:49:48.041413+00:00",
-  "content_changed_at": "2026-12-08T13:49:48.041413+00:00",
+  "last_attempt_at": "2026-12-08T17:41:19.084464+00:00",
+  "last_success_at": "2026-12-08T17:41:19.084464+00:00",
+  "content_changed_at": "2026-12-08T17:41:19.084464+00:00",
   "volleybox_synced_matches": 20,
-  "volleybox_sync_updated_at": "2026-12-08T16:58:21.093877"
+  "volleybox_sync_updated_at": "2026-12-08T20:50:39.145412"
 }

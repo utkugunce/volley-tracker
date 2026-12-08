@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:50:26.142033",
+  "updated_at": "2026-12-08T20:42:02.991105",
   "city": "Tekirdağ",
   "slug": "tekirdag",
   "title": "TVF Tekirdağ Genç & Yıldız Kızlar Süper Lig",
@@ -60,11 +60,11 @@
       {
         "rank": 3,
         "team": "Çerkezköy Voleybol Akademi Spor Kulübü U18",
-        "played": 4,
-        "won": 2,
+        "played": 5,
+        "won": 3,
         "lost": 2,
-        "points": 6,
-        "sets_won": 7,
+        "points": 9,
+        "sets_won": 10,
         "sets_lost": 6,
         "form": []
       },
@@ -82,12 +82,12 @@
       {
         "rank": 5,
         "team": "Çorlu GSB Spor Kulübü U18",
-        "played": 4,
+        "played": 5,
         "won": 0,
-        "lost": 4,
+        "lost": 5,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 12,
+        "sets_lost": 15,
         "form": []
       }
     ],
@@ -986,11 +986,15 @@
       "match_no": "12",
       "home_team": "Çorlu GSB Spor Kulübü U18",
       "away_team": "Çerkezköy Voleybol Akademi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "17-25",
+        "12-25",
+        "12-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420873",
@@ -5456,17 +5460,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-14",
-        "vb_time": "18:00",
+        "vb_time": "19:00",
         "vb_hall": "Çorlu Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-14",
-          "vb_time": "18:00",
+          "vb_time": "19:00",
           "vb_hall": "Çorlu Spor Salonu",
-          "details": "Saat Değişti (TVF: 19:00 / VB: 18:00)"
+          "details": null
         }
       }
     },
@@ -5496,18 +5500,18 @@
         "guest_name": "Çerkezköy Voleybol Akademi Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-10",
-        "vb_time": "21:00",
+        "vb_date": "2026-12-15",
+        "vb_time": "20:00",
         "vb_hall": "İsmet İnönü Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-10",
-          "vb_time": "21:00",
+          "vb_date": "2026-12-15",
+          "vb_time": "20:00",
           "vb_hall": "İsmet İnönü Kapalı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-15 / VB: 2026-12-10) | Saat Değişti (TVF: 20:00 / VB: 21:00)"
+          "details": null
         }
       }
     },
@@ -5799,9 +5803,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T13:50:26.164697+00:00",
-  "last_success_at": "2026-12-08T13:50:26.164697+00:00",
-  "content_changed_at": "2026-12-08T13:50:26.164697+00:00",
+  "last_attempt_at": "2026-12-08T17:42:03.013624+00:00",
+  "last_success_at": "2026-12-08T17:42:03.013624+00:00",
+  "content_changed_at": "2026-12-08T17:42:03.013624+00:00",
   "volleybox_synced_matches": 120,
-  "volleybox_sync_updated_at": "2026-12-08T16:59:21.750940"
+  "volleybox_sync_updated_at": "2026-12-08T20:51:40.213681"
 }

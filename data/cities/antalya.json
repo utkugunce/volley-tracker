@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:49:47.493950",
+  "updated_at": "2026-12-08T20:41:23.218679",
   "city": "Antalya",
   "slug": "antalya",
   "title": "TVF Antalya Genç & Yıldız Kızlar Süper Lig",
@@ -50,11 +50,11 @@
       {
         "rank": 2,
         "team": "Akdeniz Bilgi Spor Kulübü U18",
-        "played": 5,
-        "won": 4,
+        "played": 6,
+        "won": 5,
         "lost": 1,
-        "points": 12,
-        "sets_won": 13,
+        "points": 15,
+        "sets_won": 16,
         "sets_lost": 4,
         "form": []
       },
@@ -83,12 +83,12 @@
       {
         "rank": 5,
         "team": "Antalya 1907 Spor Kulübü U18",
-        "played": 5,
+        "played": 6,
         "won": 2,
-        "lost": 3,
+        "lost": 4,
         "points": 5,
         "sets_won": 6,
-        "sets_lost": 11,
+        "sets_lost": 14,
         "form": []
       },
       {
@@ -1356,11 +1356,15 @@
       "match_no": "21",
       "home_team": "Antalya 1907 Spor Kulübü U18",
       "away_team": "Akdeniz Bilgi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "10-25",
+        "20-25",
+        "24-26"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421980",
@@ -5287,9 +5291,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T13:49:47.501246+00:00",
-  "last_success_at": "2026-12-08T13:49:47.501246+00:00",
-  "content_changed_at": "2026-12-08T13:49:47.501246+00:00",
+  "last_attempt_at": "2026-12-08T17:41:23.239367+00:00",
+  "last_success_at": "2026-12-08T17:41:23.239367+00:00",
+  "content_changed_at": "2026-12-08T17:41:23.239367+00:00",
   "volleybox_synced_matches": 107,
-  "volleybox_sync_updated_at": "2026-12-08T16:58:29.677054"
+  "volleybox_sync_updated_at": "2026-12-08T20:50:48.399897"
 }

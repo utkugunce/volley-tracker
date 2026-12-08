@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:50:09.002019",
+  "updated_at": "2026-12-08T20:41:49.716835",
   "city": "Kayseri",
   "slug": "kayseri",
   "title": "TVF Kayseri Genç & Yıldız Kızlar Süper Lig",
@@ -135,24 +135,24 @@
       },
       {
         "rank": 2,
-        "team": "Kayseri Atletik Spor Kulübü U18",
-        "played": 2,
-        "won": 1,
+        "team": "KVK Voleybol Kulübü - B U18",
+        "played": 3,
+        "won": 2,
         "lost": 1,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 4,
+        "points": 5,
+        "sets_won": 6,
+        "sets_lost": 5,
         "form": []
       },
       {
         "rank": 3,
-        "team": "KVK Voleybol Kulübü - B U18",
-        "played": 2,
+        "team": "Kayseri Atletik Spor Kulübü U18",
+        "played": 3,
         "won": 1,
-        "lost": 1,
-        "points": 2,
+        "lost": 2,
+        "points": 3,
         "sets_won": 3,
-        "sets_lost": 5,
+        "sets_lost": 7,
         "form": []
       },
       {
@@ -1221,11 +1221,15 @@
       "match_no": "5",
       "home_team": "KVK Voleybol Kulübü - B U18",
       "away_team": "Kayseri Atletik Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-16",
+        "25-17",
+        "25-21"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420007",
@@ -3703,9 +3707,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T13:50:09.027461+00:00",
-  "last_success_at": "2026-12-08T13:50:09.027461+00:00",
-  "content_changed_at": "2026-12-08T13:50:09.027461+00:00",
+  "last_attempt_at": "2026-12-08T17:41:49.777524+00:00",
+  "last_success_at": "2026-12-08T17:41:49.777524+00:00",
+  "content_changed_at": "2026-12-08T17:41:49.777524+00:00",
   "volleybox_synced_matches": 72,
-  "volleybox_sync_updated_at": "2026-12-08T16:58:57.397756"
+  "volleybox_sync_updated_at": "2026-12-08T20:51:13.684372"
 }

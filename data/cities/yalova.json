@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:50:44.576427",
+  "updated_at": "2026-12-08T20:42:09.498261",
   "city": "Yalova",
   "slug": "yalova",
   "title": "TVF Yalova Genç & Yıldız Kızlar Süper Lig",
@@ -1326,57 +1326,16 @@
       }
     },
     {
-      "id": "yalova-20261219-027",
+      "id": "yalova-20261214-027",
       "city": "Yalova",
-      "date": "2026-12-19",
-      "time": "12:00",
-      "hall": "Ş.O.A.Spor Salonu",
+      "date": "2026-12-14",
+      "time": "18:30",
+      "hall": "90.Yıl S.S.",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "1. Grup",
       "match_no": "7",
-      "home_team": "Yalova Gençlik Ve Spor İl Müdürlüğü SK U16",
-      "away_team": "Yalova Voleybol Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "400379",
-        "url": "https://women.volleybox.net/tr/yalova-genclik-ve-spor-l-mudurlugu-sk-u16-yalova-voleybol-spor-kulubu-u16-c400379",
-        "host_name": "Yalova Gençlik Ve Spor İl Müdürlüğü SK U16",
-        "guest_name": "Yalova Voleybol Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-19",
-        "vb_time": "12:00",
-        "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-19",
-          "vb_time": "12:00",
-          "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "yalova-20261219-028",
-      "city": "Yalova",
-      "date": "2026-12-19",
-      "time": "14:00",
-      "hall": "Ş.O.A.Spor Salonu",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
-      "gender": "Kız",
-      "group": "1. Grup",
-      "match_no": "8",
       "home_team": "Koru Akademi Spor Kulübü U16",
       "away_team": "Yalova Atakent Spor Kulübü U16",
       "score": "- : -",
@@ -1396,23 +1355,64 @@
         "vb_time": "14:00",
         "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": true,
           "vb_date": "2026-12-19",
           "vb_time": "14:00",
           "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-14 / VB: 2026-12-19) | Saat Değişti (TVF: 18:30 / VB: 14:00) | Salon Değişti (TVF: 90.Yıl S.S. / VB: Şehit Osman Altınkuyu Spor Salonu)"
         }
       }
     },
     {
-      "id": "yalova-20261219-029",
+      "id": "yalova-20261214-028",
       "city": "Yalova",
-      "date": "2026-12-19",
-      "time": "16:00",
-      "hall": "Ş.O.A.Spor Salonu",
+      "date": "2026-12-14",
+      "time": "20:30",
+      "hall": "90.Yıl S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "8",
+      "home_team": "Yalova Gençlik Ve Spor İl Müdürlüğü SK U16",
+      "away_team": "Yalova Voleybol Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "400379",
+        "url": "https://women.volleybox.net/tr/yalova-genclik-ve-spor-l-mudurlugu-sk-u16-yalova-voleybol-spor-kulubu-u16-c400379",
+        "host_name": "Yalova Gençlik Ve Spor İl Müdürlüğü SK U16",
+        "guest_name": "Yalova Voleybol Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-19",
+        "vb_time": "12:00",
+        "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": true,
+          "vb_date": "2026-12-19",
+          "vb_time": "12:00",
+          "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2026-12-14 / VB: 2026-12-19) | Saat Değişti (TVF: 20:30 / VB: 12:00) | Salon Değişti (TVF: 90.Yıl S.S. / VB: Şehit Osman Altınkuyu Spor Salonu)"
+        }
+      }
+    },
+    {
+      "id": "yalova-20261216-029",
+      "city": "Yalova",
+      "date": "2026-12-16",
+      "time": "20:30",
+      "hall": "90.Yıl S.S.",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -1437,14 +1437,14 @@
         "vb_time": "16:00",
         "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": true,
           "vb_date": "2026-12-19",
           "vb_time": "16:00",
           "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-16 / VB: 2026-12-19) | Saat Değişti (TVF: 20:30 / VB: 16:00) | Salon Değişti (TVF: 90.Yıl S.S. / VB: Şehit Osman Altınkuyu Spor Salonu)"
         }
       }
     },
@@ -2310,9 +2310,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T13:50:44.580708+00:00",
-  "last_success_at": "2026-12-08T13:50:44.580708+00:00",
-  "content_changed_at": "2026-12-08T13:50:44.580708+00:00",
+  "last_attempt_at": "2026-12-08T17:42:09.511180+00:00",
+  "last_success_at": "2026-12-08T17:42:09.511180+00:00",
+  "content_changed_at": "2026-12-08T17:42:09.511180+00:00",
   "volleybox_synced_matches": 50,
-  "volleybox_sync_updated_at": "2026-12-08T16:59:22.932631"
+  "volleybox_sync_updated_at": "2026-12-08T20:51:40.819108"
 }

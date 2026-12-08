@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:50:00.997802",
+  "updated_at": "2026-12-08T20:41:38.417811",
   "city": "Gaziantep",
   "slug": "gaziantep",
   "title": "TVF Gaziantep Genç & Yıldız Kızlar Süper Lig",
@@ -131,6 +131,17 @@
       },
       {
         "rank": 2,
+        "team": "Merinos SK U16",
+        "played": 3,
+        "won": 3,
+        "lost": 0,
+        "points": 9,
+        "sets_won": 9,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Anadolugücü Spor Kulübü U16",
         "played": 4,
         "won": 3,
@@ -141,7 +152,7 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 4,
         "team": "Zeugma Spor Kulübü - B U16",
         "played": 4,
         "won": 3,
@@ -152,7 +163,7 @@
         "form": []
       },
       {
-        "rank": 4,
+        "rank": 5,
         "team": "Antepia Spor Kulübü U16",
         "played": 3,
         "won": 2,
@@ -163,18 +174,18 @@
         "form": []
       },
       {
-        "rank": 5,
-        "team": "Merinos SK U16",
-        "played": 2,
+        "rank": 6,
+        "team": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U16",
+        "played": 8,
         "won": 2,
-        "lost": 0,
+        "lost": 6,
         "points": 6,
-        "sets_won": 6,
-        "sets_lost": 0,
+        "sets_won": 9,
+        "sets_lost": 20,
         "form": []
       },
       {
-        "rank": 6,
+        "rank": 7,
         "team": "Gaziantep Büyükşehir Belediyespor U16",
         "played": 2,
         "won": 2,
@@ -185,36 +196,25 @@
         "form": []
       },
       {
-        "rank": 7,
-        "team": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U16",
-        "played": 7,
-        "won": 1,
-        "lost": 6,
-        "points": 3,
-        "sets_won": 6,
-        "sets_lost": 19,
-        "form": []
-      },
-      {
         "rank": 8,
         "team": "Doğuş27 Spor Kulübü U16",
-        "played": 6,
+        "played": 7,
         "won": 0,
-        "lost": 6,
+        "lost": 7,
         "points": 1,
         "sets_won": 3,
-        "sets_lost": 18,
+        "sets_lost": 21,
         "form": []
       },
       {
         "rank": 9,
         "team": "Merinos SK - B U16",
-        "played": 3,
+        "played": 4,
         "won": 0,
-        "lost": 3,
+        "lost": 4,
         "points": 0,
-        "sets_won": 0,
-        "sets_lost": 9,
+        "sets_won": 1,
+        "sets_lost": 12,
         "form": []
       }
     ]
@@ -1911,11 +1911,16 @@
       "match_no": "18",
       "home_team": "Doğuş27 Spor Kulübü U16",
       "away_team": "Merinos SK U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "0-25",
+        "0-25",
+        "0-25"
+      ],
+      "status": "finished",
+      "forfeit": true,
       "volleybox": {
         "synced": true,
         "match_id": "419919",
@@ -1952,11 +1957,16 @@
       "match_no": "19",
       "home_team": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U16",
       "away_team": "Merinos SK - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-20",
+        "25-17",
+        "23-25",
+        "25-16"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "419920",
@@ -2150,9 +2160,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T13:50:01.003809+00:00",
-  "last_success_at": "2026-12-08T13:50:01.003809+00:00",
-  "content_changed_at": "2026-12-08T13:50:01.003809+00:00",
+  "last_attempt_at": "2026-12-08T17:41:38.437594+00:00",
+  "last_success_at": "2026-12-08T17:41:38.437594+00:00",
+  "content_changed_at": "2026-12-08T17:41:38.437594+00:00",
   "volleybox_synced_matches": 43,
-  "volleybox_sync_updated_at": "2026-12-08T16:58:38.934021"
+  "volleybox_sync_updated_at": "2026-12-08T20:50:58.450697"
 }

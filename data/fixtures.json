@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:50:08.425586+03:00",
+  "updated_at": "2026-12-08T20:41:47.826947+03:00",
   "city": "İstanbul",
   "slug": "istanbul",
   "title": "TVF İstanbul Genç & Yıldız Ligleri",
@@ -95,6 +95,27 @@
       },
       {
         "rank": 3,
+        "team": "ES Voleybol U18",
+        "played": 7,
+        "won": 5,
+        "lost": 2,
+        "points": 15,
+        "sets_won": 16,
+        "sets_lost": 6,
+        "set_ratio": "2.667",
+        "points_won": 511,
+        "points_lost": 411,
+        "point_ratio": "1.243",
+        "form": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      {
+        "rank": 4,
         "team": "Milan Atletik U18",
         "played": 7,
         "won": 5,
@@ -110,27 +131,6 @@
           "W",
           "L",
           "L",
-          "W",
-          "W"
-        ]
-      },
-      {
-        "rank": 4,
-        "team": "ES Voleybol U18",
-        "played": 6,
-        "won": 4,
-        "lost": 2,
-        "points": 12,
-        "sets_won": 13,
-        "sets_lost": 6,
-        "set_ratio": "2.167",
-        "points_won": 436,
-        "points_lost": 358,
-        "point_ratio": "1.218",
-        "form": [
-          "L",
-          "L",
-          "W",
           "W",
           "W"
         ]
@@ -159,22 +159,22 @@
       {
         "rank": 6,
         "team": "Yeşilyurt Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 3,
-        "lost": 3,
+        "lost": 4,
         "points": 8,
         "sets_won": 9,
-        "sets_lost": 12,
-        "set_ratio": "0.750",
-        "points_won": 429,
-        "points_lost": 428,
-        "point_ratio": "1.002",
+        "sets_lost": 15,
+        "set_ratio": "0.600",
+        "points_won": 482,
+        "points_lost": 503,
+        "point_ratio": "0.958",
         "form": [
           "L",
           "L",
-          "L",
           "W",
-          "W"
+          "W",
+          "L"
         ]
       },
       {
@@ -349,6 +349,27 @@
       },
       {
         "rank": 5,
+        "team": "Galatasaray U18",
+        "played": 6,
+        "won": 3,
+        "lost": 3,
+        "points": 8,
+        "sets_won": 12,
+        "sets_lost": 11,
+        "set_ratio": "1.091",
+        "points_won": 488,
+        "points_lost": 497,
+        "point_ratio": "0.982",
+        "form": [
+          "L",
+          "L",
+          "W",
+          "L",
+          "W"
+        ]
+      },
+      {
+        "rank": 6,
         "team": "Marmara Akademi Atletik Spor Kulübü U18",
         "played": 6,
         "won": 3,
@@ -369,44 +390,23 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 7,
         "team": "Eyüpsultan Belediyesi SK U18",
-        "played": 5,
+        "played": 6,
         "won": 2,
-        "lost": 3,
+        "lost": 4,
         "points": 8,
         "sets_won": 11,
-        "sets_lost": 10,
-        "set_ratio": "1.100",
-        "points_won": 464,
-        "points_lost": 419,
-        "point_ratio": "1.107",
+        "sets_lost": 13,
+        "set_ratio": "0.846",
+        "points_won": 532,
+        "points_lost": 495,
+        "point_ratio": "1.075",
         "form": [
-          "W",
           "L",
           "W",
           "L",
-          "L"
-        ]
-      },
-      {
-        "rank": 7,
-        "team": "Galatasaray U18",
-        "played": 5,
-        "won": 2,
-        "lost": 3,
-        "points": 5,
-        "sets_won": 9,
-        "sets_lost": 11,
-        "set_ratio": "0.818",
-        "points_won": 412,
-        "points_lost": 429,
-        "point_ratio": "0.960",
-        "form": [
-          "W",
           "L",
-          "L",
-          "W",
           "L"
         ]
       },
@@ -1677,20 +1677,21 @@
       {
         "rank": 3,
         "team": "Haliç Akademi SK U18",
-        "played": 3,
+        "played": 4,
         "won": 3,
-        "lost": 0,
+        "lost": 1,
         "points": 9,
-        "sets_won": 9,
-        "sets_lost": 0,
-        "set_ratio": "MAX",
-        "points_won": 226,
-        "points_lost": 161,
-        "point_ratio": "1.404",
+        "sets_won": 10,
+        "sets_lost": 3,
+        "set_ratio": "3.333",
+        "points_won": 296,
+        "points_lost": 259,
+        "point_ratio": "1.143",
         "form": [
           "W",
           "W",
-          "W"
+          "W",
+          "L"
         ]
       },
       {
@@ -1735,6 +1736,26 @@
       },
       {
         "rank": 6,
+        "team": "FMV Işık Spor Kulübü U18",
+        "played": 4,
+        "won": 2,
+        "lost": 2,
+        "points": 6,
+        "sets_won": 7,
+        "sets_lost": 8,
+        "set_ratio": "0.875",
+        "points_won": 332,
+        "points_lost": 338,
+        "point_ratio": "0.982",
+        "form": [
+          "L",
+          "L",
+          "W",
+          "W"
+        ]
+      },
+      {
+        "rank": 7,
         "team": "Avcılar Yankı Spor Kulübü U18",
         "played": 5,
         "won": 2,
@@ -1751,25 +1772,6 @@
           "L",
           "L",
           "W",
-          "W"
-        ]
-      },
-      {
-        "rank": 7,
-        "team": "FMV Işık Spor Kulübü U18",
-        "played": 3,
-        "won": 1,
-        "lost": 2,
-        "points": 3,
-        "sets_won": 4,
-        "sets_lost": 7,
-        "set_ratio": "0.571",
-        "points_won": 234,
-        "points_lost": 268,
-        "point_ratio": "0.873",
-        "form": [
-          "L",
-          "L",
           "W"
         ]
       },
@@ -11850,11 +11852,15 @@
       "match_no": "33",
       "home_team": "ES Voleybol U18",
       "away_team": "Yeşilyurt Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-13",
+        "25-18",
+        "25-22"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426952",
@@ -11891,11 +11897,15 @@
       "match_no": "31",
       "home_team": "Eyüpsultan Belediyesi SK U18",
       "away_team": "Galatasaray U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "24-26",
+        "21-25",
+        "23-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426953",
@@ -11932,11 +11942,16 @@
       "match_no": "21",
       "home_team": "FMV Işık Spor Kulübü U18",
       "away_team": "Haliç Akademi SK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-20",
+        "23-25",
+        "25-11",
+        "25-14"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426954",
@@ -13191,9 +13206,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T13:50:08.519560+00:00",
-  "last_success_at": "2026-12-08T13:50:08.519560+00:00",
-  "content_changed_at": "2026-12-08T13:50:08.519560+00:00",
+  "last_attempt_at": "2026-12-08T17:41:48.140131+00:00",
+  "last_success_at": "2026-12-08T17:41:48.140131+00:00",
+  "content_changed_at": "2026-12-08T17:41:48.140131+00:00",
   "volleybox_synced_matches": 239,
-  "volleybox_sync_updated_at": "2026-12-08T16:58:20.989934"
+  "volleybox_sync_updated_at": "2026-12-08T20:50:39.038813"
 }

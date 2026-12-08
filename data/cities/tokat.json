@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:50:29.548650",
+  "updated_at": "2026-12-08T20:42:02.302131",
   "city": "Tokat",
   "slug": "tokat",
   "title": "TVF Tokat Genç & Yıldız Kızlar Süper Lig",
@@ -508,18 +508,18 @@
         "guest_name": "Tokat Özel Şehir Koleji Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-15",
-        "vb_time": "17:30",
+        "vb_date": "2026-12-11",
+        "vb_time": "19:00",
         "vb_hall": "Tokat Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-15",
-          "vb_time": "17:30",
+          "vb_date": "2026-12-11",
+          "vb_time": "19:00",
           "vb_hall": "Tokat Merkez Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-11 / VB: 2026-12-15) | Saat Değişti (TVF: 19:00 / VB: 17:30)"
+          "details": null
         }
       }
     },
@@ -606,9 +606,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T13:50:29.551130+00:00",
-  "last_success_at": "2026-12-08T13:50:29.551130+00:00",
-  "content_changed_at": "2026-12-08T13:50:29.551130+00:00",
+  "last_attempt_at": "2026-12-08T17:42:02.318878+00:00",
+  "last_success_at": "2026-12-08T17:42:02.318878+00:00",
+  "content_changed_at": "2026-12-08T17:42:02.318878+00:00",
   "volleybox_synced_matches": 12,
-  "volleybox_sync_updated_at": "2026-12-08T16:59:21.819638"
+  "volleybox_sync_updated_at": "2026-12-08T20:51:40.249892"
 }

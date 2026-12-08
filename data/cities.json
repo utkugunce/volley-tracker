@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-08T16:50:47.117624+03:00",
+  "updated_at": "2026-12-08T20:42:13.718762+03:00",
   "total_cities": 81,
   "active_cities": 46,
-  "total_matches": 2812,
+  "total_matches": 2817,
   "cities": [
     {
       "ilid": "1",
@@ -161,7 +161,7 @@
       "url": "https://bursa.voleyboliltemsilciligi.com/PuanDurumu",
       "status": "Aktif (124 Maç Mevcut)",
       "matches_count": 124,
-      "standings_count": 28,
+      "standings_count": 29,
       "data_file": "data/cities/bursa.json"
     },
     {
@@ -259,8 +259,8 @@
       "name": "Eskişehir",
       "slug": "eskisehir",
       "url": "https://eskisehir.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (94 Maç Mevcut)",
-      "matches_count": 94,
+      "status": "Aktif (96 Maç Mevcut)",
+      "matches_count": 96,
       "standings_count": 14,
       "data_file": "data/cities/eskisehir.json"
     },
@@ -679,8 +679,8 @@
       "name": "Aksaray",
       "slug": "aksaray",
       "url": "https://aksaray.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (51 Maç Mevcut)",
-      "matches_count": 51,
+      "status": "Aktif (54 Maç Mevcut)",
+      "matches_count": 54,
       "standings_count": 1,
       "data_file": "data/cities/aksaray.json"
     },
