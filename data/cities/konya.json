@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:16:19.684107",
+  "updated_at": "2026-12-09T12:24:37.447209",
   "city": "Konya",
   "slug": "konya",
   "title": "TVF Konya Genç & Yıldız Kızlar Süper Lig",
@@ -2603,8 +2603,8 @@
         "url": "https://women.volleybox.net/tr/eregli-sumer-sk-u18-selcuklu-belediyespor-kulubu-u18-c426970",
         "host_name": "Ereğli Sümer SK U18",
         "guest_name": "Selçuklu Belediyespor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-08",
         "vb_time": "19:00",
         "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
@@ -2621,7 +2621,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T18:16:19.705997+00:00",
-  "last_success_at": "2026-12-08T18:16:19.705997+00:00",
-  "content_changed_at": "2026-12-08T18:16:19.705997+00:00"
+  "last_attempt_at": "2026-12-09T09:24:37.475866+00:00",
+  "last_success_at": "2026-12-09T09:24:37.475866+00:00",
+  "content_changed_at": "2026-12-08T18:16:19.705997+00:00",
+  "volleybox_synced_matches": 46,
+  "volleybox_sync_updated_at": "2026-12-09T12:34:17.688530"
 }

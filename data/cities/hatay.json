@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:16:14.781717",
+  "updated_at": "2026-12-09T12:24:33.067239",
   "city": "Hatay",
   "slug": "hatay",
   "title": "TVF Hatay Genç & Yıldız Kızlar Süper Lig",
@@ -240,6 +240,28 @@
       },
       {
         "rank": 2,
+        "team": "Hatay Yıldızlar Spor Kulübü U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Vipark Gençlik Ve Spor U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
         "team": "Defne Lider Akademi Spor Kulübü U18",
         "played": 1,
         "won": 1,
@@ -250,7 +272,7 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 5,
         "team": "Hatay Voleybol Spor Kulübü U18",
         "played": 1,
         "won": 0,
@@ -261,47 +283,25 @@
         "form": []
       },
       {
-        "rank": 4,
-        "team": "İskenderun 12 Dev Adam Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "Hatay Yıldızlar Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 6,
         "team": "İskenderun Tan Spor Kulübü U18",
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       },
       {
         "rank": 7,
-        "team": "Vipark Gençlik Ve Spor U18",
-        "played": 0,
+        "team": "İskenderun 12 Dev Adam Spor Kulübü U18",
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       },
       {
@@ -3283,11 +3283,15 @@
       "match_no": "3",
       "home_team": "İskenderun 12 Dev Adam Spor Kulübü U18",
       "away_team": "Hatay Yıldızlar Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "10-25",
+        "23-25",
+        "17-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428047",
@@ -3324,11 +3328,15 @@
       "match_no": "4",
       "home_team": "Vipark Gençlik Ve Spor U18",
       "away_team": "İskenderun Tan Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-15",
+        "25-23",
+        "25-23"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428046",
@@ -6920,9 +6928,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T18:16:14.858153+00:00",
-  "last_success_at": "2026-12-08T18:16:14.858153+00:00",
-  "content_changed_at": "2026-12-08T18:16:14.858153+00:00",
+  "last_attempt_at": "2026-12-09T09:24:33.129546+00:00",
+  "last_success_at": "2026-12-09T09:24:33.129546+00:00",
+  "content_changed_at": "2026-12-09T09:24:33.129546+00:00",
   "volleybox_synced_matches": 146,
-  "volleybox_sync_updated_at": "2026-12-08T21:25:43.492646"
+  "volleybox_sync_updated_at": "2026-12-09T12:33:36.634105"
 }

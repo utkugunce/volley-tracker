@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:16:18.974412",
+  "updated_at": "2026-12-09T12:24:34.573648",
   "city": "İzmir",
   "slug": "izmir",
   "title": "TVF İzmir Genç & Yıldız Kızlar Süper Lig",
@@ -342,18 +342,18 @@
     "Genç Kızlar Süper Lig - Yarı Final B Grubu": [
       {
         "rank": 1,
-        "team": "Rota Koleji SK U18",
-        "played": 4,
-        "won": 4,
+        "team": "Göztepe SK U18",
+        "played": 5,
+        "won": 5,
         "lost": 0,
-        "points": 12,
-        "sets_won": 12,
+        "points": 15,
+        "sets_won": 15,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
-        "team": "Göztepe SK U18",
+        "team": "Rota Koleji SK U18",
         "played": 4,
         "won": 4,
         "lost": 0,
@@ -398,12 +398,12 @@
       {
         "rank": 6,
         "team": "Monza Spor Kulübü U18",
-        "played": 3,
+        "played": 4,
         "won": 0,
-        "lost": 3,
+        "lost": 4,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 9,
+        "sets_lost": 12,
         "form": []
       },
       {
@@ -4637,11 +4637,15 @@
       "match_no": "14",
       "home_team": "Monza Spor Kulübü U18",
       "away_team": "Göztepe SK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "15-25",
+        "12-25",
+        "9-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421526",
@@ -13327,9 +13331,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T18:16:18.998591+00:00",
-  "last_success_at": "2026-12-08T18:16:18.998591+00:00",
-  "content_changed_at": "2026-12-08T18:16:18.998591+00:00",
+  "last_attempt_at": "2026-12-09T09:24:34.640728+00:00",
+  "last_success_at": "2026-12-09T09:24:34.640728+00:00",
+  "content_changed_at": "2026-12-09T09:24:34.640728+00:00",
   "volleybox_synced_matches": 267,
-  "volleybox_sync_updated_at": "2026-12-08T21:26:00.618677"
+  "volleybox_sync_updated_at": "2026-12-09T12:33:57.811000"
 }

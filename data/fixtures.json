@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:16:17.830707+03:00",
+  "updated_at": "2026-12-09T12:24:33.419914+03:00",
   "city": "İstanbul",
   "slug": "istanbul",
   "title": "TVF İstanbul Genç & Yıldız Ligleri",
@@ -266,16 +266,16 @@
       {
         "rank": 1,
         "team": "VakıfBank U18",
-        "played": 5,
-        "won": 5,
+        "played": 6,
+        "won": 6,
         "lost": 0,
-        "points": 15,
-        "sets_won": 15,
+        "points": 18,
+        "sets_won": 18,
         "sets_lost": 3,
-        "set_ratio": "5.000",
-        "points_won": 435,
-        "points_lost": 323,
-        "point_ratio": "1.347",
+        "set_ratio": "6.000",
+        "points_won": 511,
+        "points_lost": 371,
+        "point_ratio": "1.377",
         "form": [
           "W",
           "W",
@@ -287,22 +287,22 @@
       {
         "rank": 2,
         "team": "İBB Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 5,
-        "lost": 1,
+        "lost": 2,
         "points": 14,
         "sets_won": 15,
-        "sets_lost": 7,
-        "set_ratio": "2.143",
-        "points_won": 502,
-        "points_lost": 466,
-        "point_ratio": "1.077",
+        "sets_lost": 10,
+        "set_ratio": "1.500",
+        "points_won": 550,
+        "points_lost": 542,
+        "point_ratio": "1.015",
         "form": [
-          "W",
           "L",
           "W",
           "W",
-          "W"
+          "W",
+          "L"
         ]
       },
       {
@@ -2048,6 +2048,27 @@
     "Yıldız Kızlar Süper Lig - B Grubu": [
       {
         "rank": 1,
+        "team": "Fenerbahçe U16",
+        "played": 6,
+        "won": 6,
+        "lost": 0,
+        "points": 18,
+        "sets_won": 18,
+        "sets_lost": 3,
+        "set_ratio": "6.000",
+        "points_won": 512,
+        "points_lost": 354,
+        "point_ratio": "1.446",
+        "form": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      {
+        "rank": 2,
         "team": "VakıfBank - B U16",
         "played": 5,
         "won": 5,
@@ -2059,27 +2080,6 @@
         "points_won": 375,
         "points_lost": 184,
         "point_ratio": "2.038",
-        "form": [
-          "W",
-          "W",
-          "W",
-          "W",
-          "W"
-        ]
-      },
-      {
-        "rank": 2,
-        "team": "Fenerbahçe U16",
-        "played": 5,
-        "won": 5,
-        "lost": 0,
-        "points": 15,
-        "sets_won": 15,
-        "sets_lost": 3,
-        "set_ratio": "5.000",
-        "points_won": 437,
-        "points_lost": 308,
-        "point_ratio": "1.419",
         "form": [
           "W",
           "W",
@@ -2173,22 +2173,22 @@
       {
         "rank": 7,
         "team": "Sarıyer Belediyesi Spor Kulübü U16",
-        "played": 5,
+        "played": 6,
         "won": 2,
-        "lost": 3,
+        "lost": 4,
         "points": 6,
         "sets_won": 7,
-        "sets_lost": 9,
-        "set_ratio": "0.778",
-        "points_won": 296,
-        "points_lost": 354,
-        "point_ratio": "0.836",
+        "sets_lost": 12,
+        "set_ratio": "0.583",
+        "points_won": 342,
+        "points_lost": 429,
+        "point_ratio": "0.797",
         "form": [
+          "L",
+          "L",
+          "L",
           "W",
-          "L",
-          "L",
-          "L",
-          "W"
+          "L"
         ]
       },
       {
@@ -12033,11 +12033,15 @@
       "match_no": "32",
       "home_team": "İBB Spor Kulübü U18",
       "away_team": "VakıfBank U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "24-26",
+        "12-25",
+        "12-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426950",
@@ -12074,11 +12078,15 @@
       "match_no": "25",
       "home_team": "Sarıyer Belediyesi Spor Kulübü U16",
       "away_team": "Fenerbahçe U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "10-25",
+        "13-25",
+        "23-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426951",
@@ -13210,9 +13218,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T18:16:18.108116+00:00",
-  "last_success_at": "2026-12-08T18:16:18.108116+00:00",
-  "content_changed_at": "2026-12-08T18:16:18.108116+00:00",
+  "last_attempt_at": "2026-12-09T09:24:33.640702+00:00",
+  "last_success_at": "2026-12-09T09:24:33.640702+00:00",
+  "content_changed_at": "2026-12-09T09:24:33.640702+00:00",
   "volleybox_synced_matches": 239,
-  "volleybox_sync_updated_at": "2026-12-08T21:25:02.979714"
+  "volleybox_sync_updated_at": "2026-12-09T12:32:57.818147"
 }

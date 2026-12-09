@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:16:28.531943",
+  "updated_at": "2026-12-09T12:24:45.550401",
   "city": "Tekirdağ",
   "slug": "tekirdag",
   "title": "TVF Tekirdağ Genç & Yıldız Kızlar Süper Lig",
@@ -22,7 +22,6 @@
     "halls": [
       "Tümü",
       "Atatürk Ss",
-      "Açıklanacak",
       "Beyza Adalı Ss",
       "Ergene S.S.",
       "Kapaklı S.S.",
@@ -5479,7 +5478,7 @@
       "city": "Tekirdağ",
       "date": "2026-12-15",
       "time": "20:00",
-      "hall": "Açıklanacak",
+      "hall": "Atatürk Ss",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -5516,9 +5515,9 @@
       }
     },
     {
-      "id": "tekirdag-20261216-114",
+      "id": "tekirdag-20261217-114",
       "city": "Tekirdağ",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "time": "20:00",
       "hall": "İsmet İnönü Ss",
       "category": "Yıldız Kızlar Süper Lig",
@@ -5532,29 +5531,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "425692",
-        "url": "https://women.volleybox.net/tr/tekirdag-voleybol-akademi-spor-kulubu-u16-corlu-gsb-spor-kulubu-u16-c425692",
-        "host_name": "Tekirdağ Voleybol Akademi Spor Kulübü U16",
-        "guest_name": "Çorlu GSB Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-16",
-        "vb_time": "20:00",
-        "vb_hall": "İsmet İnönü Kapalı Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-16",
-          "vb_time": "20:00",
-          "vb_hall": "İsmet İnönü Kapalı Spor Salonu",
-          "details": null
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "tekirdag-20261219-115",
@@ -5803,7 +5780,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T18:16:28.541712+00:00",
-  "last_success_at": "2026-12-08T18:16:28.541712+00:00",
-  "content_changed_at": "2026-12-08T18:16:28.541712+00:00"
+  "last_attempt_at": "2026-12-09T09:24:45.573331+00:00",
+  "last_success_at": "2026-12-09T09:24:45.573331+00:00",
+  "content_changed_at": "2026-12-09T09:24:45.573331+00:00"
 }

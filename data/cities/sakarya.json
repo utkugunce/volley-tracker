@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:16:25.910902",
+  "updated_at": "2026-12-09T12:24:43.517570",
   "city": "Sakarya",
   "slug": "sakarya",
   "title": "TVF Sakarya Genç & Yıldız Kızlar Süper Lig",
@@ -1939,9 +1939,9 @@
       }
     },
     {
-      "id": "sakarya-20261214-037",
+      "id": "sakarya-20261215-037",
       "city": "Sakarya",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "time": "18:30",
       "hall": "Yenikent Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
@@ -1968,14 +1968,14 @@
         "vb_time": "18:30",
         "vb_hall": "Yenikent Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
+          "has_diff": true,
+          "date_diff": true,
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-14",
           "vb_time": "18:30",
           "vb_hall": "Yenikent Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-15 / VB: 2026-12-14)"
         }
       }
     },
@@ -3254,7 +3254,7 @@
       "id": "sakarya-20261217-069",
       "city": "Sakarya",
       "date": "2026-12-17",
-      "time": "16:00",
+      "time": "18:30",
       "hall": "Karasu Atatürk Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -3280,14 +3280,14 @@
         "vb_time": "16:00",
         "vb_hall": "Karasu Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-17",
           "vb_time": "16:00",
           "vb_hall": "Karasu Atatürk Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 18:30 / VB: 16:00)"
         }
       }
     },
@@ -4399,7 +4399,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-08T18:16:25.915525+00:00",
-  "last_success_at": "2026-12-08T18:16:25.915525+00:00",
-  "content_changed_at": "2026-12-08T18:16:25.915525+00:00"
+  "last_attempt_at": "2026-12-09T09:24:43.543741+00:00",
+  "last_success_at": "2026-12-09T09:24:43.543741+00:00",
+  "content_changed_at": "2026-12-09T09:24:43.543741+00:00",
+  "volleybox_synced_matches": 96,
+  "volleybox_sync_updated_at": "2026-12-09T12:34:25.844267"
 }
