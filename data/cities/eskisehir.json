@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:24:31.072517",
+  "updated_at": "2026-12-09T23:46:26.070618",
   "city": "Eskişehir",
   "slug": "eskisehir",
   "title": "TVF Eskişehir Genç & Yıldız Kızlar Süper Lig",
@@ -170,34 +170,34 @@
       {
         "rank": 1,
         "team": "Şehir Koleji Eğitim Kültür SK U18",
-        "played": 2,
-        "won": 2,
+        "played": 3,
+        "won": 3,
         "lost": 0,
-        "points": 6,
-        "sets_won": 6,
+        "points": 9,
+        "sets_won": 9,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
         "team": "Eskişehir DSİ Bentspor U18",
-        "played": 2,
-        "won": 2,
+        "played": 3,
+        "won": 3,
         "lost": 0,
-        "points": 6,
-        "sets_won": 6,
+        "points": 9,
+        "sets_won": 9,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 3,
         "team": "Eskişehir Yıldız Spor Kulübü U18",
-        "played": 3,
+        "played": 4,
         "won": 1,
-        "lost": 2,
+        "lost": 3,
         "points": 3,
         "sets_won": 5,
-        "sets_lost": 8,
+        "sets_lost": 11,
         "form": []
       },
       {
@@ -214,12 +214,12 @@
       {
         "rank": 5,
         "team": "Anadolu Üniversitesi Spor Kulübü U18",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 1,
         "sets_won": 2,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       }
     ],
@@ -1845,11 +1845,15 @@
       "match_no": "7",
       "home_team": "Eskişehir Yıldız Spor Kulübü U18",
       "away_team": "Eskişehir DSİ Bentspor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "7-25",
+        "13-25",
+        "16-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "425663",
@@ -1886,11 +1890,15 @@
       "match_no": "8",
       "home_team": "Anadolu Üniversitesi Spor Kulübü U18",
       "away_team": "Şehir Koleji Eğitim Kültür SK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "5-25",
+        "8-25",
+        "12-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "425662",
@@ -4326,25 +4334,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "419835",
-        "url": "https://women.volleybox.net/tr/eskisehir-yldz-spor-kulubu-u16-beyhan-rfat-ckloglu-anadolu-lisesi-spor-kulubu-u16-c419835",
-        "host_name": "Eskişehir Yıldız Spor Kulübü U16",
-        "guest_name": "Beyhan Rıfat Çıkılıoğlu Anadolu Lisesi Spor Kulübü U16",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-11-09",
-        "vb_time": "20:00",
-        "vb_hall": "Kemal Unakıtan Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-09",
-          "vb_time": "20:00",
-          "vb_hall": "Kemal Unakıtan Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -5058,9 +5059,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-09T09:24:31.115461+00:00",
-  "last_success_at": "2026-12-09T09:24:31.115461+00:00",
-  "content_changed_at": "2026-12-09T09:24:31.115461+00:00",
-  "volleybox_synced_matches": 96,
-  "volleybox_sync_updated_at": "2026-12-09T12:33:30.244498"
+  "last_attempt_at": "2026-12-09T23:46:26.072872+00:00",
+  "last_success_at": "2026-12-09T23:46:26.072872+00:00",
+  "content_changed_at": "2026-12-09T23:46:26.072872+00:00",
+  "volleybox_synced_matches": 95,
+  "volleybox_sync_updated_at": "2026-12-09T23:49:13.958015"
 }

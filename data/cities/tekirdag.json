@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:24:45.550401",
+  "updated_at": "2026-12-09T23:46:56.594157",
   "city": "Tekirdağ",
   "slug": "tekirdag",
   "title": "TVF Tekirdağ Genç & Yıldız Kızlar Süper Lig",
@@ -4805,7 +4805,7 @@
       "id": "tekirdag-20261212-097",
       "city": "Tekirdağ",
       "date": "2026-12-12",
-      "time": "16:00",
+      "time": "13:00",
       "hall": "Çerkezköy S.S",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -5354,7 +5354,7 @@
       "id": "tekirdag-20261212-110",
       "city": "Tekirdağ",
       "date": "2026-12-12",
-      "time": "18:00",
+      "time": "15:00",
       "hall": "Çerkezköy S.S",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -5531,7 +5531,22 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "tekirdag-20261219-115",
@@ -5780,7 +5795,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-09T09:24:45.573331+00:00",
-  "last_success_at": "2026-12-09T09:24:45.573331+00:00",
-  "content_changed_at": "2026-12-09T09:24:45.573331+00:00"
+  "last_attempt_at": "2026-12-09T23:46:56.597889+00:00",
+  "last_success_at": "2026-12-09T23:46:56.597889+00:00",
+  "content_changed_at": "2026-12-09T23:46:56.597889+00:00",
+  "volleybox_synced_matches": 119,
+  "volleybox_sync_updated_at": "2026-12-09T23:49:14.100481"
 }

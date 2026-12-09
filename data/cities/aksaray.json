@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:24:52.833154",
+  "updated_at": "2026-12-09T23:47:08.799464",
   "city": "Aksaray",
   "slug": "aksaray",
   "title": "TVF Aksaray Genç & Yıldız Kızlar Süper Lig",
@@ -54,23 +54,23 @@
       {
         "rank": 3,
         "team": "Aksaray Yıldız Spor Kulübü U18",
-        "played": 12,
-        "won": 8,
+        "played": 13,
+        "won": 9,
         "lost": 4,
-        "points": 24,
-        "sets_won": 25,
+        "points": 27,
+        "sets_won": 28,
         "sets_lost": 13,
         "form": []
       },
       {
         "rank": 4,
         "team": "MBA Aksaray Anka Spor Kulübü - B U18",
-        "played": 12,
+        "played": 13,
         "won": 8,
-        "lost": 4,
+        "lost": 5,
         "points": 24,
         "sets_won": 24,
-        "sets_lost": 13,
+        "sets_lost": 16,
         "form": []
       },
       {
@@ -2484,11 +2484,15 @@
       "match_no": "50",
       "home_team": "Aksaray Yıldız Spor Kulübü U18",
       "away_team": "MBA Aksaray Anka Spor Kulübü - B U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-18",
+        "25-16",
+        "25-19"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426811",
@@ -2677,9 +2681,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-09T09:24:52.847679+00:00",
-  "last_success_at": "2026-12-09T09:24:52.847679+00:00",
-  "content_changed_at": "2026-12-09T09:24:52.847679+00:00",
+  "last_attempt_at": "2026-12-09T23:47:08.800860+00:00",
+  "last_success_at": "2026-12-09T23:47:08.800860+00:00",
+  "content_changed_at": "2026-12-09T23:47:08.800860+00:00",
   "volleybox_synced_matches": 54,
-  "volleybox_sync_updated_at": "2026-12-09T12:33:00.040382"
+  "volleybox_sync_updated_at": "2026-12-09T23:49:14.381017"
 }

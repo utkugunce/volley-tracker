@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09T12:24:28.135645",
+  "updated_at": "2026-12-09T23:46:22.237104",
   "city": "Mersin",
   "slug": "mersin",
   "title": "TVF Mersin Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 30,
+  "total_matches": 32,
   "source": "https://mersin.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -127,7 +127,18 @@
       },
       {
         "rank": 2,
-        "team": "Mezitli Belediyesi Gençlik ve Spor Kulübü U18",
+        "team": "Mersin İhtisas Spor Kulübü U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Yenişehir Gençlerbirliği Spor Kulübü U18",
         "played": 1,
         "won": 0,
         "lost": 1,
@@ -137,25 +148,14 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "Mersin İhtisas Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 4,
-        "team": "Yenişehir Gençlerbirliği Spor Kulübü U18",
-        "played": 0,
+        "team": "Mezitli Belediyesi Gençlik ve Spor Kulübü U18",
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       }
     ]
@@ -1488,11 +1488,15 @@
       "match_no": "2",
       "home_team": "Mersin İhtisas Spor Kulübü U18",
       "away_team": "Yenişehir Gençlerbirliği Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-17",
+        "25-18",
+        "25-18"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426978",
@@ -1515,11 +1519,79 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "mersin-20261214-031",
+      "city": "Mersin",
+      "date": "2026-12-14",
+      "time": "17:00",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "3",
+      "home_team": "Mezitli Belediyesi Gençlik ve Spor Kulübü U18",
+      "away_team": "Mersin İhtisas Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261215-032",
+      "city": "Mersin",
+      "date": "2026-12-15",
+      "time": "17:00",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "4",
+      "home_team": "Yenişehir Gençlerbirliği Spor Kulübü U18",
+      "away_team": "MEV Toros Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-09T09:24:28.153986+00:00",
-  "last_success_at": "2026-12-09T09:24:28.153986+00:00",
-  "content_changed_at": "2026-12-09T09:24:28.153986+00:00",
+  "last_attempt_at": "2026-12-09T23:46:22.237993+00:00",
+  "last_success_at": "2026-12-09T23:46:22.237993+00:00",
+  "content_changed_at": "2026-12-09T23:46:22.237993+00:00",
   "volleybox_synced_matches": 30,
-  "volleybox_sync_updated_at": "2026-12-09T12:34:21.464420"
+  "volleybox_sync_updated_at": "2026-12-09T23:49:14.263428"
 }

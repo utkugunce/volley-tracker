@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:24:35.027074",
+  "updated_at": "2026-12-09T23:46:33.761049",
   "city": "Kayseri",
   "slug": "kayseri",
   "title": "TVF Kayseri Genç & Yıldız Kızlar Süper Lig",
@@ -434,17 +434,28 @@
       {
         "rank": 1,
         "team": "Evola Spor Kulübü U16",
-        "played": 2,
-        "won": 2,
+        "played": 3,
+        "won": 3,
         "lost": 0,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 1,
+        "points": 9,
+        "sets_won": 9,
+        "sets_lost": 2,
         "form": []
       },
       {
         "rank": 2,
         "team": "İzzet Öksüzkaya Orta Okulu Gençlik ve Spor Kulübü U16",
+        "played": 2,
+        "won": 1,
+        "lost": 1,
+        "points": 3,
+        "sets_won": 4,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "KVK Voleybol Kulübü - B U16",
         "played": 1,
         "won": 0,
         "lost": 1,
@@ -454,25 +465,14 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "Tomarza Belediye Spor Kulübü U16",
-        "played": 1,
-        "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
-        "form": []
-      },
-      {
         "rank": 4,
-        "team": "KVK Voleybol Kulübü - B U16",
-        "played": 0,
+        "team": "Tomarza Belediye Spor Kulübü U16",
+        "played": 2,
         "won": 0,
-        "lost": 0,
+        "lost": 2,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 6,
         "form": []
       }
     ]
@@ -3559,11 +3559,15 @@
       "match_no": "3",
       "home_team": "İzzet Öksüzkaya Orta Okulu Gençlik ve Spor Kulübü U16",
       "away_team": "Tomarza Belediye Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-19",
+        "26-24",
+        "25-13"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420023",
@@ -3600,11 +3604,16 @@
       "match_no": "4",
       "home_team": "Evola Spor Kulübü U16",
       "away_team": "KVK Voleybol Kulübü - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-17",
+        "22-25",
+        "25-21",
+        "25-23"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420024",
@@ -3711,9 +3720,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-09T09:24:35.049370+00:00",
-  "last_success_at": "2026-12-09T09:24:35.049370+00:00",
-  "content_changed_at": "2026-12-09T09:24:35.049370+00:00",
+  "last_attempt_at": "2026-12-09T23:46:33.762825+00:00",
+  "last_success_at": "2026-12-09T23:46:33.762825+00:00",
+  "content_changed_at": "2026-12-09T23:46:33.762825+00:00",
   "volleybox_synced_matches": 72,
-  "volleybox_sync_updated_at": "2026-12-09T12:34:00.387976"
+  "volleybox_sync_updated_at": "2026-12-09T23:49:14.397764"
 }

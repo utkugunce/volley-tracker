@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:24:37.339999",
+  "updated_at": "2026-12-09T23:46:41.368453",
   "city": "Manisa",
   "slug": "manisa",
   "title": "TVF Manisa Genç & Yıldız Kızlar Süper Lig",
@@ -105,12 +105,12 @@
       {
         "rank": 1,
         "team": "Turgutlu Belediyespor U18",
-        "played": 9,
-        "won": 9,
+        "played": 10,
+        "won": 10,
         "lost": 0,
-        "points": 26,
-        "sets_won": 27,
-        "sets_lost": 3,
+        "points": 29,
+        "sets_won": 30,
+        "sets_lost": 4,
         "form": []
       },
       {
@@ -127,12 +127,12 @@
       {
         "rank": 3,
         "team": "Yunusemre Belediyespor U18",
-        "played": 9,
+        "played": 10,
         "won": 6,
-        "lost": 3,
+        "lost": 4,
         "points": 18,
-        "sets_won": 18,
-        "sets_lost": 10,
+        "sets_won": 19,
+        "sets_lost": 13,
         "form": []
       },
       {
@@ -2352,11 +2352,16 @@
       "match_no": "30",
       "home_team": "Turgutlu Belediyespor U18",
       "away_team": "Yunusemre Belediyespor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-22",
+        "25-15",
+        "24-26",
+        "25-11"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426974",
@@ -2381,9 +2386,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-09T09:24:37.362142+00:00",
-  "last_success_at": "2026-12-09T09:24:37.362142+00:00",
-  "content_changed_at": "2026-12-09T09:24:37.362142+00:00",
+  "last_attempt_at": "2026-12-09T23:46:41.369695+00:00",
+  "last_success_at": "2026-12-09T23:46:41.369695+00:00",
+  "content_changed_at": "2026-12-09T23:46:41.369695+00:00",
   "volleybox_synced_matches": 49,
-  "volleybox_sync_updated_at": "2026-12-09T12:34:20.844330"
+  "volleybox_sync_updated_at": "2026-12-09T23:49:13.896953"
 }
