@@ -302,6 +302,7 @@ export const TabViewSkeleton: React.FC<{ tab?: string }> = ({ tab = "home" }) =>
   switch (tab) {
     case "standings":
     case "group-status":
+    case "champions":
       return <StandingsTableSkeleton />;
     case "fixtures":
     case "results":

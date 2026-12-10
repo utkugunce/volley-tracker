@@ -72,6 +72,7 @@ export const CITY_TAB_SEGMENTS: ReadonlySet<string> = new Set([
   "grup-durumu",
   "gunun-maclari",
   "puan-durumu",
+  "sampiyonlar",
   "sonuclar",
 ]);
 

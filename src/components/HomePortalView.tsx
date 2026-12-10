@@ -38,7 +38,7 @@ interface HomePortalViewProps {
   favorites: string[];
   onToggleFavorite: (matchId: string) => void;
   onSelectMatch: (match: Match) => void;
-  onNavigateTab: (tab: "results" | "today" | "fixtures" | "standings" | "group-status") => void;
+  onNavigateTab: (tab: "results" | "today" | "fixtures" | "standings" | "group-status" | "champions") => void;
   todayStr: string;
   yesterdayStr: string;
   totalMatchesCount?: number;

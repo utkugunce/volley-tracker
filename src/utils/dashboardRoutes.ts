@@ -1,4 +1,4 @@
-export type AppMainTab = "home" | "results" | "today" | "fixtures" | "standings" | "group-status";
+export type AppMainTab = "home" | "results" | "today" | "fixtures" | "standings" | "group-status" | "champions";
 
 export const getAppRoute = (
   tab: AppMainTab,
@@ -8,6 +8,8 @@ export const getAppRoute = (
   const slug = isCity ? citySlug.toLowerCase() : "";
 
   switch (tab) {
+    case "champions":
+      return slug ? `/sampiyonlar/${slug}` : "/sampiyonlar";
     case "group-status":
       return slug ? `/grup-durumu/${slug}` : "/grup-durumu";
     case "standings":
@@ -37,6 +39,9 @@ export const parseAppRoute = (
   const second = parts[1]?.toLowerCase();
 
   // Pattern 1: /grup-durumu/[city]
+  if (first === "sampiyonlar") {
+    return { tab: "champions", city: second || "all" };
+  }
   if (first === "grup-durumu") {
     return { tab: "group-status", city: second || "all" };
   }
@@ -54,6 +59,9 @@ export const parseAppRoute = (
   }
 
   // Pattern 2: /[city]/grup-durumu
+  if (second === "sampiyonlar") {
+    return { tab: "champions", city: first };
+  }
   if (second === "grup-durumu") {
     return { tab: "group-status", city: first };
   }

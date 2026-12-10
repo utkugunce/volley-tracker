@@ -25,8 +25,8 @@ interface HeaderProps {
   showOnlyFavorites?: boolean;
   onToggleFavoritesOnly?: () => void;
   /** "calendar": /takvim sayfası (ayrı rota; sekme düğmesi yerine bağlantıdır). */
-  activeTab: "home" | "results" | "today" | "fixtures" | "standings" | "group-status" | "calendar";
-  onSelectTab: (tab: "home" | "results" | "today" | "fixtures" | "standings" | "group-status") => void;
+  activeTab: "home" | "results" | "today" | "fixtures" | "standings" | "group-status" | "champions" | "calendar";
+  onSelectTab: (tab: "home" | "results" | "today" | "fixtures" | "standings" | "group-status" | "champions") => void;
   isLoading?: boolean;
   onRefresh?: () => void;
   onOpenSearch?: () => void;
@@ -211,6 +211,18 @@ export const Header: React.FC<HeaderProps> = ({
           }`}
         >
           <span>{t("nav.groupStatus")}</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => onSelectTab("champions")}
+          className={`flex sm:flex-1 sm:justify-center items-center gap-1.5 py-2.5 px-2.5 sm:px-3.5 text-[11px] sm:text-xs font-bold uppercase tracking-wider border-b-2 transition-colors cursor-pointer whitespace-nowrap duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+            activeTab === "champions"
+              ? "border-primary text-white"
+              : "border-transparent text-ink-2 hover:text-white"
+          }`}
+        >
+          <span>{t("nav.champions")}</span>
         </button>
 
       </nav>

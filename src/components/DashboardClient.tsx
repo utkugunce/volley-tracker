@@ -34,6 +34,10 @@ const GroupStatusView = dynamic(
   () => import("@/components/GroupStatusView").then((mod) => mod.GroupStatusView),
   { loading: TabViewLoading }
 );
+const ChampionsView = dynamic(
+  () => import("@/components/ChampionsView").then((mod) => mod.ChampionsView),
+  { loading: TabViewLoading }
+);
 const MobileMatchDrawer = dynamic(
   () => import("@/components/MobileMatchDrawer").then((mod) => mod.MobileMatchDrawer),
   { loading: TabViewLoading }
@@ -225,7 +229,7 @@ export const DashboardClient: React.FC<DashboardClientProps> = ({
           />
         }
         rightSidebar={
-          activeMainTab === "standings" || activeMainTab === "group-status" || !selectedMatch ? undefined : (
+          activeMainTab === "standings" || activeMainTab === "group-status" || activeMainTab === "champions" || !selectedMatch ? undefined : (
             <MatchInspectorPanel
               match={selectedMatch}
               allMatches={data?.matches || []}
@@ -349,6 +353,14 @@ export const DashboardClient: React.FC<DashboardClientProps> = ({
             favorites={favorites}
             onToggleFavorite={toggleFavorite}
           />
+        ) : activeMainTab === "champions" ? (
+          /* ==================== ŞAMPİYONLAR SEKMESİ ==================== */
+          <div>
+            <ChampionsView
+              selectedCity={currentCitySlug}
+              onSelectCity={handleSelectCity}
+            />
+          </div>
         ) : (
           /* ==================== GRUP DURUMU SEKMESİ (VOLLEYBOX) ==================== */
           <div>

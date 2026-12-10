@@ -114,6 +114,7 @@ export const CITY_TAB_SEGMENTS: ReadonlySet<string> = new Set([
   "grup-durumu",
   "gunun-maclari",
   "puan-durumu",
+  "sampiyonlar",
   "sonuclar",
 ]);
 
@@ -135,6 +136,7 @@ export const STATIC_ROOT_SEGMENTS: ReadonlySet<string> = new Set([
   "panel",
   "puan-durumu",
   "rehber",
+  "sampiyonlar",
   "sonuclar",
   "takvim",
 ]);
