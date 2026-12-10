@@ -620,6 +620,14 @@ export function mapGroupToVolleyboxRound(
     return `regular season - ${vbOrdinal(Number(weekMatch[1]))} round`;
   }
 
+  if (/(?:[çc]eyrek\s*final|quarter[\s-]*final|[çc]\.\s*final)/.test(grpLower)) {
+    const letterMatch = grpLower.match(/\b([a-e])\b(?:\s*grub[uı]?)?$/) || grpLower.match(/\b([a-e])\s+grub/);
+    if (letterMatch) return `Quarter Final - Group ${letterMatch[1].toUpperCase()}`;
+    const numMatch = grpLower.match(/\b(\d+)\s*\.?\s*(?:grup)?/);
+    if (numMatch) return `Quarter Final - Group ${numMatch[1]}`;
+    return "Quarter Final";
+  }
+
   if (/\b(?:yar[ıi]\s*final|semi[\s-]*final)\b/.test(grpLower)) {
     const cityLower = trLower(city || "");
     if (cityLower.includes("bursa") && catLower.includes("yıldız")) {

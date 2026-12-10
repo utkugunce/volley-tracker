@@ -2,6 +2,11 @@ import pytest
 from scripts.scrape_all_provinces import extract_group_name
 
 
+def test_extract_group_name_ceyrek_final():
+    assert extract_group_name("Genç Kızlar Süper Ligi Çeyrek Final") == "Çeyrek Final"
+    assert extract_group_name("Genç Kızlar Süper Ligi Çeyrek Final A Grubu") == "Çeyrek Final A Grubu"
+
+
 def test_extract_group_name_yari_final():
     assert extract_group_name("Süper Lig Genç Kız - Y.Final-B Gr") == "Yarı Final B Grubu"
     assert extract_group_name("Süper Lig Yıldız Kızlar - Y.Final-A Gr") == "Yarı Final A Grubu"

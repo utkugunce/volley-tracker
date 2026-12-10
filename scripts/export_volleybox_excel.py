@@ -203,6 +203,16 @@ def map_group_to_volleybox_round(
         week_num = int(m_week.group(1))
         return f"regular season - {_vb_ordinal(week_num)} round"
 
+    # 2a. Çeyrek Final
+    if re.search(r"(?:[çc]eyrek\s*final|quarter[\s\-]*final|[çc]\.\s*final)", grp_lower):
+        m_letter = re.search(r"\b([a-e])\b(?:\s*grub[uı]?)?$", grp_lower) or re.search(r"\b([a-e])\s+grub", grp_lower)
+        if m_letter:
+            return f"Quarter Final - Group {m_letter.group(1).upper()}"
+        m_num = re.search(r"\b(\d+)\s*\.?\s*(?:grup)?", grp_lower)
+        if m_num:
+            return f"Quarter Final - Group {m_num.group(1)}"
+        return "Quarter Final"
+
     # 2. Yarı Final
     if re.search(r"\b(?:yar[ıi]\s*final|semi[\s\-]*final)\b", grp_lower):
         city_lower = (city or "").replace("İ", "i").replace("I", "ı").lower()

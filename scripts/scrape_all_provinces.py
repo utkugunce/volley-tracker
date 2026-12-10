@@ -138,16 +138,29 @@ def extract_group_name(c_text: str) -> str:
     cleaned = re.sub(r"^(?:Voleybol\s+)?(?:İl\s+)?Birinciliği\s*", "", cleaned, flags=re.I).strip()
     cleaned = re.sub(r"^[A-Za-zÇĞİÖŞÜçğiöşü\s]+İl\s+Birinciliği\s*", "", cleaned, flags=re.I).strip()
     cleaned = re.sub(r"^[-–—\s]+", "", cleaned).strip()
-    is_yari_final = (
+    is_ceyrek_final = (
+        bool(re.search(r"[çc]eyrek\s*final|quarter[\s-]*final|[çc]\.\s*final", c_text, flags=re.I)) or
+        bool(re.search(r"[çc]eyrek\s*final|quarter[\s-]*final|[çc]\.\s*final", cleaned, flags=re.I))
+    )
+    is_yari_final = not is_ceyrek_final and (
         bool(re.search(r"y(?:ar[ıi]n?|\.)\s*final|y-final", c_text, flags=re.I)) or
         bool(re.search(r"y(?:ar[ıi]n?|\.)\s*final|y-final", cleaned, flags=re.I))
     )
-    is_final = not is_yari_final and (
+    is_final = not is_ceyrek_final and not is_yari_final and (
         bool(re.search(r"\bfinal\b", c_text, flags=re.I)) or
         bool(re.search(r"\bfinal\b", cleaned, flags=re.I))
     )
     is_klasman = bool(re.search(r"klasman", c_text, flags=re.I)) or bool(re.search(r"klasman", cleaned, flags=re.I))
     is_second_round = bool(re.search(r"(?:2\.\s*tur|2nd\s*round|ikinci\s*tur)", c_text, flags=re.I))
+
+    if is_ceyrek_final:
+        m = re.search(r"\b([A-Za-zÇĞİÖŞÜçğiöşü])\s*(?:Gr\.?|Grubu?|Gurubu)?$", cleaned, flags=re.I)
+        if m:
+            return f"Çeyrek Final {m.group(1).upper()} Grubu"
+        m_num = re.search(r"\b(\d+)\.?\s*(?:Grup|Gr\.?)?$", cleaned, flags=re.I)
+        if m_num:
+            return f"Çeyrek Final {m_num.group(1)}. Grup"
+        return "Çeyrek Final"
 
     if is_second_round and not is_yari_final and not is_final:
         m = re.search(r"\b([A-Za-zÇĞİÖŞÜçğiöşü])\s*(?:Gr\.?|Grubu?|Gurubu)?$", cleaned, flags=re.I)

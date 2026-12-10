@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:20:19.119020",
+  "updated_at": "2026-12-10T12:09:25.041837",
   "city": "Hatay",
   "slug": "hatay",
   "title": "TVF Hatay Genç & Yıldız Kızlar Süper Lig",
@@ -226,7 +226,7 @@
         "form": []
       }
     ],
-    "Genç Kızlar Süper Lig - Final Grubu": [
+    "Genç Kızlar Süper Lig - Çeyrek Final": [
       {
         "rank": 1,
         "team": "Antakya Güneş Spor Kulübü U18",
@@ -3187,7 +3187,7 @@
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
-      "group": "Final Grubu",
+      "group": "Çeyrek Final",
       "match_no": "1",
       "home_team": "Antakya Güneş Spor Kulübü U18",
       "away_team": "Yükseliş Akademi Spor Kulübü U18",
@@ -3233,7 +3233,7 @@
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
-      "group": "Final Grubu",
+      "group": "Çeyrek Final",
       "match_no": "2",
       "home_team": "Hatay Voleybol Spor Kulübü U18",
       "away_team": "Defne Lider Akademi Spor Kulübü U18",
@@ -3279,7 +3279,7 @@
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
-      "group": "Final Grubu",
+      "group": "Çeyrek Final",
       "match_no": "3",
       "home_team": "İskenderun 12 Dev Adam Spor Kulübü U18",
       "away_team": "Hatay Yıldızlar Spor Kulübü U18",
@@ -3324,7 +3324,7 @@
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
-      "group": "Final Grubu",
+      "group": "Çeyrek Final",
       "match_no": "4",
       "home_team": "Vipark Gençlik Ve Spor U18",
       "away_team": "İskenderun Tan Spor Kulübü U18",
@@ -3369,7 +3369,7 @@
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
-      "group": "Final Grubu",
+      "group": "Çeyrek Final",
       "match_no": "5",
       "home_team": "Antakya Güneş Spor Kulübü U18",
       "away_team": "Defne Lider Akademi Spor Kulübü U18",
@@ -3410,7 +3410,7 @@
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
-      "group": "Final Grubu",
+      "group": "Çeyrek Final",
       "match_no": "6",
       "home_team": "Vipark Gençlik Ve Spor U18",
       "away_team": "Hatay Yıldızlar Spor Kulübü U18",
@@ -3418,22 +3418,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "hatay-20261229-062",
@@ -6962,9 +6947,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-10T08:20:19.139006+00:00",
-  "last_success_at": "2026-12-10T08:20:19.139006+00:00",
-  "content_changed_at": "2026-12-10T08:20:19.139006+00:00",
-  "volleybox_synced_matches": 146,
-  "volleybox_sync_updated_at": "2026-12-10T11:25:05.339214"
+  "last_attempt_at": "2026-12-10T09:09:25.051473+00:00",
+  "last_success_at": "2026-12-10T09:09:25.051473+00:00",
+  "content_changed_at": "2026-12-10T09:09:25.051473+00:00"
 }

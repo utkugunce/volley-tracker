@@ -16,6 +16,8 @@ def test_map_group_to_volleybox_round():
     assert exp.map_group_to_volleybox_round("Samandağ D Grb.", is_single_group=False) == "Group D"
     assert exp.map_group_to_volleybox_round("Erzin G Grb.", is_single_group=False) == "Group G"
     assert exp.map_group_to_volleybox_round("3. Grup", is_single_group=False) == "Group 3"
+    assert exp.map_group_to_volleybox_round("Çeyrek Final") == "Quarter Final"
+    assert exp.map_group_to_volleybox_round("Çeyrek Final A Grubu") == "Quarter Final - Group A"
     assert exp.map_group_to_volleybox_round("Yarı Final A Grubu") == "Semi Final - Group A"
     assert exp.map_group_to_volleybox_round("Yarı Final F Grubu", category="Yıldız Kızlar Süper Lig", city="Bursa") == "Semi Final - Group A"
     assert exp.map_group_to_volleybox_round("Yarı Final G Grubu", category="Yıldız Kızlar Süper Lig", city="Bursa") == "Semi Final - Group B"

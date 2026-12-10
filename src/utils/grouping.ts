@@ -22,6 +22,20 @@ export function formatGroupName(rawGroup?: string, city?: string): string {
     return "Tek Grup";
   }
 
+  // Çeyrek Final Kontrolü
+  const isCeyrekFinal = /[çc]eyrek\s*final|quarter[\s-]*final|[çc]\.\s*final/i.test(g);
+  if (isCeyrekFinal) {
+    const letterMatch = g.match(/(?<!\p{L})([A-Za-zÇĞİÖŞÜçğiöşü])(?:\s*(?:Gr\.?|Grubu?|Gurubu|Grb\.?))?$/iu);
+    if (letterMatch) {
+      return `Çeyrek Final ${letterMatch[1].toLocaleUpperCase("tr-TR")} Grubu`;
+    }
+    const numMatch = g.match(/\b(\d+)\.?\s*(?:Gr\.?|Grup)?$/i);
+    if (numMatch) {
+      return `Çeyrek Final ${numMatch[1]}. Grup`;
+    }
+    return "Çeyrek Final";
+  }
+
   // Yarı Final / Y.Final Kontrolü (örn: "Y.Final-B Gr", "Yarı Final - B Grubu", "Yarı Final B Grubu", "Y.Final B", "Yarın Final (F)")
   const isYariFinal = /y(?:ar[ıi]n?|\.)\s*final/i.test(g) || /y-final/i.test(g);
   if (isYariFinal) {
@@ -42,7 +56,7 @@ export function formatGroupName(rawGroup?: string, city?: string): string {
   }
 
   // Final Kontrolü: "Final - A Grubu", "Final A Grubu", "Final Etabı"
-  const isFinal = !isYariFinal && /\bfinal\b/i.test(g);
+  const isFinal = !isCeyrekFinal && !isYariFinal && /\bfinal\b/i.test(g);
   if (isFinal) {
     if (/final\s*etab[ıi]/i.test(g)) return "Final Etabı";
     if (/final\s*grubu?/i.test(g) && !/(?<!\p{L})[A-Za-zÇĞİÖŞÜçğiöşü]\s*Gr/iu.test(g)) return "Final Grubu";
