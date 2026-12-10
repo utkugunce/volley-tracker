@@ -4476,7 +4476,7 @@
     {
       "internal_name": "Niğde Gençlik ve Spor İl Müdürlüğü Spor Kulübü",
       "internal_category": "Yıldız Kızlar Süper Lig",
-      "matched_as": "Niğde Gençlik Spor Kulübü - A U16",
+      "matched_as": "Niğde Gençlik Spor Kulübü U16",
       "volleybox_url": "https://women.volleybox.net/nigde-genclik-spor-kulubu-a-u16-t48709",
       "age_category": "U16",
       "confidence": "verified",
@@ -4486,12 +4486,14 @@
       "logo_url": "https://volleybox.net/media/upload/teams/big_1789717913Fi5yy.png",
       "city": "Niğde",
       "city_slug": "nigde",
-      "aliases": []
+      "aliases": [
+        "Niğde Gençlik Spor Kulübü - A U16"
+      ]
     },
     {
       "internal_name": "Niğde Gençlik Spor Kulübü",
       "internal_category": "Yıldız Kızlar Süper Lig",
-      "matched_as": "Niğde Gençlik Spor Kulübü - A U16",
+      "matched_as": "Niğde Gençlik Spor Kulübü U16",
       "volleybox_url": "https://women.volleybox.net/nigde-genclik-spor-kulubu-a-u16-t48709",
       "age_category": "U16",
       "confidence": "verified",
@@ -4501,12 +4503,14 @@
       "logo_url": "https://volleybox.net/media/upload/teams/big_177462102435fxL.png",
       "city": "Niğde",
       "city_slug": "nigde",
-      "aliases": []
+      "aliases": [
+        "Niğde Gençlik Spor Kulübü - A U16"
+      ]
     },
     {
       "internal_name": "Niğde Gençlik",
       "internal_category": "Yıldız Kızlar Süper Lig",
-      "matched_as": "Niğde Gençlik Spor Kulübü - A U16",
+      "matched_as": "Niğde Gençlik Spor Kulübü U16",
       "volleybox_url": "https://women.volleybox.net/nigde-genclik-spor-kulubu-a-u16-t48709",
       "age_category": "U16",
       "confidence": "verified",
@@ -4516,7 +4520,9 @@
       "logo_url": "https://volleybox.net/media/upload/teams/big_177462102435fxL.png",
       "city": "Niğde",
       "city_slug": "nigde",
-      "aliases": []
+      "aliases": [
+        "Niğde Gençlik Spor Kulübü - A U16"
+      ]
     },
     {
       "internal_name": "Odtü Gv Niğde Okulları Spor Kulübü",
@@ -4547,7 +4553,7 @@
     {
       "internal_name": "Niğde Gençlik Ve Spor İl Müdürlüğü Spor Kulübü",
       "internal_category": "Yıldız Kızlar Süper Lig",
-      "matched_as": "Niğde Gençlik Spor Kulübü - A U16",
+      "matched_as": "Niğde Gençlik Spor Kulübü U16",
       "volleybox_url": "https://women.volleybox.net/nigde-genclik-spor-kulubu-a-u16-t48709",
       "age_category": "U16",
       "confidence": "verified",
@@ -4557,7 +4563,9 @@
       "logo_url": "https://volleybox.net/media/upload/teams/big_1789717913Fi5yy.png",
       "city": "Niğde",
       "city_slug": "nigde",
-      "aliases": []
+      "aliases": [
+        "Niğde Gençlik Spor Kulübü - A U16"
+      ]
     },
     {
       "internal_name": "Niğde Sev Spor Kulübü",
@@ -29898,6 +29906,77 @@
         "Çankırı Zirve Spor Kulübü - B U16"
       ],
       "verified_at": "2026-12-08"
+    },
+    {
+      "internal_name": "Bor Belediyespor U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Niğde",
+      "city_slug": "nigde",
+      "matched_as": "Bor Belediyespor U16",
+      "volleybox_url": "https://women.volleybox.net/bor-belediyespor-u16-t48236",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Bor Belediyespor U16"
+      ],
+      "verified_at": "2026-12-10"
+    },
+    {
+      "internal_name": "Nahita Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Niğde",
+      "city_slug": "nigde",
+      "matched_as": "Nahita Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/nahita-spor-kulubu-u16-t48710",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Nahita Spor Kulübü U16"
+      ],
+      "verified_at": "2026-12-10"
+    },
+    {
+      "internal_name": "Niğde Gençlik Spor Kulübü - A U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Niğde",
+      "city_slug": "nigde",
+      "matched_as": "Niğde Gençlik Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/nigde-genclik-spor-kulubu-a-u16-t48709",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Niğde Gençlik Spor Kulübü - A U16",
+        "Niğde Gençlik Spor Kulübü U16"
+      ],
+      "verified_at": "2026-12-10"
+    },
+    {
+      "internal_name": "Niğde Sev Voleybol Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Niğde",
+      "city_slug": "nigde",
+      "matched_as": "Niğde Sev Voleybol Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/nigde-sev-voleybol-kulubu-u16-t48711",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Niğde Sev Voleybol Kulübü U16"
+      ],
+      "verified_at": "2026-12-10"
+    },
+    {
+      "internal_name": "Niğde Volley Akademi Spor Kulübü U16",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Niğde",
+      "city_slug": "nigde",
+      "matched_as": "Niğde Volley Akademi Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/nigde-volley-akademi-spor-kulubu-u16-t54401",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "Niğde Volley Akademi Spor Kulübü U16"
+      ],
+      "verified_at": "2026-12-10"
     }
   ],
   "leagues": [
