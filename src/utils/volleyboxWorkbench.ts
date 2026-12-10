@@ -628,6 +628,12 @@ export function mapGroupToVolleyboxRound(
         return bursaLetterMatch[1] === "f" ? "Semi Final - Group A" : "Semi Final - Group B";
       }
     }
+    if (cityLower.includes("bursa") && (catLower.includes("genç") || catLower.includes("genc"))) {
+      const bursaLetterMatch = grpLower.match(/\b([ef])\b(?:\s*grub[uı]?)?$/) || grpLower.match(/\b([ef])\s+grub/);
+      if (bursaLetterMatch) {
+        return bursaLetterMatch[1] === "e" ? "Semi Final - Group A" : "Semi Final - Group B";
+      }
+    }
     const letterMatch = grpLower.match(/\b([a-e])\b(?:\s*grub[uı]?)?$/) || grpLower.match(/\b([a-e])\s+grub/);
     if (letterMatch) return `Semi Final - Group ${letterMatch[1].toUpperCase()}`;
     const numMatch = grpLower.match(/\b([1-4])\s*\.?\s*(?:grup)?/);

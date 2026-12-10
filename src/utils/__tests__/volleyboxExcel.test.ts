@@ -24,6 +24,8 @@ describe("Volleybox Excel exporter", () => {
     expect(mapGroupToVolleyboxRound("Yarı Final A Grubu", "Genç Kızlar Süper Lig", false)).toBe("Semi Final - Group A");
     expect(mapGroupToVolleyboxRound("Yarı Final F Grubu", "Yıldız Kızlar Süper Lig", false, false, "Bursa")).toBe("Semi Final - Group A");
     expect(mapGroupToVolleyboxRound("Yarı Final G Grubu", "Yıldız Kızlar Süper Lig", false, false, "Bursa")).toBe("Semi Final - Group B");
+    expect(mapGroupToVolleyboxRound("Yarı Final E Grubu", "Genç Kızlar Süper Lig", false, false, "Bursa")).toBe("Semi Final - Group A");
+    expect(mapGroupToVolleyboxRound("Yarı Final F Grubu", "Genç Kızlar Süper Lig", false, false, "Bursa")).toBe("Semi Final - Group B");
     expect(mapGroupToVolleyboxRound("Klasman A Grubu", "Yıldız Kızlar Süper Lig", false)).toBe("Classification - Group A");
     expect(mapGroupToVolleyboxRound("Klasman C Grubu", "Yıldız Kızlar Süper Lig", false)).toBe("Classification - Group C");
     expect(mapGroupToVolleyboxRound("Final", "Genç Kızlar Süper Lig", false)).toBe("final");

@@ -210,6 +210,10 @@ def map_group_to_volleybox_round(
             m_bursa = re.search(r"\b([fg])\b(?:\s*grub[uı]?)?$", grp_lower) or re.search(r"\b([fg])\s+grub", grp_lower)
             if m_bursa:
                 return "Semi Final - Group A" if m_bursa.group(1) == "f" else "Semi Final - Group B"
+        if "bursa" in city_lower and ("genç" in cat_lower or "genc" in cat_lower):
+            m_bursa = re.search(r"\b([ef])\b(?:\s*grub[uı]?)?$", grp_lower) or re.search(r"\b([ef])\s+grub", grp_lower)
+            if m_bursa:
+                return "Semi Final - Group A" if m_bursa.group(1) == "e" else "Semi Final - Group B"
         m_letter = re.search(r"\b([a-e])\b(?:\s*grub[uı]?)?$", grp_lower) or re.search(r"\b([a-e])\s+grub", grp_lower)
         if m_letter:
             return f"Semi Final - Group {m_letter.group(1).upper()}"
