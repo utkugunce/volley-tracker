@@ -1085,6 +1085,8 @@ def scrape_single_city(city_info):
             group_name = extract_group_name(c_text)
             if subdomain == "malatya" and group_name in ("Eleme", "Final Grubu", "Yarı Final Grubu", "3-4 Lük Maçı"):
                 continue
+            if subdomain == "ordu" and group_name == "İl Finali":
+                continue
             if subdomain == "kocaeli":
                 tr_comp = c_text.replace("İ", "i").replace("I", "ı").lower()
                 if "gebze" in tr_comp:

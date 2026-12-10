@@ -2,7 +2,7 @@
   "updated_at": "2026-12-10T11:20:57.161394+03:00",
   "total_cities": 81,
   "active_cities": 46,
-  "total_matches": 2850,
+  "total_matches": 2848,
   "cities": [
     {
       "ilid": "1",
@@ -519,9 +519,9 @@
       "name": "Ordu",
       "slug": "ordu",
       "url": "https://ordu.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (34 Maç Mevcut)",
-      "matches_count": 34,
-      "standings_count": 3,
+      "status": "Aktif (32 Maç Mevcut)",
+      "matches_count": 32,
+      "standings_count": 2,
       "data_file": "data/cities/ordu.json"
     },
     {
