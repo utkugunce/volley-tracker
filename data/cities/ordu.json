@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09T12:24:41.053688",
+  "updated_at": "2026-12-10T11:20:35.352158",
   "city": "Ordu",
   "slug": "ordu",
   "title": "TVF Ordu Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 32,
+  "total_matches": 34,
   "source": "https://ordu.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -127,6 +127,52 @@
         "points": 0,
         "sets_won": 0,
         "sets_lost": 12,
+        "form": []
+      }
+    ],
+    "Genç Kızlar Süper Lig - İl Finali": [
+      {
+        "rank": 1,
+        "team": "ALTINORDU 1",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "ALTINORDU 2",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "FATSA 1",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "ÜNYE 1",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
         "form": []
       }
     ]
@@ -1553,11 +1599,79 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "ordu-20261210-033",
+      "city": "Ordu",
+      "date": "2026-12-10",
+      "time": "10:00",
+      "hall": "Atatürk S.S",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "İl Finali",
+      "match_no": "1",
+      "home_team": "FATSA 1",
+      "away_team": "ALTINORDU 1",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ordu-20261210-034",
+      "city": "Ordu",
+      "date": "2026-12-10",
+      "time": "12:00",
+      "hall": "Atatürk S.S",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "İl Finali",
+      "match_no": "2",
+      "home_team": "ÜNYE 1",
+      "away_team": "ALTINORDU 2",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-09T09:24:41.113405+00:00",
-  "last_success_at": "2026-12-09T09:24:41.113405+00:00",
-  "content_changed_at": "2026-12-08T18:16:24.222527+00:00",
+  "last_attempt_at": "2026-12-10T08:20:35.362668+00:00",
+  "last_success_at": "2026-12-10T08:20:35.362668+00:00",
+  "content_changed_at": "2026-12-10T08:20:35.362668+00:00",
   "volleybox_synced_matches": 30,
-  "volleybox_sync_updated_at": "2026-12-09T12:34:23.132401"
+  "volleybox_sync_updated_at": "2026-12-10T11:25:22.156589"
 }

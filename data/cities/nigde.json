@@ -1,0 +1,230 @@
+{
+  "updated_at": "2026-12-10T11:20:29.302108",
+  "city": "Niğde",
+  "slug": "nigde",
+  "title": "TVF Niğde Genç & Yıldız Kızlar Süper Lig",
+  "total_matches": 4,
+  "source": "https://nigde.voleyboliltemsilciligi.com",
+  "filters": {
+    "categories": [
+      "Tümü",
+      "Genç Kızlar Süper Lig",
+      "Genç Kızlar 1. Ligi",
+      "Yıldız Kızlar Süper Lig"
+    ],
+    "age_groups": [
+      "Tümü",
+      "Genç",
+      "Yıldız"
+    ],
+    "genders": [
+      "Kız"
+    ],
+    "halls": [
+      "Tümü",
+      "5 Şubat S.S."
+    ]
+  },
+  "standings": {
+    "Yıldız Kızlar Süper Lig - Mahalli Lig Yıldız Kızlar": [
+      {
+        "rank": 1,
+        "team": "Bor Belediyespor U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Nahita Spor Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Niğde Gençlik Spor Kulübü - A U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Niğde Sev Voleybol Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 5,
+        "team": "Niğde Volley Akademi Spor Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      }
+    ]
+  },
+  "matches": [
+    {
+      "id": "nigde-20261213-001",
+      "city": "Niğde",
+      "date": "2026-12-13",
+      "time": "11:30",
+      "hall": "5 Şubat S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Mahalli Lig Yıldız Kızlar",
+      "match_no": "1",
+      "home_team": "Nahita Spor Kulübü U16",
+      "away_team": "Niğde Sev Voleybol Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "nigde-20261213-002",
+      "city": "Niğde",
+      "date": "2026-12-13",
+      "time": "13:00",
+      "hall": "5 Şubat S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Mahalli Lig Yıldız Kızlar",
+      "match_no": "2",
+      "home_team": "Niğde Volley Akademi Spor Kulübü U16",
+      "away_team": "Niğde Gençlik Spor Kulübü - A U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "nigde-20261215-003",
+      "city": "Niğde",
+      "date": "2026-12-15",
+      "time": "18:00",
+      "hall": "5 Şubat S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Mahalli Lig Yıldız Kızlar",
+      "match_no": "3",
+      "home_team": "Bor Belediyespor U16",
+      "away_team": "Niğde Volley Akademi Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "nigde-20261215-004",
+      "city": "Niğde",
+      "date": "2026-12-15",
+      "time": "19:30",
+      "hall": "5 Şubat S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Mahalli Lig Yıldız Kızlar",
+      "match_no": "4",
+      "home_team": "Niğde Gençlik Spor Kulübü - A U16",
+      "away_team": "Nahita Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    }
+  ],
+  "last_attempt_at": "2026-12-10T08:20:29.302544+00:00",
+  "last_success_at": "2026-12-10T08:20:29.302544+00:00",
+  "content_changed_at": "2026-12-10T08:20:29.302544+00:00",
+  "volleybox_synced_matches": 0,
+  "volleybox_sync_updated_at": "2026-12-10T11:25:22.147779"
+}

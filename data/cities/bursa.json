@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:24:24.310148",
+  "updated_at": "2026-12-10T11:20:12.563986",
   "city": "Bursa",
   "slug": "bursa",
   "title": "TVF Bursa Genç & Yıldız Kızlar Süper Lig",
@@ -252,17 +252,28 @@
     "Genç Kızlar Süper Lig - Yarı Final E Grubu": [
       {
         "rank": 1,
-        "team": "Bursa Büyükşehir Belediyespor U18",
-        "played": 0,
-        "won": 0,
+        "team": "DSİ Nilüfer Spor Kulübü U18",
+        "played": 1,
+        "won": 1,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
+        "points": 2,
+        "sets_won": 3,
+        "sets_lost": 2,
         "form": []
       },
       {
         "rank": 2,
+        "team": "Bursa Büyükşehir Belediyespor U18",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 1,
+        "sets_won": 2,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Bursa Koç Spor Kulübü - B U18",
         "played": 0,
         "won": 0,
@@ -273,19 +284,8 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "Osmangazi Belediyespor U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 4,
-        "team": "DSİ Nilüfer Spor Kulübü U18",
+        "team": "Osmangazi Belediyespor U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -309,6 +309,28 @@
     "Genç Kızlar Süper Lig - Yarı Final F Grubu": [
       {
         "rank": 1,
+        "team": "Eker Spor Kulübü U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Bursa Koç Spor Kulübü - A U18",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "23 Nisan Spor Kulübü U18",
         "played": 0,
         "won": 0,
@@ -319,30 +341,8 @@
         "form": []
       },
       {
-        "rank": 2,
-        "team": "Bursa Fethiye 1973 Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Bursa Koç Spor Kulübü - A U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 4,
-        "team": "Eker Spor Kulübü U18",
+        "team": "Bursa Fethiye 1973 Spor Kulübü U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -3256,11 +3256,17 @@
       "match_no": "1",
       "home_team": "DSİ Nilüfer Spor Kulübü U18",
       "away_team": "Bursa Büyükşehir Belediyespor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "25-18",
+        "22-25",
+        "25-21",
+        "18-25",
+        "15-10"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426841",
@@ -3338,11 +3344,15 @@
       "match_no": "1",
       "home_team": "Eker Spor Kulübü U18",
       "away_team": "Bursa Koç Spor Kulübü - A U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-21",
+        "25-18",
+        "25-11"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426840",
@@ -7170,9 +7180,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-09T09:24:24.329203+00:00",
-  "last_success_at": "2026-12-09T09:24:24.329203+00:00",
-  "content_changed_at": "2026-12-09T09:24:24.329203+00:00",
+  "last_attempt_at": "2026-12-10T08:20:12.584070+00:00",
+  "last_success_at": "2026-12-10T08:20:12.584070+00:00",
+  "content_changed_at": "2026-12-10T08:20:12.584070+00:00",
   "volleybox_synced_matches": 124,
-  "volleybox_sync_updated_at": "2026-12-09T12:33:21.930436"
+  "volleybox_sync_updated_at": "2026-12-10T11:25:01.772786"
 }

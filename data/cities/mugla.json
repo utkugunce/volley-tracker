@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:24:42.632463",
+  "updated_at": "2026-12-10T11:20:30.458317",
   "city": "Muğla",
   "slug": "mugla",
   "title": "TVF Muğla Genç & Yıldız Kızlar Süper Lig",
@@ -1611,10 +1611,10 @@
       }
     },
     {
-      "id": "mugla-20261209-026",
+      "id": "mugla-20261210-026",
       "city": "Muğla",
-      "date": "2026-12-09",
-      "time": "18:00",
+      "date": "2026-12-10",
+      "time": "19:30",
       "hall": "Milas B.Ş.B.",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
@@ -1629,25 +1629,18 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": true,
-        "match_id": "426980",
-        "url": "https://women.volleybox.net/tr/milas-belediye-spor-kulubu-u18-mugla-sportif-akademi-spor-kulubu-u18-c426980",
-        "host_name": "Milas Belediye Spor Kulübü U18",
-        "guest_name": "Muğla Sportif Akademi Spor Kulübü U18",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-09",
-        "vb_time": "18:00",
-        "vb_hall": "Milas Atatürk Spor Salonu",
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-09",
-          "vb_time": "18:00",
-          "vb_hall": "Milas Atatürk Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -3183,9 +3176,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-09T09:24:42.666965+00:00",
-  "last_success_at": "2026-12-09T09:24:42.666965+00:00",
-  "content_changed_at": "2026-12-09T09:24:42.666965+00:00",
-  "volleybox_synced_matches": 60,
-  "volleybox_sync_updated_at": "2026-12-09T12:34:22.725477"
+  "last_attempt_at": "2026-12-10T08:20:30.478289+00:00",
+  "last_success_at": "2026-12-10T08:20:30.478289+00:00",
+  "content_changed_at": "2026-12-10T08:20:30.478289+00:00",
+  "volleybox_synced_matches": 59,
+  "volleybox_sync_updated_at": "2026-12-10T11:25:22.142901"
 }

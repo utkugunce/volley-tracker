@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09T12:24:10.767175",
+  "updated_at": "2026-12-10T11:19:57.697430",
   "city": "Afyonkarahisar",
   "slug": "afyon",
   "title": "TVF Afyonkarahisar Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 24,
+  "total_matches": 25,
   "source": "https://afyon.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -1268,11 +1268,45 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "afyon-20261213-025",
+      "city": "Afyonkarahisar",
+      "date": "2026-12-13",
+      "time": "12:00",
+      "hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yıldız Kız Süper Lig",
+      "match_no": "9",
+      "home_team": "Afyon Gençlik Ve Spor Kulübü U16",
+      "away_team": "E.M.A Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-09T09:24:10.780183+00:00",
-  "last_success_at": "2026-12-09T09:24:10.780183+00:00",
-  "content_changed_at": "2026-12-09T09:24:10.780183+00:00",
+  "last_attempt_at": "2026-12-10T08:19:57.709639+00:00",
+  "last_success_at": "2026-12-10T08:19:57.709639+00:00",
+  "content_changed_at": "2026-12-10T08:19:57.709639+00:00",
   "volleybox_synced_matches": 24,
-  "volleybox_sync_updated_at": "2026-12-09T12:32:58.193252"
+  "volleybox_sync_updated_at": "2026-12-10T11:24:52.560789"
 }

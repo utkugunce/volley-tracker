@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09T12:24:16.056702",
+  "updated_at": "2026-12-10T11:20:06.263851",
   "city": "Balıkesir",
   "slug": "balikesir",
   "title": "TVF Balıkesir Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 75,
+  "total_matches": 77,
   "source": "https://balikesir.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -4106,11 +4106,79 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "balikesir-20261212-076",
+      "city": "Balıkesir",
+      "date": "2026-12-12",
+      "time": "17:00",
+      "hall": "Kurtdereli Ss.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "2",
+      "home_team": "Balıkesir Büyükşehir Belediyespor Merkez U16",
+      "away_team": "Balıkesir Voleybol Akademi Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "balikesir-20261217-077",
+      "city": "Balıkesir",
+      "date": "2026-12-17",
+      "time": "18:00",
+      "hall": "Kurtdereli Ss.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "3",
+      "home_team": "Balıkesir Voleybol Akademi Spor Kulübü U16",
+      "away_team": "Ayvalıkspor U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-09T09:24:16.077844+00:00",
-  "last_success_at": "2026-12-09T09:24:16.077844+00:00",
-  "content_changed_at": "2026-12-09T09:24:16.077844+00:00",
+  "last_attempt_at": "2026-12-10T08:20:06.310520+00:00",
+  "last_success_at": "2026-12-10T08:20:06.310520+00:00",
+  "content_changed_at": "2026-12-10T08:20:06.310520+00:00",
   "volleybox_synced_matches": 75,
-  "volleybox_sync_updated_at": "2026-12-09T12:33:17.174328"
+  "volleybox_sync_updated_at": "2026-12-10T11:24:59.419563"
 }

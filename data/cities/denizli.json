@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:24:22.319744",
+  "updated_at": "2026-12-10T11:20:08.549151",
   "city": "Denizli",
   "slug": "denizli",
   "title": "TVF Denizli Genç & Yıldız Kızlar Süper Lig",
@@ -43,6 +43,17 @@
       },
       {
         "rank": 2,
+        "team": "Denizli Damlaspor Kulübü U18",
+        "played": 7,
+        "won": 6,
+        "lost": 1,
+        "points": 15,
+        "sets_won": 18,
+        "sets_lost": 11,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Denizli Anadolu Pars GSK U18",
         "played": 6,
         "won": 5,
@@ -50,17 +61,6 @@
         "points": 15,
         "sets_won": 15,
         "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Denizli Damlaspor Kulübü U18",
-        "played": 6,
-        "won": 5,
-        "lost": 1,
-        "points": 13,
-        "sets_won": 15,
-        "sets_lost": 9,
         "form": []
       },
       {
@@ -88,12 +88,12 @@
       {
         "rank": 6,
         "team": "Denizli Merkez Akademi Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 2,
-        "lost": 4,
-        "points": 6,
-        "sets_won": 8,
-        "sets_lost": 14,
+        "lost": 5,
+        "points": 7,
+        "sets_won": 10,
+        "sets_lost": 17,
         "form": []
       },
       {
@@ -1529,11 +1529,17 @@
       "match_no": "29",
       "home_team": "Denizli Damlaspor Kulübü U18",
       "away_team": "Denizli Merkez Akademi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "25-20",
+        "21-25",
+        "21-25",
+        "25-20",
+        "15-11"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428048",
@@ -3849,9 +3855,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-09T09:24:22.333143+00:00",
-  "last_success_at": "2026-12-09T09:24:22.333143+00:00",
-  "content_changed_at": "2026-12-09T09:24:22.333143+00:00",
+  "last_attempt_at": "2026-12-10T08:20:08.611890+00:00",
+  "last_success_at": "2026-12-10T08:20:08.611890+00:00",
+  "content_changed_at": "2026-12-10T08:20:08.611890+00:00",
   "volleybox_synced_matches": 81,
-  "volleybox_sync_updated_at": "2026-12-09T12:33:26.294425"
+  "volleybox_sync_updated_at": "2026-12-10T11:25:02.942797"
 }

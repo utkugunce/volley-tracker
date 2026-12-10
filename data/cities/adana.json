@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09T12:24:05.951676",
+  "updated_at": "2026-12-10T11:19:56.135008",
   "city": "Adana",
   "slug": "adana",
   "title": "TVF Adana Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 20,
+  "total_matches": 24,
   "source": "https://adana.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -51,17 +51,17 @@
       {
         "rank": 3,
         "team": "Adana Büyükşehir Belediyespor Kulübü U18",
-        "played": 4,
-        "won": 3,
+        "played": 5,
+        "won": 4,
         "lost": 1,
-        "points": 8,
-        "sets_won": 10,
+        "points": 11,
+        "sets_won": 13,
         "sets_lost": 5,
         "form": []
       },
       {
         "rank": 4,
-        "team": "Şehit Ahmet Mehmet Oruç Spor Lisesi SK U18",
+        "team": "YP Spor Kulübü U18",
         "played": 4,
         "won": 2,
         "lost": 2,
@@ -72,13 +72,13 @@
       },
       {
         "rank": 5,
-        "team": "YP Spor Kulübü U18",
-        "played": 4,
+        "team": "Şehit Ahmet Mehmet Oruç Spor Lisesi SK U18",
+        "played": 5,
         "won": 2,
-        "lost": 2,
+        "lost": 3,
         "points": 6,
         "sets_won": 6,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       },
       {
@@ -900,11 +900,15 @@
       "match_no": "18",
       "home_team": "Adana Büyükşehir Belediyespor Kulübü U18",
       "away_team": "Şehit Ahmet Mehmet Oruç Spor Lisesi SK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-16",
+        "25-21",
+        "25-18"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426802",
@@ -1009,11 +1013,147 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "adana-20261212-021",
+      "city": "Adana",
+      "date": "2026-12-12",
+      "time": "10:00",
+      "hall": "Menderes Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "21",
+      "home_team": "Şehit Ahmet Mehmet Oruç Spor Lisesi SK U18",
+      "away_team": "Kamp Voleybol Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "adana-20261212-022",
+      "city": "Adana",
+      "date": "2026-12-12",
+      "time": "15:30",
+      "hall": "Menderes Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "22",
+      "home_team": "Çukurova Efes Spor Kulübü U18",
+      "away_team": "Adana Büyükşehir Belediyespor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "adana-20261213-023",
+      "city": "Adana",
+      "date": "2026-12-13",
+      "time": "13:30",
+      "hall": "Menderes Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "23",
+      "home_team": "YP Spor Kulübü U18",
+      "away_team": "Adana Sporcu Eğitim Merkezi Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "adana-20261213-024",
+      "city": "Adana",
+      "date": "2026-12-13",
+      "time": "15:30",
+      "hall": "Menderes Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "24",
+      "home_team": "ATEM Spor Kulübü U18",
+      "away_team": "Adana Tenis Dağ ve Su Sporları Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-09T09:24:05.961334+00:00",
-  "last_success_at": "2026-12-09T09:24:05.961334+00:00",
-  "content_changed_at": "2026-12-09T09:24:05.961334+00:00",
+  "last_attempt_at": "2026-12-10T08:19:56.175026+00:00",
+  "last_success_at": "2026-12-10T08:19:56.175026+00:00",
+  "content_changed_at": "2026-12-10T08:19:56.175026+00:00",
   "volleybox_synced_matches": 20,
-  "volleybox_sync_updated_at": "2026-12-09T12:32:58.005717"
+  "volleybox_sync_updated_at": "2026-12-10T11:24:52.550020"
 }
