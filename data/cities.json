@@ -1,8 +1,8 @@
 {
   "updated_at": "2026-12-10T11:20:57.161394+03:00",
   "total_cities": 81,
-  "active_cities": 47,
-  "total_matches": 2860,
+  "active_cities": 46,
+  "total_matches": 2850,
   "cities": [
     {
       "ilid": "1",
@@ -779,10 +779,10 @@
       "name": "Karabük",
       "slug": "karabuk",
       "url": "https://karabuk.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (10 Maç Mevcut)",
-      "matches_count": 10,
-      "standings_count": 3,
-      "data_file": "data/cities/karabuk.json"
+      "status": "Fikstür Açıklanmadı",
+      "matches_count": 0,
+      "standings_count": 0,
+      "data_file": null
     },
     {
       "ilid": "79",
