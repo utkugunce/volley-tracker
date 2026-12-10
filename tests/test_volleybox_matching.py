@@ -71,6 +71,26 @@ class TestVolleyboxMatchMatching(unittest.TestCase):
 
         self.assertIsNone(matched)
 
+    def test_rate_limit_circuit_breaker_stops_subsequent_fetches(self):
+        from unittest.mock import MagicMock, patch
+        import scripts.sync_volleybox_matches as svm
+
+        svm.reset_rate_limit_state()
+        mock_resp = MagicMock(status_code=429, text="Error 1015 You are being rate limited")
+        mock_client = MagicMock()
+        mock_client.get.return_value = mock_resp
+
+        with patch.object(svm, "ensure_scraper_dependencies"), \
+             patch.object(svm, "HAS_CURL_CFFI", True), \
+             patch.object(svm, "get_cffi_client", return_value=mock_client):
+            res1 = svm.fetch_volleybox_tournament_matches("https://women.volleybox.net/women-test-o99999")
+            res2 = svm.fetch_volleybox_tournament_matches("https://women.volleybox.net/women-test-o99998")
+
+        self.assertEqual(res1, [])
+        self.assertEqual(res2, [])
+        self.assertEqual(mock_client.get.call_count, 1)
+        svm.reset_rate_limit_state()
+
 
 if __name__ == "__main__":
     unittest.main()

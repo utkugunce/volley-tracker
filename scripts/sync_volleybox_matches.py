@@ -341,7 +341,19 @@ def get_cffi_client(target: str = "safari17_0", use_ca_bundle: bool = True):
     return c
 
 
+_VOLLEYBOX_RATE_LIMITED = False
+
+
+def reset_rate_limit_state() -> None:
+    global _VOLLEYBOX_RATE_LIMITED
+    _VOLLEYBOX_RATE_LIMITED = False
+
+
 def fetch_volleybox_tournament_matches(tournament_url: str) -> List[Dict[str, Any]]:
+    global _VOLLEYBOX_RATE_LIMITED
+    if _VOLLEYBOX_RATE_LIMITED:
+        return []
+
     ensure_scraper_dependencies()
     tournament_id = extract_tournament_id(tournament_url)
     if not tournament_id:
@@ -355,18 +367,18 @@ def fetch_volleybox_tournament_matches(tournament_url: str) -> List[Dict[str, An
             resp = None
             last_err = None
             for use_ca in (False, True):
-                for imp in ["safari17_0", "chrome124", "safari15_5", "chrome120"]:
+                for imp in ["safari17_0", "chrome124"]:
                     try:
                         if client:
                             client.close()
                         client = get_cffi_client(imp, use_ca_bundle=use_ca)
                         resp = client.get(matches_url, timeout=15.0)
-                        if resp.status_code == 200:
+                        if resp.status_code in (200, 403, 429):
                             break
                     except Exception as ex:
                         last_err = ex
                         continue
-                if resp is not None and resp.status_code == 200:
+                if resp is not None and resp.status_code in (200, 403, 429):
                     break
             if resp is None:
                 if last_err:
@@ -376,12 +388,9 @@ def fetch_volleybox_tournament_matches(tournament_url: str) -> List[Dict[str, An
             client = httpx.Client(headers=HEADERS, timeout=15.0, follow_redirects=True)
             resp = client.get(matches_url, timeout=15.0)
 
-        if resp.status_code == 429:
-            print(f"  [UYARI] Volleybox hız sınırına (429) ulaşıldı ({tournament_url.split('/')[-1]}). Mevcut veriler korunuyor.")
-            client.close()
-            return []
-        if resp.status_code == 403:
-            print(f"  [UYARI] Volleybox erişimi 403 ile reddetti ({tournament_url.split('/')[-1]}). Kayıtlı maç eşleşmeleri korunacak.")
+        if resp.status_code in (429, 403) or "error 1015" in (resp.text or "").lower():
+            _VOLLEYBOX_RATE_LIMITED = True
+            print(f"  [UYARI] Volleybox hız sınırı/erişim engeli ({resp.status_code}) algılandı ({tournament_url.split('/')[-1]}). Kalan Volleybox istekleri durduruldu; kayıtlı eşleşmeler korunacak.")
             client.close()
             return []
         resp.raise_for_status()
@@ -410,21 +419,26 @@ def fetch_volleybox_tournament_matches(tournament_url: str) -> List[Dict[str, An
 
     all_match_boxes = []
 
-    # 2. Her round için maçları topla (GET matches_url?round_id=X)
-    for rid in sorted(round_ids, key=lambda x: int(x) if x.isdigit() else 0):
-        round_url = f"{matches_url}?round_id={rid}"
-        try:
-            r_resp = client.get(round_url, timeout=15.0)
-            if r_resp.status_code == 429:
-                print(f"  [UYARI] Round {rid} için hız sınırına (429) ulaşıldı, ana sayfadaki maçlar kullanılıyor.")
+    # 2. Tek tur varsa ana sayfadaki match_box'lar zaten yeterlidir (gereksiz ek istek atma).
+    # Birden fazla tur varsa her round için maçları topla (GET matches_url?round_id=X).
+    if len(round_ids) > 1:
+        for rid in sorted(round_ids, key=lambda x: int(x) if x.isdigit() else 0):
+            if _VOLLEYBOX_RATE_LIMITED:
                 break
-            r_resp.raise_for_status()
-            r_soup = BeautifulSoup(r_resp.text, "html.parser")
-            boxes = r_soup.find_all("div", class_=lambda c: c and "match_box" in str(c))
-            all_match_boxes.extend(boxes)
-            time.sleep(1.0)
-        except Exception as ex:
-            print(f"  [UYARI] Round {rid} maçları çekilemedi ({round_url}): {ex}")
+            round_url = f"{matches_url}?round_id={rid}"
+            try:
+                time.sleep(1.5)
+                r_resp = client.get(round_url, timeout=15.0)
+                if r_resp.status_code in (429, 403) or "error 1015" in (r_resp.text or "").lower():
+                    _VOLLEYBOX_RATE_LIMITED = True
+                    print(f"  [UYARI] Round {rid} için hız sınırı ({r_resp.status_code}) algılandı, kalan Volleybox istekleri durduruldu.")
+                    break
+                r_resp.raise_for_status()
+                r_soup = BeautifulSoup(r_resp.text, "html.parser")
+                boxes = r_soup.find_all("div", class_=lambda c: c and "match_box" in str(c))
+                all_match_boxes.extend(boxes)
+            except Exception as ex:
+                print(f"  [UYARI] Round {rid} maçları çekilemedi ({round_url}): {ex}")
 
     client.close()
 
@@ -1299,6 +1313,7 @@ def main():
     print("🏐 TVF - VOLLEYBOX MAÇ SENKRONİZASYON MOTORU")
     print("=" * 75)
 
+    reset_rate_limit_state()
     if not MAPPINGS_FILE.exists():
         print(f"❌ Hata: {MAPPINGS_FILE} bulunamadı!")
         sys.exit(1)
@@ -1411,6 +1426,11 @@ def main():
                 existing.add(m["match_id"])
 
     for l in target_leagues:
+        if _VOLLEYBOX_RATE_LIMITED:
+            print("  [BİLGİ] Volleybox hız sınırı nedeniyle kalan turnuvalar atlandı; mevcut veriler korunuyor.")
+            break
+        if not args.all and not args.city and l.get("status_override") == "finished":
+            continue
         url = l.get("volleybox_url")
         internal_name = l.get("internal_name", "")
         city = l.get("city", "")
@@ -1460,7 +1480,7 @@ def main():
                     add_vb_matches(vb_tournaments, f"{r_alias}::{city}", [m_item])
                     add_vb_matches(vb_tournaments, normalize_tourn_key(r_alias, city), [m_item])
 
-        time.sleep(0.8)
+        time.sleep(2.2)
 
     # 3. data/fixtures.json senkronizasyonu
     if not args.city or args.city.lower() == "istanbul":
