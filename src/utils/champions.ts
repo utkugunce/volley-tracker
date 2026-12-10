@@ -1,93 +1,219 @@
-import mappingsJson from "../../data/volleybox-mappings.json";
-import type { VolleyboxMappingsFile } from "@/types/fixture";
-import { getVolleyboxMapping } from "./volleybox";
-import { slugify } from "./slugify";
+import championsData from "@/../data/champions.json";
+import mappingsData from "@/../data/volleybox-mappings.json";
+import { slugify } from "@/utils/slugify";
+import { getVolleyboxMapping } from "@/utils/volleybox";
+
+export interface PodiumTeam {
+  rank: 1 | 2 | 3;
+  team: string;
+  teamSlug: string;
+  teamUrl?: string;
+  logoUrl?: string;
+}
 
 export interface ChampionEntry {
+  id: string;
   city: string;
   citySlug: string;
   category: string;
+  leagueSlug: string;
   ageCategory: "U18" | "U16";
   season: string;
-  champion: string;
-  championSlug: string;
-  championLogoUrl: string | null;
-  championUrl: string | null;
   tournamentName: string;
-  tournamentUrl: string | null;
-  leagueHref: string;
+  tournamentUrl?: string;
+  champion: string;
+  championTeamSlug: string;
+  championLogoUrl?: string;
+  championVolleyboxUrl?: string;
+  podium: PodiumTeam[];
 }
 
-/**
- * 2026/27 sezonunda şampiyonu kesinleşmiş illeri ve kategorileri döndürür.
- * Aynı Volleybox turnuvasına işaret eden mükerrer lig kayıtlarını tekilleştirir.
- */
-export function getConfirmedChampions(options?: {
-  citySlug?: string;
-  ageCategory?: "all" | "U18" | "U16";
-}): ChampionEntry[] {
-  const data = mappingsJson as unknown as VolleyboxMappingsFile;
-  const leagues = data.leagues || [];
+interface RawPodiumTeam {
+  rank: number;
+  team: string;
+  team_url?: string | null;
+  logo_url?: string | null;
+}
+
+interface RawChampionRecord {
+  city: string;
+  city_slug: string;
+  category: string;
+  age_category: string;
+  season: string;
+  tournament_name?: string;
+  tournament_url?: string;
+  podium?: RawPodiumTeam[];
+}
+
+interface RawLeagueMapping {
+  internal_name: string;
+  city: string;
+  city_slug: string;
+  age_category?: string;
+  season?: string;
+  volleybox_url?: string;
+  matched_as?: string;
+  status_override?: string;
+  champion?: string;
+}
+
+function resolveTeamInfo(
+  teamName: string,
+  category: string,
+  city: string,
+  rawUrl?: string | null,
+  rawLogo?: string | null
+) {
+  const mapped = getVolleyboxMapping(teamName, category, undefined, city);
+  return {
+    teamSlug: slugify(teamName),
+    teamUrl: rawUrl || mapped?.volleybox_url || undefined,
+    logoUrl: mapped?.local_logo || rawLogo || mapped?.logo_url || undefined,
+  };
+}
+
+function buildAllEntries(): ChampionEntry[] {
   const byKey = new Map<string, ChampionEntry>();
+  const rawRecords = (
+    (championsData as { champions?: RawChampionRecord[] }).champions || []
+  );
 
-  for (const lg of leagues) {
-    const champion = lg.champion?.trim();
-    if (!champion) continue;
-    if (lg.season && lg.season !== "2026/27") continue;
-
-    const city = (lg.city || "").trim();
-    const citySlug = (lg.city_slug || slugify(city)).toLowerCase();
-    if (!city || !citySlug) continue;
-
+  for (const rec of rawRecords) {
     const ageCategory: "U18" | "U16" =
-      lg.age_category === "U16" || lg.internal_name.toLowerCase().includes("yıldız")
-        ? "U16"
-        : "U18";
+      rec.age_category === "U16" ? "U16" : "U18";
+    const season = rec.season || "2026/27";
+    const key = `${rec.city_slug}::${ageCategory}::${season}`;
+    const rawPodium = (rec.podium || [])
+      .filter((p) => p.team && (p.rank === 1 || p.rank === 2 || p.rank === 3))
+      .sort((a, b) => a.rank - b.rank);
 
-    const dedupeKey = `${citySlug}::${ageCategory}::${(lg.volleybox_url || lg.matched_as).toLowerCase()}`;
-    const existing = byKey.get(dedupeKey);
-    const isSuper = lg.internal_name.toLowerCase().includes("süper");
+    if (rawPodium.length === 0) continue;
 
-    if (existing && !isSuper) {
+    const podium: PodiumTeam[] = rawPodium.map((p) => {
+      const info = resolveTeamInfo(
+        p.team,
+        rec.category,
+        rec.city,
+        p.team_url,
+        p.logo_url
+      );
+      return {
+        rank: p.rank as 1 | 2 | 3,
+        team: p.team,
+        teamSlug: info.teamSlug,
+        teamUrl: info.teamUrl,
+        logoUrl: info.logoUrl,
+      };
+    });
+
+    const first = podium[0];
+    const existing = byKey.get(key);
+    if (existing && existing.podium.length >= podium.length) {
       continue;
     }
 
-    const teamMapping = getVolleyboxMapping(champion, lg.internal_name, undefined, city);
-    const championSlug = slugify(champion);
-    const leagueSlug = slugify(lg.internal_name);
-
-    byKey.set(dedupeKey, {
-      city,
-      citySlug,
-      category: lg.internal_name,
+    byKey.set(key, {
+      id: `${rec.city_slug}-${ageCategory.toLowerCase()}-${season.replace("/", "-")}`,
+      city: rec.city,
+      citySlug: rec.city_slug,
+      category: rec.category,
+      leagueSlug: slugify(rec.category),
       ageCategory,
-      season: lg.season || "2026/27",
-      champion,
-      championSlug,
-      championLogoUrl: teamMapping?.local_logo || teamMapping?.logo_url || null,
-      championUrl: teamMapping?.volleybox_url || null,
-      tournamentName: lg.matched_as,
-      tournamentUrl: lg.volleybox_url || null,
-      leagueHref: `/lig/${citySlug}/${leagueSlug}`,
+      season,
+      tournamentName: rec.tournament_name || `${rec.city} ${ageCategory}`,
+      tournamentUrl: rec.tournament_url || undefined,
+      champion: first.team,
+      championTeamSlug: first.teamSlug,
+      championLogoUrl: first.logoUrl,
+      championVolleyboxUrl: first.teamUrl,
+      podium,
     });
   }
 
-  let list = Array.from(byKey.values());
+  const leagues = (
+    (mappingsData as { leagues?: RawLeagueMapping[] }).leagues || []
+  );
+  for (const league of leagues) {
+    if (!league.champion) continue;
+    const ageCategory: "U18" | "U16" =
+      league.age_category === "U16" ? "U16" : "U18";
+    const season = league.season || "2026/27";
+    const key = `${league.city_slug}::${ageCategory}::${season}`;
+    if (byKey.has(key)) continue;
 
-  const targetCity = options?.citySlug?.trim().toLowerCase();
-  if (targetCity && targetCity !== "all" && targetCity !== "tüm iller") {
-    list = list.filter((item) => item.citySlug === targetCity);
+    const info = resolveTeamInfo(
+      league.champion,
+      league.internal_name,
+      league.city
+    );
+    byKey.set(key, {
+      id: `${league.city_slug}-${ageCategory.toLowerCase()}-${season.replace("/", "-")}`,
+      city: league.city,
+      citySlug: league.city_slug,
+      category: league.internal_name,
+      leagueSlug: slugify(league.internal_name),
+      ageCategory,
+      season,
+      tournamentName:
+        league.matched_as || `${league.city} ${ageCategory} ${season}`,
+      tournamentUrl: league.volleybox_url || undefined,
+      champion: league.champion,
+      championTeamSlug: info.teamSlug,
+      championLogoUrl: info.logoUrl,
+      championVolleyboxUrl: info.teamUrl,
+      podium: [
+        {
+          rank: 1,
+          team: league.champion,
+          teamSlug: info.teamSlug,
+          teamUrl: info.teamUrl,
+          logoUrl: info.logoUrl,
+        },
+      ],
+    });
   }
 
-  if (options?.ageCategory && options.ageCategory !== "all") {
-    list = list.filter((item) => item.ageCategory === options.ageCategory);
-  }
-
-  list.sort((a, b) => {
-    const cityCmp = a.city.localeCompare(b.city, "tr-TR");
+  return Array.from(byKey.values()).sort((a, b) => {
+    const seasonCmp = b.season.localeCompare(a.season);
+    if (seasonCmp !== 0) return seasonCmp;
+    const cityCmp = a.city.localeCompare(b.city, "tr");
     if (cityCmp !== 0) return cityCmp;
-    return a.ageCategory.localeCompare(b.ageCategory);
+    return a.ageCategory === b.ageCategory
+      ? 0
+      : a.ageCategory === "U18"
+        ? -1
+        : 1;
   });
+}
 
-  return list;
+export function getChampionSeasons(): string[] {
+  const seasons = new Set<string>();
+  for (const entry of buildAllEntries()) {
+    seasons.add(entry.season);
+  }
+  return Array.from(seasons).sort((a, b) => b.localeCompare(a));
+}
+
+export function getConfirmedChampions(options?: {
+  citySlug?: string;
+  ageCategory?: "U18" | "U16" | "all";
+  season?: string | "all";
+}): ChampionEntry[] {
+  const citySlug = options?.citySlug;
+  const ageCategory = options?.ageCategory || "all";
+  const season = options?.season || "all";
+
+  return buildAllEntries().filter((entry) => {
+    if (citySlug && citySlug !== "all" && entry.citySlug !== citySlug) {
+      return false;
+    }
+    if (ageCategory !== "all" && entry.ageCategory !== ageCategory) {
+      return false;
+    }
+    if (season !== "all" && entry.season !== season) {
+      return false;
+    }
+    return true;
+  });
 }
