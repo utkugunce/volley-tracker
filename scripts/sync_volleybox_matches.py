@@ -342,11 +342,34 @@ def get_cffi_client(target: str = "safari17_0", use_ca_bundle: bool = True):
 
 
 _VOLLEYBOX_RATE_LIMITED = False
+_CONSECUTIVE_403_COUNT = 0
 
 
 def reset_rate_limit_state() -> None:
-    global _VOLLEYBOX_RATE_LIMITED
+    global _VOLLEYBOX_RATE_LIMITED, _CONSECUTIVE_403_COUNT
     _VOLLEYBOX_RATE_LIMITED = False
+    _CONSECUTIVE_403_COUNT = 0
+
+
+def _is_blocked_response(resp, label: str) -> bool:
+    """429/Error 1015 veya ardışık 3x 403 durumunda global rate-limit bayrağını açar; tekil 403'te sadece o turnuvayı atlar."""
+    global _VOLLEYBOX_RATE_LIMITED, _CONSECUTIVE_403_COUNT
+    body = (resp.text or "").lower()
+    is_cf_limit = "error 1015" in body or "you are being rate limited" in body
+    if resp.status_code == 429 or is_cf_limit:
+        _VOLLEYBOX_RATE_LIMITED = True
+        print(f"  [UYARI] Volleybox hız sınırı ({resp.status_code}) algılandı ({label}). Kalan Volleybox istekleri durduruldu; kayıtlı eşleşmeler korunacak.")
+        return True
+    if resp.status_code == 403:
+        _CONSECUTIVE_403_COUNT += 1
+        if _CONSECUTIVE_403_COUNT >= 3:
+            _VOLLEYBOX_RATE_LIMITED = True
+            print(f"  [UYARI] Ardışık 3 kez 403 engeli algılandı ({label}). Kalan Volleybox istekleri durduruldu; kayıtlı eşleşmeler korunacak.")
+        else:
+            print(f"  [UYARI] Tekil 403 erişim engeli ({label}) — yalnızca bu sayfa atlanıyor.")
+        return True
+    _CONSECUTIVE_403_COUNT = 0
+    return False
 
 
 def fetch_volleybox_tournament_matches(tournament_url: str) -> List[Dict[str, Any]]:
@@ -388,9 +411,7 @@ def fetch_volleybox_tournament_matches(tournament_url: str) -> List[Dict[str, An
             client = httpx.Client(headers=HEADERS, timeout=15.0, follow_redirects=True)
             resp = client.get(matches_url, timeout=15.0)
 
-        if resp.status_code in (429, 403) or "error 1015" in (resp.text or "").lower():
-            _VOLLEYBOX_RATE_LIMITED = True
-            print(f"  [UYARI] Volleybox hız sınırı/erişim engeli ({resp.status_code}) algılandı ({tournament_url.split('/')[-1]}). Kalan Volleybox istekleri durduruldu; kayıtlı eşleşmeler korunacak.")
+        if _is_blocked_response(resp, tournament_url.split("/")[-1]):
             client.close()
             return []
         resp.raise_for_status()
@@ -429,9 +450,7 @@ def fetch_volleybox_tournament_matches(tournament_url: str) -> List[Dict[str, An
             try:
                 time.sleep(1.5)
                 r_resp = client.get(round_url, timeout=15.0)
-                if r_resp.status_code in (429, 403) or "error 1015" in (r_resp.text or "").lower():
-                    _VOLLEYBOX_RATE_LIMITED = True
-                    print(f"  [UYARI] Round {rid} için hız sınırı ({r_resp.status_code}) algılandı, kalan Volleybox istekleri durduruldu.")
+                if _is_blocked_response(r_resp, f"Round {rid}"):
                     break
                 r_resp.raise_for_status()
                 r_soup = BeautifulSoup(r_resp.text, "html.parser")
