@@ -471,10 +471,55 @@ def apply_volleybox_names(matches: list, standings: dict, city_name: str = ""):
         if ("izmir" in ct or not ct) and ("yildiz" in gs or "u16" in gs or "yk" in gs):
             if "karsiyaka" in rt and not any(x in rt for x in ["alfa", "gonen"]):
                 return "Karşıyaka U16"
-        # Ankara Genç Kızlar 1. Ligi (U18) -> Eryaman Gelişim SK - B U18
-        if ("ankara" in ct or not ct) and ("1. lig" in gs or "1.lig" in gs or "1. ligi" in gs) and ("genc" in gs or "u18" in gs or "gk" in gs):
-            if "eryaman" in rt and not any(x in rt for x in ["yildiz", "guclu", "gucu"]):
-                return "Eryaman Gelişim SK - B U18"
+        # Ankara Genç Kızlar 1. Ligi & Süper Lig (U18) -> A/B takım ve grup ayrımı
+        if ("ankara" in ct or not ct) and ("genc" in gs or "u18" in gs or "gk" in gs):
+            is_ank_1l = "1. lig" in gs or "1.lig" in gs or "1. ligi" in gs
+            is_ank_sl = "super" in gs
+            has_grp = lambda n: bool(re.search(rf"(?:^|\s|-){n}\.\s*grup\b", gs))
+            if is_ank_1l:
+                if "eryaman" in rt and not any(x in rt for x in ["yildiz", "guclu", "gucu"]):
+                    return "Eryaman Gelişim SK - B U18"
+                if "ahmet hamdi" in rt and has_grp(13):
+                    return "Ahmet Hamdi Tanpınar Ortaokulu SK II U18"
+                if "anadolu birlik" in rt:
+                    return "Anadolu Birlik Spor Kulübü - B U18"
+                if "baskent ada" in rt:
+                    if has_grp(8):
+                        return "Başkent Ada Spor - B U18"
+                    if has_grp(1):
+                        return "Başkent Ada Spor U18"
+                if "baskent arma" in rt:
+                    return "Başkent Arma Spor - B U18"
+                if "baskent zirve" in rt:
+                    if has_grp(13):
+                        return "Başkent Zirve Spor Kulübü - B U18"
+                    if has_grp(4):
+                        return "Başkent Zirve Spor Kulübü U18"
+                if "cankayagucu" in rt and "ankara" not in rt:
+                    if has_grp(5):
+                        return "Başkent Çankayagücü - B U18"
+                    if has_grp(9):
+                        return "Başkent Çankayagücü U18"
+                if "kayra cansin" in rt:
+                    if has_grp(13):
+                        return "Kayra Cansın Batı Kartalları SK - B U18"
+                    if has_grp(8):
+                        return "Kayra Cansın Batı Kartalları SK U18"
+                if "yedidag" in rt:
+                    return "Yedidağ Spor Kulübü - B U18"
+                if "caba" in rt:
+                    return "Çaba Spor Kulübü - B U18"
+            if is_ank_sl:
+                if "ahmet hamdi" in rt:
+                    return "Ahmet Hamdi Tanpınar Ortaokulu SK U18"
+                if "anadolu birlik" in rt:
+                    return "Anadolu Birlik Spor Kulübü U18"
+                if "baskent arma" in rt:
+                    return "Başkent Arma Spor U18"
+                if "yedidag" in rt:
+                    return "Yedidağ Spor Kulübü U18"
+                if "caba" in rt:
+                    return "Çaba Spor Kulübü U18"
         # Ankara Yıldız Kızlar Süper Lig -> PTT Spor U16 (PTT Spor II değil)
         if ("ankara" in ct or not ct) and ("yildiz" in gs or "u16" in gs or "yk" in gs):
             if "ptt" in rt:
