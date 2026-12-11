@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11T11:39:05.485762",
+  "updated_at": "2026-12-11T11:59:07.021604",
   "city": "Gaziantep",
   "slug": "gaziantep",
   "title": "TVF Gaziantep Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 67,
+  "total_matches": 51,
   "source": "https://gaziantep.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -114,107 +114,6 @@
         "points": 0,
         "sets_won": 1,
         "sets_lost": 18,
-        "form": []
-      }
-    ],
-    "Genç Kızlar 1. Ligi - Mahalli Ligi": [
-      {
-        "rank": 1,
-        "team": "Adrenalin Rekor Spor Kulübü U18 - A",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 2,
-        "team": "Adrenalin Rekor Spor Kulübü U18 - B",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Adrenalin Rekor Spor Kulübü U18 - C",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "Adrenalin Rekor Spor Kulübü U18 - D",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "Av. Mahmut Düşün MTAL U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 6,
-        "team": "BERKAY ENERJİK S.P",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 7,
-        "team": "GAZİANTEP DOĞUŞ BASKETBOL",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 8,
-        "team": "Odessa sk",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 9,
-        "team": "Zeugma Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
         "form": []
       }
     ],
@@ -1229,7 +1128,7 @@
       "gender": "Kız",
       "group": "1. Grup",
       "match_no": "21",
-      "home_team": "Gaziantep Büyükşehir Belediyespor U18",
+      "home_team": "Adrenalin Rekor Spor Kulübü U18",
       "away_team": "Merinos SK U18",
       "score": "- : -",
       "home_score": null,
@@ -1328,41 +1227,7 @@
       }
     },
     {
-      "id": "gaziantep-20270109-024",
-      "city": "Gaziantep",
-      "date": "2027-01-09",
-      "time": "09:30",
-      "hall": "Yurt Ss",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "1. Grup",
-      "match_no": "24",
-      "home_team": "Adrenalin Rekor Spor Kulübü U18",
-      "away_team": "Merinos SK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "gaziantep-20270117-025",
+      "id": "gaziantep-20270117-024",
       "city": "Gaziantep",
       "date": "2027-01-17",
       "time": "09:30",
@@ -1371,7 +1236,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "25",
+      "match_no": "24",
       "home_team": "Zeugma Spor Kulübü U18",
       "away_team": "Antepia Spor Kulübü U18",
       "score": "- : -",
@@ -1396,517 +1261,7 @@
       }
     },
     {
-      "id": "gaziantep-20261219-026",
-      "city": "Gaziantep",
-      "date": "2026-12-19",
-      "time": "12:30",
-      "hall": "Dumlupınar Spor Salonu",
-      "category": "Genç Kızlar 1. Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "Mahalli Ligi",
-      "match_no": "1",
-      "home_team": "Adrenalin Rekor Spor Kulübü U18",
-      "away_team": "Adrenalin Rekor Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "gaziantep-20261220-027",
-      "city": "Gaziantep",
-      "date": "2026-12-20",
-      "time": "12:30",
-      "hall": "Dumlupınar Spor Salonu",
-      "category": "Genç Kızlar 1. Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "Mahalli Ligi",
-      "match_no": "2",
-      "home_team": "Adrenalin Rekor Spor Kulübü U18",
-      "away_team": "Adrenalin Rekor Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "gaziantep-20261220-028",
-      "city": "Gaziantep",
-      "date": "2026-12-20",
-      "time": "14:00",
-      "hall": "Dumlupınar Spor Salonu",
-      "category": "Genç Kızlar 1. Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "Mahalli Ligi",
-      "match_no": "3",
-      "home_team": "Odessa sk",
-      "away_team": "Av. Mahmut Düşün MTAL U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "gaziantep-20261226-029",
-      "city": "Gaziantep",
-      "date": "2026-12-26",
-      "time": "12:30",
-      "hall": "Yurt Ss",
-      "category": "Genç Kızlar 1. Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "Mahalli Ligi",
-      "match_no": "4",
-      "home_team": "BERKAY ENERJİK S.P",
-      "away_team": "Adrenalin Rekor Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "gaziantep-20261227-030",
-      "city": "Gaziantep",
-      "date": "2026-12-27",
-      "time": "11:00",
-      "hall": "Dumlupınar Spor Salonu",
-      "category": "Genç Kızlar 1. Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "Mahalli Ligi",
-      "match_no": "5",
-      "home_team": "Adrenalin Rekor Spor Kulübü U18",
-      "away_team": "GAZİANTEP DOĞUŞ BASKETBOL",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "gaziantep-20261227-031",
-      "city": "Gaziantep",
-      "date": "2026-12-27",
-      "time": "12:30",
-      "hall": "Dumlupınar Spor Salonu",
-      "category": "Genç Kızlar 1. Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "Mahalli Ligi",
-      "match_no": "6",
-      "home_team": "Av. Mahmut Düşün MTAL U18",
-      "away_team": "Adrenalin Rekor Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "gaziantep-20261227-032",
-      "city": "Gaziantep",
-      "date": "2026-12-27",
-      "time": "14:00",
-      "hall": "Dumlupınar Spor Salonu",
-      "category": "Genç Kızlar 1. Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "Mahalli Ligi",
-      "match_no": "7",
-      "home_team": "Odessa sk",
-      "away_team": "Adrenalin Rekor Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "gaziantep-20270102-033",
-      "city": "Gaziantep",
-      "date": "2027-01-02",
-      "time": "11:00",
-      "hall": "Dumlupınar Spor Salonu",
-      "category": "Genç Kızlar 1. Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "Mahalli Ligi",
-      "match_no": "8",
-      "home_team": "Zeugma Spor Kulübü U18",
-      "away_team": "Odessa sk",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "gaziantep-20270110-034",
-      "city": "Gaziantep",
-      "date": "2027-01-10",
-      "time": "09:30",
-      "hall": "Yurt Ss",
-      "category": "Genç Kızlar 1. Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "Mahalli Ligi",
-      "match_no": "9",
-      "home_team": "GAZİANTEP DOĞUŞ BASKETBOL",
-      "away_team": "BERKAY ENERJİK S.P",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "gaziantep-20270110-035",
-      "city": "Gaziantep",
-      "date": "2027-01-10",
-      "time": "12:30",
-      "hall": "Dumlupınar Spor Salonu",
-      "category": "Genç Kızlar 1. Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "Mahalli Ligi",
-      "match_no": "10",
-      "home_team": "Adrenalin Rekor Spor Kulübü U18",
-      "away_team": "Adrenalin Rekor Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "gaziantep-20270110-036",
-      "city": "Gaziantep",
-      "date": "2027-01-10",
-      "time": "14:00",
-      "hall": "Dumlupınar Spor Salonu",
-      "category": "Genç Kızlar 1. Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "Mahalli Ligi",
-      "match_no": "11",
-      "home_team": "Adrenalin Rekor Spor Kulübü U18",
-      "away_team": "Adrenalin Rekor Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "gaziantep-20270116-037",
-      "city": "Gaziantep",
-      "date": "2027-01-16",
-      "time": "09:30",
-      "hall": "Dumlupınar Spor Salonu",
-      "category": "Genç Kızlar 1. Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "Mahalli Ligi",
-      "match_no": "12",
-      "home_team": "Adrenalin Rekor Spor Kulübü U18",
-      "away_team": "Adrenalin Rekor Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "gaziantep-20270116-038",
-      "city": "Gaziantep",
-      "date": "2027-01-16",
-      "time": "11:00",
-      "hall": "Dumlupınar Spor Salonu",
-      "category": "Genç Kızlar 1. Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "Mahalli Ligi",
-      "match_no": "13",
-      "home_team": "GAZİANTEP DOĞUŞ BASKETBOL",
-      "away_team": "Adrenalin Rekor Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "gaziantep-20270116-039",
-      "city": "Gaziantep",
-      "date": "2027-01-16",
-      "time": "12:30",
-      "hall": "Dumlupınar Spor Salonu",
-      "category": "Genç Kızlar 1. Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "Mahalli Ligi",
-      "match_no": "14",
-      "home_team": "Odessa sk",
-      "away_team": "BERKAY ENERJİK S.P",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "gaziantep-20270117-040",
-      "city": "Gaziantep",
-      "date": "2027-01-17",
-      "time": "11:00",
-      "hall": "Dumlupınar Spor Salonu",
-      "category": "Genç Kızlar 1. Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "Mahalli Ligi",
-      "match_no": "15",
-      "home_team": "Adrenalin Rekor Spor Kulübü U18",
-      "away_team": "Zeugma Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "gaziantep-20261017-041",
+      "id": "gaziantep-20261017-025",
       "city": "Gaziantep",
       "date": "2026-10-17",
       "time": "09:30",
@@ -1951,7 +1306,7 @@
       }
     },
     {
-      "id": "gaziantep-20261017-042",
+      "id": "gaziantep-20261017-026",
       "city": "Gaziantep",
       "date": "2026-10-17",
       "time": "09:30",
@@ -1997,7 +1352,7 @@
       }
     },
     {
-      "id": "gaziantep-20261018-043",
+      "id": "gaziantep-20261018-027",
       "city": "Gaziantep",
       "date": "2026-10-18",
       "time": "09:30",
@@ -2042,7 +1397,7 @@
       }
     },
     {
-      "id": "gaziantep-20261018-044",
+      "id": "gaziantep-20261018-028",
       "city": "Gaziantep",
       "date": "2026-10-18",
       "time": "11:00",
@@ -2089,7 +1444,7 @@
       }
     },
     {
-      "id": "gaziantep-20261024-045",
+      "id": "gaziantep-20261024-029",
       "city": "Gaziantep",
       "date": "2026-10-24",
       "time": "09:30",
@@ -2135,7 +1490,7 @@
       }
     },
     {
-      "id": "gaziantep-20261024-046",
+      "id": "gaziantep-20261024-030",
       "city": "Gaziantep",
       "date": "2026-10-24",
       "time": "09:30",
@@ -2180,7 +1535,7 @@
       }
     },
     {
-      "id": "gaziantep-20261024-047",
+      "id": "gaziantep-20261024-031",
       "city": "Gaziantep",
       "date": "2026-10-24",
       "time": "11:00",
@@ -2227,7 +1582,7 @@
       }
     },
     {
-      "id": "gaziantep-20261114-048",
+      "id": "gaziantep-20261114-032",
       "city": "Gaziantep",
       "date": "2026-11-14",
       "time": "09:30",
@@ -2273,7 +1628,7 @@
       }
     },
     {
-      "id": "gaziantep-20261116-049",
+      "id": "gaziantep-20261116-033",
       "city": "Gaziantep",
       "date": "2026-11-16",
       "time": "11:00",
@@ -2318,7 +1673,7 @@
       }
     },
     {
-      "id": "gaziantep-20261116-050",
+      "id": "gaziantep-20261116-034",
       "city": "Gaziantep",
       "date": "2026-11-16",
       "time": "12:30",
@@ -2363,7 +1718,7 @@
       }
     },
     {
-      "id": "gaziantep-20261116-051",
+      "id": "gaziantep-20261116-035",
       "city": "Gaziantep",
       "date": "2026-11-16",
       "time": "14:00",
@@ -2408,7 +1763,7 @@
       }
     },
     {
-      "id": "gaziantep-20261118-052",
+      "id": "gaziantep-20261118-036",
       "city": "Gaziantep",
       "date": "2026-11-18",
       "time": "11:00",
@@ -2453,7 +1808,7 @@
       }
     },
     {
-      "id": "gaziantep-20261118-053",
+      "id": "gaziantep-20261118-037",
       "city": "Gaziantep",
       "date": "2026-11-18",
       "time": "12:30",
@@ -2498,7 +1853,7 @@
       }
     },
     {
-      "id": "gaziantep-20261120-054",
+      "id": "gaziantep-20261120-038",
       "city": "Gaziantep",
       "date": "2026-11-20",
       "time": "12:30",
@@ -2544,7 +1899,7 @@
       }
     },
     {
-      "id": "gaziantep-20261122-055",
+      "id": "gaziantep-20261122-039",
       "city": "Gaziantep",
       "date": "2026-11-22",
       "time": "09:30",
@@ -2589,7 +1944,7 @@
       }
     },
     {
-      "id": "gaziantep-20261122-056",
+      "id": "gaziantep-20261122-040",
       "city": "Gaziantep",
       "date": "2026-11-22",
       "time": "12:30",
@@ -2634,7 +1989,7 @@
       }
     },
     {
-      "id": "gaziantep-20261129-057",
+      "id": "gaziantep-20261129-041",
       "city": "Gaziantep",
       "date": "2026-11-29",
       "time": "11:00",
@@ -2680,7 +2035,7 @@
       }
     },
     {
-      "id": "gaziantep-20261205-058",
+      "id": "gaziantep-20261205-042",
       "city": "Gaziantep",
       "date": "2026-12-05",
       "time": "09:30",
@@ -2726,7 +2081,7 @@
       }
     },
     {
-      "id": "gaziantep-20261205-059",
+      "id": "gaziantep-20261205-043",
       "city": "Gaziantep",
       "date": "2026-12-05",
       "time": "11:00",
@@ -2772,7 +2127,7 @@
       }
     },
     {
-      "id": "gaziantep-20261206-060",
+      "id": "gaziantep-20261206-044",
       "city": "Gaziantep",
       "date": "2026-12-06",
       "time": "11:00",
@@ -2818,7 +2173,7 @@
       }
     },
     {
-      "id": "gaziantep-20261212-061",
+      "id": "gaziantep-20261212-045",
       "city": "Gaziantep",
       "date": "2026-12-12",
       "time": "11:00",
@@ -2859,7 +2214,7 @@
       }
     },
     {
-      "id": "gaziantep-20261213-062",
+      "id": "gaziantep-20261213-046",
       "city": "Gaziantep",
       "date": "2026-12-13",
       "time": "09:30",
@@ -2900,7 +2255,7 @@
       }
     },
     {
-      "id": "gaziantep-20261213-063",
+      "id": "gaziantep-20261213-047",
       "city": "Gaziantep",
       "date": "2026-12-13",
       "time": "11:00",
@@ -2941,7 +2296,7 @@
       }
     },
     {
-      "id": "gaziantep-20261219-064",
+      "id": "gaziantep-20261219-048",
       "city": "Gaziantep",
       "date": "2026-12-19",
       "time": "12:30",
@@ -2975,7 +2330,7 @@
       }
     },
     {
-      "id": "gaziantep-20261220-065",
+      "id": "gaziantep-20261220-049",
       "city": "Gaziantep",
       "date": "2026-12-20",
       "time": "12:30",
@@ -3009,7 +2364,7 @@
       }
     },
     {
-      "id": "gaziantep-20261220-066",
+      "id": "gaziantep-20261220-050",
       "city": "Gaziantep",
       "date": "2026-12-20",
       "time": "14:00",
@@ -3043,7 +2398,7 @@
       }
     },
     {
-      "id": "gaziantep-20270110-067",
+      "id": "gaziantep-20270110-051",
       "city": "Gaziantep",
       "date": "2027-01-10",
       "time": "11:00",
@@ -3077,9 +2432,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-11T08:39:05.493551+00:00",
-  "last_success_at": "2026-12-11T08:39:05.493551+00:00",
-  "content_changed_at": "2026-12-11T08:39:05.493551+00:00",
+  "last_attempt_at": "2026-12-11T08:59:07.023877+00:00",
+  "last_success_at": "2026-12-11T08:59:07.023877+00:00",
+  "content_changed_at": "2026-12-11T08:59:07.023877+00:00",
   "volleybox_synced_matches": 43,
-  "volleybox_sync_updated_at": "2026-12-11T11:50:35.882803"
+  "volleybox_sync_updated_at": "2026-12-11T11:59:13.558136"
 }
