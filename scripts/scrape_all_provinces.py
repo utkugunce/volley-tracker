@@ -89,7 +89,7 @@ EXCLUDED_TOURNAMENT_KEYWORDS = (
     "şirket", "sirket", "veteran", "master",
     "özel turnuva", "ozel turnuva", "özel lig", "ozel lig",
     "cumhuriyet kupa", "atatürk kupa", "ataturk kupa", "zafer kupa", "kupa",
-    "üniversite", "universite", "plaj", "beach", "mahalli",
+    "üniversite", "universite", "plaj", "beach",
     "gelişim lig", "gelisim lig", "deneme", "test",
 )
 
@@ -1046,7 +1046,16 @@ def scrape_single_city(city_info):
             ("YKSL", "Yıldız Kızlar Süper Lig", "Yıldız"),
         ]
 
+    has_super_lig_by_age = {"Genç": False, "Yıldız": False}
+
     for kume_code, cat_name, age_group in target_kumes:
+        # İstanbul, İzmir ve Ankara dışındaki illerde aynı yaş grubunda Süper Lig varsa 1. Lig'i çekme
+        if (
+            kume_code in ("GK1L", "YK1L")
+            and subdomain not in ("istanbul", "izmir", "ankara")
+            and has_super_lig_by_age.get(age_group)
+        ):
+            continue
         p_k = state.copy()
         p_k["ctl00$ScriptManager1"] = "ctl00$icerik$UpdatePanel|ctl00$icerik$ddlskume"
         p_k["__EVENTTARGET"] = "ctl00$icerik$ddlskume"
@@ -1165,6 +1174,8 @@ def scrape_single_city(city_info):
                                 r_idx += 1
                         if gr_st:
                             city_standings[standings_key] = gr_st
+                            if kume_code in ("GKSL", "YKSL"):
+                                has_super_lig_by_age[age_group] = True
 
                     # Fikstür maçları (Sadece tarihi açıklananlar)
                     matches_table = soup_c.find("table", id="icerik_gvmusabakaliste")
@@ -1247,6 +1258,8 @@ def scrape_single_city(city_info):
                                 if is_forfeit:
                                     match_data["forfeit"] = True
                                 city_matches.append(match_data)
+                                if kume_code in ("GKSL", "YKSL"):
+                                    has_super_lig_by_age[age_group] = True
 
     used_cache = False
     data_file_rel = None
