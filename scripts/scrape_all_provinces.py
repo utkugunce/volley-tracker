@@ -1092,7 +1092,7 @@ def scrape_single_city(city_info):
                 continue
 
             group_name = extract_group_name(c_text)
-            if subdomain == "malatya" and group_name in ("Eleme", "Final Grubu", "Yarı Final Grubu", "3-4 Lük Maçı"):
+            if subdomain == "malatya" and group_name in ("Eleme", "Çeyrek Final", "Final Grubu", "Yarı Final Grubu", "3-4 Lük Maçı"):
                 continue
             if subdomain == "ordu" and group_name == "İl Finali":
                 continue
