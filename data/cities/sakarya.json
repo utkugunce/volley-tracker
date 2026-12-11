@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:20:33.836255",
+  "updated_at": "2026-12-11T11:39:22.242606",
   "city": "Sakarya",
   "slug": "sakarya",
   "title": "TVF Sakarya Genç & Yıldız Kızlar Süper Lig",
@@ -1857,9 +1857,9 @@
       }
     },
     {
-      "id": "sakarya-20261214-035",
+      "id": "sakarya-20261215-035",
       "city": "Sakarya",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "time": "18:30",
       "hall": "Atatürk Ss",
       "category": "Genç Kızlar Süper Lig",
@@ -1886,21 +1886,21 @@
         "vb_time": "18:30",
         "vb_hall": "Tekirdağ Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
+          "has_diff": true,
+          "date_diff": true,
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-14",
           "vb_time": "18:30",
           "vb_hall": "Tekirdağ Atatürk Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-15 / VB: 2026-12-14)"
         }
       }
     },
     {
-      "id": "sakarya-20261214-036",
+      "id": "sakarya-20261215-036",
       "city": "Sakarya",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "time": "20:30",
       "hall": "Atatürk Ss",
       "category": "Genç Kızlar Süper Lig",
@@ -1927,14 +1927,14 @@
         "vb_time": "20:30",
         "vb_hall": "Tekirdağ Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
+          "has_diff": true,
+          "date_diff": true,
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-14",
           "vb_time": "20:30",
           "vb_hall": "Tekirdağ Atatürk Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-15 / VB: 2026-12-14)"
         }
       }
     },
@@ -1964,18 +1964,18 @@
         "guest_name": "Sakarya Gelişim Spor Kulübü - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-14",
+        "vb_date": "2026-12-15",
         "vb_time": "18:30",
         "vb_hall": "Yenikent Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-14",
+          "vb_date": "2026-12-15",
           "vb_time": "18:30",
           "vb_hall": "Yenikent Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-15 / VB: 2026-12-14)"
+          "details": null
         }
       }
     },
@@ -2367,18 +2367,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428896",
+        "url": "https://women.volleybox.net/tr/sakarya-gelisim-spor-kulubu-b-u16-1954-hendek-spor-kulubu-u16-c428896",
+        "host_name": "Sakarya Gelişim Spor Kulübü - B U16",
+        "guest_name": "1954 Hendek Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-10",
+        "vb_time": "18:30",
+        "vb_hall": "Lütfü Yaman Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-10",
+          "vb_time": "18:30",
+          "vb_hall": "Lütfü Yaman Spor Salonu",
+          "details": null
         }
       }
     },
@@ -3180,18 +3187,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428898",
+        "url": "https://women.volleybox.net/tr/alaagac-spor-u16-serdivan-belediyesi-spor-kulubu-b-u16-c428898",
+        "host_name": "Alaağaç Spor U16",
+        "guest_name": "Serdivan Belediyesi Spor Kulübü - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-14",
+        "vb_time": "18:30",
+        "vb_hall": "Akyazı Cevat Ayhan Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-14",
+          "vb_time": "18:30",
+          "vb_hall": "Akyazı Cevat Ayhan Spor Salonu",
+          "details": null
         }
       }
     },
@@ -3214,18 +3228,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428897",
+        "url": "https://women.volleybox.net/tr/asas-spor-kulubu-u16-sarachane-54-spor-kulubu-u16-c428897",
+        "host_name": "Asaş Spor Kulübü U16",
+        "guest_name": "Saraçhane 54 Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-14",
+        "vb_time": "20:30",
+        "vb_hall": "Akyazı Cevat Ayhan Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-14",
+          "vb_time": "20:30",
+          "vb_hall": "Akyazı Cevat Ayhan Spor Salonu",
+          "details": null
         }
       }
     },
@@ -3256,17 +3277,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-17",
-        "vb_time": "16:00",
+        "vb_time": "18:30",
         "vb_hall": "Karasu Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-17",
-          "vb_time": "16:00",
+          "vb_time": "18:30",
           "vb_hall": "Karasu Atatürk Spor Salonu",
-          "details": "Saat Değişti (TVF: 18:30 / VB: 16:00)"
+          "details": null
         }
       }
     },
@@ -4150,18 +4171,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428895",
+        "url": "https://women.volleybox.net/tr/sarachane-54-spor-kulubu-u16-serdivan-belediyesi-spor-kulubu-b-u16-c428895",
+        "host_name": "Saraçhane 54 Spor Kulübü U16",
+        "guest_name": "Serdivan Belediyesi Spor Kulübü - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-24",
+        "vb_time": "20:30",
+        "vb_hall": "Yenikent Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-24",
+          "vb_time": "20:30",
+          "vb_hall": "Yenikent Spor Salonu",
+          "details": null
         }
       }
     },
@@ -4371,9 +4399,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-10T08:20:33.851024+00:00",
-  "last_success_at": "2026-12-10T08:20:33.851024+00:00",
-  "content_changed_at": "2026-12-10T08:20:33.851024+00:00",
-  "volleybox_synced_matches": 92,
-  "volleybox_sync_updated_at": "2026-12-10T11:25:22.194622"
+  "last_attempt_at": "2026-12-11T08:39:22.278654+00:00",
+  "last_success_at": "2026-12-11T08:39:22.278654+00:00",
+  "content_changed_at": "2026-12-11T08:39:22.278654+00:00",
+  "volleybox_synced_matches": 96,
+  "volleybox_sync_updated_at": "2026-12-11T11:51:27.290258"
 }

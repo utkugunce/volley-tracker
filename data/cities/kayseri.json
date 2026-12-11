@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:20:23.201838",
+  "updated_at": "2026-12-11T11:39:14.133968",
   "city": "Kayseri",
   "slug": "kayseri",
   "title": "TVF Kayseri Genç & Yıldız Kızlar Süper Lig",
@@ -136,11 +136,11 @@
       {
         "rank": 2,
         "team": "KVK Voleybol Kulübü - B U18",
-        "played": 3,
-        "won": 2,
+        "played": 4,
+        "won": 3,
         "lost": 1,
-        "points": 5,
-        "sets_won": 6,
+        "points": 8,
+        "sets_won": 9,
         "sets_lost": 5,
         "form": []
       },
@@ -158,12 +158,12 @@
       {
         "rank": 4,
         "team": "Evola Spor Kulübü U18",
-        "played": 3,
+        "played": 4,
         "won": 0,
-        "lost": 3,
+        "lost": 4,
         "points": 1,
         "sets_won": 3,
-        "sets_lost": 9,
+        "sets_lost": 12,
         "form": []
       }
     ],
@@ -1311,11 +1311,15 @@
       "match_no": "7",
       "home_team": "Evola Spor Kulübü U18",
       "away_team": "KVK Voleybol Kulübü - B U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "17-25",
+        "18-25",
+        "17-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420009",
@@ -3574,8 +3578,8 @@
         "url": "https://women.volleybox.net/tr/zzet-oksuzkaya-orta-okulu-genclik-ve-spor-kulubu-u16-tomarza-belediye-spor-kulubu-u16-c420023",
         "host_name": "İzzet Öksüzkaya Orta Okulu Gençlik ve Spor Kulübü U16",
         "guest_name": "Tomarza Belediye Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-09",
         "vb_time": "18:00",
         "vb_hall": "Gevher Nesibe Spor Salonu",
@@ -3620,8 +3624,8 @@
         "url": "https://women.volleybox.net/tr/evola-spor-kulubu-u16-kvk-voleybol-kulubu-b-u18-c420024",
         "host_name": "Evola Spor Kulübü U16",
         "guest_name": "KVK Voleybol Kulübü - B U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-09",
         "vb_time": "19:30",
         "vb_hall": "Gevher Nesibe Spor Salonu",
@@ -3720,9 +3724,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-10T08:20:23.215292+00:00",
-  "last_success_at": "2026-12-10T08:20:23.215292+00:00",
-  "content_changed_at": "2026-12-10T08:20:23.215292+00:00",
+  "last_attempt_at": "2026-12-11T08:39:14.142435+00:00",
+  "last_success_at": "2026-12-11T08:39:14.142435+00:00",
+  "content_changed_at": "2026-12-11T08:39:14.142435+00:00",
   "volleybox_synced_matches": 72,
-  "volleybox_sync_updated_at": "2026-12-10T11:25:20.881018"
+  "volleybox_sync_updated_at": "2026-12-11T11:51:00.859167"
 }

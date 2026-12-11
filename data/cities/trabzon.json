@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:20:40.003440",
+  "updated_at": "2026-12-11T11:39:26.035062",
   "city": "Trabzon",
   "slug": "trabzon",
   "title": "TVF Trabzon Genç & Yıldız Kızlar Süper Lig",
@@ -1165,54 +1165,13 @@
       "id": "trabzon-20261212-019",
       "city": "Trabzon",
       "date": "2026-12-12",
-      "time": "10:00",
-      "hall": "Beşikdüzü Spor Salonu",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
-      "gender": "Kız",
-      "group": "B Grubu",
-      "match_no": "1",
-      "home_team": "Beşikdüzü Yelken Ve Doğa Sporları Kulübü U16",
-      "away_team": "Beşikdüzü Spor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "428161",
-        "url": "https://women.volleybox.net/tr/besikduzu-yelken-ve-doga-sporlar-kulubu-u16-besikduzu-spor-u16-c428161",
-        "host_name": "Beşikdüzü Yelken Ve Doğa Sporları Kulübü U16",
-        "guest_name": "Beşikdüzü Spor U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-12",
-        "vb_time": "10:00",
-        "vb_hall": "Beşikdüzü Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-12",
-          "vb_time": "10:00",
-          "vb_hall": "Beşikdüzü Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "trabzon-20261212-020",
-      "city": "Trabzon",
-      "date": "2026-12-12",
       "time": "13:00",
       "hall": "İbrahim Erdemoğlu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "B Grubu",
-      "match_no": "2",
+      "match_no": "1",
       "home_team": "Akçaabat Belediyesi SK U16",
       "away_team": "Coşkun Karadeniz SK U16",
       "score": "- : -",
@@ -1239,6 +1198,47 @@
           "vb_date": "2026-12-12",
           "vb_time": "13:00",
           "vb_hall": "İbrahim Erdemoğlu Spor Lisesi Spor Salonu",
+          "details": null
+        }
+      }
+    },
+    {
+      "id": "trabzon-20261212-020",
+      "city": "Trabzon",
+      "date": "2026-12-12",
+      "time": "14:00",
+      "hall": "Beşikdüzü Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "2",
+      "home_team": "Beşikdüzü Yelken Ve Doğa Sporları Kulübü U16",
+      "away_team": "Beşikdüzü Spor U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "428161",
+        "url": "https://women.volleybox.net/tr/besikduzu-yelken-ve-doga-sporlar-kulubu-u16-besikduzu-spor-u16-c428161",
+        "host_name": "Beşikdüzü Yelken Ve Doğa Sporları Kulübü U16",
+        "guest_name": "Beşikdüzü Spor U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-12",
+        "vb_time": "10:00",
+        "vb_hall": "Beşikdüzü Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-12",
+          "vb_time": "10:00",
+          "vb_hall": "Beşikdüzü Spor Salonu",
           "details": null
         }
       }
@@ -1408,9 +1408,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-10T08:20:40.017524+00:00",
-  "last_success_at": "2026-12-10T08:20:40.017524+00:00",
-  "content_changed_at": "2026-12-08T18:16:35.339959+00:00",
+  "last_attempt_at": "2026-12-11T08:39:26.043303+00:00",
+  "last_success_at": "2026-12-11T08:39:26.043303+00:00",
+  "content_changed_at": "2026-12-11T08:39:26.043303+00:00",
   "volleybox_synced_matches": 24,
-  "volleybox_sync_updated_at": "2026-12-10T11:25:22.295761"
+  "volleybox_sync_updated_at": "2026-12-11T11:51:35.816730"
 }

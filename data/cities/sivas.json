@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:20:40.875380",
+  "updated_at": "2026-12-11T11:39:22.706282",
   "city": "Sivas",
   "slug": "sivas",
   "title": "TVF Sivas Genç & Yıldız Kızlar Süper Lig",
@@ -176,18 +176,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428600",
+        "url": "https://women.volleybox.net/tr/sivas-l-ozel-darespor-u18-sivas-yurdum-genclik-spor-kulubu-u18-c428600",
+        "host_name": "Sivas İl Özel İdarespor U18",
+        "guest_name": "Sivas Yurdum Gençlik Spor Kulübü U18",
+        "score": "3 - 0",
+        "has_score": true,
+        "vb_date": "2026-11-26",
+        "vb_time": "11:30",
+        "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-26",
+          "vb_time": "11:30",
+          "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
+          "details": null
         }
       }
     },
@@ -215,18 +222,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428599",
+        "url": "https://women.volleybox.net/tr/sivas-yurdum-genclik-spor-kulubu-u18-sivas-genclik-spor-kulubu-u18-c428599",
+        "host_name": "Sivas Yurdum Gençlik Spor Kulübü U18",
+        "guest_name": "Sivas Gençlik Spor Kulübü U18",
+        "score": "1 - 3",
+        "has_score": true,
+        "vb_date": "2026-11-27",
+        "vb_time": "10:00",
+        "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-27",
+          "vb_time": "10:00",
+          "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
+          "details": null
         }
       }
     },
@@ -253,18 +267,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428598",
+        "url": "https://women.volleybox.net/tr/sivas-l-ozel-darespor-u18-pars-akademi-spor-kulubu-u18-c428598",
+        "host_name": "Sivas İl Özel İdarespor U18",
+        "guest_name": "Pars Akademi Spor Kulübü U18",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-11-27",
+        "vb_time": "11:30",
+        "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-27",
+          "vb_time": "11:30",
+          "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
+          "details": null
         }
       }
     },
@@ -381,18 +402,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428597",
+        "url": "https://women.volleybox.net/tr/sivas-l-ozel-darespor-u18-sivas-genclik-spor-kulubu-u18-c428597",
+        "host_name": "Sivas İl Özel İdarespor U18",
+        "guest_name": "Sivas Gençlik Spor Kulübü U18",
+        "score": "3 - 0",
+        "has_score": true,
+        "vb_date": "2026-12-07",
+        "vb_time": "10:00",
+        "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-07",
+          "vb_time": "10:00",
+          "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
+          "details": null
         }
       }
     },
@@ -415,18 +443,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428596",
+        "url": "https://women.volleybox.net/tr/sivas-yurdum-genclik-spor-kulubu-u18-sivas-l-ozel-darespor-u18-c428596",
+        "host_name": "Sivas Yurdum Gençlik Spor Kulübü U18",
+        "guest_name": "Sivas İl Özel İdarespor U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-10",
+        "vb_time": "16:00",
+        "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-10",
+          "vb_time": "16:00",
+          "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
+          "details": null
         }
       }
     },
@@ -449,18 +484,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428595",
+        "url": "https://women.volleybox.net/tr/pars-akademi-spor-kulubu-u18-sivas-genclik-spor-kulubu-u18-c428595",
+        "host_name": "Pars Akademi Spor Kulübü U18",
+        "guest_name": "Sivas Gençlik Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-10",
+        "vb_time": "19:30",
+        "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-10",
+          "vb_time": "19:30",
+          "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
+          "details": null
         }
       }
     },
@@ -483,18 +525,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428594",
+        "url": "https://women.volleybox.net/tr/sivas-genclik-spor-kulubu-u18-pars-akademi-spor-kulubu-u18-c428594",
+        "host_name": "Sivas Gençlik Spor Kulübü U18",
+        "guest_name": "Pars Akademi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-12",
+        "vb_time": "14:30",
+        "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-12",
+          "vb_time": "14:30",
+          "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
+          "details": null
         }
       }
     },
@@ -517,18 +566,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428593",
+        "url": "https://women.volleybox.net/tr/sivas-genclik-spor-kulubu-u18-sivas-yurdum-genclik-spor-kulubu-u18-c428593",
+        "host_name": "Sivas Gençlik Spor Kulübü U18",
+        "guest_name": "Sivas Yurdum Gençlik Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-13",
+        "vb_time": "14:30",
+        "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-13",
+          "vb_time": "14:30",
+          "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
+          "details": null
         }
       }
     },
@@ -551,18 +607,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428592",
+        "url": "https://women.volleybox.net/tr/pars-akademi-spor-kulubu-u18-sivas-l-ozel-darespor-u18-c428592",
+        "host_name": "Pars Akademi Spor Kulübü U18",
+        "guest_name": "Sivas İl Özel İdarespor U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-13",
+        "vb_time": "16:00",
+        "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-13",
+          "vb_time": "16:00",
+          "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
+          "details": null
         }
       }
     },
@@ -585,25 +648,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428591",
+        "url": "https://women.volleybox.net/tr/sivas-yurdum-genclik-spor-kulubu-u18-pars-akademi-spor-kulubu-u18-c428591",
+        "host_name": "Sivas Yurdum Gençlik Spor Kulübü U18",
+        "guest_name": "Pars Akademi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-15",
+        "vb_time": "19:30",
+        "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-15",
+          "vb_time": "19:30",
+          "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-10T08:20:40.887146+00:00",
-  "last_success_at": "2026-12-10T08:20:40.887146+00:00",
-  "content_changed_at": "2026-12-10T08:20:40.887146+00:00",
-  "volleybox_synced_matches": 2,
-  "volleybox_sync_updated_at": "2026-12-10T11:25:22.221284"
+  "last_attempt_at": "2026-12-11T08:39:22.712262+00:00",
+  "last_success_at": "2026-12-11T08:39:22.712262+00:00",
+  "content_changed_at": "2026-12-11T08:39:22.712262+00:00",
+  "volleybox_synced_matches": 12,
+  "volleybox_sync_updated_at": "2026-12-11T11:51:29.731993"
 }

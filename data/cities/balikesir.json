@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:20:06.263851",
+  "updated_at": "2026-12-11T11:38:53.539704",
   "city": "Balıkesir",
   "slug": "balikesir",
   "title": "TVF Balıkesir Genç & Yıldız Kızlar Süper Lig",
@@ -4111,7 +4111,7 @@
       "id": "balikesir-20261212-076",
       "city": "Balıkesir",
       "date": "2026-12-12",
-      "time": "17:00",
+      "time": "14:00",
       "hall": "Kurtdereli Ss.",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -4126,18 +4126,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428880",
+        "url": "https://women.volleybox.net/tr/balkesir-buyuksehir-belediyespor-u16-balkesir-voleybol-akademi-spor-kulubu-u16-c428880",
+        "host_name": "Balıkesir Büyükşehir Belediyespor Merkez U16",
+        "guest_name": "Balıkesir Voleybol Akademi Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-12",
+        "vb_time": "17:00",
+        "vb_hall": "Kurtdereli Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": true,
+          "date_diff": false,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2026-12-12",
+          "vb_time": "17:00",
+          "vb_hall": "Kurtdereli Kapalı Spor Salonu",
+          "details": "Saat Değişti (TVF: 14:00 / VB: 17:00)"
         }
       }
     },
@@ -4160,25 +4167,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428879",
+        "url": "https://women.volleybox.net/tr/balkesir-voleybol-akademi-spor-kulubu-u16-ayvalkspor-u16-c428879",
+        "host_name": "Balıkesir Voleybol Akademi Spor Kulübü U16",
+        "guest_name": "Ayvalıkspor U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-17",
+        "vb_time": "18:00",
+        "vb_hall": "Kurtdereli Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-17",
+          "vb_time": "18:00",
+          "vb_hall": "Kurtdereli Kapalı Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-10T08:20:06.310520+00:00",
-  "last_success_at": "2026-12-10T08:20:06.310520+00:00",
-  "content_changed_at": "2026-12-10T08:20:06.310520+00:00",
-  "volleybox_synced_matches": 75,
-  "volleybox_sync_updated_at": "2026-12-10T11:24:59.419563"
+  "last_attempt_at": "2026-12-11T08:38:53.578649+00:00",
+  "last_success_at": "2026-12-11T08:38:53.578649+00:00",
+  "content_changed_at": "2026-12-11T08:38:53.578649+00:00",
+  "volleybox_synced_matches": 77,
+  "volleybox_sync_updated_at": "2026-12-11T11:50:24.748370"
 }

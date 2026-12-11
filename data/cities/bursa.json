@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:20:12.563986",
+  "updated_at": "2026-12-11T11:39:00.260584",
   "city": "Bursa",
   "slug": "bursa",
   "title": "TVF Bursa Genç & Yıldız Kızlar Süper Lig",
@@ -252,6 +252,17 @@
     "Genç Kızlar Süper Lig - Yarı Final E Grubu": [
       {
         "rank": 1,
+        "team": "Bursa Koç Spor Kulübü - B U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 1,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "DSİ Nilüfer Spor Kulübü U18",
         "played": 1,
         "won": 1,
@@ -262,7 +273,7 @@
         "form": []
       },
       {
-        "rank": 2,
+        "rank": 3,
         "team": "Bursa Büyükşehir Belediyespor U18",
         "played": 1,
         "won": 0,
@@ -273,25 +284,14 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "Bursa Koç Spor Kulübü - B U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 4,
         "team": "Osmangazi Belediyespor U18",
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
+        "sets_won": 1,
+        "sets_lost": 3,
         "form": []
       },
       {
@@ -320,6 +320,28 @@
       },
       {
         "rank": 2,
+        "team": "Nilüfer Belediyespor U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Bursa Fethiye 1973 Spor Kulübü U18",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 4,
         "team": "Bursa Koç Spor Kulübü - A U18",
         "played": 1,
         "won": 0,
@@ -330,30 +352,8 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "23 Nisan Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "Bursa Fethiye 1973 Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 5,
-        "team": "Nilüfer Belediyespor U18",
+        "team": "23 Nisan Spor Kulübü U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -3273,8 +3273,8 @@
         "url": "https://women.volleybox.net/tr/ds-nilufer-spor-kulubu-u18-bursa-buyuksehir-belediyespor-u18-c426841",
         "host_name": "DSİ Nilüfer Spor Kulübü U18",
         "guest_name": "Bursa Büyükşehir Belediyespor U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 2",
+        "has_score": true,
         "vb_date": "2026-12-09",
         "vb_time": "18:00",
         "vb_hall": "Çekirge Spor Salonu",
@@ -3303,11 +3303,16 @@
       "match_no": "2",
       "home_team": "Bursa Koç Spor Kulübü - B U18",
       "away_team": "Osmangazi Belediyespor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "22-25",
+        "25-11",
+        "25-13",
+        "25-18"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426838",
@@ -3359,8 +3364,8 @@
         "url": "https://women.volleybox.net/tr/eker-spor-kulubu-u18-bursa-koc-spor-kulubu-u18-c426840",
         "host_name": "Eker Spor Kulübü U18",
         "guest_name": "Bursa Koç Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-09",
         "vb_time": "20:00",
         "vb_hall": "Çekirge Spor Salonu",
@@ -3389,11 +3394,15 @@
       "match_no": "2",
       "home_team": "Bursa Fethiye 1973 Spor Kulübü U18",
       "away_team": "Nilüfer Belediyespor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "14-25",
+        "23-25",
+        "13-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426839",
@@ -7180,9 +7189,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-10T08:20:12.584070+00:00",
-  "last_success_at": "2026-12-10T08:20:12.584070+00:00",
-  "content_changed_at": "2026-12-10T08:20:12.584070+00:00",
+  "last_attempt_at": "2026-12-11T08:39:00.271942+00:00",
+  "last_success_at": "2026-12-11T08:39:00.271942+00:00",
+  "content_changed_at": "2026-12-11T08:39:00.271942+00:00",
   "volleybox_synced_matches": 124,
-  "volleybox_sync_updated_at": "2026-12-10T11:25:01.772786"
+  "volleybox_sync_updated_at": "2026-12-11T11:50:29.419211"
 }

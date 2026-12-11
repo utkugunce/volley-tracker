@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:20:24.413975",
+  "updated_at": "2026-12-11T11:39:16.964086",
   "city": "Konya",
   "slug": "konya",
   "title": "TVF Konya Genç & Yıldız Kızlar Süper Lig",
@@ -2548,18 +2548,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428887",
+        "url": "https://women.volleybox.net/tr/konya-anka-spor-kulubu-u18-vakf-akademi-spor-kulubu-u18-c428887",
+        "host_name": "Konya Anka Spor Kulübü U18",
+        "guest_name": "Vakıf Akademi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-12",
+        "vb_time": "12:30",
+        "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-12",
+          "vb_time": "12:30",
+          "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
+          "details": null
         }
       }
     },
@@ -2582,18 +2589,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428884",
+        "url": "https://women.volleybox.net/tr/falcon-atletik-spor-kulubu-u18-karapnar-anadolu-leoparlar-birlik-akademi-sk-u18-c428884",
+        "host_name": "Falcon Atletik Spor Kulübü U18",
+        "guest_name": "Karapınar Anadolu Leoparları Birlik Akademi SK U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-19",
+        "vb_time": "14:30",
+        "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-19",
+          "vb_time": "14:30",
+          "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
+          "details": null
         }
       }
     },
@@ -2707,18 +2721,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428886",
+        "url": "https://women.volleybox.net/tr/diltas-spor-kulubu-u18-eregli-sumer-sk-u18-c428886",
+        "host_name": "Diltaş Spor Kulübü U18",
+        "guest_name": "Ereğli Sümer SK U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-12",
+        "vb_time": "16:30",
+        "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-12",
+          "vb_time": "16:30",
+          "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
+          "details": null
         }
       }
     },
@@ -2741,25 +2762,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428885",
+        "url": "https://women.volleybox.net/tr/selcuklu-belediyespor-kulubu-u18-kadnhan-genclik-merkezi-spor-kulubu-u18-c428885",
+        "host_name": "Selçuklu Belediyespor Kulübü U18",
+        "guest_name": "Kadınhanı Gençlik Merkezi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-12",
+        "vb_time": "18:30",
+        "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-12",
+          "vb_time": "18:30",
+          "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-10T08:20:24.471677+00:00",
-  "last_success_at": "2026-12-10T08:20:24.471677+00:00",
-  "content_changed_at": "2026-12-10T08:20:24.471677+00:00",
-  "volleybox_synced_matches": 46,
-  "volleybox_sync_updated_at": "2026-12-10T11:25:21.644272"
+  "last_attempt_at": "2026-12-11T08:39:16.977298+00:00",
+  "last_success_at": "2026-12-11T08:39:16.977298+00:00",
+  "content_changed_at": "2026-12-11T08:39:16.977298+00:00",
+  "volleybox_synced_matches": 50,
+  "volleybox_sync_updated_at": "2026-12-11T11:51:18.397040"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T12:17:26.951453",
+  "updated_at": "2026-12-11T11:39:20.478151",
   "city": "Ordu",
   "slug": "ordu",
   "title": "TVF Ordu Genç & Yıldız Kızlar Süper Lig",
@@ -885,7 +885,7 @@
         "synced": true,
         "match_id": "420059",
         "url": "https://women.volleybox.net/tr/52-camlk-spor-ordu-academy-volley-b-u18-c420059",
-        "host_name": "52 Çamlık Spor",
+        "host_name": "52 Çamlık Spor U18",
         "guest_name": "Ordu Academy Volley - B U18",
         "score": "3 - 0",
         "has_score": true,
@@ -1069,7 +1069,7 @@
         "synced": true,
         "match_id": "425687",
         "url": "https://women.volleybox.net/tr/fatsa-spor-kulubu-fatsa-buyuk-ata-ortaokulu-spor-kulubu-u18-c425687",
-        "host_name": "Fatsa Spor Kulübü",
+        "host_name": "Fatsa Spor Kulübü U18",
         "guest_name": "Fatsa Büyük Ata Ortaokulu Spor Kulübü U18",
         "score": "2 - 3",
         "has_score": true,
@@ -1205,7 +1205,7 @@
         "synced": true,
         "match_id": "425684",
         "url": "https://women.volleybox.net/tr/fatsa-spor-kulubu-efor-gelisim-okullar-sk-b-u18-c425684",
-        "host_name": "Fatsa Spor Kulübü",
+        "host_name": "Fatsa Spor Kulübü U18",
         "guest_name": "Efor Gelişim Okulları SK - B U18",
         "score": "3 - 0",
         "has_score": true,
@@ -1413,7 +1413,22 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "ordu-20261205-030",
@@ -1432,7 +1447,22 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     },
     {
       "id": "ordu-20261206-031",
@@ -1525,7 +1555,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-10T09:17:26.955800+00:00",
-  "last_success_at": "2026-12-10T09:17:26.955800+00:00",
-  "content_changed_at": "2026-12-10T09:17:26.955800+00:00"
+  "last_attempt_at": "2026-12-11T08:39:20.487340+00:00",
+  "last_success_at": "2026-12-11T08:39:20.487340+00:00",
+  "content_changed_at": "2026-12-10T09:17:26.955800+00:00",
+  "volleybox_synced_matches": 30,
+  "volleybox_sync_updated_at": "2026-12-11T11:51:24.483446"
 }

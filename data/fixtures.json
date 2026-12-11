@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:20:18.697925+03:00",
+  "updated_at": "2026-12-11T11:39:13.891501+03:00",
   "city": "İstanbul",
   "slug": "istanbul",
   "title": "TVF İstanbul Genç & Yıldız Ligleri",
@@ -1842,6 +1842,27 @@
     "Yıldız Kızlar Süper Lig - A Grubu": [
       {
         "rank": 1,
+        "team": "Eczacıbaşı U16",
+        "played": 6,
+        "won": 6,
+        "lost": 0,
+        "points": 18,
+        "sets_won": 18,
+        "sets_lost": 0,
+        "set_ratio": "MAX",
+        "points_won": 450,
+        "points_lost": 289,
+        "point_ratio": "1.557",
+        "form": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      {
+        "rank": 2,
         "team": "Galatasaray U16",
         "played": 5,
         "won": 5,
@@ -1853,27 +1874,6 @@
         "points_won": 375,
         "points_lost": 239,
         "point_ratio": "1.569",
-        "form": [
-          "W",
-          "W",
-          "W",
-          "W",
-          "W"
-        ]
-      },
-      {
-        "rank": 2,
-        "team": "Eczacıbaşı U16",
-        "played": 5,
-        "won": 5,
-        "lost": 0,
-        "points": 15,
-        "sets_won": 15,
-        "sets_lost": 0,
-        "set_ratio": "MAX",
-        "points_won": 375,
-        "points_lost": 241,
-        "point_ratio": "1.556",
         "form": [
           "W",
           "W",
@@ -1904,39 +1904,40 @@
       },
       {
         "rank": 4,
-        "team": "Milan Atletik U16",
+        "team": "Beşiktaş U16",
         "played": 5,
         "won": 3,
         "lost": 2,
         "points": 9,
-        "sets_won": 10,
-        "sets_lost": 6,
-        "set_ratio": "1.667",
-        "points_won": 352,
-        "points_lost": 332,
-        "point_ratio": "1.060",
+        "sets_won": 9,
+        "sets_lost": 7,
+        "set_ratio": "1.286",
+        "points_won": 361,
+        "points_lost": 308,
+        "point_ratio": "1.172",
         "form": [
+          "W",
+          "W",
           "L",
-          "W",
-          "W",
-          "W",
-          "L"
+          "L",
+          "W"
         ]
       },
       {
         "rank": 5,
-        "team": "Beşiktaş U16",
-        "played": 4,
-        "won": 2,
-        "lost": 2,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 7,
-        "set_ratio": "0.857",
-        "points_won": 286,
-        "points_lost": 263,
-        "point_ratio": "1.087",
+        "team": "Milan Atletik U16",
+        "played": 6,
+        "won": 3,
+        "lost": 3,
+        "points": 9,
+        "sets_won": 10,
+        "sets_lost": 9,
+        "set_ratio": "1.111",
+        "points_won": 400,
+        "points_lost": 407,
+        "point_ratio": "0.983",
         "form": [
+          "W",
           "W",
           "W",
           "L",
@@ -1945,26 +1946,6 @@
       },
       {
         "rank": 6,
-        "team": "Silivri Çağrıbey SK U16",
-        "played": 4,
-        "won": 2,
-        "lost": 2,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 7,
-        "set_ratio": "0.857",
-        "points_won": 293,
-        "points_lost": 301,
-        "point_ratio": "0.973",
-        "form": [
-          "L",
-          "L",
-          "W",
-          "W"
-        ]
-      },
-      {
-        "rank": 7,
         "team": "Robert Spor Kulübü U16",
         "played": 5,
         "won": 2,
@@ -1982,6 +1963,27 @@
           "L",
           "L",
           "W"
+        ]
+      },
+      {
+        "rank": 7,
+        "team": "Silivri Çağrıbey SK U16",
+        "played": 5,
+        "won": 2,
+        "lost": 3,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 10,
+        "set_ratio": "0.600",
+        "points_won": 338,
+        "points_lost": 376,
+        "point_ratio": "0.899",
+        "form": [
+          "L",
+          "L",
+          "W",
+          "W",
+          "L"
         ]
       },
       {
@@ -2280,6 +2282,48 @@
       },
       {
         "rank": 2,
+        "team": "İBB Spor Kulübü U16",
+        "played": 5,
+        "won": 4,
+        "lost": 1,
+        "points": 12,
+        "sets_won": 12,
+        "sets_lost": 3,
+        "set_ratio": "4.000",
+        "points_won": 360,
+        "points_lost": 256,
+        "point_ratio": "1.406",
+        "form": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ]
+      },
+      {
+        "rank": 3,
+        "team": "Eczacıbaşı - B U16",
+        "played": 5,
+        "won": 4,
+        "lost": 1,
+        "points": 11,
+        "sets_won": 12,
+        "sets_lost": 5,
+        "set_ratio": "2.400",
+        "points_won": 376,
+        "points_lost": 310,
+        "point_ratio": "1.213",
+        "form": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W"
+        ]
+      },
+      {
+        "rank": 4,
         "team": "Marmara Akademi Spor Kulübü U16",
         "played": 5,
         "won": 3,
@@ -2300,7 +2344,7 @@
         ]
       },
       {
-        "rank": 3,
+        "rank": 5,
         "team": "VakıfBank U16",
         "played": 3,
         "won": 3,
@@ -2319,7 +2363,7 @@
         ]
       },
       {
-        "rank": 4,
+        "rank": 6,
         "team": "Türk Hava Yolları SK - B U16",
         "played": 4,
         "won": 3,
@@ -2336,46 +2380,6 @@
           "L",
           "W",
           "W"
-        ]
-      },
-      {
-        "rank": 5,
-        "team": "İBB Spor Kulübü U16",
-        "played": 4,
-        "won": 3,
-        "lost": 1,
-        "points": 9,
-        "sets_won": 9,
-        "sets_lost": 3,
-        "set_ratio": "3.000",
-        "points_won": 285,
-        "points_lost": 210,
-        "point_ratio": "1.357",
-        "form": [
-          "W",
-          "W",
-          "L",
-          "W"
-        ]
-      },
-      {
-        "rank": 6,
-        "team": "Eczacıbaşı - B U16",
-        "played": 4,
-        "won": 3,
-        "lost": 1,
-        "points": 8,
-        "sets_won": 9,
-        "sets_lost": 5,
-        "set_ratio": "1.800",
-        "points_won": 301,
-        "points_lost": 261,
-        "point_ratio": "1.153",
-        "form": [
-          "W",
-          "W",
-          "W",
-          "L"
         ]
       },
       {
@@ -2401,36 +2405,38 @@
       {
         "rank": 8,
         "team": "Fenerbahçe - B U16",
-        "played": 3,
+        "played": 4,
         "won": 1,
-        "lost": 2,
+        "lost": 3,
         "points": 3,
         "sets_won": 3,
-        "sets_lost": 7,
-        "set_ratio": "0.429",
-        "points_won": 206,
-        "points_lost": 235,
-        "point_ratio": "0.877",
+        "sets_lost": 10,
+        "set_ratio": "0.300",
+        "points_won": 252,
+        "points_lost": 310,
+        "point_ratio": "0.813",
         "form": [
           "L",
           "W",
+          "L",
           "L"
         ]
       },
       {
         "rank": 9,
         "team": "Ünsped Spor Kulübü U16",
-        "played": 3,
+        "played": 4,
         "won": 0,
-        "lost": 3,
+        "lost": 4,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 9,
-        "set_ratio": "0.111",
-        "points_won": 205,
-        "points_lost": 242,
-        "point_ratio": "0.847",
+        "sets_lost": 12,
+        "set_ratio": "0.083",
+        "points_won": 254,
+        "points_lost": 317,
+        "point_ratio": "0.801",
         "form": [
+          "L",
           "L",
           "L",
           "L"
@@ -9637,18 +9643,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "419961",
+        "url": "https://women.volleybox.net/tr/ulus-spor-akademisi-u18-bahcelievler-voleybol-kulubu-u18-c419961",
+        "host_name": "Ulus Spor Akademisi U18",
+        "guest_name": "Bahçelievler Voleybol Kulübü U18",
+        "score": "3 - 0",
+        "has_score": true,
+        "vb_date": "2026-11-17",
+        "vb_time": "13:00",
+        "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-17",
+          "vb_time": "13:00",
+          "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
+          "details": null
         }
       }
     },
@@ -12136,8 +12149,8 @@
         "url": "https://women.volleybox.net/tr/kuzey-isklar-sk-u18-bagclar-evren-spor-u18-c428050",
         "host_name": "Kuzey Işıkları SK U18",
         "guest_name": "Bağcılar Evren Spor U18",
-        "score": null,
-        "has_score": false,
+        "score": "1 - 3",
+        "has_score": true,
         "vb_date": "2026-12-09",
         "vb_time": "19:30",
         "vb_hall": "Tozkoparan Spor Salonu",
@@ -12181,8 +12194,8 @@
         "url": "https://women.volleybox.net/tr/eyupsultan-belediyesi-sk-b-u16-marmara-akademi-atletik-spor-kulubu-u16-c426948",
         "host_name": "Eyüpsultan Belediyesi SK - B U16",
         "guest_name": "Marmara Akademi Atletik Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-09",
         "vb_time": "19:30",
         "vb_hall": "Halkalı Ata Sporları Merkezi",
@@ -12211,11 +12224,15 @@
       "match_no": "24",
       "home_team": "Silivri Çağrıbey SK U16",
       "away_team": "Beşiktaş U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "11-25",
+        "12-25",
+        "22-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428056",
@@ -12252,11 +12269,15 @@
       "match_no": "23",
       "home_team": "Eczacıbaşı - B U16",
       "away_team": "Ünsped Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-17",
+        "25-10",
+        "25-22"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428055",
@@ -12293,11 +12314,15 @@
       "match_no": "25",
       "home_team": "Milan Atletik U16",
       "away_team": "Eczacıbaşı U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "13-25",
+        "18-25",
+        "17-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428054",
@@ -12334,11 +12359,15 @@
       "match_no": "24",
       "home_team": "İBB Spor Kulübü U16",
       "away_team": "Fenerbahçe - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-13",
+        "25-19",
+        "25-14"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428053",
@@ -13224,9 +13253,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-10T08:20:18.873497+00:00",
-  "last_success_at": "2026-12-10T08:20:18.873497+00:00",
-  "content_changed_at": "2026-12-10T08:20:18.873497+00:00",
-  "volleybox_synced_matches": 238,
-  "volleybox_sync_updated_at": "2026-12-10T11:24:52.530657"
+  "last_attempt_at": "2026-12-11T08:39:14.013147+00:00",
+  "last_success_at": "2026-12-11T08:39:14.013147+00:00",
+  "content_changed_at": "2026-12-11T08:39:14.013147+00:00",
+  "volleybox_synced_matches": 239,
+  "volleybox_sync_updated_at": "2026-12-11T11:50:03.579158"
 }

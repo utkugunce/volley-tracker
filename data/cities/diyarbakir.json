@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:20:11.252528",
+  "updated_at": "2026-12-11T11:39:05.312067",
   "city": "Diyarbakır",
   "slug": "diyarbakir",
   "title": "TVF Diyarbakır Genç & Yıldız Kızlar Süper Lig",
@@ -159,12 +159,12 @@
       {
         "rank": 3,
         "team": "Diyarbakır Starlar Spor Kulübü U16",
-        "played": 5,
-        "won": 3,
+        "played": 6,
+        "won": 4,
         "lost": 2,
-        "points": 9,
-        "sets_won": 9,
-        "sets_lost": 8,
+        "points": 12,
+        "sets_won": 12,
+        "sets_lost": 9,
         "form": []
       },
       {
@@ -192,12 +192,12 @@
       {
         "rank": 6,
         "team": "Diyarbakır Gençlik Spor Kulübü U16",
-        "played": 5,
+        "played": 6,
         "won": 1,
-        "lost": 4,
+        "lost": 5,
         "points": 0,
-        "sets_won": 3,
-        "sets_lost": 12,
+        "sets_won": 4,
+        "sets_lost": 15,
         "form": []
       },
       {
@@ -1586,19 +1586,24 @@
       "match_no": "18",
       "home_team": "Diyarbakır Starlar Spor Kulübü U16",
       "away_team": "Diyarbakır Gençlik Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-6",
+        "22-25",
+        "27-25",
+        "25-9"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428045",
         "url": "https://women.volleybox.net/tr/diyarbakr-starlar-spor-kulubu-u16-diyarbakr-genclik-spor-kulubu-u16-c428045",
         "host_name": "Diyarbakır Starlar Spor Kulübü U16",
         "guest_name": "Diyarbakır Gençlik Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-08",
         "vb_time": "18:00",
         "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
@@ -1643,8 +1648,8 @@
         "url": "https://women.volleybox.net/tr/ultra-aslan-21-spor-kulubu-u16-yurdum-genclik-seyrantepe-sk-u16-c428044",
         "host_name": "Ultra Aslan 21 Spor Kulübü U16",
         "guest_name": "Yurdum Gençlik Seyrantepe SK U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-08",
         "vb_time": "20:00",
         "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
@@ -1689,8 +1694,8 @@
         "url": "https://women.volleybox.net/tr/ultra-aslan-21-spor-kulubu-u16-diyarbakr-genclik-spor-kulubu-u16-c428049",
         "host_name": "Ultra Aslan 21 Spor Kulübü U16",
         "guest_name": "Diyarbakır Gençlik Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-09",
         "vb_time": "20:00",
         "vb_hall": "Şehitlik Spor Salonu",
@@ -2015,9 +2020,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-10T08:20:11.296648+00:00",
-  "last_success_at": "2026-12-10T08:20:11.296648+00:00",
-  "content_changed_at": "2026-12-10T08:20:11.296648+00:00",
+  "last_attempt_at": "2026-12-11T08:39:05.320770+00:00",
+  "last_success_at": "2026-12-11T08:39:05.320770+00:00",
+  "content_changed_at": "2026-12-11T08:39:05.320770+00:00",
   "volleybox_synced_matches": 39,
-  "volleybox_sync_updated_at": "2026-12-10T11:25:02.958816"
+  "volleybox_sync_updated_at": "2026-12-11T11:50:33.471427"
 }
