@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-10T11:20:57.161394+03:00",
+  "updated_at": "2026-12-11T02:10:59.729087+00:00",
   "total_cities": 81,
   "active_cities": 46,
-  "total_matches": 2848,
+  "total_matches": 2899,
   "cities": [
     {
       "ilid": "1",
@@ -29,9 +29,9 @@
       "name": "Afyonkarahisar",
       "slug": "afyon",
       "url": "https://afyon.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (25 Maç Mevcut)",
-      "matches_count": 25,
-      "standings_count": 3,
+      "status": "Aktif (26 Maç Mevcut)",
+      "matches_count": 26,
+      "standings_count": 4,
       "data_file": "data/cities/afyon.json"
     },
     {
@@ -59,8 +59,8 @@
       "name": "Ankara",
       "slug": "ankara",
       "url": "https://ankara.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (223 Maç Mevcut)",
-      "matches_count": 223,
+      "status": "Aktif (255 Maç Mevcut)",
+      "matches_count": 255,
       "standings_count": 27,
       "data_file": "data/cities/ankara.json"
     },
@@ -149,8 +149,8 @@
       "name": "Burdur",
       "slug": "burdur",
       "url": "https://burdur.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (30 Maç Mevcut)",
-      "matches_count": 30,
+      "status": "Aktif (32 Maç Mevcut)",
+      "matches_count": 32,
       "standings_count": 3,
       "data_file": "data/cities/burdur.json"
     },
@@ -269,8 +269,8 @@
       "name": "Gaziantep",
       "slug": "gaziantep",
       "url": "https://gaziantep.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (43 Maç Mevcut)",
-      "matches_count": 43,
+      "status": "Aktif (52 Maç Mevcut)",
+      "matches_count": 52,
       "standings_count": 2,
       "data_file": "data/cities/gaziantep.json"
     },
@@ -389,8 +389,8 @@
       "name": "Kırklareli",
       "slug": "kirklareli",
       "url": "https://kirklareli.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (58 Maç Mevcut)",
-      "matches_count": 58,
+      "status": "Aktif (59 Maç Mevcut)",
+      "matches_count": 59,
       "standings_count": 2,
       "data_file": "data/cities/kirklareli.json"
     },
@@ -439,9 +439,9 @@
       "name": "Malatya",
       "slug": "malatya",
       "url": "https://malatya.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (56 Maç Mevcut)",
-      "matches_count": 56,
-      "standings_count": 1,
+      "status": "Aktif (60 Maç Mevcut)",
+      "matches_count": 60,
+      "standings_count": 2,
       "data_file": "data/cities/malatya.json"
     },
     {
@@ -449,9 +449,9 @@
       "name": "Manisa",
       "slug": "manisa",
       "url": "https://manisa.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (49 Maç Mevcut)",
-      "matches_count": 49,
-      "standings_count": 2,
+      "status": "Aktif (51 Maç Mevcut)",
+      "matches_count": 51,
+      "standings_count": 3,
       "data_file": "data/cities/manisa.json"
     },
     {

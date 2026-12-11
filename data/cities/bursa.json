@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:20:12.563986",
+  "updated_at": "2026-12-11T02:10:01.354463",
   "city": "Bursa",
   "slug": "bursa",
   "title": "TVF Bursa Genç & Yıldız Kızlar Süper Lig",
@@ -252,6 +252,17 @@
     "Genç Kızlar Süper Lig - Yarı Final E Grubu": [
       {
         "rank": 1,
+        "team": "Bursa Koç Spor Kulübü - B U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 1,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "DSİ Nilüfer Spor Kulübü U18",
         "played": 1,
         "won": 1,
@@ -262,7 +273,7 @@
         "form": []
       },
       {
-        "rank": 2,
+        "rank": 3,
         "team": "Bursa Büyükşehir Belediyespor U18",
         "played": 1,
         "won": 0,
@@ -273,25 +284,14 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "Bursa Koç Spor Kulübü - B U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 4,
         "team": "Osmangazi Belediyespor U18",
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
+        "sets_won": 1,
+        "sets_lost": 3,
         "form": []
       },
       {
@@ -320,6 +320,28 @@
       },
       {
         "rank": 2,
+        "team": "Nilüfer Belediyespor U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Bursa Fethiye 1973 Spor Kulübü U18",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 4,
         "team": "Bursa Koç Spor Kulübü - A U18",
         "played": 1,
         "won": 0,
@@ -330,30 +352,8 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "23 Nisan Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "Bursa Fethiye 1973 Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 5,
-        "team": "Nilüfer Belediyespor U18",
+        "team": "23 Nisan Spor Kulübü U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -3303,11 +3303,16 @@
       "match_no": "2",
       "home_team": "Bursa Koç Spor Kulübü - B U18",
       "away_team": "Osmangazi Belediyespor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "22-25",
+        "25-11",
+        "25-13",
+        "25-18"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426838",
@@ -3389,11 +3394,15 @@
       "match_no": "2",
       "home_team": "Bursa Fethiye 1973 Spor Kulübü U18",
       "away_team": "Nilüfer Belediyespor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "14-25",
+        "23-25",
+        "13-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426839",
@@ -4899,25 +4908,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "404253",
-        "url": "https://women.volleybox.net/tr/hekimoglu-gct-bursa-voleybol-kulubu-u16-oksijen-spor-kulubu-u16-c404253",
-        "host_name": "Hk Volleyball Academy Spor Kulübü U16",
-        "guest_name": "Oksijen Spor Kulübü U16",
-        "score": "1 - 3",
-        "has_score": true,
-        "vb_date": "2026-10-04",
-        "vb_time": "19:30",
-        "vb_hall": "Mudanya Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-10-04",
-          "vb_time": "19:30",
-          "vb_hall": "Mudanya Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -4945,25 +4947,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "406675",
-        "url": "https://women.volleybox.net/tr/hekimoglu-gct-bursa-voleybol-kulubu-u16-osmangazi-belediyespor-u16-c406675",
-        "host_name": "Hk Volleyball Academy Spor Kulübü U16",
-        "guest_name": "Osmangazi Belediyespor U16",
-        "score": "1 - 3",
-        "has_score": true,
-        "vb_date": "2026-10-11",
-        "vb_time": "19:30",
-        "vb_hall": "Mudanya Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-10-11",
-          "vb_time": "19:30",
-          "vb_hall": "Mudanya Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -5081,25 +5076,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "411179",
-        "url": "https://women.volleybox.net/tr/mesut-kokel-spor-kulubu-u16-hekimoglu-gct-bursa-voleybol-kulubu-u16-c411179",
-        "host_name": "Mesut Kökel Spor Kulübü U16",
-        "guest_name": "Hk Volleyball Academy Spor Kulübü U16",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-10-24",
-        "vb_time": "19:00",
-        "vb_hall": "Mudanya Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-10-24",
-          "vb_time": "19:00",
-          "vb_hall": "Mudanya Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -5216,25 +5204,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "415230",
-        "url": "https://women.volleybox.net/tr/hekimoglu-gct-bursa-voleybol-kulubu-u16-bursa-ayyldz-spor-kulubu-u16-c415230",
-        "host_name": "Hk Volleyball Academy Spor Kulübü U16",
-        "guest_name": "Bursa Ayyıldız Spor Kulübü U16",
-        "score": "3 - 0",
-        "has_score": true,
-        "vb_date": "2026-11-07",
-        "vb_time": "19:30",
-        "vb_hall": "Mudanya Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-07",
-          "vb_time": "19:30",
-          "vb_hall": "Mudanya Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -5396,25 +5377,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "419883",
-        "url": "https://women.volleybox.net/tr/nilufer-belediyespor-b-u16-hekimoglu-gct-bursa-voleybol-kulubu-u16-c419883",
-        "host_name": "Nilüfer Belediyespor - B U16",
-        "guest_name": "Hk Volleyball Academy Spor Kulübü U16",
-        "score": "3 - 0",
-        "has_score": true,
-        "vb_date": "2026-11-19",
-        "vb_time": "20:00",
-        "vb_hall": "Nilüfer 100. Yıl Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-19",
-          "vb_time": "20:00",
-          "vb_hall": "Nilüfer 100. Yıl Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -7034,25 +7008,18 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": true,
-        "match_id": "428187",
-        "url": "https://women.volleybox.net/tr/hekimoglu-gct-bursa-voleybol-kulubu-u16-hurriyet-spor-kulubu-u16-c428187",
-        "host_name": "Hk Volleyball Academy Spor Kulübü U16",
-        "guest_name": "Hürriyet Spor Kulübü U16",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-14",
-        "vb_time": "19:30",
-        "vb_hall": "Çekirge Spor Salonu",
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-14",
-          "vb_time": "19:30",
-          "vb_hall": "Çekirge Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -7180,9 +7147,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-10T08:20:12.584070+00:00",
-  "last_success_at": "2026-12-10T08:20:12.584070+00:00",
-  "content_changed_at": "2026-12-10T08:20:12.584070+00:00",
-  "volleybox_synced_matches": 124,
-  "volleybox_sync_updated_at": "2026-12-10T11:25:01.772786"
+  "last_attempt_at": "2026-12-11T02:10:01.359883+00:00",
+  "last_success_at": "2026-12-11T02:10:01.359883+00:00",
+  "content_changed_at": "2026-12-11T02:10:01.359883+00:00",
+  "volleybox_synced_matches": 118,
+  "volleybox_sync_updated_at": "2026-12-11T02:11:02.646988"
 }

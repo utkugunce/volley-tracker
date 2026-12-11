@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-10T11:20:03.947389",
+  "updated_at": "2026-12-11T02:09:42.274017",
   "city": "Ankara",
   "slug": "ankara",
   "title": "TVF Ankara Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 223,
+  "total_matches": 255,
   "source": "https://ankara.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -4884,9 +4884,9 @@
       }
     },
     {
-      "id": "ankara-20261227-068",
+      "id": "ankara-20261228-068",
       "city": "Ankara",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "time": "18:00",
       "hall": "Refika Aksoy İlkokulu",
       "category": "Genç Kızlar 1. Ligi",
@@ -4894,6 +4894,40 @@
       "gender": "Kız",
       "group": "1. Grup",
       "match_no": "8",
+      "home_team": "Yedidağ Spor Kulübü - A U18",
+      "away_team": "Atmosfer Academy Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20261230-069",
+      "city": "Ankara",
+      "date": "2026-12-30",
+      "time": "19:30",
+      "hall": "Mamak S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "9",
       "home_team": "Ankara Basketbol Spor Kulübü - B U18",
       "away_team": "Ankara Kartal Spor U18",
       "score": "- : -",
@@ -4918,7 +4952,7 @@
       }
     },
     {
-      "id": "ankara-20261031-069",
+      "id": "ankara-20261031-070",
       "city": "Ankara",
       "date": "2026-10-31",
       "time": "18:00",
@@ -4964,7 +4998,7 @@
       }
     },
     {
-      "id": "ankara-20261101-070",
+      "id": "ankara-20261101-071",
       "city": "Ankara",
       "date": "2026-11-01",
       "time": "12:00",
@@ -5009,7 +5043,7 @@
       }
     },
     {
-      "id": "ankara-20261103-071",
+      "id": "ankara-20261103-072",
       "city": "Ankara",
       "date": "2026-11-03",
       "time": "19:30",
@@ -5054,7 +5088,7 @@
       }
     },
     {
-      "id": "ankara-20261116-072",
+      "id": "ankara-20261116-073",
       "city": "Ankara",
       "date": "2026-11-16",
       "time": "10:00",
@@ -5099,7 +5133,7 @@
       }
     },
     {
-      "id": "ankara-20261116-073",
+      "id": "ankara-20261116-074",
       "city": "Ankara",
       "date": "2026-11-16",
       "time": "14:00",
@@ -5145,7 +5179,7 @@
       }
     },
     {
-      "id": "ankara-20261116-074",
+      "id": "ankara-20261116-075",
       "city": "Ankara",
       "date": "2026-11-16",
       "time": "18:00",
@@ -5191,7 +5225,7 @@
       }
     },
     {
-      "id": "ankara-20261226-075",
+      "id": "ankara-20261226-076",
       "city": "Ankara",
       "date": "2026-12-26",
       "time": "10:00",
@@ -5225,7 +5259,7 @@
       }
     },
     {
-      "id": "ankara-20261226-076",
+      "id": "ankara-20261226-077",
       "city": "Ankara",
       "date": "2026-12-26",
       "time": "14:00",
@@ -5259,7 +5293,41 @@
       }
     },
     {
-      "id": "ankara-20261101-077",
+      "id": "ankara-20270102-078",
+      "city": "Ankara",
+      "date": "2027-01-02",
+      "time": "12:00",
+      "hall": "Refika Aksoy İlkokulu",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "2. Grup",
+      "match_no": "9",
+      "home_team": "Çayyolu Sportsa Spor Kulübü U18",
+      "away_team": "Nallıhan Futbol Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20261101-079",
       "city": "Ankara",
       "date": "2026-11-01",
       "time": "16:00",
@@ -5304,7 +5372,7 @@
       }
     },
     {
-      "id": "ankara-20261101-078",
+      "id": "ankara-20261101-080",
       "city": "Ankara",
       "date": "2026-11-01",
       "time": "17:30",
@@ -5351,7 +5419,7 @@
       }
     },
     {
-      "id": "ankara-20261113-079",
+      "id": "ankara-20261113-081",
       "city": "Ankara",
       "date": "2026-11-13",
       "time": "19:30",
@@ -5396,7 +5464,7 @@
       }
     },
     {
-      "id": "ankara-20261116-080",
+      "id": "ankara-20261116-082",
       "city": "Ankara",
       "date": "2026-11-16",
       "time": "12:00",
@@ -5441,7 +5509,7 @@
       }
     },
     {
-      "id": "ankara-20261116-081",
+      "id": "ankara-20261116-083",
       "city": "Ankara",
       "date": "2026-11-16",
       "time": "16:00",
@@ -5486,7 +5554,7 @@
       }
     },
     {
-      "id": "ankara-20261116-082",
+      "id": "ankara-20261116-084",
       "city": "Ankara",
       "date": "2026-11-16",
       "time": "16:00",
@@ -5531,7 +5599,109 @@
       }
     },
     {
-      "id": "ankara-20261103-083",
+      "id": "ankara-20261227-085",
+      "city": "Ankara",
+      "date": "2026-12-27",
+      "time": "18:00",
+      "hall": "Refika Aksoy İlkokulu",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "3. Grup",
+      "match_no": "7",
+      "home_team": "Hedef Ankara Spor Kulübü U18",
+      "away_team": "Altındağ Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20261230-086",
+      "city": "Ankara",
+      "date": "2026-12-30",
+      "time": "18:00",
+      "hall": "Mamak S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "3. Grup",
+      "match_no": "8",
+      "home_team": "Eryaman Gelişim SK - B U18",
+      "away_team": "TMS Voleybol Spor Kulübü - B U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20261230-087",
+      "city": "Ankara",
+      "date": "2026-12-30",
+      "time": "19:30",
+      "hall": "Batıkent S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "3. Grup",
+      "match_no": "9",
+      "home_team": "Eryaman Yıldızları Spor Kulübü U18",
+      "away_team": "Epik Ankara Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20261103-088",
       "city": "Ankara",
       "date": "2026-11-03",
       "time": "18:00",
@@ -5576,7 +5746,7 @@
       }
     },
     {
-      "id": "ankara-20261108-084",
+      "id": "ankara-20261108-089",
       "city": "Ankara",
       "date": "2026-11-08",
       "time": "18:00",
@@ -5621,7 +5791,7 @@
       }
     },
     {
-      "id": "ankara-20261110-085",
+      "id": "ankara-20261110-090",
       "city": "Ankara",
       "date": "2026-11-10",
       "time": "18:00",
@@ -5666,7 +5836,7 @@
       }
     },
     {
-      "id": "ankara-20261116-086",
+      "id": "ankara-20261116-091",
       "city": "Ankara",
       "date": "2026-11-16",
       "time": "10:00",
@@ -5712,7 +5882,7 @@
       }
     },
     {
-      "id": "ankara-20261117-087",
+      "id": "ankara-20261117-092",
       "city": "Ankara",
       "date": "2026-11-17",
       "time": "12:00",
@@ -5759,7 +5929,7 @@
       }
     },
     {
-      "id": "ankara-20261117-088",
+      "id": "ankara-20261117-093",
       "city": "Ankara",
       "date": "2026-11-17",
       "time": "16:00",
@@ -5805,7 +5975,109 @@
       }
     },
     {
-      "id": "ankara-20261108-089",
+      "id": "ankara-20261230-094",
+      "city": "Ankara",
+      "date": "2026-12-30",
+      "time": "18:00",
+      "hall": "Batıkent S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "4. Grup",
+      "match_no": "7",
+      "home_team": "CAS Akademi Spor Kulübü U18",
+      "away_team": "Master Volley Akademi Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20261230-095",
+      "city": "Ankara",
+      "date": "2026-12-30",
+      "time": "18:00",
+      "hall": "Refika Aksoy İlkokulu",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "4. Grup",
+      "match_no": "8",
+      "home_team": "Gölbaşı Sporium Spor Kulübü U18",
+      "away_team": "KYDE Athletics Voleybol Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20261230-096",
+      "city": "Ankara",
+      "date": "2026-12-30",
+      "time": "19:30",
+      "hall": "Refika Aksoy İlkokulu",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "4. Grup",
+      "match_no": "9",
+      "home_team": "Başkent Zirve Spor Kulübü U18",
+      "away_team": "Anadolu Birlik Spor Kulübü - B U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20261108-097",
       "city": "Ankara",
       "date": "2026-11-08",
       "time": "16:00",
@@ -5850,7 +6122,7 @@
       }
     },
     {
-      "id": "ankara-20261113-090",
+      "id": "ankara-20261113-098",
       "city": "Ankara",
       "date": "2026-11-13",
       "time": "18:00",
@@ -5895,7 +6167,7 @@
       }
     },
     {
-      "id": "ankara-20261113-091",
+      "id": "ankara-20261113-099",
       "city": "Ankara",
       "date": "2026-11-13",
       "time": "19:30",
@@ -5933,7 +6205,7 @@
       }
     },
     {
-      "id": "ankara-20261116-092",
+      "id": "ankara-20261116-100",
       "city": "Ankara",
       "date": "2026-11-16",
       "time": "14:00",
@@ -5980,7 +6252,7 @@
       }
     },
     {
-      "id": "ankara-20261117-093",
+      "id": "ankara-20261117-101",
       "city": "Ankara",
       "date": "2026-11-17",
       "time": "10:00",
@@ -6025,7 +6297,7 @@
       }
     },
     {
-      "id": "ankara-20261117-094",
+      "id": "ankara-20261117-102",
       "city": "Ankara",
       "date": "2026-11-17",
       "time": "14:00",
@@ -6063,7 +6335,109 @@
       }
     },
     {
-      "id": "ankara-20261105-095",
+      "id": "ankara-20270101-103",
+      "city": "Ankara",
+      "date": "2027-01-01",
+      "time": "10:00",
+      "hall": "Batıkent S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "5. Grup",
+      "match_no": "7",
+      "home_team": "Bağlıca Voleybol SK U18",
+      "away_team": "Çayyolu Akademi Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20270102-104",
+      "city": "Ankara",
+      "date": "2027-01-02",
+      "time": "12:00",
+      "hall": "Batıkent S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "5. Grup",
+      "match_no": "8",
+      "home_team": "Başkent Çankayagücü U18",
+      "away_team": "Başkent Eryamangücü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20270102-105",
+      "city": "Ankara",
+      "date": "2027-01-02",
+      "time": "12:00",
+      "hall": "Mamak S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "5. Grup",
+      "match_no": "9",
+      "home_team": "Zirvenin Sultanları SK U18",
+      "away_team": "Mamak Gelişim Spor Kulübü - B U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20261105-106",
       "city": "Ankara",
       "date": "2026-11-05",
       "time": "18:00",
@@ -6108,7 +6482,7 @@
       }
     },
     {
-      "id": "ankara-20261105-096",
+      "id": "ankara-20261105-107",
       "city": "Ankara",
       "date": "2026-11-05",
       "time": "19:30",
@@ -6153,7 +6527,7 @@
       }
     },
     {
-      "id": "ankara-20261110-097",
+      "id": "ankara-20261110-108",
       "city": "Ankara",
       "date": "2026-11-10",
       "time": "19:30",
@@ -6193,7 +6567,7 @@
       }
     },
     {
-      "id": "ankara-20261117-098",
+      "id": "ankara-20261117-109",
       "city": "Ankara",
       "date": "2026-11-17",
       "time": "16:00",
@@ -6238,7 +6612,7 @@
       }
     },
     {
-      "id": "ankara-20261118-099",
+      "id": "ankara-20261118-110",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "14:00",
@@ -6285,7 +6659,7 @@
       }
     },
     {
-      "id": "ankara-20261119-100",
+      "id": "ankara-20261119-111",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "14:00",
@@ -6330,7 +6704,109 @@
       }
     },
     {
-      "id": "ankara-20261031-101",
+      "id": "ankara-20270102-112",
+      "city": "Ankara",
+      "date": "2027-01-02",
+      "time": "10:00",
+      "hall": "Mamak S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "6. Grup",
+      "match_no": "7",
+      "home_team": "Mamak Gelişim Spor Kulübü U18",
+      "away_team": "Vamos Akademi Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20270102-113",
+      "city": "Ankara",
+      "date": "2027-01-02",
+      "time": "16:00",
+      "hall": "Batıkent S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "6. Grup",
+      "match_no": "8",
+      "home_team": "Çaba Spor Kulübü - A U18",
+      "away_team": "Polatlı Duatepe Akademi Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20270102-114",
+      "city": "Ankara",
+      "date": "2027-01-02",
+      "time": "18:00",
+      "hall": "Batıkent S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "6. Grup",
+      "match_no": "9",
+      "home_team": "Ufuk Üniversitesi Üç Pas Spor Kulübü U18",
+      "away_team": "Anadolubeyi Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20261031-115",
       "city": "Ankara",
       "date": "2026-10-31",
       "time": "14:00",
@@ -6375,7 +6851,7 @@
       }
     },
     {
-      "id": "ankara-20261106-102",
+      "id": "ankara-20261106-116",
       "city": "Ankara",
       "date": "2026-11-06",
       "time": "19:30",
@@ -6420,7 +6896,7 @@
       }
     },
     {
-      "id": "ankara-20261109-103",
+      "id": "ankara-20261109-117",
       "city": "Ankara",
       "date": "2026-11-09",
       "time": "18:00",
@@ -6465,7 +6941,7 @@
       }
     },
     {
-      "id": "ankara-20261118-104",
+      "id": "ankara-20261118-118",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "10:00",
@@ -6512,7 +6988,7 @@
       }
     },
     {
-      "id": "ankara-20261118-105",
+      "id": "ankara-20261118-119",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "12:00",
@@ -6558,7 +7034,7 @@
       }
     },
     {
-      "id": "ankara-20261118-106",
+      "id": "ankara-20261118-120",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "12:00",
@@ -6605,7 +7081,109 @@
       }
     },
     {
-      "id": "ankara-20261106-107",
+      "id": "ankara-20270102-121",
+      "city": "Ankara",
+      "date": "2027-01-02",
+      "time": "14:00",
+      "hall": "Batıkent S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "7. Grup",
+      "match_no": "7",
+      "home_team": "Gölbaşı İncek Spor Kulübü U18",
+      "away_team": "Genç Oyuncular Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20270102-122",
+      "city": "Ankara",
+      "date": "2027-01-02",
+      "time": "14:00",
+      "hall": "Mamak S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "7. Grup",
+      "match_no": "8",
+      "home_team": "Sincan Basketbol Akademi Spor Kulübü U18",
+      "away_team": "Bilge Okçuluk Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20270102-123",
+      "city": "Ankara",
+      "date": "2027-01-02",
+      "time": "16:00",
+      "hall": "Mamak S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "7. Grup",
+      "match_no": "9",
+      "home_team": "Hedef Akademi Spor Kulübü U18",
+      "away_team": "Tek Akademi Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20261106-124",
       "city": "Ankara",
       "date": "2026-11-06",
       "time": "19:30",
@@ -6650,7 +7228,7 @@
       }
     },
     {
-      "id": "ankara-20261107-108",
+      "id": "ankara-20261107-125",
       "city": "Ankara",
       "date": "2026-11-07",
       "time": "12:00",
@@ -6696,7 +7274,7 @@
       }
     },
     {
-      "id": "ankara-20261118-109",
+      "id": "ankara-20261118-126",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "10:00",
@@ -6742,7 +7320,7 @@
       }
     },
     {
-      "id": "ankara-20261118-110",
+      "id": "ankara-20261118-127",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "14:00",
@@ -6787,7 +7365,7 @@
       }
     },
     {
-      "id": "ankara-20261118-111",
+      "id": "ankara-20261118-128",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "18:00",
@@ -6832,7 +7410,7 @@
       }
     },
     {
-      "id": "ankara-20261122-112",
+      "id": "ankara-20261122-129",
       "city": "Ankara",
       "date": "2026-11-22",
       "time": "18:00",
@@ -6877,7 +7455,75 @@
       }
     },
     {
-      "id": "ankara-20261101-113",
+      "id": "ankara-20261228-130",
+      "city": "Ankara",
+      "date": "2026-12-28",
+      "time": "19:30",
+      "hall": "Refika Aksoy İlkokulu",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "8. Grup",
+      "match_no": "7",
+      "home_team": "Başkent Ada Spor U18",
+      "away_team": "BEST Sports Academy U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20270102-131",
+      "city": "Ankara",
+      "date": "2027-01-02",
+      "time": "18:00",
+      "hall": "Mamak S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "8. Grup",
+      "match_no": "8",
+      "home_team": "Meteoroloji Spor Kulübü U18",
+      "away_team": "Nesibe Aydın Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20261101-132",
       "city": "Ankara",
       "date": "2026-11-01",
       "time": "14:00",
@@ -6922,7 +7568,7 @@
       }
     },
     {
-      "id": "ankara-20261107-114",
+      "id": "ankara-20261107-133",
       "city": "Ankara",
       "date": "2026-11-07",
       "time": "18:00",
@@ -6967,7 +7613,7 @@
       }
     },
     {
-      "id": "ankara-20261108-115",
+      "id": "ankara-20261108-134",
       "city": "Ankara",
       "date": "2026-11-08",
       "time": "18:00",
@@ -7013,7 +7659,7 @@
       }
     },
     {
-      "id": "ankara-20261118-116",
+      "id": "ankara-20261118-135",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "16:00",
@@ -7059,7 +7705,7 @@
       }
     },
     {
-      "id": "ankara-20261118-117",
+      "id": "ankara-20261118-136",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "18:00",
@@ -7106,7 +7752,7 @@
       }
     },
     {
-      "id": "ankara-20261118-118",
+      "id": "ankara-20261118-137",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "18:00",
@@ -7151,7 +7797,109 @@
       }
     },
     {
-      "id": "ankara-20261107-119",
+      "id": "ankara-20270102-138",
+      "city": "Ankara",
+      "date": "2027-01-02",
+      "time": "14:00",
+      "hall": "Refika Aksoy İlkokulu",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "9. Grup",
+      "match_no": "7",
+      "home_team": "Hakan Akışık Spor Kulübü U18",
+      "away_team": "Ankaura Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20270102-139",
+      "city": "Ankara",
+      "date": "2027-01-02",
+      "time": "16:00",
+      "hall": "Refika Aksoy İlkokulu",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "9. Grup",
+      "match_no": "8",
+      "home_team": "Çayırhan Spor Kulübü U18",
+      "away_team": "Başkent Alsancak Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20270102-140",
+      "city": "Ankara",
+      "date": "2027-01-02",
+      "time": "18:00",
+      "hall": "Refika Aksoy İlkokulu",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "9. Grup",
+      "match_no": "9",
+      "home_team": "Başkent Çankayagücü - B U18",
+      "away_team": "Ankara Gençlik Merkezleri SK U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20261107-141",
       "city": "Ankara",
       "date": "2026-11-07",
       "time": "10:00",
@@ -7197,7 +7945,7 @@
       }
     },
     {
-      "id": "ankara-20261118-120",
+      "id": "ankara-20261118-142",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "16:00",
@@ -7242,7 +7990,7 @@
       }
     },
     {
-      "id": "ankara-20261118-121",
+      "id": "ankara-20261118-143",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "18:00",
@@ -7287,7 +8035,7 @@
       }
     },
     {
-      "id": "ankara-20261119-122",
+      "id": "ankara-20261119-144",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "18:00",
@@ -7332,7 +8080,7 @@
       }
     },
     {
-      "id": "ankara-20261121-123",
+      "id": "ankara-20261121-145",
       "city": "Ankara",
       "date": "2026-11-21",
       "time": "14:00",
@@ -7377,7 +8125,7 @@
       }
     },
     {
-      "id": "ankara-20261122-124",
+      "id": "ankara-20261122-146",
       "city": "Ankara",
       "date": "2026-11-22",
       "time": "12:00",
@@ -7424,7 +8172,109 @@
       }
     },
     {
-      "id": "ankara-20261106-125",
+      "id": "ankara-20270103-147",
+      "city": "Ankara",
+      "date": "2027-01-03",
+      "time": "10:00",
+      "hall": "Batıkent S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "10. Grup",
+      "match_no": "7",
+      "home_team": "Force Sports Academy Spor Kulübü U18",
+      "away_team": "Anadolu Şahin Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20270103-148",
+      "city": "Ankara",
+      "date": "2027-01-03",
+      "time": "12:00",
+      "hall": "Batıkent S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "10. Grup",
+      "match_no": "8",
+      "home_team": "Ankara Altyapı Spor Kulübü U18",
+      "away_team": "Başkent Arma Spor U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20270103-149",
+      "city": "Ankara",
+      "date": "2027-01-03",
+      "time": "14:00",
+      "hall": "Batıkent S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "10. Grup",
+      "match_no": "9",
+      "home_team": "Hedef Zirve Spor Kulübü U18",
+      "away_team": "Eser Akademi Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20261106-150",
       "city": "Ankara",
       "date": "2026-11-06",
       "time": "18:00",
@@ -7469,7 +8319,7 @@
       }
     },
     {
-      "id": "ankara-20261118-126",
+      "id": "ankara-20261118-151",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "14:00",
@@ -7514,7 +8364,7 @@
       }
     },
     {
-      "id": "ankara-20261118-127",
+      "id": "ankara-20261118-152",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "16:00",
@@ -7559,7 +8409,7 @@
       }
     },
     {
-      "id": "ankara-20261119-128",
+      "id": "ankara-20261119-153",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "12:00",
@@ -7605,7 +8455,7 @@
       }
     },
     {
-      "id": "ankara-20261122-129",
+      "id": "ankara-20261122-154",
       "city": "Ankara",
       "date": "2026-11-22",
       "time": "10:00",
@@ -7650,7 +8500,7 @@
       }
     },
     {
-      "id": "ankara-20261122-130",
+      "id": "ankara-20261122-155",
       "city": "Ankara",
       "date": "2026-11-22",
       "time": "16:00",
@@ -7696,7 +8546,109 @@
       }
     },
     {
-      "id": "ankara-20261108-131",
+      "id": "ankara-20270103-156",
+      "city": "Ankara",
+      "date": "2027-01-03",
+      "time": "10:00",
+      "hall": "Mamak S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "11. Grup",
+      "match_no": "7",
+      "home_team": "BEST Sports Academy - B U18",
+      "away_team": "Etimesgut Belediyesi Voleybol Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20270103-157",
+      "city": "Ankara",
+      "date": "2027-01-03",
+      "time": "16:00",
+      "hall": "Batıkent S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "11. Grup",
+      "match_no": "8",
+      "home_team": "Başarı 2025 Spor Kulübü U18",
+      "away_team": "Ay Pars SK U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20270103-158",
+      "city": "Ankara",
+      "date": "2027-01-03",
+      "time": "18:00",
+      "hall": "Batıkent S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "11. Grup",
+      "match_no": "9",
+      "home_team": "Eryaman Güçlü Gelişim Spor Kulübü U18",
+      "away_team": "Zirve Voleybol Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20261108-159",
       "city": "Ankara",
       "date": "2026-11-08",
       "time": "10:00",
@@ -7743,7 +8695,7 @@
       }
     },
     {
-      "id": "ankara-20261108-132",
+      "id": "ankara-20261108-160",
       "city": "Ankara",
       "date": "2026-11-08",
       "time": "12:00",
@@ -7788,7 +8740,7 @@
       }
     },
     {
-      "id": "ankara-20261108-133",
+      "id": "ankara-20261108-161",
       "city": "Ankara",
       "date": "2026-11-08",
       "time": "14:00",
@@ -7834,7 +8786,7 @@
       }
     },
     {
-      "id": "ankara-20261119-134",
+      "id": "ankara-20261119-162",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "10:00",
@@ -7879,7 +8831,7 @@
       }
     },
     {
-      "id": "ankara-20261119-135",
+      "id": "ankara-20261119-163",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "18:00",
@@ -7924,7 +8876,75 @@
       }
     },
     {
-      "id": "ankara-20261107-136",
+      "id": "ankara-20270103-164",
+      "city": "Ankara",
+      "date": "2027-01-03",
+      "time": "12:00",
+      "hall": "Mamak S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "12. Grup",
+      "match_no": "6",
+      "home_team": "Tiger Academy Spor Kulübü U18",
+      "away_team": "Ankara Yurdum Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20270103-165",
+      "city": "Ankara",
+      "date": "2027-01-03",
+      "time": "14:00",
+      "hall": "Mamak S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "12. Grup",
+      "match_no": "7",
+      "home_team": "Zirve Altyapı Spor Kulübü U18",
+      "away_team": "AHTO Voleybol Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20261107-166",
       "city": "Ankara",
       "date": "2026-11-07",
       "time": "14:00",
@@ -7969,7 +8989,7 @@
       }
     },
     {
-      "id": "ankara-20261108-137",
+      "id": "ankara-20261108-167",
       "city": "Ankara",
       "date": "2026-11-08",
       "time": "16:00",
@@ -8014,7 +9034,7 @@
       }
     },
     {
-      "id": "ankara-20261113-138",
+      "id": "ankara-20261113-168",
       "city": "Ankara",
       "date": "2026-11-13",
       "time": "19:30",
@@ -8060,7 +9080,7 @@
       }
     },
     {
-      "id": "ankara-20261118-139",
+      "id": "ankara-20261118-169",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "12:00",
@@ -8099,7 +9119,7 @@
       }
     },
     {
-      "id": "ankara-20261119-140",
+      "id": "ankara-20261119-170",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "12:00",
@@ -8145,7 +9165,7 @@
       }
     },
     {
-      "id": "ankara-20261119-141",
+      "id": "ankara-20261119-171",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "18:00",
@@ -8190,10 +9210,10 @@
       }
     },
     {
-      "id": "ankara-20261226-142",
+      "id": "ankara-20261226-172",
       "city": "Ankara",
       "date": "2026-12-26",
-      "time": "12:00",
+      "time": "18:00",
       "hall": "Batıkent S.S.",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
@@ -8224,7 +9244,75 @@
       }
     },
     {
-      "id": "ankara-20260921-143",
+      "id": "ankara-20270103-173",
+      "city": "Ankara",
+      "date": "2027-01-03",
+      "time": "16:00",
+      "hall": "Mamak S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "13. Grup",
+      "match_no": "8",
+      "home_team": "Başkent Zirve Spor Kulübü U18",
+      "away_team": "Vega Atletik Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20270103-174",
+      "city": "Ankara",
+      "date": "2027-01-03",
+      "time": "18:00",
+      "hall": "Mamak S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "13. Grup",
+      "match_no": "9",
+      "home_team": "İdeal Akademi Spor Kulübü U18",
+      "away_team": "Ahmet Hamdi Tanpınar Ortaokulu SK U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20260921-175",
       "city": "Ankara",
       "date": "2026-09-21",
       "time": "18:00",
@@ -8269,7 +9357,7 @@
       }
     },
     {
-      "id": "ankara-20260922-144",
+      "id": "ankara-20260922-176",
       "city": "Ankara",
       "date": "2026-09-22",
       "time": "18:00",
@@ -8315,7 +9403,7 @@
       }
     },
     {
-      "id": "ankara-20261003-145",
+      "id": "ankara-20261003-177",
       "city": "Ankara",
       "date": "2026-10-03",
       "time": "10:00",
@@ -8361,7 +9449,7 @@
       }
     },
     {
-      "id": "ankara-20261006-146",
+      "id": "ankara-20261006-178",
       "city": "Ankara",
       "date": "2026-10-06",
       "time": "18:00",
@@ -8406,7 +9494,7 @@
       }
     },
     {
-      "id": "ankara-20261012-147",
+      "id": "ankara-20261012-179",
       "city": "Ankara",
       "date": "2026-10-12",
       "time": "18:00",
@@ -8451,7 +9539,7 @@
       }
     },
     {
-      "id": "ankara-20261013-148",
+      "id": "ankara-20261013-180",
       "city": "Ankara",
       "date": "2026-10-13",
       "time": "18:00",
@@ -8496,7 +9584,7 @@
       }
     },
     {
-      "id": "ankara-20261028-149",
+      "id": "ankara-20261028-181",
       "city": "Ankara",
       "date": "2026-10-28",
       "time": "18:00",
@@ -8541,7 +9629,7 @@
       }
     },
     {
-      "id": "ankara-20261029-150",
+      "id": "ankara-20261029-182",
       "city": "Ankara",
       "date": "2026-10-29",
       "time": "19:30",
@@ -8587,7 +9675,7 @@
       }
     },
     {
-      "id": "ankara-20261101-151",
+      "id": "ankara-20261101-183",
       "city": "Ankara",
       "date": "2026-11-01",
       "time": "10:00",
@@ -8634,7 +9722,7 @@
       }
     },
     {
-      "id": "ankara-20261101-152",
+      "id": "ankara-20261101-184",
       "city": "Ankara",
       "date": "2026-11-01",
       "time": "12:00",
@@ -8679,7 +9767,7 @@
       }
     },
     {
-      "id": "ankara-20260921-153",
+      "id": "ankara-20260921-185",
       "city": "Ankara",
       "date": "2026-09-21",
       "time": "19:30",
@@ -8724,7 +9812,7 @@
       }
     },
     {
-      "id": "ankara-20260922-154",
+      "id": "ankara-20260922-186",
       "city": "Ankara",
       "date": "2026-09-22",
       "time": "18:00",
@@ -8769,7 +9857,7 @@
       }
     },
     {
-      "id": "ankara-20261006-155",
+      "id": "ankara-20261006-187",
       "city": "Ankara",
       "date": "2026-10-06",
       "time": "19:30",
@@ -8814,7 +9902,7 @@
       }
     },
     {
-      "id": "ankara-20261006-156",
+      "id": "ankara-20261006-188",
       "city": "Ankara",
       "date": "2026-10-06",
       "time": "19:30",
@@ -8859,7 +9947,7 @@
       }
     },
     {
-      "id": "ankara-20261013-157",
+      "id": "ankara-20261013-189",
       "city": "Ankara",
       "date": "2026-10-13",
       "time": "19:30",
@@ -8905,7 +9993,7 @@
       }
     },
     {
-      "id": "ankara-20261013-158",
+      "id": "ankara-20261013-190",
       "city": "Ankara",
       "date": "2026-10-13",
       "time": "19:30",
@@ -8951,7 +10039,7 @@
       }
     },
     {
-      "id": "ankara-20261028-159",
+      "id": "ankara-20261028-191",
       "city": "Ankara",
       "date": "2026-10-28",
       "time": "19:30",
@@ -8996,7 +10084,7 @@
       }
     },
     {
-      "id": "ankara-20261029-160",
+      "id": "ankara-20261029-192",
       "city": "Ankara",
       "date": "2026-10-29",
       "time": "14:00",
@@ -9042,7 +10130,7 @@
       }
     },
     {
-      "id": "ankara-20261105-161",
+      "id": "ankara-20261105-193",
       "city": "Ankara",
       "date": "2026-11-05",
       "time": "19:30",
@@ -9087,7 +10175,7 @@
       }
     },
     {
-      "id": "ankara-20261105-162",
+      "id": "ankara-20261105-194",
       "city": "Ankara",
       "date": "2026-11-05",
       "time": "19:30",
@@ -9133,7 +10221,7 @@
       }
     },
     {
-      "id": "ankara-20260921-163",
+      "id": "ankara-20260921-195",
       "city": "Ankara",
       "date": "2026-09-21",
       "time": "18:00",
@@ -9180,7 +10268,7 @@
       }
     },
     {
-      "id": "ankara-20260925-164",
+      "id": "ankara-20260925-196",
       "city": "Ankara",
       "date": "2026-09-25",
       "time": "18:00",
@@ -9226,7 +10314,7 @@
       }
     },
     {
-      "id": "ankara-20261003-165",
+      "id": "ankara-20261003-197",
       "city": "Ankara",
       "date": "2026-10-03",
       "time": "16:00",
@@ -9273,7 +10361,7 @@
       }
     },
     {
-      "id": "ankara-20261006-166",
+      "id": "ankara-20261006-198",
       "city": "Ankara",
       "date": "2026-10-06",
       "time": "18:00",
@@ -9318,7 +10406,7 @@
       }
     },
     {
-      "id": "ankara-20261012-167",
+      "id": "ankara-20261012-199",
       "city": "Ankara",
       "date": "2026-10-12",
       "time": "18:00",
@@ -9363,7 +10451,7 @@
       }
     },
     {
-      "id": "ankara-20261014-168",
+      "id": "ankara-20261014-200",
       "city": "Ankara",
       "date": "2026-10-14",
       "time": "19:30",
@@ -9408,7 +10496,7 @@
       }
     },
     {
-      "id": "ankara-20261029-169",
+      "id": "ankara-20261029-201",
       "city": "Ankara",
       "date": "2026-10-29",
       "time": "16:00",
@@ -9455,7 +10543,7 @@
       }
     },
     {
-      "id": "ankara-20261029-170",
+      "id": "ankara-20261029-202",
       "city": "Ankara",
       "date": "2026-10-29",
       "time": "18:00",
@@ -9500,7 +10588,7 @@
       }
     },
     {
-      "id": "ankara-20261105-171",
+      "id": "ankara-20261105-203",
       "city": "Ankara",
       "date": "2026-11-05",
       "time": "18:00",
@@ -9547,7 +10635,7 @@
       }
     },
     {
-      "id": "ankara-20261105-172",
+      "id": "ankara-20261105-204",
       "city": "Ankara",
       "date": "2026-11-05",
       "time": "18:00",
@@ -9592,7 +10680,7 @@
       }
     },
     {
-      "id": "ankara-20260922-173",
+      "id": "ankara-20260922-205",
       "city": "Ankara",
       "date": "2026-09-22",
       "time": "19:30",
@@ -9637,7 +10725,7 @@
       }
     },
     {
-      "id": "ankara-20260922-174",
+      "id": "ankara-20260922-206",
       "city": "Ankara",
       "date": "2026-09-22",
       "time": "19:30",
@@ -9683,7 +10771,7 @@
       }
     },
     {
-      "id": "ankara-20261003-175",
+      "id": "ankara-20261003-207",
       "city": "Ankara",
       "date": "2026-10-03",
       "time": "12:00",
@@ -9729,7 +10817,7 @@
       }
     },
     {
-      "id": "ankara-20261004-176",
+      "id": "ankara-20261004-208",
       "city": "Ankara",
       "date": "2026-10-04",
       "time": "16:00",
@@ -9775,7 +10863,7 @@
       }
     },
     {
-      "id": "ankara-20261026-177",
+      "id": "ankara-20261026-209",
       "city": "Ankara",
       "date": "2026-10-26",
       "time": "18:00",
@@ -9820,7 +10908,7 @@
       }
     },
     {
-      "id": "ankara-20261026-178",
+      "id": "ankara-20261026-210",
       "city": "Ankara",
       "date": "2026-10-26",
       "time": "18:00",
@@ -9865,7 +10953,7 @@
       }
     },
     {
-      "id": "ankara-20260925-179",
+      "id": "ankara-20260925-211",
       "city": "Ankara",
       "date": "2026-09-25",
       "time": "18:00",
@@ -9911,7 +10999,7 @@
       }
     },
     {
-      "id": "ankara-20260925-180",
+      "id": "ankara-20260925-212",
       "city": "Ankara",
       "date": "2026-09-25",
       "time": "19:30",
@@ -9956,7 +11044,7 @@
       }
     },
     {
-      "id": "ankara-20261003-181",
+      "id": "ankara-20261003-213",
       "city": "Ankara",
       "date": "2026-10-03",
       "time": "18:00",
@@ -10001,7 +11089,7 @@
       }
     },
     {
-      "id": "ankara-20261006-182",
+      "id": "ankara-20261006-214",
       "city": "Ankara",
       "date": "2026-10-06",
       "time": "19:30",
@@ -10046,7 +11134,7 @@
       }
     },
     {
-      "id": "ankara-20261012-183",
+      "id": "ankara-20261012-215",
       "city": "Ankara",
       "date": "2026-10-12",
       "time": "19:30",
@@ -10091,7 +11179,7 @@
       }
     },
     {
-      "id": "ankara-20261014-184",
+      "id": "ankara-20261014-216",
       "city": "Ankara",
       "date": "2026-10-14",
       "time": "18:00",
@@ -10137,7 +11225,7 @@
       }
     },
     {
-      "id": "ankara-20261028-185",
+      "id": "ankara-20261028-217",
       "city": "Ankara",
       "date": "2026-10-28",
       "time": "18:00",
@@ -10182,7 +11270,7 @@
       }
     },
     {
-      "id": "ankara-20261029-186",
+      "id": "ankara-20261029-218",
       "city": "Ankara",
       "date": "2026-10-29",
       "time": "19:30",
@@ -10227,7 +11315,7 @@
       }
     },
     {
-      "id": "ankara-20261031-187",
+      "id": "ankara-20261031-219",
       "city": "Ankara",
       "date": "2026-10-31",
       "time": "16:00",
@@ -10272,7 +11360,7 @@
       }
     },
     {
-      "id": "ankara-20261101-188",
+      "id": "ankara-20261101-220",
       "city": "Ankara",
       "date": "2026-11-01",
       "time": "14:00",
@@ -10317,7 +11405,7 @@
       }
     },
     {
-      "id": "ankara-20260921-189",
+      "id": "ankara-20260921-221",
       "city": "Ankara",
       "date": "2026-09-21",
       "time": "19:30",
@@ -10363,7 +11451,7 @@
       }
     },
     {
-      "id": "ankara-20260924-190",
+      "id": "ankara-20260924-222",
       "city": "Ankara",
       "date": "2026-09-24",
       "time": "19:30",
@@ -10408,7 +11496,7 @@
       }
     },
     {
-      "id": "ankara-20261003-191",
+      "id": "ankara-20261003-223",
       "city": "Ankara",
       "date": "2026-10-03",
       "time": "18:00",
@@ -10454,7 +11542,7 @@
       }
     },
     {
-      "id": "ankara-20261006-192",
+      "id": "ankara-20261006-224",
       "city": "Ankara",
       "date": "2026-10-06",
       "time": "18:00",
@@ -10500,7 +11588,7 @@
       }
     },
     {
-      "id": "ankara-20261012-193",
+      "id": "ankara-20261012-225",
       "city": "Ankara",
       "date": "2026-10-12",
       "time": "19:30",
@@ -10546,7 +11634,7 @@
       }
     },
     {
-      "id": "ankara-20261013-194",
+      "id": "ankara-20261013-226",
       "city": "Ankara",
       "date": "2026-10-13",
       "time": "18:00",
@@ -10592,7 +11680,7 @@
       }
     },
     {
-      "id": "ankara-20261030-195",
+      "id": "ankara-20261030-227",
       "city": "Ankara",
       "date": "2026-10-30",
       "time": "19:30",
@@ -10637,7 +11725,7 @@
       }
     },
     {
-      "id": "ankara-20261101-196",
+      "id": "ankara-20261101-228",
       "city": "Ankara",
       "date": "2026-11-01",
       "time": "16:00",
@@ -10683,7 +11771,7 @@
       }
     },
     {
-      "id": "ankara-20261119-197",
+      "id": "ankara-20261119-229",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "10:00",
@@ -10728,7 +11816,7 @@
       }
     },
     {
-      "id": "ankara-20261119-198",
+      "id": "ankara-20261119-230",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "14:00",
@@ -10773,7 +11861,7 @@
       }
     },
     {
-      "id": "ankara-20261123-199",
+      "id": "ankara-20261123-231",
       "city": "Ankara",
       "date": "2026-11-23",
       "time": "18:00",
@@ -10819,7 +11907,7 @@
       }
     },
     {
-      "id": "ankara-20261208-200",
+      "id": "ankara-20261208-232",
       "city": "Ankara",
       "date": "2026-12-08",
       "time": "19:30",
@@ -10864,7 +11952,7 @@
       }
     },
     {
-      "id": "ankara-20261209-201",
+      "id": "ankara-20261209-233",
       "city": "Ankara",
       "date": "2026-12-09",
       "time": "18:00",
@@ -10909,7 +11997,7 @@
       }
     },
     {
-      "id": "ankara-20261209-202",
+      "id": "ankara-20261209-234",
       "city": "Ankara",
       "date": "2026-12-09",
       "time": "18:00",
@@ -10954,7 +12042,7 @@
       }
     },
     {
-      "id": "ankara-20261222-203",
+      "id": "ankara-20261222-235",
       "city": "Ankara",
       "date": "2026-12-22",
       "time": "19:30",
@@ -10995,7 +12083,7 @@
       }
     },
     {
-      "id": "ankara-20261223-204",
+      "id": "ankara-20261223-236",
       "city": "Ankara",
       "date": "2026-12-23",
       "time": "18:00",
@@ -11036,7 +12124,7 @@
       }
     },
     {
-      "id": "ankara-20261223-205",
+      "id": "ankara-20261223-237",
       "city": "Ankara",
       "date": "2026-12-23",
       "time": "19:30",
@@ -11077,7 +12165,7 @@
       }
     },
     {
-      "id": "ankara-20261123-206",
+      "id": "ankara-20261123-238",
       "city": "Ankara",
       "date": "2026-11-23",
       "time": "19:30",
@@ -11122,7 +12210,7 @@
       }
     },
     {
-      "id": "ankara-20261124-207",
+      "id": "ankara-20261124-239",
       "city": "Ankara",
       "date": "2026-11-24",
       "time": "19:30",
@@ -11167,7 +12255,7 @@
       }
     },
     {
-      "id": "ankara-20261127-208",
+      "id": "ankara-20261127-240",
       "city": "Ankara",
       "date": "2026-11-27",
       "time": "18:00",
@@ -11213,7 +12301,7 @@
       }
     },
     {
-      "id": "ankara-20261209-209",
+      "id": "ankara-20261209-241",
       "city": "Ankara",
       "date": "2026-12-09",
       "time": "19:30",
@@ -11258,7 +12346,7 @@
       }
     },
     {
-      "id": "ankara-20261209-210",
+      "id": "ankara-20261209-242",
       "city": "Ankara",
       "date": "2026-12-09",
       "time": "19:30",
@@ -11304,7 +12392,7 @@
       }
     },
     {
-      "id": "ankara-20261210-211",
+      "id": "ankara-20261210-243",
       "city": "Ankara",
       "date": "2026-12-10",
       "time": "19:30",
@@ -11345,7 +12433,7 @@
       }
     },
     {
-      "id": "ankara-20261221-212",
+      "id": "ankara-20261221-244",
       "city": "Ankara",
       "date": "2026-12-21",
       "time": "19:30",
@@ -11386,7 +12474,7 @@
       }
     },
     {
-      "id": "ankara-20261223-213",
+      "id": "ankara-20261223-245",
       "city": "Ankara",
       "date": "2026-12-23",
       "time": "18:00",
@@ -11427,7 +12515,7 @@
       }
     },
     {
-      "id": "ankara-20261223-214",
+      "id": "ankara-20261223-246",
       "city": "Ankara",
       "date": "2026-12-23",
       "time": "19:30",
@@ -11468,7 +12556,7 @@
       }
     },
     {
-      "id": "ankara-20261119-215",
+      "id": "ankara-20261119-247",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "12:00",
@@ -11515,7 +12603,7 @@
       }
     },
     {
-      "id": "ankara-20261119-216",
+      "id": "ankara-20261119-248",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "16:00",
@@ -11561,7 +12649,7 @@
       }
     },
     {
-      "id": "ankara-20261123-217",
+      "id": "ankara-20261123-249",
       "city": "Ankara",
       "date": "2026-11-23",
       "time": "19:30",
@@ -11606,7 +12694,7 @@
       }
     },
     {
-      "id": "ankara-20261207-218",
+      "id": "ankara-20261207-250",
       "city": "Ankara",
       "date": "2026-12-07",
       "time": "19:30",
@@ -11651,7 +12739,7 @@
       }
     },
     {
-      "id": "ankara-20261208-219",
+      "id": "ankara-20261208-251",
       "city": "Ankara",
       "date": "2026-12-08",
       "time": "18:00",
@@ -11697,7 +12785,7 @@
       }
     },
     {
-      "id": "ankara-20261210-220",
+      "id": "ankara-20261210-252",
       "city": "Ankara",
       "date": "2026-12-10",
       "time": "18:00",
@@ -11738,7 +12826,7 @@
       }
     },
     {
-      "id": "ankara-20261221-221",
+      "id": "ankara-20261221-253",
       "city": "Ankara",
       "date": "2026-12-21",
       "time": "18:00",
@@ -11779,7 +12867,7 @@
       }
     },
     {
-      "id": "ankara-20261222-222",
+      "id": "ankara-20261222-254",
       "city": "Ankara",
       "date": "2026-12-22",
       "time": "18:00",
@@ -11820,7 +12908,7 @@
       }
     },
     {
-      "id": "ankara-20261224-223",
+      "id": "ankara-20261224-255",
       "city": "Ankara",
       "date": "2026-12-24",
       "time": "18:00",
@@ -11861,9 +12949,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-10T08:20:04.006585+00:00",
-  "last_success_at": "2026-12-10T08:20:04.006585+00:00",
-  "content_changed_at": "2026-12-10T08:20:04.006585+00:00",
+  "last_attempt_at": "2026-12-11T02:09:42.280986+00:00",
+  "last_success_at": "2026-12-11T02:09:42.280986+00:00",
+  "content_changed_at": "2026-12-11T02:09:42.280986+00:00",
   "volleybox_synced_matches": 213,
-  "volleybox_sync_updated_at": "2026-12-10T11:24:57.599488"
+  "volleybox_sync_updated_at": "2026-12-11T02:11:02.841032"
 }

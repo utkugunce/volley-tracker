@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-10T11:20:25.687825",
+  "updated_at": "2026-12-11T02:10:18.970806",
   "city": "Manisa",
   "slug": "manisa",
   "title": "TVF Manisa Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 49,
+  "total_matches": 51,
   "source": "https://manisa.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -166,6 +166,52 @@
         "points": 0,
         "sets_won": 3,
         "sets_lost": 27,
+        "form": []
+      }
+    ],
+    "Genç Kızlar Süper Lig - Final Etabı": [
+      {
+        "rank": 1,
+        "team": "Akhisargücü Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Manisa Büyükşehir Belediyespor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Salihli Değerli Zamanlar Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Turgutlu Belediyespor U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
         "form": []
       }
     ]
@@ -2384,11 +2430,79 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "manisa-20261215-050",
+      "city": "Manisa",
+      "date": "2026-12-15",
+      "time": "18:30",
+      "hall": "Atatürk S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Etabı",
+      "match_no": "1",
+      "home_team": "Manisa Büyükşehir Belediyespor Kulübü U18",
+      "away_team": "Turgutlu Belediyespor U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "manisa-20261215-051",
+      "city": "Manisa",
+      "date": "2026-12-15",
+      "time": "20:30",
+      "hall": "Atatürk S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Etabı",
+      "match_no": "2",
+      "home_team": "Akhisargücü Spor Kulübü U18",
+      "away_team": "Salihli Değerli Zamanlar Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-10T08:20:25.698709+00:00",
-  "last_success_at": "2026-12-10T08:20:25.698709+00:00",
-  "content_changed_at": "2026-12-10T08:20:25.698709+00:00",
+  "last_attempt_at": "2026-12-11T02:10:18.972568+00:00",
+  "last_success_at": "2026-12-11T02:10:18.972568+00:00",
+  "content_changed_at": "2026-12-11T02:10:18.972568+00:00",
   "volleybox_synced_matches": 49,
-  "volleybox_sync_updated_at": "2026-12-10T11:25:21.695729"
+  "volleybox_sync_updated_at": "2026-12-11T02:11:02.597973"
 }

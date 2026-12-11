@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:20:11.252528",
+  "updated_at": "2026-12-11T02:09:55.998476",
   "city": "Diyarbakır",
   "slug": "diyarbakir",
   "title": "TVF Diyarbakır Genç & Yıldız Kızlar Süper Lig",
@@ -159,12 +159,12 @@
       {
         "rank": 3,
         "team": "Diyarbakır Starlar Spor Kulübü U16",
-        "played": 5,
-        "won": 3,
+        "played": 6,
+        "won": 4,
         "lost": 2,
-        "points": 9,
-        "sets_won": 9,
-        "sets_lost": 8,
+        "points": 12,
+        "sets_won": 12,
+        "sets_lost": 9,
         "form": []
       },
       {
@@ -192,12 +192,12 @@
       {
         "rank": 6,
         "team": "Diyarbakır Gençlik Spor Kulübü U16",
-        "played": 5,
+        "played": 6,
         "won": 1,
-        "lost": 4,
+        "lost": 5,
         "points": 0,
-        "sets_won": 3,
-        "sets_lost": 12,
+        "sets_won": 4,
+        "sets_lost": 15,
         "form": []
       },
       {
@@ -1586,11 +1586,16 @@
       "match_no": "18",
       "home_team": "Diyarbakır Starlar Spor Kulübü U16",
       "away_team": "Diyarbakır Gençlik Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-6",
+        "22-25",
+        "27-25",
+        "25-9"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428045",
@@ -2015,9 +2020,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-10T08:20:11.296648+00:00",
-  "last_success_at": "2026-12-10T08:20:11.296648+00:00",
-  "content_changed_at": "2026-12-10T08:20:11.296648+00:00",
+  "last_attempt_at": "2026-12-11T02:09:55.999967+00:00",
+  "last_success_at": "2026-12-11T02:09:55.999967+00:00",
+  "content_changed_at": "2026-12-11T02:09:55.999967+00:00",
   "volleybox_synced_matches": 39,
-  "volleybox_sync_updated_at": "2026-12-10T11:25:02.958816"
+  "volleybox_sync_updated_at": "2026-12-11T02:11:02.746347"
 }

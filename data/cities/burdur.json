@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-10T11:20:06.749751",
+  "updated_at": "2026-12-11T02:09:55.609424",
   "city": "Burdur",
   "slug": "burdur",
   "title": "TVF Burdur Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 30,
+  "total_matches": 32,
   "source": "https://burdur.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -1491,11 +1491,79 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "burdur-20261212-031",
+      "city": "Burdur",
+      "date": "2026-12-12",
+      "time": "10:00",
+      "hall": "Merkez S.S.",
+      "category": "Yıldız Kızlar 1. Ligi",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "1",
+      "home_team": "Destan Burdur Spor Kulübü - B U16",
+      "away_team": "Burdur Allstar Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "burdur-20261212-032",
+      "city": "Burdur",
+      "date": "2026-12-12",
+      "time": "12:00",
+      "hall": "Merkez S.S.",
+      "category": "Yıldız Kızlar 1. Ligi",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "2",
+      "home_team": "Burdur Bahçeşehir Koleji Gençlik ve Spor Kulübü U16",
+      "away_team": "Çavdır Gençlik ve Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-10T08:20:06.761402+00:00",
-  "last_success_at": "2026-12-10T08:20:06.761402+00:00",
-  "content_changed_at": "2026-12-10T08:20:06.761402+00:00",
+  "last_attempt_at": "2026-12-11T02:09:55.610937+00:00",
+  "last_success_at": "2026-12-11T02:09:55.610937+00:00",
+  "content_changed_at": "2026-12-11T02:09:55.610937+00:00",
   "volleybox_synced_matches": 30,
-  "volleybox_sync_updated_at": "2026-12-10T11:24:59.444891"
+  "volleybox_sync_updated_at": "2026-12-11T02:11:03.221976"
 }
