@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:39:45.420902",
+  "updated_at": "2026-12-12T14:24:02.383372",
   "city": "Rize",
   "slug": "rize",
   "title": "TVF Rize Genç & Yıldız Kızlar Süper Lig",
@@ -29,6 +29,17 @@
     "Genç Kızlar Süper Lig - Gelişim Süper Ligi": [
       {
         "rank": 1,
+        "team": "Çaykur Rizespor U18",
+        "played": 3,
+        "won": 3,
+        "lost": 0,
+        "points": 9,
+        "sets_won": 9,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "Superpool Fındıklı 1974 Spor Kulübü U18",
         "played": 3,
         "won": 2,
@@ -36,17 +47,6 @@
         "points": 7,
         "sets_won": 8,
         "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 2,
-        "team": "Çaykur Rizespor U18",
-        "played": 2,
-        "won": 2,
-        "lost": 0,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 0,
         "form": []
       },
       {
@@ -63,12 +63,12 @@
       {
         "rank": 4,
         "team": "Kurtözü Spor Kulübü U18",
-        "played": 2,
+        "played": 3,
         "won": 1,
-        "lost": 1,
+        "lost": 2,
         "points": 3,
         "sets_won": 3,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "form": []
       },
       {
@@ -505,11 +505,15 @@
       "match_no": "8",
       "home_team": "Kurtözü Spor Kulübü U18",
       "away_team": "Çaykur Rizespor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "16-25",
+        "16-25",
+        "20-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420214",
@@ -1764,9 +1768,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T09:39:45.525675+00:00",
-  "last_success_at": "2026-12-12T09:39:45.525675+00:00",
-  "content_changed_at": "2026-12-12T09:39:45.525675+00:00",
+  "last_attempt_at": "2026-12-12T11:24:02.386917+00:00",
+  "last_success_at": "2026-12-12T11:24:02.386917+00:00",
+  "content_changed_at": "2026-12-12T11:24:02.386917+00:00",
   "volleybox_synced_matches": 38,
-  "volleybox_sync_updated_at": "2026-12-12T12:52:43.715206"
+  "volleybox_sync_updated_at": "2026-12-12T14:31:51.761802"
 }

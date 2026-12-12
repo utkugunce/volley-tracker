@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:39:47.621979",
+  "updated_at": "2026-12-12T14:24:19.032441",
   "city": "Tekirdağ",
   "slug": "tekirdag",
   "title": "TVF Tekirdağ Genç & Yıldız Kızlar Süper Lig",
@@ -4828,7 +4828,7 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-12",
-        "vb_time": null,
+        "vb_time": "13:00",
         "vb_hall": "Çerkezköy Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -4836,7 +4836,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-12",
-          "vb_time": null,
+          "vb_time": "13:00",
           "vb_hall": "Çerkezköy Spor Salonu",
           "details": null
         }
@@ -4869,7 +4869,7 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-12",
-        "vb_time": null,
+        "vb_time": "16:30",
         "vb_hall": "İsmet İnönü Kapalı Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -4877,7 +4877,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-12",
-          "vb_time": null,
+          "vb_time": "16:30",
           "vb_hall": "İsmet İnönü Kapalı Spor Salonu",
           "details": null
         }
@@ -4910,7 +4910,7 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-12",
-        "vb_time": null,
+        "vb_time": "17:00",
         "vb_hall": "Çorlu Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -4918,7 +4918,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-12",
-          "vb_time": null,
+          "vb_time": "17:00",
           "vb_hall": "Çorlu Spor Salonu",
           "details": null
         }
@@ -5377,17 +5377,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-12",
-        "vb_time": "18:00",
+        "vb_time": "15:00",
         "vb_hall": "Çerkezköy Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-12",
-          "vb_time": "18:00",
+          "vb_time": "15:00",
           "vb_hall": "Çerkezköy Spor Salonu",
-          "details": "Saat Değişti (TVF: 15:00 / VB: 18:00)"
+          "details": null
         }
       }
     },
@@ -5418,7 +5418,7 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-12",
-        "vb_time": null,
+        "vb_time": "18:30",
         "vb_hall": "İsmet İnönü Kapalı Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -5426,7 +5426,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-12",
-          "vb_time": null,
+          "vb_time": "18:30",
           "vb_hall": "İsmet İnönü Kapalı Spor Salonu",
           "details": null
         }
@@ -5501,16 +5501,16 @@
         "has_score": false,
         "vb_date": "2026-12-15",
         "vb_time": "20:00",
-        "vb_hall": "İsmet İnönü Kapalı Spor Salonu",
+        "vb_hall": "Tekirdağ Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
+          "hall_diff": false,
           "vb_date": "2026-12-15",
           "vb_time": "20:00",
-          "vb_hall": "İsmet İnönü Kapalı Spor Salonu",
-          "details": "Salon Değişti (TVF: Atatürk Ss / VB: İsmet İnönü Kapalı Spor Salonu)"
+          "vb_hall": "Tekirdağ Atatürk Spor Salonu",
+          "details": null
         }
       }
     },
@@ -5802,9 +5802,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T09:39:47.644759+00:00",
-  "last_success_at": "2026-12-12T09:39:47.644759+00:00",
-  "content_changed_at": "2026-12-12T09:39:47.644759+00:00",
+  "last_attempt_at": "2026-12-12T11:24:19.041118+00:00",
+  "last_success_at": "2026-12-12T11:24:19.041118+00:00",
+  "content_changed_at": "2026-12-12T11:24:19.041118+00:00",
   "volleybox_synced_matches": 120,
-  "volleybox_sync_updated_at": "2026-12-12T12:52:53.756310"
+  "volleybox_sync_updated_at": "2026-12-12T14:32:47.709942"
 }

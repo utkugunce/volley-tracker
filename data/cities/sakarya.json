@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:39:43.838316",
+  "updated_at": "2026-12-12T14:24:05.360643",
   "city": "Sakarya",
   "slug": "sakarya",
   "title": "TVF Sakarya Genç & Yıldız Kızlar Süper Lig",
@@ -1798,7 +1798,7 @@
         "has_score": true,
         "vb_date": "2026-12-07",
         "vb_time": "18:30",
-        "vb_hall": "Tekirdağ Atatürk Spor Salonu",
+        "vb_hall": "Adapazarı Atatürk Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -1806,7 +1806,7 @@
           "hall_diff": false,
           "vb_date": "2026-12-07",
           "vb_time": "18:30",
-          "vb_hall": "Tekirdağ Atatürk Spor Salonu",
+          "vb_hall": "Adapazarı Atatürk Spor Salonu",
           "details": null
         }
       }
@@ -1843,7 +1843,7 @@
         "has_score": true,
         "vb_date": "2026-12-07",
         "vb_time": "20:30",
-        "vb_hall": "Tekirdağ Atatürk Spor Salonu",
+        "vb_hall": "Adapazarı Atatürk Spor Salonu",
         "discrepancy": {
           "has_diff": false,
           "date_diff": false,
@@ -1851,7 +1851,7 @@
           "hall_diff": false,
           "vb_date": "2026-12-07",
           "vb_time": "20:30",
-          "vb_hall": "Tekirdağ Atatürk Spor Salonu",
+          "vb_hall": "Adapazarı Atatürk Spor Salonu",
           "details": null
         }
       }
@@ -1882,18 +1882,18 @@
         "guest_name": "Asaş Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-14",
+        "vb_date": "2026-12-15",
         "vb_time": "18:30",
-        "vb_hall": "Tekirdağ Atatürk Spor Salonu",
+        "vb_hall": "Adapazarı Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-14",
+          "vb_date": "2026-12-15",
           "vb_time": "18:30",
-          "vb_hall": "Tekirdağ Atatürk Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-15 / VB: 2026-12-14)"
+          "vb_hall": "Adapazarı Atatürk Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1923,18 +1923,18 @@
         "guest_name": "Sakarya Voleybol SK U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-14",
+        "vb_date": "2026-12-15",
         "vb_time": "20:30",
-        "vb_hall": "Tekirdağ Atatürk Spor Salonu",
+        "vb_hall": "Adapazarı Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-14",
+          "vb_date": "2026-12-15",
           "vb_time": "20:30",
-          "vb_hall": "Tekirdağ Atatürk Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-15 / VB: 2026-12-14)"
+          "vb_hall": "Adapazarı Atatürk Spor Salonu",
+          "details": null
         }
       }
     },
@@ -4399,9 +4399,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T09:39:43.857527+00:00",
-  "last_success_at": "2026-12-12T09:39:43.857527+00:00",
-  "content_changed_at": "2026-12-12T09:39:43.857527+00:00",
+  "last_attempt_at": "2026-12-12T11:24:05.366757+00:00",
+  "last_success_at": "2026-12-12T11:24:05.366757+00:00",
+  "content_changed_at": "2026-12-12T11:24:05.366757+00:00",
   "volleybox_synced_matches": 96,
-  "volleybox_sync_updated_at": "2026-12-12T12:52:46.073415"
+  "volleybox_sync_updated_at": "2026-12-12T14:32:11.366060"
 }

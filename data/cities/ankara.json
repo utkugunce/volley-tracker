@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:39:11.986532",
+  "updated_at": "2026-12-12T14:22:50.543618",
   "city": "Ankara",
   "slug": "ankara",
   "title": "TVF Ankara Genç & Yıldız Kızlar Süper Lig",
@@ -4488,17 +4488,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-16",
-        "vb_time": "19:30",
+        "vb_time": "18:00",
         "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-16",
-          "vb_time": "19:30",
+          "vb_time": "18:00",
           "vb_hall": "Mamak Spor Salonu",
-          "details": "Saat Değişti (TVF: 18:00 / VB: 19:30)"
+          "details": null
         }
       }
     },
@@ -4570,17 +4570,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-16",
-        "vb_time": "18:00",
+        "vb_time": "19:30",
         "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-16",
-          "vb_time": "18:00",
+          "vb_time": "19:30",
           "vb_hall": "Mamak Spor Salonu",
-          "details": "Saat Değişti (TVF: 19:30 / VB: 18:00)"
+          "details": null
         }
       }
     },
@@ -12713,8 +12713,8 @@
         "url": "https://women.volleybox.net/tr/tvf-spor-lisesi-u16-ahmet-hamdi-tanpnar-ortaokulu-sk-u16-c425646",
         "host_name": "TVF Spor Lisesi U16",
         "guest_name": "Ahmet Hamdi Tanpınar Ortaokulu SK U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-10",
         "vb_time": "19:30",
         "vb_hall": "Batıkent Spor Salonu",
@@ -13111,8 +13111,8 @@
         "url": "https://women.volleybox.net/tr/lbank-b-u16-set-up-spor-kulubu-u16-c425647",
         "host_name": "İlbank - B U16",
         "guest_name": "SET UP Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-10",
         "vb_time": "18:00",
         "vb_hall": "Batıkent Spor Salonu",
@@ -13252,9 +13252,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T09:39:12.013116+00:00",
-  "last_success_at": "2026-12-12T09:39:12.013116+00:00",
-  "content_changed_at": "2026-12-12T09:39:12.013116+00:00",
+  "last_attempt_at": "2026-12-12T11:22:50.559498+00:00",
+  "last_success_at": "2026-12-12T11:22:50.559498+00:00",
+  "content_changed_at": "2026-12-12T11:22:50.559498+00:00",
   "volleybox_synced_matches": 255,
-  "volleybox_sync_updated_at": "2026-12-12T12:51:27.673189"
+  "volleybox_sync_updated_at": "2026-12-12T14:25:53.082901"
 }

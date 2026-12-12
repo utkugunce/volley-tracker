@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:39:36.897950",
+  "updated_at": "2026-12-12T14:23:43.098301",
   "city": "Konya",
   "slug": "konya",
   "title": "TVF Konya Genç & Yıldız Kızlar Süper Lig",
@@ -2596,18 +2596,18 @@
         "guest_name": "Karapınar Anadolu Leoparları Birlik Akademi SK U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-19",
+        "vb_date": "2026-12-12",
         "vb_time": "14:30",
         "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-19",
+          "vb_date": "2026-12-12",
           "vb_time": "14:30",
           "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
-          "details": "Tarih Değişti (TVF: 2026-12-12 / VB: 2026-12-19)"
+          "details": null
         }
       }
     },
@@ -2785,9 +2785,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T09:39:36.909816+00:00",
-  "last_success_at": "2026-12-12T09:39:36.909816+00:00",
-  "content_changed_at": "2026-12-12T09:39:36.909816+00:00",
+  "last_attempt_at": "2026-12-12T11:23:43.101899+00:00",
+  "last_success_at": "2026-12-12T11:23:43.101899+00:00",
+  "content_changed_at": "2026-12-12T11:23:43.101899+00:00",
   "volleybox_synced_matches": 50,
-  "volleybox_sync_updated_at": "2026-12-12T12:52:36.816038"
+  "volleybox_sync_updated_at": "2026-12-12T14:30:53.453264"
 }

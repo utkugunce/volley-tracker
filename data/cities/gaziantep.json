@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:39:25.058340",
+  "updated_at": "2026-12-12T14:23:18.946142",
   "city": "Gaziantep",
   "slug": "gaziantep",
   "title": "TVF Gaziantep Genç & Yıldız Kızlar Süper Lig",
@@ -23,8 +23,8 @@
     "halls": [
       "Tümü",
       "Dumlupınar Spor Salonu",
-      "Karataş Şahinbey Spor Salonu",
-      "Yurt Ss"
+      "Yurt Ss",
+      "Şahinbey"
     ]
   },
   "standings": {
@@ -122,11 +122,11 @@
       {
         "rank": 1,
         "team": "Zeugma Spor Kulübü U16",
-        "played": 5,
-        "won": 5,
+        "played": 6,
+        "won": 6,
         "lost": 0,
-        "points": 14,
-        "sets_won": 15,
+        "points": 17,
+        "sets_won": 18,
         "sets_lost": 2,
         "form": []
       },
@@ -188,12 +188,12 @@
       {
         "rank": 7,
         "team": "Gaziantep Büyükşehir Belediyespor U16",
-        "played": 2,
+        "played": 3,
         "won": 2,
-        "lost": 0,
+        "lost": 1,
         "points": 5,
         "sets_won": 6,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "form": []
       },
       {
@@ -1171,7 +1171,7 @@
       "city": "Gaziantep",
       "date": "2027-01-03",
       "time": "14:00",
-      "hall": "Karataş Şahinbey Spor Salonu",
+      "hall": "Şahinbey",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -1194,16 +1194,16 @@
         "has_score": false,
         "vb_date": "2027-01-03",
         "vb_time": "14:00",
-        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
+        "vb_hall": "Karataş Şahinbey Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
+          "hall_diff": false,
           "vb_date": "2027-01-03",
           "vb_time": "14:00",
-          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
-          "details": "Salon Değişti (TVF: Şahinbey / VB: Gaziantep Dumlupınar Spor Salonu)"
+          "vb_hall": "Karataş Şahinbey Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1233,18 +1233,18 @@
         "guest_name": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-12",
+        "vb_date": "2027-01-09",
         "vb_time": "09:30",
-        "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
-          "vb_date": "2026-12-12",
+          "hall_diff": false,
+          "vb_date": "2027-01-09",
           "vb_time": "09:30",
-          "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-09 / VB: 2026-12-12) | Salon Değişti (TVF: Dumlupınar Spor Salonu / VB: Gaziantep Üniversitesi Yurt Spor Salonu)"
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2214,11 +2214,15 @@
       "match_no": "21",
       "home_team": "Zeugma Spor Kulübü U16",
       "away_team": "Gaziantep Büyükşehir Belediyespor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-23",
+        "25-16",
+        "25-11"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426857",
@@ -2269,17 +2273,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-13",
-        "vb_time": "12:30",
+        "vb_time": "09:30",
         "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-13",
-          "vb_time": "12:30",
+          "vb_time": "09:30",
           "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
-          "details": "Saat Değişti (TVF: 09:30 / VB: 12:30)"
+          "details": null
         }
       }
     },
@@ -2489,9 +2493,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T09:39:25.078359+00:00",
-  "last_success_at": "2026-12-12T09:39:25.078359+00:00",
-  "content_changed_at": "2026-12-12T09:39:25.078359+00:00",
+  "last_attempt_at": "2026-12-12T11:23:18.950166+00:00",
+  "last_success_at": "2026-12-12T11:23:18.950166+00:00",
+  "content_changed_at": "2026-12-12T11:23:18.950166+00:00",
   "volleybox_synced_matches": 51,
-  "volleybox_sync_updated_at": "2026-12-12T12:51:49.484856"
+  "volleybox_sync_updated_at": "2026-12-12T14:28:20.594426"
 }

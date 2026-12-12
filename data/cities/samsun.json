@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:39:47.288398",
+  "updated_at": "2026-12-12T14:24:15.815377",
   "city": "Samsun",
   "slug": "samsun",
   "title": "TVF Samsun Genç & Yıldız Kızlar Süper Lig",
@@ -3470,16 +3470,16 @@
         "has_score": false,
         "vb_date": "2026-12-26",
         "vb_time": "13:00",
-        "vb_hall": "Bahattin Ekinci Spor Salonu",
+        "vb_hall": "Mustafa Dağıstanlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
+          "hall_diff": false,
           "vb_date": "2026-12-26",
           "vb_time": "13:00",
-          "vb_hall": "Bahattin Ekinci Spor Salonu",
-          "details": "Salon Değişti (TVF: Mustafa Dağıstanlı Ss / VB: Bahattin Ekinci Spor Salonu)"
+          "vb_hall": "Mustafa Dağıstanlı Spor Salonu",
+          "details": null
         }
       }
     },
@@ -3566,9 +3566,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T09:39:47.305877+00:00",
-  "last_success_at": "2026-12-12T09:39:47.305877+00:00",
-  "content_changed_at": "2026-12-12T09:39:47.305877+00:00",
+  "last_attempt_at": "2026-12-12T11:24:15.818019+00:00",
+  "last_success_at": "2026-12-12T11:24:15.818019+00:00",
+  "content_changed_at": "2026-12-12T11:24:15.818019+00:00",
   "volleybox_synced_matches": 72,
-  "volleybox_sync_updated_at": "2026-12-12T12:52:48.230946"
+  "volleybox_sync_updated_at": "2026-12-12T14:32:22.931113"
 }

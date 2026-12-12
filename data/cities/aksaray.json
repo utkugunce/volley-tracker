@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:39:57.736917",
+  "updated_at": "2026-12-12T14:22:41.789523",
   "city": "Aksaray",
   "slug": "aksaray",
   "title": "TVF Aksaray Genç & Yıldız Kızlar Süper Lig",
@@ -2540,18 +2540,25 @@
       "status": "finished",
       "forfeit": true,
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "429520",
+        "url": "https://women.volleybox.net/tr/eskil-tuzgolu-spor-kulubu-u18-aksaray-egitim-futbol-spor-kulubu-u18-c429520",
+        "host_name": "Eskil Tuzgölü Spor Kulübü U18",
+        "guest_name": "Aksaray Eğitim Futbol Spor Kulübü U18",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-12-11",
+        "vb_time": "17:00",
+        "vb_hall": "Dağılgan Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-11",
+          "vb_time": "17:00",
+          "vb_hall": "Dağılgan Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2584,8 +2591,8 @@
         "url": "https://women.volleybox.net/tr/mba-aksaray-anka-spor-kulubu-u18-mba-aksaray-anka-spor-kulubu-c-u18-c426810",
         "host_name": "MBA Aksaray Anka Spor Kulübü U18",
         "guest_name": "MBA Aksaray Anka Spor Kulübü - C U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-11",
         "vb_time": "20:00",
         "vb_hall": "Dağılgan Spor Salonu",
@@ -2725,9 +2732,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T09:39:57.753410+00:00",
-  "last_success_at": "2026-12-12T09:39:57.753410+00:00",
-  "content_changed_at": "2026-12-12T09:39:57.753410+00:00",
-  "volleybox_synced_matches": 54,
-  "volleybox_sync_updated_at": "2026-12-12T12:51:13.235493"
+  "last_attempt_at": "2026-12-12T11:22:41.793576+00:00",
+  "last_success_at": "2026-12-12T11:22:41.793576+00:00",
+  "content_changed_at": "2026-12-12T11:22:41.793576+00:00",
+  "volleybox_synced_matches": 55,
+  "volleybox_sync_updated_at": "2026-12-12T14:24:40.595620"
 }
