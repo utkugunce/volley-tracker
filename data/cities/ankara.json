@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T12:28:00.362178",
+  "updated_at": "2026-12-12T12:39:11.986532",
   "city": "Ankara",
   "slug": "ankara",
   "title": "TVF Ankara Genç & Yıldız Kızlar Süper Lig",
@@ -4472,8 +4472,8 @@
       "gender": "Kız",
       "group": "Final Etabı",
       "match_no": "22",
-      "home_team": "TVF Spor Lisesi U18",
-      "away_team": "Karayolları Spor Kulübü U18",
+      "home_team": "Akademi Atletik Spor U18",
+      "away_team": "Ankara DSİ GSK U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -4481,24 +4481,24 @@
       "status": "upcoming",
       "volleybox": {
         "synced": true,
-        "match_id": "426831",
-        "url": "https://women.volleybox.net/tr/tvf-spor-lisesi-u18-karayollar-spor-kulubu-u18-c426831",
-        "host_name": "TVF Spor Lisesi U18",
-        "guest_name": "Karayolları Spor Kulübü U18",
+        "match_id": "426829",
+        "url": "https://women.volleybox.net/tr/akademi-atletik-spor-u18-ankara-ds-gsk-u18-c426829",
+        "host_name": "Akademi Atletik Spor U18",
+        "guest_name": "Ankara DSİ GSK U18",
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-16",
-        "vb_time": "18:00",
+        "vb_time": "19:30",
         "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-16",
-          "vb_time": "18:00",
+          "vb_time": "19:30",
           "vb_hall": "Mamak Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 18:00 / VB: 19:30)"
         }
       }
     },
@@ -4554,8 +4554,8 @@
       "gender": "Kız",
       "group": "Final Etabı",
       "match_no": "24",
-      "home_team": "Akademi Atletik Spor U18",
-      "away_team": "Ankara DSİ GSK U18",
+      "home_team": "TVF Spor Lisesi U18",
+      "away_team": "Karayolları Spor Kulübü U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -4563,24 +4563,24 @@
       "status": "upcoming",
       "volleybox": {
         "synced": true,
-        "match_id": "426829",
-        "url": "https://women.volleybox.net/tr/akademi-atletik-spor-u18-ankara-ds-gsk-u18-c426829",
-        "host_name": "Akademi Atletik Spor U18",
-        "guest_name": "Ankara DSİ GSK U18",
+        "match_id": "426831",
+        "url": "https://women.volleybox.net/tr/tvf-spor-lisesi-u18-karayollar-spor-kulubu-u18-c426831",
+        "host_name": "TVF Spor Lisesi U18",
+        "guest_name": "Karayolları Spor Kulübü U18",
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-16",
-        "vb_time": "19:30",
+        "vb_time": "18:00",
         "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-16",
-          "vb_time": "19:30",
+          "vb_time": "18:00",
           "vb_hall": "Mamak Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 19:30 / VB: 18:00)"
         }
       }
     },
@@ -4916,18 +4916,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429085",
+        "url": "https://women.volleybox.net/tr/yedidag-spor-kulubu-b-u18-atmosfer-academy-spor-kulubu-u18-c429085",
+        "host_name": "Yedidağ Spor Kulübü - B U18",
+        "guest_name": "Atmosfer Academy Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-28",
+        "vb_time": "18:00",
+        "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-28",
+          "vb_time": "18:00",
+          "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
+          "details": null
         }
       }
     },
@@ -4957,18 +4964,18 @@
         "guest_name": "Ankara Kartal Spor U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-27",
-        "vb_time": "18:00",
-        "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
+        "vb_date": "2026-12-30",
+        "vb_time": "19:30",
+        "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
-          "hall_diff": true,
-          "vb_date": "2026-12-27",
-          "vb_time": "18:00",
-          "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-30 / VB: 2026-12-27) | Saat Değişti (TVF: 19:30 / VB: 18:00) | Salon Değişti (TVF: Mamak S.S. / VB: Refika Aksoy İlkokulu Spor Salonu)"
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-30",
+          "vb_time": "19:30",
+          "vb_hall": "Mamak Spor Salonu",
+          "details": null
         }
       }
     },
@@ -5346,18 +5353,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429075",
+        "url": "https://women.volleybox.net/tr/cayyolu-sportsa-spor-kulubu-u18-nallhan-futbol-spor-kulubu-u18-c429075",
+        "host_name": "Çayyolu Sportsa Spor Kulübü U18",
+        "guest_name": "Nallıhan Futbol Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "12:00",
+        "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "12:00",
+          "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
+          "details": null
         }
       }
     },
@@ -5652,18 +5666,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429086",
+        "url": "https://women.volleybox.net/tr/hedef-ankara-spor-kulubu-u18-altndag-spor-kulubu-u18-c429086",
+        "host_name": "Hedef Ankara Spor Kulübü U18",
+        "guest_name": "Altındağ Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-27",
+        "vb_time": "18:00",
+        "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-27",
+          "vb_time": "18:00",
+          "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
+          "details": null
         }
       }
     },
@@ -5686,18 +5707,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429083",
+        "url": "https://women.volleybox.net/tr/eryaman-gelisim-sk-b-u18-tms-voleybol-spor-kulubu-b-u18-c429083",
+        "host_name": "Eryaman Gelişim SK - B U18",
+        "guest_name": "TMS Voleybol Spor Kulübü - B U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-30",
+        "vb_time": "18:00",
+        "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-30",
+          "vb_time": "18:00",
+          "vb_hall": "Mamak Spor Salonu",
+          "details": null
         }
       }
     },
@@ -5720,18 +5748,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429080",
+        "url": "https://women.volleybox.net/tr/eryaman-yldzlar-spor-kulubu-u18-epik-ankara-spor-kulubu-u18-c429080",
+        "host_name": "Eryaman Yıldızları Spor Kulübü U18",
+        "guest_name": "Epik Ankara Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-30",
+        "vb_time": "19:30",
+        "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-30",
+          "vb_time": "19:30",
+          "vb_hall": "Batıkent Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6028,18 +6063,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429081",
+        "url": "https://women.volleybox.net/tr/cas-akademi-spor-kulubu-u18-master-volley-akademi-spor-kulubu-u18-c429081",
+        "host_name": "CAS Akademi Spor Kulübü U18",
+        "guest_name": "Master Volley Akademi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-30",
+        "vb_time": "18:00",
+        "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-30",
+          "vb_time": "18:00",
+          "vb_hall": "Batıkent Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6062,18 +6104,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429082",
+        "url": "https://women.volleybox.net/tr/golbas-sporium-spor-kulubu-u18-kyde-athletics-voleybol-kulubu-u18-c429082",
+        "host_name": "Gölbaşı Sporium Spor Kulübü U18",
+        "guest_name": "KYDE Athletics Voleybol Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-30",
+        "vb_time": "18:00",
+        "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-30",
+          "vb_time": "18:00",
+          "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6096,18 +6145,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429079",
+        "url": "https://women.volleybox.net/tr/baskent-zirve-spor-kulubu-u18-anadolu-birlik-spor-kulubu-b-u18-c429079",
+        "host_name": "Başkent Zirve Spor Kulübü U18",
+        "guest_name": "Anadolu Birlik Spor Kulübü - B U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-30",
+        "vb_time": "19:30",
+        "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-30",
+          "vb_time": "19:30",
+          "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6402,18 +6458,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429078",
+        "url": "https://women.volleybox.net/tr/baglca-voleybol-sk-u18-cayyolu-akademi-spor-kulubu-u18-c429078",
+        "host_name": "Bağlıca Voleybol SK U18",
+        "guest_name": "Çayyolu Akademi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-01",
+        "vb_time": "10:00",
+        "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-01",
+          "vb_time": "10:00",
+          "vb_hall": "Batıkent Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6436,18 +6499,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429074",
+        "url": "https://women.volleybox.net/tr/baskent-cankayagucu-b-u18-baskent-eryamangucu-u18-c429074",
+        "host_name": "Başkent Çankayagücü - B U18",
+        "guest_name": "Başkent Eryamangücü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "12:00",
+        "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "12:00",
+          "vb_hall": "Batıkent Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6470,18 +6540,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429076",
+        "url": "https://women.volleybox.net/tr/zirvenin-sultanlar-sk-u18-mamak-gelisim-spor-kulubu-b-u18-c429076",
+        "host_name": "Zirvenin Sultanları SK U18",
+        "guest_name": "Mamak Gelişim Spor Kulübü - B U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "12:00",
+        "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "12:00",
+          "vb_hall": "Mamak Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6778,18 +6855,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429077",
+        "url": "https://women.volleybox.net/tr/mamak-gelisim-spor-kulubu-u18-vamos-akademi-spor-kulubu-u18-c429077",
+        "host_name": "Mamak Gelişim Spor Kulübü U18",
+        "guest_name": "Vamos Akademi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "10:00",
+        "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "10:00",
+          "vb_hall": "Mamak Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6812,18 +6896,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429070",
+        "url": "https://women.volleybox.net/tr/caba-spor-kulubu-b-u18-polatl-duatepe-akademi-spor-kulubu-u18-c429070",
+        "host_name": "Çaba Spor Kulübü - B U18",
+        "guest_name": "Polatlı Duatepe Akademi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "16:00",
+        "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "16:00",
+          "vb_hall": "Batıkent Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6846,18 +6937,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429065",
+        "url": "https://women.volleybox.net/tr/ufuk-universitesi-uc-pas-spor-kulubu-u18-anadolubeyi-spor-kulubu-u18-c429065",
+        "host_name": "Ufuk Üniversitesi Üç Pas Spor Kulübü U18",
+        "guest_name": "Anadolubeyi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "18:00",
+        "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "18:00",
+          "vb_hall": "Batıkent Spor Salonu",
+          "details": null
         }
       }
     },
@@ -7155,18 +7253,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429072",
+        "url": "https://women.volleybox.net/tr/golbas-ncek-spor-kulubu-u18-genc-oyuncular-spor-kulubu-u18-c429072",
+        "host_name": "Gölbaşı İncek Spor Kulübü U18",
+        "guest_name": "Genç Oyuncular Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "14:00",
+        "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "14:00",
+          "vb_hall": "Batıkent Spor Salonu",
+          "details": null
         }
       }
     },
@@ -7189,18 +7294,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429073",
+        "url": "https://women.volleybox.net/tr/sincan-basketbol-akademi-spor-kulubu-u18-bilge-okculuk-spor-kulubu-u18-c429073",
+        "host_name": "Sincan Basketbol Akademi Spor Kulübü U18",
+        "guest_name": "Bilge Okçuluk Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "14:00",
+        "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "14:00",
+          "vb_hall": "Mamak Spor Salonu",
+          "details": null
         }
       }
     },
@@ -7223,18 +7335,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429068",
+        "url": "https://women.volleybox.net/tr/hedef-akademi-spor-kulubu-u18-tek-akademi-spor-kulubu-u18-c429068",
+        "host_name": "Hedef Akademi Spor Kulübü U18",
+        "guest_name": "Tek Akademi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "16:00",
+        "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "16:00",
+          "vb_hall": "Mamak Spor Salonu",
+          "details": null
         }
       }
     },
@@ -7529,18 +7648,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429084",
+        "url": "https://women.volleybox.net/tr/baskent-ada-spor-b-u18-best-sports-academy-u18-c429084",
+        "host_name": "Başkent Ada Spor - B U18",
+        "guest_name": "BEST Sports Academy U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-28",
+        "vb_time": "19:30",
+        "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-28",
+          "vb_time": "19:30",
+          "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
+          "details": null
         }
       }
     },
@@ -7563,18 +7689,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429067",
+        "url": "https://women.volleybox.net/tr/meteoroloji-spor-kulubu-u18-nesibe-aydn-spor-kulubu-u18-c429067",
+        "host_name": "Meteoroloji Spor Kulübü U18",
+        "guest_name": "Nesibe Aydın Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "18:00",
+        "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "18:00",
+          "vb_hall": "Mamak Spor Salonu",
+          "details": null
         }
       }
     },
@@ -7871,18 +8004,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429071",
+        "url": "https://women.volleybox.net/tr/hakan-aksk-spor-kulubu-u18-ankaura-spor-kulubu-u18-c429071",
+        "host_name": "Hakan Akışık Spor Kulübü U18",
+        "guest_name": "Ankaura Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "14:00",
+        "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "14:00",
+          "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
+          "details": null
         }
       }
     },
@@ -7905,18 +8045,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429069",
+        "url": "https://women.volleybox.net/tr/cayrhan-spor-kulubu-u18-baskent-alsancak-spor-kulubu-u18-c429069",
+        "host_name": "Çayırhan Spor Kulübü U18",
+        "guest_name": "Başkent Alsancak Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "16:00",
+        "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "16:00",
+          "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
+          "details": null
         }
       }
     },
@@ -7939,18 +8086,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429066",
+        "url": "https://women.volleybox.net/tr/baskent-cankayagucu-u18-ankara-genclik-merkezleri-sk-u18-c429066",
+        "host_name": "Başkent Çankayagücü U18",
+        "guest_name": "Ankara Gençlik Merkezleri SK U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "18:00",
+        "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "18:00",
+          "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
+          "details": null
         }
       }
     },
@@ -8246,18 +8400,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429064",
+        "url": "https://women.volleybox.net/tr/force-sports-academy-spor-kulubu-u18-anadolu-sahin-spor-kulubu-u18-c429064",
+        "host_name": "Force Sports Academy Spor Kulübü U18",
+        "guest_name": "Anadolu Şahin Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-03",
+        "vb_time": "10:00",
+        "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-03",
+          "vb_time": "10:00",
+          "vb_hall": "Batıkent Spor Salonu",
+          "details": null
         }
       }
     },
@@ -8280,18 +8441,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429062",
+        "url": "https://women.volleybox.net/tr/ankara-altyap-spor-kulubu-u18-baskent-arma-spor-b-u18-c429062",
+        "host_name": "Ankara Altyapı Spor Kulübü U18",
+        "guest_name": "Başkent Arma Spor - B U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-03",
+        "vb_time": "12:00",
+        "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-03",
+          "vb_time": "12:00",
+          "vb_hall": "Batıkent Spor Salonu",
+          "details": null
         }
       }
     },
@@ -8314,18 +8482,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429060",
+        "url": "https://women.volleybox.net/tr/hedef-zirve-spor-kulubu-u18-eser-akademi-spor-kulubu-u18-c429060",
+        "host_name": "Hedef Zirve Spor Kulübü U18",
+        "guest_name": "Eser Akademi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-03",
+        "vb_time": "14:00",
+        "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-03",
+          "vb_time": "14:00",
+          "vb_hall": "Batıkent Spor Salonu",
+          "details": null
         }
       }
     },
@@ -8620,18 +8795,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429063",
+        "url": "https://women.volleybox.net/tr/best-sports-academy-b-u18-etimesgut-belediyesi-voleybol-kulubu-u18-c429063",
+        "host_name": "BEST Sports Academy - B U18",
+        "guest_name": "Etimesgut Belediyesi Voleybol Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-03",
+        "vb_time": "10:00",
+        "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-03",
+          "vb_time": "10:00",
+          "vb_hall": "Mamak Spor Salonu",
+          "details": null
         }
       }
     },
@@ -8654,18 +8836,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429058",
+        "url": "https://women.volleybox.net/tr/basar-2025-spor-kulubu-u18-ay-pars-sk-u18-c429058",
+        "host_name": "Başarı 2025 Spor Kulübü U18",
+        "guest_name": "Ay Pars SK U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-03",
+        "vb_time": "16:00",
+        "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-03",
+          "vb_time": "16:00",
+          "vb_hall": "Batıkent Spor Salonu",
+          "details": null
         }
       }
     },
@@ -8688,18 +8877,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429056",
+        "url": "https://women.volleybox.net/tr/eryaman-guclu-gelisim-spor-kulubu-u18-zirve-voleybol-spor-kulubu-u18-c429056",
+        "host_name": "Eryaman Güçlü Gelişim Spor Kulübü U18",
+        "guest_name": "Zirve Voleybol Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-03",
+        "vb_time": "18:00",
+        "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-03",
+          "vb_time": "18:00",
+          "vb_hall": "Batıkent Spor Salonu",
+          "details": null
         }
       }
     },
@@ -8950,18 +9146,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429061",
+        "url": "https://women.volleybox.net/tr/tiger-academy-spor-kulubu-u18-ankara-yurdum-spor-kulubu-u18-c429061",
+        "host_name": "Tiger Academy Spor Kulübü U18",
+        "guest_name": "Ankara Yurdum Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-03",
+        "vb_time": "12:00",
+        "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-03",
+          "vb_time": "12:00",
+          "vb_hall": "Mamak Spor Salonu",
+          "details": null
         }
       }
     },
@@ -8984,18 +9187,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429059",
+        "url": "https://women.volleybox.net/tr/zirve-altyap-spor-kulubu-u18-ahto-voleybol-spor-kulubu-u18-c429059",
+        "host_name": "Zirve Altyapı Spor Kulübü U18",
+        "guest_name": "AHTO Voleybol Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-03",
+        "vb_time": "14:00",
+        "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-03",
+          "vb_time": "14:00",
+          "vb_hall": "Mamak Spor Salonu",
+          "details": null
         }
       }
     },
@@ -9299,17 +9509,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-26",
-        "vb_time": "12:00",
+        "vb_time": "18:00",
         "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-26",
-          "vb_time": "12:00",
+          "vb_time": "18:00",
           "vb_hall": "Batıkent Spor Salonu",
-          "details": "Saat Değişti (TVF: 18:00 / VB: 12:00)"
+          "details": null
         }
       }
     },
@@ -9332,18 +9542,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429057",
+        "url": "https://women.volleybox.net/tr/baskent-zirve-spor-kulubu-u18-vega-atletik-spor-kulubu-u18-c429057",
+        "host_name": "Başkent Zirve Spor Kulübü U18",
+        "guest_name": "Vega Atletik Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-03",
+        "vb_time": "16:00",
+        "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-03",
+          "vb_time": "16:00",
+          "vb_hall": "Mamak Spor Salonu",
+          "details": null
         }
       }
     },
@@ -9366,18 +9583,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429055",
+        "url": "https://women.volleybox.net/tr/deal-akademi-spor-kulubu-u18-ahmet-hamdi-tanpnar-ortaokulu-sk-ii-u18-c429055",
+        "host_name": "İdeal Akademi Spor Kulübü U18",
+        "guest_name": "Ahmet Hamdi Tanpınar Ortaokulu SK II U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-03",
+        "vb_time": "18:00",
+        "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-03",
+          "vb_time": "18:00",
+          "vb_hall": "Mamak Spor Salonu",
+          "details": null
         }
       }
     },
@@ -13028,9 +13252,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-11T09:28:00.377346+00:00",
-  "last_success_at": "2026-12-11T09:28:00.377346+00:00",
-  "content_changed_at": "2026-12-11T09:28:00.377346+00:00",
-  "volleybox_synced_matches": 223,
-  "volleybox_sync_updated_at": "2026-12-11T12:29:11.319780"
+  "last_attempt_at": "2026-12-12T09:39:12.013116+00:00",
+  "last_success_at": "2026-12-12T09:39:12.013116+00:00",
+  "content_changed_at": "2026-12-12T09:39:12.013116+00:00",
+  "volleybox_synced_matches": 255,
+  "volleybox_sync_updated_at": "2026-12-12T12:51:27.673189"
 }

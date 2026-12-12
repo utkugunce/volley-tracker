@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:38:57.832428",
+  "updated_at": "2026-12-12T12:39:17.426832",
   "city": "Çanakkale",
   "slug": "canakkale",
   "title": "TVF Çanakkale Genç & Yıldız Kızlar Süper Lig",
@@ -400,17 +400,28 @@
       },
       {
         "rank": 2,
-        "team": "Çanakkale Belediyespor - B U16",
+        "team": "Çan Kale Spor Kulübü U16",
         "played": 1,
-        "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 1,
-        "sets_lost": 3,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
         "form": []
       },
       {
         "rank": 3,
+        "team": "Çanakkale Belediyespor - B U16",
+        "played": 2,
+        "won": 0,
+        "lost": 2,
+        "points": 0,
+        "sets_won": 1,
+        "sets_lost": 6,
+        "form": []
+      },
+      {
+        "rank": 4,
         "team": "Parion Spor Kulübü U16",
         "played": 1,
         "won": 0,
@@ -418,17 +429,6 @@
         "points": 0,
         "sets_won": 0,
         "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "Çan Kale Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
         "form": []
       }
     ]
@@ -3270,11 +3270,15 @@
       "match_no": "3",
       "home_team": "Çan Kale Spor Kulübü U16",
       "away_team": "Çanakkale Belediyespor - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "26-24",
+        "25-13",
+        "26-24"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426845",
@@ -3284,17 +3288,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-11",
-        "vb_time": "20:00",
+        "vb_time": "19:00",
         "vb_hall": "Bayramiç Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-11",
-          "vb_time": "20:00",
+          "vb_time": "19:00",
           "vb_hall": "Bayramiç Spor Salonu",
-          "details": "Saat Değişti (TVF: 19:00 / VB: 20:00)"
+          "details": null
         }
       }
     },
@@ -3422,9 +3426,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-11T08:38:57.842944+00:00",
-  "last_success_at": "2026-12-11T08:38:57.842944+00:00",
-  "content_changed_at": "2026-12-11T08:38:57.842944+00:00",
+  "last_attempt_at": "2026-12-12T09:39:17.484542+00:00",
+  "last_success_at": "2026-12-12T09:39:17.484542+00:00",
+  "content_changed_at": "2026-12-12T09:39:17.484542+00:00",
   "volleybox_synced_matches": 66,
-  "volleybox_sync_updated_at": "2026-12-11T11:50:31.986800"
+  "volleybox_sync_updated_at": "2026-12-12T12:51:42.629464"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:38:48.607941",
+  "updated_at": "2026-12-12T12:39:04.118588",
   "city": "Afyonkarahisar",
   "slug": "afyon",
   "title": "TVF Afyonkarahisar Genç & Yıldız Kızlar Süper Lig",
@@ -948,18 +948,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429054",
+        "url": "https://women.volleybox.net/tr/afyon-genclik-ve-spor-kulubu-u18-afyon-zirve-spor-kulubu-u18-c429054",
+        "host_name": "Afyon Gençlik Ve Spor Kulübü U18",
+        "guest_name": "Afyon Zirve Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-12",
+        "vb_time": "10:00",
+        "vb_hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-12",
+          "vb_time": "10:00",
+          "vb_hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1369,9 +1376,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-11T08:38:48.614562+00:00",
-  "last_success_at": "2026-12-11T08:38:48.614562+00:00",
-  "content_changed_at": "2026-12-11T08:38:48.614562+00:00",
-  "volleybox_synced_matches": 25,
-  "volleybox_sync_updated_at": "2026-12-11T11:50:04.062238"
+  "last_attempt_at": "2026-12-12T09:39:04.278170+00:00",
+  "last_success_at": "2026-12-12T09:39:04.278170+00:00",
+  "content_changed_at": "2026-12-12T09:39:04.278170+00:00",
+  "volleybox_synced_matches": 26,
+  "volleybox_sync_updated_at": "2026-12-12T12:51:11.342031"
 }

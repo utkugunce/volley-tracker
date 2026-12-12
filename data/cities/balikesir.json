@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:38:53.539704",
+  "updated_at": "2026-12-12T12:39:12.174204",
   "city": "Balıkesir",
   "slug": "balikesir",
   "title": "TVF Balıkesir Genç & Yıldız Kızlar Süper Lig",
@@ -629,6 +629,28 @@
     "Yıldız Kızlar Süper Lig - Final Grubu": [
       {
         "rank": 1,
+        "team": "Balıkesir DSİ Spor U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Burhaniye Ören Pegasus Spor Kulübü U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Ayvalıkgücü Belediye SK U16",
         "played": 0,
         "won": 0,
@@ -639,7 +661,7 @@
         "form": []
       },
       {
-        "rank": 2,
+        "rank": 4,
         "team": "Ayvalıkspor U16",
         "played": 0,
         "won": 0,
@@ -650,7 +672,7 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 5,
         "team": "Balıkesir Büyükşehir Belediyespor Merkez U16",
         "played": 0,
         "won": 0,
@@ -661,30 +683,8 @@
         "form": []
       },
       {
-        "rank": 4,
-        "team": "Balıkesir DSİ Spor U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "Balıkesir Voleybol Akademi Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 6,
-        "team": "Burhaniye Ören Pegasus Spor Kulübü U16",
+        "team": "Balıkesir Voleybol Akademi Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -4079,11 +4079,15 @@
       "match_no": "1",
       "home_team": "Balıkesir DSİ Spor U16",
       "away_team": "Burhaniye Ören Pegasus Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-14",
+        "25-11",
+        "26-24"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426836",
@@ -4134,17 +4138,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-12",
-        "vb_time": "17:00",
+        "vb_time": "14:00",
         "vb_hall": "Kurtdereli Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-12",
-          "vb_time": "17:00",
+          "vb_time": "14:00",
           "vb_hall": "Kurtdereli Kapalı Spor Salonu",
-          "details": "Saat Değişti (TVF: 14:00 / VB: 17:00)"
+          "details": null
         }
       }
     },
@@ -4190,9 +4194,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-11T08:38:53.578649+00:00",
-  "last_success_at": "2026-12-11T08:38:53.578649+00:00",
-  "content_changed_at": "2026-12-11T08:38:53.578649+00:00",
+  "last_attempt_at": "2026-12-12T09:39:12.203498+00:00",
+  "last_success_at": "2026-12-12T09:39:12.203498+00:00",
+  "content_changed_at": "2026-12-12T09:39:12.203498+00:00",
   "volleybox_synced_matches": 77,
-  "volleybox_sync_updated_at": "2026-12-11T11:50:24.748370"
+  "volleybox_sync_updated_at": "2026-12-12T12:51:34.991806"
 }

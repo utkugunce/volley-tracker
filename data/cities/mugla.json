@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:39:22.307945",
+  "updated_at": "2026-12-12T12:39:40.238263",
   "city": "Muğla",
   "slug": "mugla",
   "title": "TVF Muğla Genç & Yıldız Kızlar Süper Lig",
@@ -141,11 +141,11 @@
       {
         "rank": 1,
         "team": "Muğla Sportif Akademi Spor Kulübü U18",
-        "played": 3,
-        "won": 3,
+        "played": 4,
+        "won": 4,
         "lost": 0,
-        "points": 9,
-        "sets_won": 9,
+        "points": 12,
+        "sets_won": 12,
         "sets_lost": 0,
         "form": []
       },
@@ -163,12 +163,12 @@
       {
         "rank": 3,
         "team": "Milas Belediye Spor Kulübü U18",
-        "played": 3,
+        "played": 4,
         "won": 0,
-        "lost": 3,
+        "lost": 4,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 9,
+        "sets_lost": 12,
         "form": []
       },
       {
@@ -961,18 +961,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429116",
+        "url": "https://women.volleybox.net/tr/bodrum-htisasspor-b-u18-milas-belediye-spor-kulubu-b-u18-c429116",
+        "host_name": "Bodrum İhtisasspor - B U18",
+        "guest_name": "Milas Belediye Spor Kulübü - B U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-13",
+        "vb_time": "15:00",
+        "vb_hall": "Bodrum Bitez Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-13",
+          "vb_time": "15:00",
+          "vb_hall": "Bodrum Bitez Spor Salonu",
+          "details": null
         }
       }
     },
@@ -995,18 +1002,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429115",
+        "url": "https://women.volleybox.net/tr/bodrum-belediyesi-bodrumspor-u18-bodrum-htisasspor-u18-c429115",
+        "host_name": "Bodrum Belediyesi Bodrumspor U18",
+        "guest_name": "Bodrum İhtisasspor U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-13",
+        "vb_time": "16:30",
+        "vb_hall": "Bodrum Bitez Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-13",
+          "vb_time": "16:30",
+          "vb_hall": "Bodrum Bitez Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1029,18 +1043,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429113",
+        "url": "https://women.volleybox.net/tr/bodrum-htisasspor-b-u18-bodrum-dogus-spor-u18-c429113",
+        "host_name": "Bodrum İhtisasspor - B U18",
+        "guest_name": "Bodrum Doğuş Spor U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-15",
+        "vb_time": "18:00",
+        "vb_hall": "Bodrum Bitez Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-15",
+          "vb_time": "18:00",
+          "vb_hall": "Bodrum Bitez Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1063,18 +1084,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429112",
+        "url": "https://women.volleybox.net/tr/bodrum-htisasspor-u18-bodrum-htisasspor-b-u18-c429112",
+        "host_name": "Bodrum İhtisasspor U18",
+        "guest_name": "Bodrum İhtisasspor - B U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-15",
+        "vb_time": "19:30",
+        "vb_hall": "Bodrum Bitez Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-15",
+          "vb_time": "19:30",
+          "vb_hall": "Bodrum Bitez Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1501,18 +1529,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429119",
+        "url": "https://women.volleybox.net/tr/datca-genclik-ve-spor-kulubu-u18-yesil-marmaris-spor-kulubu-u18-c429119",
+        "host_name": "Datça Gençlik Ve Spor Kulübü U18",
+        "guest_name": "Yeşil Marmaris Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-12",
+        "vb_time": "15:00",
+        "vb_hall": "Datça Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-12",
+          "vb_time": "15:00",
+          "vb_hall": "Datça Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1535,18 +1570,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429118",
+        "url": "https://women.volleybox.net/tr/1907-marmaris-voleybol-spor-kulubu-u18-datca-genclik-ve-spor-kulubu-u18-c429118",
+        "host_name": "1907 Marmaris Voleybol Spor Kulübü U18",
+        "guest_name": "Datça Gençlik Ve Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-13",
+        "vb_time": "14:30",
+        "vb_hall": "Amiral Orhan Aydın Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-13",
+          "vb_time": "14:30",
+          "vb_hall": "Amiral Orhan Aydın Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1569,18 +1611,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429114",
+        "url": "https://women.volleybox.net/tr/yesil-marmaris-spor-kulubu-u18-marmaris-belediyesi-gsk-u18-c429114",
+        "host_name": "Yeşil Marmaris Spor Kulübü U18",
+        "guest_name": "Marmaris Belediyesi GSK U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-13",
+        "vb_time": "17:30",
+        "vb_hall": "Amiral Orhan Aydın Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-13",
+          "vb_time": "17:30",
+          "vb_hall": "Amiral Orhan Aydın Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1861,11 +1910,15 @@
       "match_no": "7",
       "home_team": "Milas Belediye Spor Kulübü U18",
       "away_team": "Muğla Sportif Akademi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "16-25",
+        "9-25",
+        "12-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428890",
@@ -1908,18 +1961,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429120",
+        "url": "https://women.volleybox.net/tr/mugla-sportif-akademi-spor-kulubu-u18-mugla-buyuksehir-belediyesi-spor-kulubu-u18-c429120",
+        "host_name": "Muğla Sportif Akademi Spor Kulübü U18",
+        "guest_name": "Muğla Büyükşehir Belediyesi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-12",
+        "vb_time": "15:00",
+        "vb_hall": "Menteşe Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-12",
+          "vb_time": "15:00",
+          "vb_hall": "Menteşe Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2258,18 +2318,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429117",
+        "url": "https://women.volleybox.net/tr/dalaman-master-akademi-spor-kulubu-u18-fethiye-zirve-spor-kulubu-u18-c429117",
+        "host_name": "Dalaman Master Akademi Spor Kulübü U18",
+        "guest_name": "Muğlatürk Fethiye Zirve Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-13",
+        "vb_time": "14:30",
+        "vb_hall": "Dalaman Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-13",
+          "vb_time": "14:30",
+          "vb_hall": "Dalaman Atatürk Spor Salonu",
+          "details": null
         }
       }
     },
@@ -3489,9 +3556,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-11T08:39:22.364173+00:00",
-  "last_success_at": "2026-12-11T08:39:22.364173+00:00",
-  "content_changed_at": "2026-12-11T08:39:22.364173+00:00",
-  "volleybox_synced_matches": 60,
-  "volleybox_sync_updated_at": "2026-12-11T11:51:24.078627"
+  "last_attempt_at": "2026-12-12T09:39:40.250831+00:00",
+  "last_success_at": "2026-12-12T09:39:40.250831+00:00",
+  "content_changed_at": "2026-12-12T09:39:40.250831+00:00",
+  "volleybox_synced_matches": 69,
+  "volleybox_sync_updated_at": "2026-12-12T12:52:42.880497"
 }

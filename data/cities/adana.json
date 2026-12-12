@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:38:43.773415",
+  "updated_at": "2026-12-12T12:39:03.618334",
   "city": "Adana",
   "slug": "adana",
   "title": "TVF Adana Genç & Yıldız Kızlar Süper Lig",
@@ -62,11 +62,11 @@
       {
         "rank": 4,
         "team": "Şehit Ahmet Mehmet Oruç Spor Lisesi SK U18",
-        "played": 5,
-        "won": 2,
+        "played": 6,
+        "won": 3,
         "lost": 3,
-        "points": 6,
-        "sets_won": 6,
+        "points": 9,
+        "sets_won": 9,
         "sets_lost": 9,
         "form": []
       },
@@ -95,12 +95,12 @@
       {
         "rank": 7,
         "team": "Kamp Voleybol Spor Kulübü U18",
-        "played": 5,
+        "played": 6,
         "won": 1,
-        "lost": 4,
+        "lost": 5,
         "points": 3,
         "sets_won": 5,
-        "sets_lost": 12,
+        "sets_lost": 15,
         "form": []
       },
       {
@@ -960,8 +960,8 @@
         "url": "https://women.volleybox.net/tr/adana-tenis-dag-ve-su-sporlar-kulubu-u18-yp-spor-kulubu-u18-c426801",
         "host_name": "Adana Tenis Dağ ve Su Sporları Kulübü U18",
         "guest_name": "YP Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-10",
         "vb_time": "18:00",
         "vb_hall": "Menderes Spor Salonu",
@@ -1005,8 +1005,8 @@
         "url": "https://women.volleybox.net/tr/adana-sporcu-egitim-merkezi-spor-kulubu-u18-cukurova-efes-spor-kulubu-u18-c426800",
         "host_name": "Adana Sporcu Eğitim Merkezi Spor Kulübü U18",
         "guest_name": "Çukurova Efes Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-10",
         "vb_time": "19:30",
         "vb_hall": "Menderes Spor Salonu",
@@ -1035,11 +1035,15 @@
       "match_no": "21",
       "home_team": "Şehit Ahmet Mehmet Oruç Spor Lisesi SK U18",
       "away_team": "Kamp Voleybol Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-17",
+        "25-11",
+        "25-14"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428873",
@@ -1187,9 +1191,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-11T08:38:43.781499+00:00",
-  "last_success_at": "2026-12-11T08:38:43.781499+00:00",
-  "content_changed_at": "2026-12-11T08:38:43.781499+00:00",
+  "last_attempt_at": "2026-12-12T09:39:03.627132+00:00",
+  "last_success_at": "2026-12-12T09:39:03.627132+00:00",
+  "content_changed_at": "2026-12-12T09:39:03.627132+00:00",
   "volleybox_synced_matches": 24,
-  "volleybox_sync_updated_at": "2026-12-11T11:50:03.847714"
+  "volleybox_sync_updated_at": "2026-12-12T12:51:11.114522"
 }

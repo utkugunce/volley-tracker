@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11T11:39:27.476141",
+  "updated_at": "2026-12-12T12:39:57.736917",
   "city": "Aksaray",
   "slug": "aksaray",
   "title": "TVF Aksaray Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 54,
+  "total_matches": 55,
   "source": "https://aksaray.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -43,11 +43,11 @@
       {
         "rank": 2,
         "team": "MBA Aksaray Anka Spor Kulübü U18",
-        "played": 12,
-        "won": 10,
+        "played": 13,
+        "won": 11,
         "lost": 2,
-        "points": 30,
-        "sets_won": 30,
+        "points": 33,
+        "sets_won": 33,
         "sets_lost": 6,
         "form": []
       },
@@ -76,22 +76,22 @@
       {
         "rank": 5,
         "team": "MBA Aksaray Anka Spor Kulübü - C U18",
-        "played": 12,
+        "played": 13,
         "won": 6,
-        "lost": 6,
+        "lost": 7,
         "points": 18,
         "sets_won": 19,
-        "sets_lost": 18,
+        "sets_lost": 21,
         "form": []
       },
       {
         "rank": 6,
         "team": "Aksaray Eğitim Futbol Spor Kulübü U18",
-        "played": 13,
-        "won": 3,
+        "played": 14,
+        "won": 4,
         "lost": 10,
-        "points": 8,
-        "sets_won": 9,
+        "points": 11,
+        "sets_won": 12,
         "sets_lost": 32,
         "form": []
       },
@@ -109,12 +109,12 @@
       {
         "rank": 8,
         "team": "Eskil Tuzgölü Spor Kulübü U18",
-        "played": 13,
+        "played": 14,
         "won": 1,
-        "lost": 12,
+        "lost": 13,
         "points": 0,
         "sets_won": 3,
-        "sets_lost": 36,
+        "sets_lost": 39,
         "form": []
       }
     ],
@@ -2520,20 +2520,64 @@
       "id": "aksaray-20261211-051",
       "city": "Aksaray",
       "date": "2026-12-11",
-      "time": "20:00",
+      "time": "17:00",
       "hall": "Dağılgan S.S.",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
       "match_no": "51",
+      "home_team": "Eskil Tuzgölü Spor Kulübü U18",
+      "away_team": "Aksaray Eğitim Futbol Spor Kulübü U18",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "0-25",
+        "0-25",
+        "0-25"
+      ],
+      "status": "finished",
+      "forfeit": true,
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "aksaray-20261211-052",
+      "city": "Aksaray",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "hall": "Dağılgan S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "52",
       "home_team": "MBA Aksaray Anka Spor Kulübü U18",
       "away_team": "MBA Aksaray Anka Spor Kulübü - C U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-0",
+        "25-0",
+        "25-0"
+      ],
+      "status": "finished",
+      "forfeit": true,
       "volleybox": {
         "synced": true,
         "match_id": "426810",
@@ -2558,7 +2602,7 @@
       }
     },
     {
-      "id": "aksaray-20261212-052",
+      "id": "aksaray-20261212-053",
       "city": "Aksaray",
       "date": "2026-12-12",
       "time": "16:30",
@@ -2567,7 +2611,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "52",
+      "match_no": "53",
       "home_team": "Aksaray Yıldız Spor Kulübü U18",
       "away_team": "MBA Aksaray Anka Spor Kulübü U18",
       "score": "- : -",
@@ -2599,7 +2643,7 @@
       }
     },
     {
-      "id": "aksaray-20261212-053",
+      "id": "aksaray-20261212-054",
       "city": "Aksaray",
       "date": "2026-12-12",
       "time": "19:30",
@@ -2608,7 +2652,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "53",
+      "match_no": "54",
       "home_team": "MBA Aksaray Anka Spor Kulübü - C U18",
       "away_team": "Kuzeyboru Maxipipe Spor Kulübü U18",
       "score": "- : -",
@@ -2640,7 +2684,7 @@
       }
     },
     {
-      "id": "aksaray-20261213-054",
+      "id": "aksaray-20261213-055",
       "city": "Aksaray",
       "date": "2026-12-13",
       "time": "18:30",
@@ -2649,7 +2693,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "54",
+      "match_no": "55",
       "home_team": "Kuzeyboru U18",
       "away_team": "Kuzeyboru Maxipipe Spor Kulübü U18",
       "score": "- : -",
@@ -2681,9 +2725,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-11T08:39:27.490058+00:00",
-  "last_success_at": "2026-12-11T08:39:27.490058+00:00",
-  "content_changed_at": "2026-12-11T08:39:27.490058+00:00",
+  "last_attempt_at": "2026-12-12T09:39:57.753410+00:00",
+  "last_success_at": "2026-12-12T09:39:57.753410+00:00",
+  "content_changed_at": "2026-12-12T09:39:57.753410+00:00",
   "volleybox_synced_matches": 54,
-  "volleybox_sync_updated_at": "2026-12-11T11:50:05.847987"
+  "volleybox_sync_updated_at": "2026-12-12T12:51:13.235493"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T12:15:20.882414",
+  "updated_at": "2026-12-12T12:39:37.927853",
   "city": "Malatya",
   "slug": "malatya",
   "title": "TVF Malatya Genç & Yıldız Kızlar Süper Lig",
@@ -1727,8 +1727,8 @@
         "url": "https://women.volleybox.net/tr/maldia-spor-kulubu-u18-91000-dev-spor-u18-c420409",
         "host_name": "Maldia Spor Kulübü U18",
         "guest_name": "91000 Dev Spor U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-10",
         "vb_time": "18:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
@@ -1772,8 +1772,8 @@
         "url": "https://women.volleybox.net/tr/maldia-spor-kulubu-u18-nicer-hotel-voleybol-kulubu-u18-c420426",
         "host_name": "Maldia Spor Kulübü - B U18",
         "guest_name": "Nicer Hotel Voleybol Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-10",
         "vb_time": "20:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
@@ -2569,9 +2569,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-11T09:15:20.886395+00:00",
-  "last_success_at": "2026-12-11T09:15:20.886395+00:00",
-  "content_changed_at": "2026-12-11T09:15:20.886395+00:00",
+  "last_attempt_at": "2026-12-12T09:39:37.938141+00:00",
+  "last_success_at": "2026-12-12T09:39:37.938141+00:00",
+  "content_changed_at": "2026-12-12T09:39:37.938141+00:00",
   "volleybox_synced_matches": 56,
-  "volleybox_sync_updated_at": "2026-12-11T12:15:28.485242"
+  "volleybox_sync_updated_at": "2026-12-12T12:52:39.017380"
 }

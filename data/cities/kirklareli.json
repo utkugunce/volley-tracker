@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:39:13.317870",
+  "updated_at": "2026-12-12T12:39:31.481459",
   "city": "Kırklareli",
   "slug": "kirklareli",
   "title": "TVF Kırklareli Genç & Yıldız Kızlar Süper Lig",
@@ -818,18 +818,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429109",
+        "url": "https://women.volleybox.net/tr/krklareli-genclik-spor-kulubu-u18-luleburgaz-akademi-spor-u18-c429109",
+        "host_name": "Kırklareli Gençlik Spor Kulübü U18",
+        "guest_name": "Lüleburgaz Akademi Spor U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-13",
+        "vb_time": "14:00",
+        "vb_hall": "Kırklareli Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-13",
+          "vb_time": "14:00",
+          "vb_hall": "Kırklareli Atatürk Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2679,9 +2686,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-11T08:39:13.326148+00:00",
-  "last_success_at": "2026-12-11T08:39:13.326148+00:00",
-  "content_changed_at": "2026-12-11T08:39:13.326148+00:00",
-  "volleybox_synced_matches": 58,
-  "volleybox_sync_updated_at": "2026-12-11T11:51:02.050109"
+  "last_attempt_at": "2026-12-12T09:39:31.496702+00:00",
+  "last_success_at": "2026-12-12T09:39:31.496702+00:00",
+  "content_changed_at": "2026-12-12T09:39:31.496702+00:00",
+  "volleybox_synced_matches": 59,
+  "volleybox_sync_updated_at": "2026-12-12T12:52:20.367094"
 }

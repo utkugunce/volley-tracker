@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:39:16.317850",
+  "updated_at": "2026-12-12T12:39:36.514478",
   "city": "Manisa",
   "slug": "manisa",
   "title": "TVF Manisa Genç & Yıldız Kızlar Süper Lig",
@@ -2450,18 +2450,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429111",
+        "url": "https://women.volleybox.net/tr/manisa-buyuksehir-belediyespor-kulubu-u18-turgutlu-belediyespor-u18-c429111",
+        "host_name": "Manisa Büyükşehir Belediyespor Kulübü U18",
+        "guest_name": "Turgutlu Belediyespor U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-15",
+        "vb_time": "18:30",
+        "vb_hall": "Manisa Atatürk Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-15",
+          "vb_time": "18:30",
+          "vb_hall": "Manisa Atatürk Kapalı Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2484,25 +2491,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429110",
+        "url": "https://women.volleybox.net/tr/akhisargucu-spor-kulubu-u18-salihli-degerli-zamanlar-spor-kulubu-u18-c429110",
+        "host_name": "Akhisargücü Spor Kulübü U18",
+        "guest_name": "Salihli Değerli Zamanlar Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-15",
+        "vb_time": "20:30",
+        "vb_hall": "Manisa Atatürk Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-15",
+          "vb_time": "20:30",
+          "vb_hall": "Manisa Atatürk Kapalı Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-11T08:39:16.326277+00:00",
-  "last_success_at": "2026-12-11T08:39:16.326277+00:00",
-  "content_changed_at": "2026-12-11T08:39:16.326277+00:00",
-  "volleybox_synced_matches": 49,
-  "volleybox_sync_updated_at": "2026-12-11T11:51:21.772843"
+  "last_attempt_at": "2026-12-12T09:39:36.536519+00:00",
+  "last_success_at": "2026-12-12T09:39:36.536519+00:00",
+  "content_changed_at": "2026-12-12T09:39:36.536519+00:00",
+  "volleybox_synced_matches": 51,
+  "volleybox_sync_updated_at": "2026-12-12T12:52:40.269957"
 }

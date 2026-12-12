@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:38:58.616727",
+  "updated_at": "2026-12-12T12:39:19.991030",
   "city": "Burdur",
   "slug": "burdur",
   "title": "TVF Burdur Genç & Yıldız Kızlar Süper Lig",
@@ -31,16 +31,27 @@
       {
         "rank": 1,
         "team": "Burdur Allstar Spor Kulübü U18",
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 0,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 1,
         "form": []
       },
       {
         "rank": 2,
+        "team": "Destan Burdur Spor Kulübü U18",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 1,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Burdur Belediyesi Gençlik ve Spor Kulübü U18",
         "played": 1,
         "won": 0,
@@ -48,17 +59,6 @@
         "points": 0,
         "sets_won": 0,
         "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Destan Burdur Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
         "form": []
       }
     ],
@@ -184,8 +184,8 @@
         "url": "https://women.volleybox.net/tr/burdur-allstar-spor-kulubu-u18-burdur-belediyesi-genclik-ve-spor-kulubu-u18-c411643",
         "host_name": "Burdur Allstar Spor Kulübü U18",
         "guest_name": "Burdur Belediyesi Gençlik ve Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-10",
         "vb_time": "18:30",
         "vb_hall": "Burdur Merkez Spor Salonu",
@@ -214,11 +214,16 @@
       "match_no": "2",
       "home_team": "Destan Burdur Spor Kulübü U18",
       "away_team": "Burdur Allstar Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "22-25",
+        "27-29",
+        "25-23",
+        "9-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "411644",
@@ -1515,18 +1520,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429088",
+        "url": "https://women.volleybox.net/tr/destan-burdur-spor-kulubu-b-u16-burdur-allstar-spor-kulubu-u16-c429088",
+        "host_name": "Destan Burdur Spor Kulübü - B U16",
+        "guest_name": "Burdur Allstar Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-12",
+        "vb_time": "10:00",
+        "vb_hall": "Burdur Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-12",
+          "vb_time": "10:00",
+          "vb_hall": "Burdur Merkez Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1549,25 +1561,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429087",
+        "url": "https://women.volleybox.net/tr/burdur-bahcesehir-koleji-genclik-ve-spor-kulubu-u16-cavdr-genclik-ve-spor-kulubu-u16-c429087",
+        "host_name": "Burdur Bahçeşehir Koleji Gençlik ve Spor Kulübü U16",
+        "guest_name": "Çavdır Gençlik ve Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-12",
+        "vb_time": "12:00",
+        "vb_hall": "Burdur Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-12",
+          "vb_time": "12:00",
+          "vb_hall": "Burdur Merkez Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-11T08:38:58.623620+00:00",
-  "last_success_at": "2026-12-11T08:38:58.623620+00:00",
-  "content_changed_at": "2026-12-11T08:38:58.623620+00:00",
-  "volleybox_synced_matches": 30,
-  "volleybox_sync_updated_at": "2026-12-11T11:50:25.143145"
+  "last_attempt_at": "2026-12-12T09:39:20.003302+00:00",
+  "last_success_at": "2026-12-12T09:39:20.003302+00:00",
+  "content_changed_at": "2026-12-12T09:39:20.003302+00:00",
+  "volleybox_synced_matches": 32,
+  "volleybox_sync_updated_at": "2026-12-12T12:51:35.488336"
 }

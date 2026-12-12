@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11T11:39:09.808289",
+  "updated_at": "2026-12-12T12:39:28.894915",
   "city": "Giresun",
   "slug": "giresun",
   "title": "TVF Giresun Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 30,
+  "total_matches": 38,
   "source": "https://giresun.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -23,6 +23,7 @@
     "halls": [
       "Tümü",
       "Batlama Spor Salonu",
+      "Görele Spor Salonu",
       "Muhsin Yazıcıoğlu S.S."
     ]
   },
@@ -1552,11 +1553,283 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "giresun-20261212-031",
+      "city": "Giresun",
+      "date": "2026-12-12",
+      "time": "12:00",
+      "hall": "Batlama Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Gelişim Süper Ligi",
+      "match_no": "1",
+      "home_team": "GİRESUN KUZEY ANKA",
+      "away_team": "VOLEYBOL GİRESUN B",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "giresun-20261212-032",
+      "city": "Giresun",
+      "date": "2026-12-12",
+      "time": "14:00",
+      "hall": "Batlama Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Gelişim Süper Ligi",
+      "match_no": "2",
+      "home_team": "GENÇLİK SPOR A",
+      "away_team": "SEKBAN SPOR KULÜBÜ",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "giresun-20261212-033",
+      "city": "Giresun",
+      "date": "2026-12-12",
+      "time": "14:00",
+      "hall": "Görele Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Gelişim Süper Ligi",
+      "match_no": "3",
+      "home_team": "GÖRELE GENÇLİK MERKEZİ",
+      "away_team": "VOLEYBOL GİRESUN A",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "giresun-20261212-034",
+      "city": "Giresun",
+      "date": "2026-12-12",
+      "time": "16:00",
+      "hall": "Batlama Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Gelişim Süper Ligi",
+      "match_no": "4",
+      "home_team": "VOLEYBOL GİRESUN B",
+      "away_team": "ES Voleybol U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "giresun-20261213-035",
+      "city": "Giresun",
+      "date": "2026-12-13",
+      "time": "12:00",
+      "hall": "Batlama Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Gelişim Süper Ligi",
+      "match_no": "5",
+      "home_team": "VOLEYBOL GİRESUN B",
+      "away_team": "VOLEYBOL GİRESUN A",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "giresun-20261213-036",
+      "city": "Giresun",
+      "date": "2026-12-13",
+      "time": "14:00",
+      "hall": "Batlama Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Gelişim Süper Ligi",
+      "match_no": "6",
+      "home_team": "SEKBAN SPOR KULÜBÜ",
+      "away_team": "GİRESUN KUZEY ANKA",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "giresun-20261213-037",
+      "city": "Giresun",
+      "date": "2026-12-13",
+      "time": "16:00",
+      "hall": "Batlama Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Gelişim Süper Ligi",
+      "match_no": "7",
+      "home_team": "VOLEYBOL GİRESUN B",
+      "away_team": "GÖRELE GENÇLİK MERKEZİ",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "giresun-20261213-038",
+      "city": "Giresun",
+      "date": "2026-12-13",
+      "time": "17:00",
+      "hall": "Batlama Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Gelişim Süper Ligi",
+      "match_no": "8",
+      "home_team": "VOLEYBOL GİRESUN A",
+      "away_team": "GENÇLİK SPOR B",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-11T08:39:09.815118+00:00",
-  "last_success_at": "2026-12-11T08:39:09.815118+00:00",
-  "content_changed_at": "2026-12-11T08:39:09.815118+00:00",
+  "last_attempt_at": "2026-12-12T09:39:28.978079+00:00",
+  "last_success_at": "2026-12-12T09:39:28.978079+00:00",
+  "content_changed_at": "2026-12-12T09:39:28.978079+00:00",
   "volleybox_synced_matches": 30,
-  "volleybox_sync_updated_at": "2026-12-11T11:50:36.281923"
+  "volleybox_sync_updated_at": "2026-12-12T12:51:50.050034"
 }
