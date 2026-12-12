@@ -19758,7 +19758,7 @@
     },
     {
       "internal_name": "Voleybol Giresun S.K (A)",
-      "matched_as": "Giresunspor U18",
+      "matched_as": "Voleybol Giresun Spor Kulübü U18",
       "volleybox_url": "https://women.volleybox.net/giresunspor-u18-t44515",
       "city": "Giresun",
       "city_slug": "giresun",
@@ -19766,16 +19766,16 @@
       "age_category": "U18",
       "confidence": "verified",
       "aliases": [
-        "Voleybol Giresun S.K (A)",
-        "Voleybol Giresun",
         "Giresunspor",
-        "Giresunspor U18"
+        "Giresunspor U18",
+        "Voleybol Giresun",
+        "Voleybol Giresun S.K (A)"
       ],
       "verified_at": "2026-10-22"
     },
     {
       "internal_name": "VOLEYBOL GİRESUN (B)",
-      "matched_as": "Giresunspor - B U18",
+      "matched_as": "Voleybol Giresun Spor Kulübü - B U18",
       "volleybox_url": "https://women.volleybox.net/giresunspor-u18-t55570",
       "city": "Giresun",
       "city_slug": "giresun",
@@ -19783,10 +19783,11 @@
       "age_category": "U18",
       "confidence": "verified",
       "aliases": [
-        "VOLEYBOL GİRESUN (B)",
-        "Voleybol Giresun (B)",
         "Giresunspor - B",
-        "Giresunspor B"
+        "Giresunspor - B U18",
+        "Giresunspor B",
+        "VOLEYBOL GİRESUN (B)",
+        "Voleybol Giresun (B)"
       ],
       "verified_at": "2026-10-22"
     },
@@ -30175,6 +30176,129 @@
       ],
       "verified_at": "2026-12-11",
       "logo_url": "https://volleybox.net/media/upload/teams/1796980371RVA2R.png"
+    },
+    {
+      "internal_name": "ES Voleybol",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Giresun",
+      "city_slug": "giresun",
+      "matched_as": "Espiye Voleybol Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/tr/espiye-voleybol-kulubu-u16-t48864",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "ES Voleybol",
+        "ES Voleybol U16",
+        "Espiye Voleybol Kulübü U16"
+      ],
+      "verified_at": "2026-12-12"
+    },
+    {
+      "internal_name": "GENÇLİK SPOR A",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Giresun",
+      "city_slug": "giresun",
+      "matched_as": "Giresun Gençlik Ve Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/tr/giresun-genclik-ve-spor-kulubu-a-u16-t46575",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "GENÇLİK SPOR A",
+        "Giresun Gençlik Ve Spor Kulübü U16"
+      ],
+      "verified_at": "2026-12-12"
+    },
+    {
+      "internal_name": "GENÇLİK SPOR B",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Giresun",
+      "city_slug": "giresun",
+      "matched_as": "Giresun Gençlik Ve Spor Kulübü - B U16",
+      "volleybox_url": "https://women.volleybox.net/tr/giresun-genclik-ve-spor-kulubu-b-u16-t46577",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "GENÇLİK SPOR B",
+        "Giresun Gençlik Ve Spor Kulübü - B U16"
+      ],
+      "verified_at": "2026-12-12"
+    },
+    {
+      "internal_name": "GİRESUN KUZEY ANKA",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Giresun",
+      "city_slug": "giresun",
+      "matched_as": "Giresun Kuzey Anka Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/tr/giresun-kuzey-anka-spor-kulubu-u16-t56827",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "GİRESUN KUZEY ANKA",
+        "Giresun Kuzey Anka Spor Kulübü U16"
+      ],
+      "verified_at": "2026-12-12"
+    },
+    {
+      "internal_name": "GÖRELE GENÇLİK MERKEZİ",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Giresun",
+      "city_slug": "giresun",
+      "matched_as": "Görele Gençlik Merkezi SK U16",
+      "volleybox_url": "https://women.volleybox.net/tr/gorele-genclik-merkezi-sk-u16-t46581",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "GÖRELE GENÇLİK MERKEZİ",
+        "Görele Gençlik Merkezi SK U16"
+      ],
+      "verified_at": "2026-12-12"
+    },
+    {
+      "internal_name": "SEKBAN SPOR KULÜBÜ",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Giresun",
+      "city_slug": "giresun",
+      "matched_as": "Sekban Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/tr/sekban-spor-kulubu-u16-t56828",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "SEKBAN SPOR KULÜBÜ",
+        "Sekban Spor Kulübü U16"
+      ],
+      "verified_at": "2026-12-12"
+    },
+    {
+      "internal_name": "VOLEYBOL GİRESUN A",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Giresun",
+      "city_slug": "giresun",
+      "matched_as": "Voleybol Giresun Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/tr/giresunspor-a-u16-t46579",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "VOLEYBOL GİRESUN A",
+        "Giresunspor U16",
+        "Voleybol Giresun Spor Kulübü U16"
+      ],
+      "verified_at": "2026-12-12"
+    },
+    {
+      "internal_name": "VOLEYBOL GİRESUN B",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Giresun",
+      "city_slug": "giresun",
+      "matched_as": "Voleybol Giresun Spor Kulübü - B U16",
+      "volleybox_url": "https://women.volleybox.net/tr/giresunspor-b-u16-t46580",
+      "age_category": "U16",
+      "confidence": "verified",
+      "aliases": [
+        "VOLEYBOL GİRESUN B",
+        "Giresunspor - B U16",
+        "Voleybol Giresun Spor Kulübü - B U16"
+      ],
+      "verified_at": "2026-12-12"
     }
   ],
   "leagues": [
@@ -31396,6 +31520,17 @@
       "confidence": "verified",
       "season": "2026/27",
       "verified_at": "2026-12-11"
+    },
+    {
+      "internal_name": "Yıldız Kızlar Süper Lig",
+      "city": "Giresun",
+      "city_slug": "giresun",
+      "matched_as": "Giresun Süper Ligi U16 2026/27",
+      "volleybox_url": "https://women.volleybox.net/tr/women-giresun-super-ligi-u16-2026-27-o52434",
+      "age_category": "U16",
+      "confidence": "verified",
+      "season": "2026/27",
+      "verified_at": "2026-12-12"
     }
   ],
   "tournaments": [
