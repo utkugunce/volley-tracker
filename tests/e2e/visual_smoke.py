@@ -25,7 +25,7 @@ def test_pages_and_match_keyboard(browser, width, height, theme):
     ARTIFACTS.mkdir(parents=True, exist_ok=True)
     try:
         for path in ["/", "/fikstur/afyon", "/puan-durumu/afyon"]:
-            response = page.goto(BASE + path)
+            response = page.goto(BASE + path, wait_until="networkidle")
             assert response.status == 200
             page.locator("main").wait_for()
             page.wait_for_timeout(1200)  # hydration and view transitions
