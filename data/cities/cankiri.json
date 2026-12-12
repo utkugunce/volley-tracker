@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:23:11.526531",
+  "updated_at": "2026-12-12T14:56:11.854595",
   "city": "Çankırı",
   "slug": "cankiri",
   "title": "TVF Çankırı Genç & Yıldız Kızlar Süper Lig",
@@ -192,8 +192,8 @@
         "url": "https://women.volleybox.net/tr/cankr-zirve-spor-kulubu-b-u16-cankr-zirve-spor-kulubu-u16-c428169",
         "host_name": "Çankırı Zirve Spor Kulübü - B U16",
         "guest_name": "Çankırı Zirve Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-12",
         "vb_time": "10:00",
         "vb_hall": "Hasan Fehmi Gökşen Spor Salonu",
@@ -237,8 +237,8 @@
         "url": "https://women.volleybox.net/tr/cankr-demirspor-b-u16-cankr-demirspor-u16-c428168",
         "host_name": "Çankırı Demirspor - B U16",
         "guest_name": "Çankırı Demirspor U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-12",
         "vb_time": "12:00",
         "vb_hall": "Hasan Fehmi Gökşen Spor Salonu",
@@ -337,9 +337,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T11:23:11.527891+00:00",
-  "last_success_at": "2026-12-12T11:23:11.527891+00:00",
-  "content_changed_at": "2026-12-12T11:23:11.527891+00:00",
+  "last_attempt_at": "2026-12-12T11:56:11.855281+00:00",
+  "last_success_at": "2026-12-12T11:56:11.855281+00:00",
+  "content_changed_at": "2026-12-12T11:56:11.855281+00:00",
   "volleybox_synced_matches": 6,
-  "volleybox_sync_updated_at": "2026-12-12T14:27:44.412011"
+  "volleybox_sync_updated_at": "2026-12-12T14:57:19.786355"
 }

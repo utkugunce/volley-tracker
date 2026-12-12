@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:23:47.389061",
+  "updated_at": "2026-12-12T14:56:28.287412",
   "city": "Kütahya",
   "slug": "kutahya",
   "title": "TVF Kütahya Genç & Yıldız Kızlar Süper Lig",
@@ -2306,18 +2306,18 @@
         "guest_name": "Kütahya Demirspor U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-20",
-        "vb_time": "14:00",
+        "vb_date": "2026-12-19",
+        "vb_time": "15:00",
         "vb_hall": "Simav Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-20",
-          "vb_time": "14:00",
+          "vb_date": "2026-12-19",
+          "vb_time": "15:00",
           "vb_hall": "Simav Kapalı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-19 / VB: 2026-12-20) | Saat Değişti (TVF: 15:00 / VB: 14:00)"
+          "details": null
         }
       }
     },
@@ -2347,18 +2347,18 @@
         "guest_name": "Kütahya Gençlik ve Spor İl Müdürlüğü SK U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-19",
-        "vb_time": "16:00",
+        "vb_date": "2026-12-20",
+        "vb_time": "13:00",
         "vb_hall": "Simav Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-19",
-          "vb_time": "16:00",
+          "vb_date": "2026-12-20",
+          "vb_time": "13:00",
           "vb_hall": "Simav Kapalı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-20 / VB: 2026-12-19) | Saat Değişti (TVF: 13:00 / VB: 16:00)"
+          "details": null
         }
       }
     },
@@ -2381,18 +2381,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429570",
+        "url": "https://women.volleybox.net/tr/kutahya-belediyespor-u16-kutahya-demirspor-u16-c429570",
+        "host_name": "Kütahya Belediyespor U16",
+        "guest_name": "Kütahya Demirspor U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-25",
+        "vb_time": "19:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-25",
+          "vb_time": "19:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2415,18 +2422,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429569",
+        "url": "https://women.volleybox.net/tr/kutahya-demirspor-u16-kutahya-genclik-ve-spor-l-mudurlugu-sk-u16-c429569",
+        "host_name": "Kütahya Demirspor U16",
+        "guest_name": "Kütahya Gençlik ve Spor İl Müdürlüğü SK U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-26",
+        "vb_time": "12:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "12:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2449,18 +2463,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429568",
+        "url": "https://women.volleybox.net/tr/kutahya-genclik-ve-spor-l-mudurlugu-sk-u16-kutahya-belediyespor-u16-c429568",
+        "host_name": "Kütahya Gençlik ve Spor İl Müdürlüğü SK U16",
+        "guest_name": "Kütahya Belediyespor U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-27",
+        "vb_time": "12:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-27",
+          "vb_time": "12:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2483,18 +2504,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429567",
+        "url": "https://women.volleybox.net/tr/kutahya-belediyespor-u16-kutahya-genclik-ve-spor-l-mudurlugu-sk-u16-c429567",
+        "host_name": "Kütahya Belediyespor U16",
+        "guest_name": "Kütahya Gençlik ve Spor İl Müdürlüğü SK U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-02",
+        "vb_time": "12:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "12:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2517,18 +2545,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429566",
+        "url": "https://women.volleybox.net/tr/kutahya-demirspor-u16-kutahya-belediyespor-u16-c429566",
+        "host_name": "Kütahya Demirspor U16",
+        "guest_name": "Kütahya Belediyespor U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-03",
+        "vb_time": "12:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-03",
+          "vb_time": "12:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2551,18 +2586,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429565",
+        "url": "https://women.volleybox.net/tr/kutahya-genclik-ve-spor-l-mudurlugu-sk-u16-kutahya-demirspor-u16-c429565",
+        "host_name": "Kütahya Gençlik ve Spor İl Müdürlüğü SK U16",
+        "guest_name": "Kütahya Demirspor U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-08",
+        "vb_time": "19:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-08",
+          "vb_time": "19:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2585,18 +2627,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429564",
+        "url": "https://women.volleybox.net/tr/kutahya-belediyespor-u16-simav-seref-koleji-spor-kulubu-u16-c429564",
+        "host_name": "Kütahya Belediyespor U16",
+        "guest_name": "Simav Şeref Koleji Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-09",
+        "vb_time": "12:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-09",
+          "vb_time": "12:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2619,18 +2668,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429563",
+        "url": "https://women.volleybox.net/tr/kutahya-demirspor-u16-simav-seref-koleji-spor-kulubu-u16-c429563",
+        "host_name": "Kütahya Demirspor U16",
+        "guest_name": "Simav Şeref Koleji Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-10",
+        "vb_time": "11:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-10",
+          "vb_time": "11:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2653,25 +2709,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429562",
+        "url": "https://women.volleybox.net/tr/kutahya-genclik-ve-spor-l-mudurlugu-sk-u16-simav-seref-koleji-spor-kulubu-u16-c429562",
+        "host_name": "Kütahya Gençlik ve Spor İl Müdürlüğü SK U16",
+        "guest_name": "Simav Şeref Koleji Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-10",
+        "vb_time": "15:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-10",
+          "vb_time": "15:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T11:23:47.392331+00:00",
-  "last_success_at": "2026-12-12T11:23:47.392331+00:00",
-  "content_changed_at": "2026-12-12T11:23:47.392331+00:00",
-  "volleybox_synced_matches": 44,
-  "volleybox_sync_updated_at": "2026-12-12T14:31:13.805957"
+  "last_attempt_at": "2026-12-12T11:56:28.289472+00:00",
+  "last_success_at": "2026-12-12T11:56:28.289472+00:00",
+  "content_changed_at": "2026-12-12T11:56:28.289472+00:00",
+  "volleybox_synced_matches": 53,
+  "volleybox_sync_updated_at": "2026-12-12T14:58:41.112860"
 }
