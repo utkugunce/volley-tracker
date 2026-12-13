@@ -1,5 +1,4 @@
 """Push validated data from the collector to main without rewriting history."""
-import os
 import subprocess
 
 
@@ -23,10 +22,6 @@ def publish():
         'user.email=41898282+github-actions[bot]@users.noreply.github.com',
         'commit', '-m', 'Update TVF data')
     run('git', 'push', 'origin', 'HEAD:refs/heads/main')
-    if any(p.startswith('data/cities/') or p == 'data/fixtures.json' for p in paths):
-        if output := os.getenv('GITHUB_OUTPUT'):
-            with open(output, 'a', encoding='utf-8') as stream:
-                print('import_data=true', file=stream)
     return 'main'
 
 
