@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:39:49.404730",
+  "updated_at": "2026-12-13T00:44:37.249609",
   "city": "Sivas",
   "slug": "sivas",
   "title": "TVF Sivas Genç & Yıldız Kızlar Süper Lig",
@@ -30,45 +30,45 @@
       {
         "rank": 1,
         "team": "Sivas İl Özel İdarespor U18",
-        "played": 4,
-        "won": 3,
+        "played": 5,
+        "won": 4,
         "lost": 1,
-        "points": 9,
-        "sets_won": 9,
+        "points": 12,
+        "sets_won": 12,
         "sets_lost": 3,
         "form": []
       },
       {
         "rank": 2,
         "team": "Pars Akademi Spor Kulübü U18",
-        "played": 2,
-        "won": 2,
+        "played": 3,
+        "won": 3,
         "lost": 0,
-        "points": 6,
-        "sets_won": 6,
+        "points": 9,
+        "sets_won": 9,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 3,
         "team": "Sivas Gençlik Spor Kulübü U18",
-        "played": 3,
+        "played": 4,
         "won": 1,
-        "lost": 2,
+        "lost": 3,
         "points": 3,
         "sets_won": 3,
-        "sets_lost": 7,
+        "sets_lost": 10,
         "form": []
       },
       {
         "rank": 4,
         "team": "Sivas Yurdum Gençlik Spor Kulübü U18",
-        "played": 3,
+        "played": 4,
         "won": 0,
-        "lost": 3,
+        "lost": 4,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 9,
+        "sets_lost": 12,
         "form": []
       }
     ],
@@ -437,11 +437,16 @@
       "match_no": "7",
       "home_team": "Sivas Yurdum Gençlik Spor Kulübü U18",
       "away_team": "Sivas İl Özel İdarespor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "0-25",
+        "0-25",
+        "0-25"
+      ],
+      "status": "finished",
+      "forfeit": true,
       "volleybox": {
         "synced": true,
         "match_id": "428596",
@@ -478,11 +483,15 @@
       "match_no": "8",
       "home_team": "Pars Akademi Spor Kulübü U18",
       "away_team": "Sivas Gençlik Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-11",
+        "25-9",
+        "25-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428595",
@@ -671,9 +680,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T09:39:49.440024+00:00",
-  "last_success_at": "2026-12-12T09:39:49.440024+00:00",
-  "content_changed_at": "2026-12-12T09:39:49.440024+00:00",
+  "last_attempt_at": "2026-12-13T00:44:37.253847+00:00",
+  "last_success_at": "2026-12-13T00:44:37.253847+00:00",
+  "content_changed_at": "2026-12-13T00:44:37.253847+00:00",
   "volleybox_synced_matches": 12,
-  "volleybox_sync_updated_at": "2026-12-12T12:52:48.304152"
+  "volleybox_sync_updated_at": "2026-12-13T00:45:06.462526"
 }

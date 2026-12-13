@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:39:17.660251",
+  "updated_at": "2026-12-13T00:44:04.223537",
   "city": "Denizli",
   "slug": "denizli",
   "title": "TVF Denizli Genç & Yıldız Kızlar Süper Lig",
@@ -33,11 +33,11 @@
       {
         "rank": 1,
         "team": "Denizli Büyükşehir Belediyespor U18",
-        "played": 7,
-        "won": 7,
+        "played": 8,
+        "won": 8,
         "lost": 0,
-        "points": 21,
-        "sets_won": 21,
+        "points": 24,
+        "sets_won": 24,
         "sets_lost": 0,
         "form": []
       },
@@ -99,12 +99,12 @@
       {
         "rank": 7,
         "team": "Yeşil Çivril Belediyespor U18",
-        "played": 5,
+        "played": 6,
         "won": 1,
-        "lost": 4,
+        "lost": 5,
         "points": 4,
         "sets_won": 6,
-        "sets_lost": 12,
+        "sets_lost": 15,
         "form": []
       },
       {
@@ -210,6 +210,17 @@
       },
       {
         "rank": 8,
+        "team": "Cavidilspor U16",
+        "played": 8,
+        "won": 1,
+        "lost": 7,
+        "points": 4,
+        "sets_won": 6,
+        "sets_lost": 22,
+        "form": []
+      },
+      {
+        "rank": 9,
         "team": "Denizli Merkez Akademi Spor Kulübü U16",
         "played": 6,
         "won": 1,
@@ -220,25 +231,14 @@
         "form": []
       },
       {
-        "rank": 9,
-        "team": "Cavidilspor U16",
-        "played": 7,
-        "won": 0,
-        "lost": 7,
-        "points": 1,
-        "sets_won": 3,
-        "sets_lost": 21,
-        "form": []
-      },
-      {
         "rank": 10,
         "team": "Denizli GSİM SK U16",
-        "played": 7,
+        "played": 8,
         "won": 0,
-        "lost": 7,
+        "lost": 8,
         "points": 0,
-        "sets_won": 1,
-        "sets_lost": 21,
+        "sets_won": 2,
+        "sets_lost": 24,
         "form": []
       }
     ]
@@ -1576,11 +1576,15 @@
       "match_no": "30",
       "home_team": "Yeşil Çivril Belediyespor U18",
       "away_team": "Denizli Büyükşehir Belediyespor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "16-25",
+        "12-25",
+        "18-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428065",
@@ -3539,11 +3543,16 @@
       "match_no": "38",
       "home_team": "Cavidilspor U16",
       "away_team": "Denizli GSİM SK U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-18",
+        "17-25",
+        "25-14",
+        "25-12"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428064",
@@ -3855,9 +3864,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T09:39:17.682850+00:00",
-  "last_success_at": "2026-12-12T09:39:17.682850+00:00",
-  "content_changed_at": "2026-12-12T09:39:17.682850+00:00",
+  "last_attempt_at": "2026-12-13T00:44:04.226262+00:00",
+  "last_success_at": "2026-12-13T00:44:04.226262+00:00",
+  "content_changed_at": "2026-12-13T00:44:04.226262+00:00",
   "volleybox_synced_matches": 81,
-  "volleybox_sync_updated_at": "2026-12-12T12:51:44.536460"
+  "volleybox_sync_updated_at": "2026-12-13T00:45:06.319542"
 }

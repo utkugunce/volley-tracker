@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:24:15.815377",
+  "updated_at": "2026-12-13T00:44:39.024717",
   "city": "Samsun",
   "slug": "samsun",
   "title": "TVF Samsun Genç & Yıldız Kızlar Süper Lig",
@@ -305,6 +305,28 @@
     "Genç Kızlar 1. Ligi - Final Grubu": [
       {
         "rank": 1,
+        "team": "Vezirköprü Gençlik Spor Kulübü U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Nova Spor Kulübü U18",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Atakum Atılım Spor Kulübü U18",
         "played": 0,
         "won": 0,
@@ -315,30 +337,8 @@
         "form": []
       },
       {
-        "rank": 2,
-        "team": "Nova Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Samsunspor U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 4,
-        "team": "Vezirköprü Gençlik Spor Kulübü U18",
+        "team": "Samsunspor U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -3086,11 +3086,15 @@
       "match_no": "1",
       "home_team": "Nova Spor Kulübü U18",
       "away_team": "Vezirköprü Gençlik Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "18-25",
+        "10-25",
+        "18-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428590",
@@ -3566,9 +3570,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T11:24:15.818019+00:00",
-  "last_success_at": "2026-12-12T11:24:15.818019+00:00",
-  "content_changed_at": "2026-12-12T11:24:15.818019+00:00",
+  "last_attempt_at": "2026-12-13T00:44:39.027071+00:00",
+  "last_success_at": "2026-12-13T00:44:39.027071+00:00",
+  "content_changed_at": "2026-12-13T00:44:39.027071+00:00",
   "volleybox_synced_matches": 72,
-  "volleybox_sync_updated_at": "2026-12-12T14:32:22.931113"
+  "volleybox_sync_updated_at": "2026-12-13T00:45:06.778281"
 }

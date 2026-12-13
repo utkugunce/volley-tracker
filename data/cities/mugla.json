@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12T14:23:51.354320",
+  "updated_at": "2026-12-13T00:44:25.248189",
   "city": "Muğla",
   "slug": "mugla",
   "title": "TVF Muğla Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 69,
+  "total_matches": 68,
   "source": "https://mugla.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -106,11 +106,11 @@
       {
         "rank": 2,
         "team": "Yeşil Marmaris Spor Kulübü U18",
-        "played": 4,
-        "won": 3,
+        "played": 5,
+        "won": 4,
         "lost": 1,
-        "points": 8,
-        "sets_won": 9,
+        "points": 11,
+        "sets_won": 12,
         "sets_lost": 6,
         "form": []
       },
@@ -128,12 +128,12 @@
       {
         "rank": 4,
         "team": "Datça Gençlik Ve Spor Kulübü U18",
-        "played": 4,
+        "played": 5,
         "won": 0,
-        "lost": 4,
+        "lost": 5,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 12,
+        "sets_lost": 15,
         "form": []
       }
     ],
@@ -141,23 +141,23 @@
       {
         "rank": 1,
         "team": "Muğla Sportif Akademi Spor Kulübü U18",
-        "played": 4,
-        "won": 4,
+        "played": 5,
+        "won": 5,
         "lost": 0,
-        "points": 12,
-        "sets_won": 12,
+        "points": 15,
+        "sets_won": 15,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
         "team": "Muğla Büyükşehir Belediyesi Spor Kulübü U18",
-        "played": 4,
+        "played": 5,
         "won": 3,
-        "lost": 1,
+        "lost": 2,
         "points": 9,
         "sets_won": 9,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "form": []
       },
       {
@@ -946,7 +946,7 @@
       "id": "mugla-20261213-011",
       "city": "Muğla",
       "date": "2026-12-13",
-      "time": "15:00",
+      "time": "14:30",
       "hall": "Bodrum Bitez Spor Salonu",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
@@ -984,48 +984,7 @@
       }
     },
     {
-      "id": "mugla-20261213-012",
-      "city": "Muğla",
-      "date": "2026-12-13",
-      "time": "16:30",
-      "hall": "Bodrum Bitez Spor Salonu",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "A Grubu",
-      "match_no": "12",
-      "home_team": "Bodrum Belediyesi Bodrumspor U18",
-      "away_team": "Bodrum İhtisasspor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "429115",
-        "url": "https://women.volleybox.net/tr/bodrum-belediyesi-bodrumspor-u18-bodrum-htisasspor-u18-c429115",
-        "host_name": "Bodrum Belediyesi Bodrumspor U18",
-        "guest_name": "Bodrum İhtisasspor U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-13",
-        "vb_time": "16:30",
-        "vb_hall": "Bodrum Bitez Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-13",
-          "vb_time": "16:30",
-          "vb_hall": "Bodrum Bitez Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "mugla-20261215-013",
+      "id": "mugla-20261215-012",
       "city": "Muğla",
       "date": "2026-12-15",
       "time": "18:00",
@@ -1034,7 +993,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "A Grubu",
-      "match_no": "13",
+      "match_no": "12",
       "home_team": "Bodrum İhtisasspor - B U18",
       "away_team": "Bodrum Doğuş Spor U18",
       "score": "- : -",
@@ -1066,7 +1025,7 @@
       }
     },
     {
-      "id": "mugla-20261215-014",
+      "id": "mugla-20261215-013",
       "city": "Muğla",
       "date": "2026-12-15",
       "time": "19:30",
@@ -1075,7 +1034,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "A Grubu",
-      "match_no": "14",
+      "match_no": "13",
       "home_team": "Bodrum İhtisasspor U18",
       "away_team": "Bodrum İhtisasspor - B U18",
       "score": "- : -",
@@ -1107,7 +1066,7 @@
       }
     },
     {
-      "id": "mugla-20261010-015",
+      "id": "mugla-20261010-014",
       "city": "Muğla",
       "date": "2026-10-10",
       "time": "14:00",
@@ -1152,7 +1111,7 @@
       }
     },
     {
-      "id": "mugla-20261010-016",
+      "id": "mugla-20261010-015",
       "city": "Muğla",
       "date": "2026-10-10",
       "time": "17:00",
@@ -1198,7 +1157,7 @@
       }
     },
     {
-      "id": "mugla-20261024-017",
+      "id": "mugla-20261024-016",
       "city": "Muğla",
       "date": "2026-10-24",
       "time": "14:30",
@@ -1243,7 +1202,7 @@
       }
     },
     {
-      "id": "mugla-20261024-018",
+      "id": "mugla-20261024-017",
       "city": "Muğla",
       "date": "2026-10-24",
       "time": "19:00",
@@ -1290,7 +1249,7 @@
       }
     },
     {
-      "id": "mugla-20261105-019",
+      "id": "mugla-20261105-018",
       "city": "Muğla",
       "date": "2026-11-05",
       "time": "19:00",
@@ -1335,7 +1294,7 @@
       }
     },
     {
-      "id": "mugla-20261108-020",
+      "id": "mugla-20261108-019",
       "city": "Muğla",
       "date": "2026-11-08",
       "time": "15:30",
@@ -1380,7 +1339,7 @@
       }
     },
     {
-      "id": "mugla-20261126-021",
+      "id": "mugla-20261126-020",
       "city": "Muğla",
       "date": "2026-11-26",
       "time": "19:00",
@@ -1425,7 +1384,7 @@
       }
     },
     {
-      "id": "mugla-20261129-022",
+      "id": "mugla-20261129-021",
       "city": "Muğla",
       "date": "2026-11-29",
       "time": "14:00",
@@ -1470,7 +1429,7 @@
       }
     },
     {
-      "id": "mugla-20261205-023",
+      "id": "mugla-20261205-022",
       "city": "Muğla",
       "date": "2026-12-05",
       "time": "18:00",
@@ -1511,7 +1470,7 @@
       }
     },
     {
-      "id": "mugla-20261212-024",
+      "id": "mugla-20261212-023",
       "city": "Muğla",
       "date": "2026-12-12",
       "time": "15:00",
@@ -1523,11 +1482,15 @@
       "match_no": "10",
       "home_team": "Datça Gençlik Ve Spor Kulübü U18",
       "away_team": "Yeşil Marmaris Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "19-25",
+        "21-25",
+        "21-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429119",
@@ -1552,7 +1515,7 @@
       }
     },
     {
-      "id": "mugla-20261213-025",
+      "id": "mugla-20261213-024",
       "city": "Muğla",
       "date": "2026-12-13",
       "time": "14:30",
@@ -1593,7 +1556,7 @@
       }
     },
     {
-      "id": "mugla-20261213-026",
+      "id": "mugla-20261213-025",
       "city": "Muğla",
       "date": "2026-12-13",
       "time": "17:30",
@@ -1634,7 +1597,7 @@
       }
     },
     {
-      "id": "mugla-20261007-027",
+      "id": "mugla-20261007-026",
       "city": "Muğla",
       "date": "2026-10-07",
       "time": "19:00",
@@ -1679,7 +1642,7 @@
       }
     },
     {
-      "id": "mugla-20261010-028",
+      "id": "mugla-20261010-027",
       "city": "Muğla",
       "date": "2026-10-10",
       "time": "14:30",
@@ -1721,7 +1684,7 @@
       }
     },
     {
-      "id": "mugla-20261024-029",
+      "id": "mugla-20261024-028",
       "city": "Muğla",
       "date": "2026-10-24",
       "time": "12:00",
@@ -1766,7 +1729,7 @@
       }
     },
     {
-      "id": "mugla-20261102-030",
+      "id": "mugla-20261102-029",
       "city": "Muğla",
       "date": "2026-11-02",
       "time": "18:00",
@@ -1808,7 +1771,7 @@
       }
     },
     {
-      "id": "mugla-20261109-031",
+      "id": "mugla-20261109-030",
       "city": "Muğla",
       "date": "2026-11-09",
       "time": "18:30",
@@ -1853,7 +1816,7 @@
       }
     },
     {
-      "id": "mugla-20261129-032",
+      "id": "mugla-20261129-031",
       "city": "Muğla",
       "date": "2026-11-29",
       "time": "13:00",
@@ -1898,7 +1861,7 @@
       }
     },
     {
-      "id": "mugla-20261210-033",
+      "id": "mugla-20261210-032",
       "city": "Muğla",
       "date": "2026-12-10",
       "time": "19:30",
@@ -1943,7 +1906,7 @@
       }
     },
     {
-      "id": "mugla-20261212-034",
+      "id": "mugla-20261212-033",
       "city": "Muğla",
       "date": "2026-12-12",
       "time": "15:00",
@@ -1955,11 +1918,15 @@
       "match_no": "8",
       "home_team": "Muğla Sportif Akademi Spor Kulübü U18",
       "away_team": "Muğla Büyükşehir Belediyesi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-12",
+        "25-20",
+        "25-9"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429120",
@@ -1984,7 +1951,7 @@
       }
     },
     {
-      "id": "mugla-20261009-035",
+      "id": "mugla-20261009-034",
       "city": "Muğla",
       "date": "2026-10-09",
       "time": "19:00",
@@ -2029,7 +1996,7 @@
       }
     },
     {
-      "id": "mugla-20261010-036",
+      "id": "mugla-20261010-035",
       "city": "Muğla",
       "date": "2026-10-10",
       "time": "18:00",
@@ -2074,7 +2041,7 @@
       }
     },
     {
-      "id": "mugla-20261023-037",
+      "id": "mugla-20261023-036",
       "city": "Muğla",
       "date": "2026-10-23",
       "time": "20:00",
@@ -2119,7 +2086,7 @@
       }
     },
     {
-      "id": "mugla-20261025-038",
+      "id": "mugla-20261025-037",
       "city": "Muğla",
       "date": "2026-10-25",
       "time": "12:30",
@@ -2164,7 +2131,7 @@
       }
     },
     {
-      "id": "mugla-20261108-039",
+      "id": "mugla-20261108-038",
       "city": "Muğla",
       "date": "2026-11-08",
       "time": "14:30",
@@ -2209,7 +2176,7 @@
       }
     },
     {
-      "id": "mugla-20261109-040",
+      "id": "mugla-20261109-039",
       "city": "Muğla",
       "date": "2026-11-09",
       "time": "19:00",
@@ -2254,7 +2221,7 @@
       }
     },
     {
-      "id": "mugla-20261206-041",
+      "id": "mugla-20261206-040",
       "city": "Muğla",
       "date": "2026-12-06",
       "time": "12:30",
@@ -2300,7 +2267,7 @@
       }
     },
     {
-      "id": "mugla-20261213-042",
+      "id": "mugla-20261213-041",
       "city": "Muğla",
       "date": "2026-12-13",
       "time": "14:30",
@@ -2341,7 +2308,7 @@
       }
     },
     {
-      "id": "mugla-20261018-043",
+      "id": "mugla-20261018-042",
       "city": "Muğla",
       "date": "2026-10-18",
       "time": "16:00",
@@ -2386,7 +2353,7 @@
       }
     },
     {
-      "id": "mugla-20261031-044",
+      "id": "mugla-20261031-043",
       "city": "Muğla",
       "date": "2026-10-31",
       "time": "17:30",
@@ -2431,7 +2398,7 @@
       }
     },
     {
-      "id": "mugla-20261113-045",
+      "id": "mugla-20261113-044",
       "city": "Muğla",
       "date": "2026-11-13",
       "time": "18:30",
@@ -2476,7 +2443,7 @@
       }
     },
     {
-      "id": "mugla-20261205-046",
+      "id": "mugla-20261205-045",
       "city": "Muğla",
       "date": "2026-12-05",
       "time": "17:00",
@@ -2521,7 +2488,7 @@
       }
     },
     {
-      "id": "mugla-20261018-047",
+      "id": "mugla-20261018-046",
       "city": "Muğla",
       "date": "2026-10-18",
       "time": "14:30",
@@ -2567,7 +2534,7 @@
       }
     },
     {
-      "id": "mugla-20261031-048",
+      "id": "mugla-20261031-047",
       "city": "Muğla",
       "date": "2026-10-31",
       "time": "13:00",
@@ -2612,7 +2579,7 @@
       }
     },
     {
-      "id": "mugla-20261114-049",
+      "id": "mugla-20261114-048",
       "city": "Muğla",
       "date": "2026-11-14",
       "time": "13:30",
@@ -2657,7 +2624,7 @@
       }
     },
     {
-      "id": "mugla-20261206-050",
+      "id": "mugla-20261206-049",
       "city": "Muğla",
       "date": "2026-12-06",
       "time": "15:30",
@@ -2703,7 +2670,7 @@
       }
     },
     {
-      "id": "mugla-20261017-051",
+      "id": "mugla-20261017-050",
       "city": "Muğla",
       "date": "2026-10-17",
       "time": "17:30",
@@ -2748,7 +2715,7 @@
       }
     },
     {
-      "id": "mugla-20261101-052",
+      "id": "mugla-20261101-051",
       "city": "Muğla",
       "date": "2026-11-01",
       "time": "14:30",
@@ -2793,7 +2760,7 @@
       }
     },
     {
-      "id": "mugla-20261114-053",
+      "id": "mugla-20261114-052",
       "city": "Muğla",
       "date": "2026-11-14",
       "time": "17:30",
@@ -2839,7 +2806,7 @@
       }
     },
     {
-      "id": "mugla-20261206-054",
+      "id": "mugla-20261206-053",
       "city": "Muğla",
       "date": "2026-12-06",
       "time": "15:00",
@@ -2884,7 +2851,7 @@
       }
     },
     {
-      "id": "mugla-20261017-055",
+      "id": "mugla-20261017-054",
       "city": "Muğla",
       "date": "2026-10-17",
       "time": "15:00",
@@ -2929,7 +2896,7 @@
       }
     },
     {
-      "id": "mugla-20261101-056",
+      "id": "mugla-20261101-055",
       "city": "Muğla",
       "date": "2026-11-01",
       "time": "12:30",
@@ -2974,7 +2941,7 @@
       }
     },
     {
-      "id": "mugla-20261114-057",
+      "id": "mugla-20261114-056",
       "city": "Muğla",
       "date": "2026-11-14",
       "time": "14:30",
@@ -3019,7 +2986,7 @@
       }
     },
     {
-      "id": "mugla-20261206-058",
+      "id": "mugla-20261206-057",
       "city": "Muğla",
       "date": "2026-12-06",
       "time": "15:30",
@@ -3061,7 +3028,7 @@
       }
     },
     {
-      "id": "mugla-20261018-059",
+      "id": "mugla-20261018-058",
       "city": "Muğla",
       "date": "2026-10-18",
       "time": "13:00",
@@ -3106,7 +3073,7 @@
       }
     },
     {
-      "id": "mugla-20261031-060",
+      "id": "mugla-20261031-059",
       "city": "Muğla",
       "date": "2026-10-31",
       "time": "14:30",
@@ -3148,7 +3115,7 @@
       }
     },
     {
-      "id": "mugla-20261206-061",
+      "id": "mugla-20261206-060",
       "city": "Muğla",
       "date": "2026-12-06",
       "time": "17:00",
@@ -3194,7 +3161,7 @@
       }
     },
     {
-      "id": "mugla-20261101-062",
+      "id": "mugla-20261101-061",
       "city": "Muğla",
       "date": "2026-11-01",
       "time": "17:30",
@@ -3239,7 +3206,7 @@
       }
     },
     {
-      "id": "mugla-20261205-063",
+      "id": "mugla-20261205-062",
       "city": "Muğla",
       "date": "2026-12-05",
       "time": "12:00",
@@ -3284,7 +3251,7 @@
       }
     },
     {
-      "id": "mugla-20261017-064",
+      "id": "mugla-20261017-063",
       "city": "Muğla",
       "date": "2026-10-17",
       "time": "12:00",
@@ -3329,7 +3296,7 @@
       }
     },
     {
-      "id": "mugla-20261017-065",
+      "id": "mugla-20261017-064",
       "city": "Muğla",
       "date": "2026-10-17",
       "time": "16:30",
@@ -3374,7 +3341,7 @@
       }
     },
     {
-      "id": "mugla-20261031-066",
+      "id": "mugla-20261031-065",
       "city": "Muğla",
       "date": "2026-10-31",
       "time": "18:00",
@@ -3419,7 +3386,7 @@
       }
     },
     {
-      "id": "mugla-20261101-067",
+      "id": "mugla-20261101-066",
       "city": "Muğla",
       "date": "2026-11-01",
       "time": "18:00",
@@ -3464,7 +3431,7 @@
       }
     },
     {
-      "id": "mugla-20261114-068",
+      "id": "mugla-20261114-067",
       "city": "Muğla",
       "date": "2026-11-14",
       "time": "11:30",
@@ -3509,7 +3476,7 @@
       }
     },
     {
-      "id": "mugla-20261208-069",
+      "id": "mugla-20261208-068",
       "city": "Muğla",
       "date": "2026-12-08",
       "time": "17:30",
@@ -3556,9 +3523,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T11:23:51.359128+00:00",
-  "last_success_at": "2026-12-12T11:23:51.359128+00:00",
-  "content_changed_at": "2026-12-12T11:23:51.359128+00:00",
-  "volleybox_synced_matches": 69,
-  "volleybox_sync_updated_at": "2026-12-12T14:31:40.246268"
+  "last_attempt_at": "2026-12-13T00:44:25.258961+00:00",
+  "last_success_at": "2026-12-13T00:44:25.258961+00:00",
+  "content_changed_at": "2026-12-13T00:44:25.258961+00:00",
+  "volleybox_synced_matches": 68,
+  "volleybox_sync_updated_at": "2026-12-13T00:45:06.887925"
 }

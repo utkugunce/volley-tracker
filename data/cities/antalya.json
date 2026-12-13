@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:39:07.131347",
+  "updated_at": "2026-12-13T00:43:56.520184",
   "city": "Antalya",
   "slug": "antalya",
   "title": "TVF Antalya Genç & Yıldız Kızlar Süper Lig",
@@ -128,6 +128,17 @@
       },
       {
         "rank": 2,
+        "team": "Elit Akdeniz Spor Kulübü U18",
+        "played": 5,
+        "won": 4,
+        "lost": 1,
+        "points": 10,
+        "sets_won": 12,
+        "sets_lost": 9,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Antalya Açı Koleji Spor Kulübü U18",
         "played": 5,
         "won": 3,
@@ -135,17 +146,6 @@
         "points": 10,
         "sets_won": 11,
         "sets_lost": 6,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Elit Akdeniz Spor Kulübü U18",
-        "played": 4,
-        "won": 3,
-        "lost": 1,
-        "points": 7,
-        "sets_won": 9,
-        "sets_lost": 8,
         "form": []
       },
       {
@@ -173,12 +173,12 @@
       {
         "rank": 6,
         "team": "Erse Spor Kulübü U18",
-        "played": 4,
+        "played": 5,
         "won": 0,
-        "lost": 4,
+        "lost": 5,
         "points": 1,
-        "sets_won": 2,
-        "sets_lost": 12,
+        "sets_won": 3,
+        "sets_lost": 15,
         "form": []
       }
     ],
@@ -2038,11 +2038,16 @@
       "match_no": "15",
       "home_team": "Elit Akdeniz Spor Kulübü U18",
       "away_team": "Erse Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "23-25",
+        "25-16",
+        "25-20",
+        "25-17"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "421978",
@@ -5301,9 +5306,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T09:39:07.229133+00:00",
-  "last_success_at": "2026-12-12T09:39:07.229133+00:00",
-  "content_changed_at": "2026-12-12T09:39:07.229133+00:00",
+  "last_attempt_at": "2026-12-13T00:43:56.523010+00:00",
+  "last_success_at": "2026-12-13T00:43:56.523010+00:00",
+  "content_changed_at": "2026-12-13T00:43:56.523010+00:00",
   "volleybox_synced_matches": 107,
-  "volleybox_sync_updated_at": "2026-12-12T12:51:31.073254"
+  "volleybox_sync_updated_at": "2026-12-13T00:45:06.748083"
 }
