@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T18:59:45.934107+03:00",
+  "updated_at": "2026-12-13T21:41:20.309391+03:00",
   "city": "Kastamonu",
   "slug": "kastamonu",
   "title": "TVF Kastamonu Genç & Yıldız Kızlar Süper Lig",
@@ -1560,22 +1560,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "kastamonu-20261216-031",
@@ -1742,9 +1727,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-13T15:59:45.934217+00:00",
-  "last_success_at": "2026-12-13T15:59:45.934217+00:00",
-  "content_changed_at": "2026-12-13T16:54:10.042018+00:00",
+  "last_attempt_at": "2026-12-13T18:41:20.323465+00:00",
+  "last_success_at": "2026-12-13T18:41:20.323465+00:00",
+  "content_changed_at": "2026-12-13T18:41:20.323465+00:00",
   "volleybox_synced_matches": 33,
   "volleybox_sync_updated_at": "2026-12-13T20:25:03.363108"
 }

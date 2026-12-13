@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T19:02:12.293342+03:00",
+  "updated_at": "2026-12-13T21:41:44.301408+03:00",
   "city": "Van",
   "slug": "van",
   "title": "TVF Van Genç & Yıldız Kızlar Süper Lig",
@@ -621,22 +621,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "van-20261212-010",
@@ -655,22 +640,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "van-20261213-011",
@@ -689,22 +659,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "van-20261219-012",
@@ -2183,9 +2138,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-13T16:02:12.294683+00:00",
-  "last_success_at": "2026-12-13T16:02:12.294683+00:00",
-  "content_changed_at": "2026-12-13T16:54:10.044527+00:00",
+  "last_attempt_at": "2026-12-13T18:41:44.320199+00:00",
+  "last_success_at": "2026-12-13T18:41:44.320199+00:00",
+  "content_changed_at": "2026-12-13T18:41:44.320199+00:00",
   "volleybox_synced_matches": 44,
   "volleybox_sync_updated_at": "2026-12-13T20:25:22.079869"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T15:04:45.870184",
+  "updated_at": "2026-12-13T21:40:43.170171+03:00",
   "city": "Balıkesir",
   "slug": "balikesir",
   "title": "TVF Balıkesir Genç & Yıldız Kızlar Süper Lig",
@@ -221,7 +221,7 @@
         "played": 4,
         "won": 0,
         "lost": 4,
-        "points": 0,
+        "points": -6,
         "sets_won": 0,
         "sets_lost": 12,
         "form": []
@@ -357,7 +357,7 @@
         "played": 5,
         "won": 0,
         "lost": 5,
-        "points": 0,
+        "points": -2,
         "sets_won": 2,
         "sets_lost": 15,
         "form": []
@@ -482,7 +482,7 @@
         "played": 5,
         "won": 0,
         "lost": 5,
-        "points": 0,
+        "points": -3,
         "sets_won": 0,
         "sets_lost": 15,
         "form": []
@@ -4240,9 +4240,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-13T15:04:45.908233+00:00",
-  "last_success_at": "2026-12-13T15:04:45.908233+00:00",
-  "content_changed_at": "2026-12-13T15:04:45.908233+00:00",
+  "last_attempt_at": "2026-12-13T18:40:43.192228+00:00",
+  "last_success_at": "2026-12-13T18:40:43.192228+00:00",
+  "content_changed_at": "2026-12-13T18:40:43.192228+00:00",
   "volleybox_synced_matches": 78,
   "volleybox_sync_updated_at": "2026-12-13T20:24:42.027956"
 }

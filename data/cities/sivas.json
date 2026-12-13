@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T15:46:22.251282",
+  "updated_at": "2026-12-13T21:41:35.790113+03:00",
   "city": "Sivas",
   "slug": "sivas",
   "title": "TVF Sivas Genç & Yıldız Kızlar Süper Lig",
@@ -66,7 +66,7 @@
         "played": 4,
         "won": 0,
         "lost": 4,
-        "points": 0,
+        "points": -3,
         "sets_won": 1,
         "sets_lost": 12,
         "form": []
@@ -680,9 +680,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-13T12:46:22.292137+00:00",
-  "last_success_at": "2026-12-13T12:46:22.292137+00:00",
-  "content_changed_at": "2026-12-13T12:46:22.292137+00:00",
+  "last_attempt_at": "2026-12-13T18:41:35.801321+00:00",
+  "last_success_at": "2026-12-13T18:41:35.801321+00:00",
+  "content_changed_at": "2026-12-13T18:41:35.801321+00:00",
   "volleybox_synced_matches": 12,
   "volleybox_sync_updated_at": "2026-12-13T20:25:19.025163"
 }

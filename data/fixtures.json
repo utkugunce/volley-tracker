@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T15:05:10.744454+00:00",
+  "updated_at": "2026-12-13T21:40:59.342153+03:00",
   "city": "İstanbul",
   "slug": "istanbul",
   "title": "TVF İstanbul Genç & Yıldız Ligleri",
@@ -138,6 +138,27 @@
       },
       {
         "rank": 5,
+        "team": "Ümraniye Belediyesi Spor Kulübü U18",
+        "played": 7,
+        "won": 3,
+        "lost": 4,
+        "points": 10,
+        "sets_won": 11,
+        "sets_lost": 13,
+        "set_ratio": "0.846",
+        "points_won": 492,
+        "points_lost": 485,
+        "point_ratio": "1.014",
+        "form": [
+          "W",
+          "L",
+          "L",
+          "L",
+          "W"
+        ]
+      },
+      {
+        "rank": 6,
         "team": "Silivri Çağrıbey SK U18",
         "played": 7,
         "won": 3,
@@ -158,7 +179,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 7,
         "team": "Yeşilyurt Spor Kulübü U18",
         "played": 7,
         "won": 3,
@@ -179,42 +200,21 @@
         ]
       },
       {
-        "rank": 7,
-        "team": "Ümraniye Belediyesi Spor Kulübü U18",
-        "played": 6,
-        "won": 2,
-        "lost": 4,
-        "points": 7,
-        "sets_won": 8,
-        "sets_lost": 13,
-        "set_ratio": "0.615",
-        "points_won": 417,
-        "points_lost": 440,
-        "point_ratio": "0.948",
-        "form": [
-          "W",
-          "W",
-          "L",
-          "L",
-          "L"
-        ]
-      },
-      {
         "rank": 8,
         "team": "Beylikdüzü Voleybol 2021 U18",
-        "played": 6,
+        "played": 7,
         "won": 1,
-        "lost": 5,
+        "lost": 6,
         "points": 3,
         "sets_won": 4,
-        "sets_lost": 15,
-        "set_ratio": "0.267",
-        "points_won": 318,
-        "points_lost": 447,
-        "point_ratio": "0.711",
+        "sets_lost": 18,
+        "set_ratio": "0.222",
+        "points_won": 363,
+        "points_lost": 522,
+        "point_ratio": "0.695",
         "form": [
-          "L",
           "W",
+          "L",
           "L",
           "L",
           "L"
@@ -457,6 +457,24 @@
     "Genç Kızlar 1. Lig 1. Bölge - A Grubu": [
       {
         "rank": 1,
+        "team": "Çengelköy Voleybol Kulübü U18",
+        "played": 2,
+        "won": 2,
+        "lost": 0,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 0,
+        "set_ratio": "MAX",
+        "points_won": 150,
+        "points_lost": 105,
+        "point_ratio": "1.429",
+        "form": [
+          "W",
+          "W"
+        ]
+      },
+      {
+        "rank": 2,
         "team": "Ateş Spor Kulübü U18",
         "played": 2,
         "won": 2,
@@ -474,7 +492,7 @@
         ]
       },
       {
-        "rank": 2,
+        "rank": 3,
         "team": "Beylerbeyi Spor Kulübü U18",
         "played": 2,
         "won": 2,
@@ -488,23 +506,6 @@
         "point_ratio": "1.155",
         "form": [
           "W",
-          "W"
-        ]
-      },
-      {
-        "rank": 3,
-        "team": "Çengelköy Voleybol Kulübü U18",
-        "played": 1,
-        "won": 1,
-        "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 0,
-        "set_ratio": "MAX",
-        "points_won": 75,
-        "points_lost": 45,
-        "point_ratio": "1.667",
-        "form": [
           "W"
         ]
       },
@@ -547,17 +548,18 @@
       {
         "rank": 6,
         "team": "İstanbul Alp Spor Kulübü U18",
-        "played": 1,
+        "played": 2,
         "won": 0,
-        "lost": 1,
+        "lost": 2,
         "points": 1,
         "sets_won": 2,
-        "sets_lost": 3,
-        "set_ratio": "0.667",
-        "points_won": 97,
-        "points_lost": 96,
-        "point_ratio": "1.010",
+        "sets_lost": 6,
+        "set_ratio": "0.333",
+        "points_won": 157,
+        "points_lost": 171,
+        "point_ratio": "0.918",
         "form": [
+          "L",
           "L"
         ]
       },
@@ -601,6 +603,24 @@
     "Genç Kızlar 1. Lig 1. Bölge - B Grubu": [
       {
         "rank": 1,
+        "team": "Kuzey Yıldızları Spor Kulübü U18",
+        "played": 2,
+        "won": 2,
+        "lost": 0,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 1,
+        "set_ratio": "6.000",
+        "points_won": 165,
+        "points_lost": 111,
+        "point_ratio": "1.486",
+        "form": [
+          "W",
+          "W"
+        ]
+      },
+      {
+        "rank": 2,
         "team": "Dinamo Spor U18",
         "played": 2,
         "won": 2,
@@ -618,41 +638,7 @@
         ]
       },
       {
-        "rank": 2,
-        "team": "Başarır Performans Spor Kulübü U18",
-        "played": 1,
-        "won": 1,
-        "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 0,
-        "set_ratio": "MAX",
-        "points_won": 75,
-        "points_lost": 43,
-        "point_ratio": "1.744",
-        "form": [
-          "W"
-        ]
-      },
-      {
         "rank": 3,
-        "team": "Kuzey Yıldızları Spor Kulübü U18",
-        "played": 1,
-        "won": 1,
-        "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 1,
-        "set_ratio": "3.000",
-        "points_won": 90,
-        "points_lost": 90,
-        "point_ratio": "1.000",
-        "form": [
-          "W"
-        ]
-      },
-      {
-        "rank": 4,
         "team": "Blok Akademi Spor Kulübü U18",
         "played": 2,
         "won": 1,
@@ -667,6 +653,24 @@
         "form": [
           "L",
           "W"
+        ]
+      },
+      {
+        "rank": 4,
+        "team": "Başarır Performans Spor Kulübü U18",
+        "played": 2,
+        "won": 1,
+        "lost": 1,
+        "points": 3,
+        "sets_won": 4,
+        "sets_lost": 3,
+        "set_ratio": "1.333",
+        "points_won": 154,
+        "points_lost": 142,
+        "point_ratio": "1.085",
+        "form": [
+          "W",
+          "L"
         ]
       },
       {
@@ -690,39 +694,23 @@
       {
         "rank": 6,
         "team": "Dev Ataşehir Spor U18",
-        "played": 1,
-        "won": 0,
+        "played": 2,
+        "won": 1,
         "lost": 1,
-        "points": 0,
-        "sets_won": 1,
-        "sets_lost": 3,
-        "set_ratio": "0.333",
-        "points_won": 90,
-        "points_lost": 90,
-        "point_ratio": "1.000",
+        "points": 3,
+        "sets_won": 4,
+        "sets_lost": 4,
+        "set_ratio": "1.000",
+        "points_won": 189,
+        "points_lost": 169,
+        "point_ratio": "1.118",
         "form": [
-          "L"
+          "L",
+          "W"
         ]
       },
       {
         "rank": 7,
-        "team": "Tuzla Rekor Spor Kulübü U18",
-        "played": 1,
-        "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
-        "set_ratio": "MIN",
-        "points_won": 50,
-        "points_lost": 75,
-        "point_ratio": "0.667",
-        "form": [
-          "L"
-        ]
-      },
-      {
-        "rank": 8,
         "team": "Beykoz Voleybol Kulübü U18",
         "played": 2,
         "won": 0,
@@ -734,6 +722,24 @@
         "points_won": 79,
         "points_lost": 150,
         "point_ratio": "0.527",
+        "form": [
+          "L",
+          "L"
+        ]
+      },
+      {
+        "rank": 8,
+        "team": "Tuzla Rekor Spor Kulübü U18",
+        "played": 2,
+        "won": 0,
+        "lost": 2,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 6,
+        "set_ratio": "MIN",
+        "points_won": 71,
+        "points_lost": 150,
+        "point_ratio": "0.473",
         "form": [
           "L",
           "L"
@@ -1043,35 +1049,37 @@
     "Genç Kızlar 1. Lig 3. Bölge - A Grubu": [
       {
         "rank": 1,
-        "team": "İstanbul Anka Spor U18",
-        "played": 1,
-        "won": 1,
+        "team": "Çekmeköy İstanbul SK U18",
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
+        "points": 6,
+        "sets_won": 6,
         "sets_lost": 0,
         "set_ratio": "MAX",
-        "points_won": 75,
-        "points_lost": 51,
-        "point_ratio": "1.471",
+        "points_won": 151,
+        "points_lost": 107,
+        "point_ratio": "1.411",
         "form": [
+          "W",
           "W"
         ]
       },
       {
         "rank": 2,
-        "team": "Çekmeköy İstanbul SK U18",
-        "played": 1,
-        "won": 1,
+        "team": "İstanbul Anka Spor U18",
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 0,
-        "set_ratio": "MAX",
-        "points_won": 76,
-        "points_lost": 66,
-        "point_ratio": "1.152",
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 1,
+        "set_ratio": "6.000",
+        "points_won": 173,
+        "points_lost": 126,
+        "point_ratio": "1.373",
         "form": [
+          "W",
           "W"
         ]
       },
@@ -1150,34 +1158,36 @@
       {
         "rank": 7,
         "team": "İstanbul Vadi Spor Kulübü U18",
-        "played": 1,
+        "played": 2,
         "won": 0,
-        "lost": 1,
+        "lost": 2,
         "points": 0,
-        "sets_won": 1,
-        "sets_lost": 3,
+        "sets_won": 2,
+        "sets_lost": 6,
         "set_ratio": "0.333",
-        "points_won": 76,
-        "points_lost": 98,
-        "point_ratio": "0.776",
+        "points_won": 151,
+        "points_lost": 196,
+        "point_ratio": "0.770",
         "form": [
+          "L",
           "L"
         ]
       },
       {
         "rank": 8,
         "team": "Ekol Spor Kulubü U18",
-        "played": 1,
+        "played": 2,
         "won": 0,
-        "lost": 1,
+        "lost": 2,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "set_ratio": "MIN",
-        "points_won": 51,
-        "points_lost": 75,
-        "point_ratio": "0.680",
+        "points_won": 92,
+        "points_lost": 150,
+        "point_ratio": "0.613",
         "form": [
+          "L",
           "L"
         ]
       }
@@ -1185,6 +1195,24 @@
     "Genç Kızlar 1. Lig 3. Bölge - B Grubu": [
       {
         "rank": 1,
+        "team": "Balkan Yeşilbağlar Spor U18",
+        "played": 2,
+        "won": 2,
+        "lost": 0,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 0,
+        "set_ratio": "MAX",
+        "points_won": 150,
+        "points_lost": 108,
+        "point_ratio": "1.389",
+        "form": [
+          "W",
+          "W"
+        ]
+      },
+      {
+        "rank": 2,
         "team": "Arena Anka Spor Kulübü U18",
         "played": 1,
         "won": 1,
@@ -1201,7 +1229,7 @@
         ]
       },
       {
-        "rank": 2,
+        "rank": 3,
         "team": "Dev Adım Spor Kulübü U18",
         "played": 1,
         "won": 1,
@@ -1213,23 +1241,6 @@
         "points_won": 75,
         "points_lost": 36,
         "point_ratio": "2.083",
-        "form": [
-          "W"
-        ]
-      },
-      {
-        "rank": 3,
-        "team": "Balkan Yeşilbağlar Spor U18",
-        "played": 1,
-        "won": 1,
-        "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 0,
-        "set_ratio": "MAX",
-        "points_won": 75,
-        "points_lost": 64,
-        "point_ratio": "1.172",
         "form": [
           "W"
         ]
@@ -1287,6 +1298,24 @@
       },
       {
         "rank": 7,
+        "team": "Çekmeköy İstanbul SK - B U18",
+        "played": 2,
+        "won": 0,
+        "lost": 2,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 6,
+        "set_ratio": "MIN",
+        "points_won": 75,
+        "points_lost": 150,
+        "point_ratio": "0.500",
+        "form": [
+          "L",
+          "L"
+        ]
+      },
+      {
+        "rank": 8,
         "team": "Ateş Spor Kulübü - B U18",
         "played": 1,
         "won": 0,
@@ -1298,23 +1327,6 @@
         "points_won": 36,
         "points_lost": 75,
         "point_ratio": "0.480",
-        "form": [
-          "L"
-        ]
-      },
-      {
-        "rank": 8,
-        "team": "Çekmeköy İstanbul SK - B U18",
-        "played": 1,
-        "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
-        "set_ratio": "MIN",
-        "points_won": 31,
-        "points_lost": 75,
-        "point_ratio": "0.413",
         "form": [
           "L"
         ]
@@ -13016,11 +13028,16 @@
       "match_no": "7",
       "home_team": "Başarır Performans Spor Kulübü U18",
       "away_team": "Dev Ataşehir Spor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "24-26",
+        "12-25",
+        "25-23",
+        "18-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428080",
@@ -13057,11 +13074,15 @@
       "match_no": "35",
       "home_team": "Ümraniye Belediyesi Spor Kulübü U18",
       "away_team": "Beylikdüzü Voleybol 2021 U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-17",
+        "25-12",
+        "25-16"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426945",
@@ -13098,11 +13119,15 @@
       "match_no": "5",
       "home_team": "Çekmeköy İstanbul SK - B U18",
       "away_team": "Balkan Yeşilbağlar Spor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "9-25",
+        "15-25",
+        "20-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428079",
@@ -13139,11 +13164,15 @@
       "match_no": "8",
       "home_team": "İstanbul Alp Spor Kulübü U18",
       "away_team": "Çengelköy Voleybol Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "21-25",
+        "22-25",
+        "17-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428078",
@@ -13180,11 +13209,16 @@
       "match_no": "7",
       "home_team": "İstanbul Anka Spor U18",
       "away_team": "İstanbul Vadi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "23-25",
+        "25-20",
+        "25-16",
+        "25-14"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428077",
@@ -13221,11 +13255,15 @@
       "match_no": "8",
       "home_team": "Kuzey Yıldızları Spor Kulübü U18",
       "away_team": "Tuzla Rekor Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-7",
+        "25-6",
+        "25-8"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428076",
@@ -13262,11 +13300,15 @@
       "match_no": "8",
       "home_team": "Çekmeköy İstanbul SK U18",
       "away_team": "Ekol Spor Kulubü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-12",
+        "25-9",
+        "25-20"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428075",
@@ -14152,9 +14194,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-13T15:05:10.787193+00:00",
-  "last_success_at": "2026-12-13T15:05:10.787193+00:00",
-  "content_changed_at": "2026-12-13T15:05:10.787193+00:00",
+  "last_attempt_at": "2026-12-13T18:40:59.452235+00:00",
+  "last_success_at": "2026-12-13T18:40:59.452235+00:00",
+  "content_changed_at": "2026-12-13T18:40:59.452235+00:00",
   "volleybox_synced_matches": 259,
   "volleybox_sync_updated_at": "2026-12-13T20:24:29.934276"
 }
