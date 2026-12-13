@@ -94,6 +94,33 @@ EXCLUDED_TOURNAMENT_KEYWORDS = (
 )
 
 
+# TVF 2026-27: aynı küme kodları okul sporlarında da kullanılıyor.
+# Yalnızca doğrulanmış yarışma numarası ve adı birlikte eşleşirse kabul et.
+DEVELOPMENT_COMPETITIONS = {
+    "kastamonu": {"GKGL": ("21454", "Genç Kızlar"), "YKGL": ("21453", "Yıldız Kızlar")},
+    "van": {"GKGL": ("22388", "Genç Kızlar"), "YKGL": ("22393", "Yıldız Kızlar")},
+    "yozgat": {
+        "GKGL": ("22550", "Yozgat Altyapı Ligleri Genç Kız Müsabakaları"),
+        "YKGL": ("22535", "Yozgat Altyapı Ligleri Yıldız Kız Müsabakaları"),
+    },
+}
+
+
+def parse_standing_points(value):
+    # TVF can deduct points for forfeits.
+    value = value.strip().replace("−", "-")
+    return int(value) if re.fullmatch(r"-?[0-9]+", value) else 0
+
+
+def is_club_competition(city, code, value, title):
+    if is_excluded_tournament(title):
+        return False
+    if code not in ("GKGL", "YKGL"):
+        return True
+    expected = DEVELOPMENT_COMPETITIONS.get(city, {}).get(code)
+    return expected == (value.partition("*")[0], clean_str(title))
+
+
 def is_excluded_tournament(text: str) -> bool:
     """Turnuva/grup adında resmi olmayan kategori veya yaş grubu kelimesi geçiyorsa True döner."""
     norm = (
@@ -1091,6 +1118,12 @@ def scrape_single_city(city_info):
             ("YKSL", "Yıldız Kızlar Süper Lig", "Yıldız"),
         ]
 
+    if subdomain in DEVELOPMENT_COMPETITIONS:
+        target_kumes.extend([
+            ("GKGL", "Genç Kızlar Gelişim Ligi", "Genç"),
+            ("YKGL", "Yıldız Kızlar Gelişim Ligi", "Yıldız"),
+        ])
+
     has_super_lig_by_age = {"Genç": False, "Yıldız": False}
 
     for kume_code, cat_name, age_group in target_kumes:
@@ -1130,13 +1163,14 @@ def scrape_single_city(city_info):
 
         for c_val, c_text in comps:
             # Kurumlar arası / kamu / okul sporları / büyük kadınlar / midi / küçük / özel turnuvaları filtrele
-            if is_excluded_tournament(c_text):
+            if not is_club_competition(subdomain, kume_code, c_val, c_text):
                 continue
 
             if subdomain in ("manisa", "tekirdag") and ("1. lig" in cat_name.lower() or "gk1l" in kume_code.lower()):
                 continue
 
-            group_name = extract_group_name(c_text)
+            development = kume_code in ("GKGL", "YKGL")
+            group_name = "Tek Grup" if development else extract_group_name(c_text)
             if subdomain == "malatya" and group_name in ("Eleme", "Çeyrek Final", "Final Grubu", "Yarı Final Grubu", "3-4 Lük Maçı"):
                 continue
             if subdomain == "ordu" and group_name == "İl Finali":
@@ -1208,7 +1242,7 @@ def scrape_single_city(city_info):
                                     lost = int(tds[4]) if tds[4].isdigit() else 0
                                     sets_won = int(tds[5]) if tds[5].isdigit() else 0
                                     sets_lost = int(tds[6]) if tds[6].isdigit() else 0
-                                    points = int(tds[7]) if tds[7].isdigit() else 0
+                                    points = parse_standing_points(tds[7])
                                 except Exception:
                                     played = won = lost = sets_won = sets_lost = points = 0
                                 gr_st.append({
@@ -1238,6 +1272,8 @@ def scrape_single_city(city_info):
                                     continue
 
                                 raw_time = tds[2] or "--:--"
+                                if development and (iso_date < CURRENT_SEASON_CUTOFF or not re.fullmatch(r"(?:[01]?\d|2[0-3]):[0-5]\d", raw_time)):
+                                    continue
                                 raw_hall = tds[3] or "Açıklanacak"
                                 home = re.sub(r"^\s*[\(\[]\s*h\s*[\)\]]\s*[-–—]?\s*", "", tds[4], flags=re.IGNORECASE).strip()
                                 score_h = tds[5]
@@ -1312,7 +1348,7 @@ def scrape_single_city(city_info):
         apply_volleybox_names(city_matches, city_standings, name)
         apply_volleybox_halls(city_matches, halls_set, name)
         city_payload = {
-            "updated_at": datetime.now().isoformat(),
+            "updated_at": datetime.now().astimezone().isoformat(),
             "city": name,
             "slug": subdomain,
             "title": f"TVF {name} Genç & Yıldız Kızlar Süper Lig",
@@ -1334,6 +1370,10 @@ def scrape_single_city(city_info):
         }
         city_file = CITIES_DIR / f"{subdomain}.json"
         # Mevcut volleybox verilerini koru
+        if subdomain in DEVELOPMENT_COMPETITIONS:
+            city_payload["filters"]["categories"] = ["Tümü"] + sorted(
+                {m["category"] for m in city_matches} | {key.split(" - ")[0] for key in city_standings}
+            )
         city_payload["matches"] = merge_volleybox_data(city_matches, city_file)
         write_source_snapshot(city_file, city_payload)
         if subdomain == "istanbul":

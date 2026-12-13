@@ -92,6 +92,7 @@ Kuralı `src/__tests__/metadata-brand.test.ts` tüm `page.tsx` dosyalarını tar
 
 > **UYGULAMA PRENSİBİ:**
 > Sitede **yalnızca TVF resmi kulüp altyapı ligleri** (Genç Kızlar Süper Lig/1. Lig, Yıldız Kızlar Süper Lig) yer alır.
+> Kastamonu, Van ve Yozgat için TVF Genç ve Yıldız Kızlar Gelişim Ligleri de kapsamdadır. Yalnızca doğrulanmış kulüp yarışmalarını al. GKGL/YKGL kodları okul sporlarında da kullanılır.
 > Aşağıdaki kategoriler ve turnuvalar kesinlikle taranmaz, sitede gösterilmez ve her aşamada (scraper ve filtreler) filtrelenir:
 > - **Okul Sporları:** İsminde, liginde veya grubunda `"okul sporları"`, `"okul spor"`, `"okul"` geçen turnuva ve karşılaşmalar kesinlikle siteye eklenmez (Örn: Denizli, Malatya okul sporları).
 > - **Kamu Sporları:** İsminde, liginde veya grubunda `"kamu sporları"`, `"kamu spor"`, `"kamu"` geçen turnuvalar siteye eklenmez (Örn: Erzurum, Niğde).

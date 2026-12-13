@@ -1,8 +1,8 @@
 {
   "updated_at": "2026-12-13T15:05:37.365258+00:00",
   "total_cities": 81,
-  "active_cities": 46,
-  "total_matches": 2977,
+  "active_cities": 49,
+  "total_matches": 3078,
   "cities": [
     {
       "ilid": "1",
@@ -369,10 +369,10 @@
       "name": "Kastamonu",
       "slug": "kastamonu",
       "url": "https://kastamonu.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Fikstür Açıklanmadı",
-      "matches_count": 0,
-      "standings_count": 0,
-      "data_file": null
+      "status": "Aktif (34 Maç Mevcut)",
+      "matches_count": 34,
+      "standings_count": 2,
+      "data_file": "data/cities/kastamonu.json"
     },
     {
       "ilid": "38",
@@ -649,20 +649,20 @@
       "name": "Van",
       "slug": "van",
       "url": "https://van.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Fikstür Açıklanmadı",
-      "matches_count": 0,
-      "standings_count": 0,
-      "data_file": null
+      "status": "Aktif (47 Maç Mevcut)",
+      "matches_count": 47,
+      "standings_count": 2,
+      "data_file": "data/cities/van.json"
     },
     {
       "ilid": "66",
       "name": "Yozgat",
       "slug": "yozgat",
       "url": "https://yozgat.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Fikstür Açıklanmadı",
-      "matches_count": 0,
-      "standings_count": 0,
-      "data_file": null
+      "status": "Aktif (20 Maç Mevcut)",
+      "matches_count": 20,
+      "standings_count": 2,
+      "data_file": "data/cities/yozgat.json"
     },
     {
       "ilid": "67",
