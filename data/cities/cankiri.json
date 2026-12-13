@@ -282,8 +282,8 @@
         "url": "https://women.volleybox.net/tr/cankr-zirve-spor-kulubu-b-u16-cankr-demirspor-b-u16-c428167",
         "host_name": "Çankırı Zirve Spor Kulübü - B U16",
         "guest_name": "Çankırı Demirspor - B U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-13",
         "vb_time": "10:00",
         "vb_hall": "Hasan Fehmi Gökşen Spor Salonu",
@@ -329,8 +329,8 @@
         "url": "https://women.volleybox.net/tr/cankr-zirve-spor-kulubu-u16-cankr-demirspor-u16-c428166",
         "host_name": "Çankırı Zirve Spor Kulübü U16",
         "guest_name": "Çankırı Demirspor U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 2",
+        "has_score": true,
         "vb_date": "2026-12-13",
         "vb_time": "12:00",
         "vb_hall": "Hasan Fehmi Gökşen Spor Salonu",
@@ -351,5 +351,5 @@
   "last_success_at": "2026-12-13T12:45:54.416852+00:00",
   "content_changed_at": "2026-12-13T12:45:54.416852+00:00",
   "volleybox_synced_matches": 6,
-  "volleybox_sync_updated_at": "2026-12-13T15:58:20.912376"
+  "volleybox_sync_updated_at": "2026-12-13T20:24:45.792145"
 }

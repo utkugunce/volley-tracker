@@ -4217,18 +4217,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429908",
+        "url": "https://women.volleybox.net/tr/gonen-karsyakaspor-u16-balkesir-buyuksehir-belediyespor-u16-c429908",
+        "host_name": "Gönen Karşıyakaspor U16",
+        "guest_name": "Balıkesir Büyükşehir Belediyespor Merkez U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-17",
+        "vb_time": "19:00",
+        "vb_hall": "Gönen Fahri Dilmaç Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-17",
+          "vb_time": "19:00",
+          "vb_hall": "Gönen Fahri Dilmaç Spor Salonu",
+          "details": null
         }
       }
     }
@@ -4236,6 +4243,6 @@
   "last_attempt_at": "2026-12-13T15:04:45.908233+00:00",
   "last_success_at": "2026-12-13T15:04:45.908233+00:00",
   "content_changed_at": "2026-12-13T15:04:45.908233+00:00",
-  "volleybox_synced_matches": 77,
-  "volleybox_sync_updated_at": "2026-12-13T15:05:45.464927"
+  "volleybox_synced_matches": 78,
+  "volleybox_sync_updated_at": "2026-12-13T20:24:42.027956"
 }

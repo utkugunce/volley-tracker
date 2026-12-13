@@ -1817,8 +1817,8 @@
         "url": "https://women.volleybox.net/tr/maldia-spor-kulubu-u18-malatya-voleybol-kulubu-u18-c420411",
         "host_name": "Maldia Spor Kulübü U18",
         "guest_name": "Malatya Voleybol Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-12",
         "vb_time": "10:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
@@ -1862,8 +1862,8 @@
         "url": "https://women.volleybox.net/tr/malatya-voleybol-kulubu-b-u18-91000-dev-spor-u18-c420412",
         "host_name": "Malatya Voleybol Kulübü - B U18",
         "guest_name": "91000 Dev Spor U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-12",
         "vb_time": "12:00",
         "vb_hall": "Malatya Merkez Spor Salonu",
@@ -2581,5 +2581,5 @@
   "last_success_at": "2026-12-13T12:46:15.769666+00:00",
   "content_changed_at": "2026-12-13T12:46:15.769666+00:00",
   "volleybox_synced_matches": 56,
-  "volleybox_sync_updated_at": "2026-12-13T15:59:18.897850"
+  "volleybox_sync_updated_at": "2026-12-13T20:25:14.448639"
 }

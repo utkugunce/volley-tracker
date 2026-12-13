@@ -3450,8 +3450,8 @@
         "url": "https://women.volleybox.net/tr/kayseri-atletik-spor-kulubu-u18-kvk-voleybol-kulubu-u16-c420020",
         "host_name": "Kayseri Atletik Spor Kulübü U16",
         "guest_name": "KVK Voleybol Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-13",
         "vb_time": "13:30",
         "vb_hall": "Gevher Nesibe Spor Salonu",
@@ -3677,8 +3677,8 @@
         "url": "https://women.volleybox.net/tr/tomarza-belediye-spor-kulubu-u16-kvk-voleybol-kulubu-b-u18-c420025",
         "host_name": "Tomarza Belediye Spor Kulübü U16",
         "guest_name": "KVK Voleybol Kulübü - B U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-13",
         "vb_time": "12:00",
         "vb_hall": "Gevher Nesibe Spor Salonu",
@@ -3740,5 +3740,5 @@
   "last_success_at": "2026-12-13T12:46:08.363036+00:00",
   "content_changed_at": "2026-12-13T12:46:08.363036+00:00",
   "volleybox_synced_matches": 72,
-  "volleybox_sync_updated_at": "2026-12-13T15:58:58.562124"
+  "volleybox_sync_updated_at": "2026-12-13T20:25:04.372931"
 }

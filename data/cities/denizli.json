@@ -1591,8 +1591,8 @@
         "url": "https://women.volleybox.net/tr/yesil-civril-belediyespor-u18-denizli-buyuksehir-belediyespor-u18-c428065",
         "host_name": "Yeşil Çivril Belediyespor U18",
         "guest_name": "Denizli Büyükşehir Belediyespor U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-12",
         "vb_time": "13:00",
         "vb_hall": "Çivril Spor Salonu",
@@ -3559,8 +3559,8 @@
         "url": "https://women.volleybox.net/tr/cavidilspor-u16-denizli-gsm-sk-u16-c428064",
         "host_name": "Cavidilspor U16",
         "guest_name": "Denizli GSİM SK U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-12",
         "vb_time": "17:30",
         "vb_hall": "Hacı Ahmet Paralı Spor Salonu",
@@ -3868,5 +3868,5 @@
   "last_success_at": "2026-12-13T12:45:57.516114+00:00",
   "content_changed_at": "2026-12-13T12:45:57.516114+00:00",
   "volleybox_synced_matches": 81,
-  "volleybox_sync_updated_at": "2026-12-13T15:58:22.768951"
+  "volleybox_sync_updated_at": "2026-12-13T20:24:46.717594"
 }

@@ -738,8 +738,8 @@
         "url": "https://women.volleybox.net/tr/bozuyuk-belediyesi-egitim-spor-kulubu-u18-lefke-akademi-spor-kulubu-u18-c406663",
         "host_name": "Bozüyük Belediyesi Eğitim Spor Kulübü U18",
         "guest_name": "Lefke Akademi Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-12",
         "vb_time": "13:00",
         "vb_hall": "Bozüyük Merkez Spor Salonu",
@@ -783,8 +783,8 @@
         "url": "https://women.volleybox.net/tr/bilecik-voley-11-spor-kulubu-u18-sogut-spor-u18-c406664",
         "host_name": "Bilecik Voley 11 Spor Kulübü U18",
         "guest_name": "Söğüt Spor U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-12",
         "vb_time": "16:00",
         "vb_hall": "Bilecik İstasyon Spor Salonu",
@@ -969,5 +969,5 @@
   "last_success_at": "2026-12-13T12:45:51.685840+00:00",
   "content_changed_at": "2026-12-13T12:45:51.685840+00:00",
   "volleybox_synced_matches": 20,
-  "volleybox_sync_updated_at": "2026-12-13T15:58:13.418899"
+  "volleybox_sync_updated_at": "2026-12-13T20:24:42.109146"
 }

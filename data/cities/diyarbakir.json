@@ -2094,18 +2094,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429892",
+        "url": "https://women.volleybox.net/tr/megaron-nsaat-diyarbakr-spor-kulubu-u16-diyarbakr-voleybolcular-spor-kulubu-u16-c429892",
+        "host_name": "Megaron İnşaat Diyarbakır Spor Kulübü U16",
+        "guest_name": "Diyarbakır Voleybolcular Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-16",
+        "vb_time": "18:00",
+        "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-16",
+          "vb_time": "18:00",
+          "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2128,18 +2135,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "429891",
+        "url": "https://women.volleybox.net/tr/diyarbakr-buyuksehir-belediyespor-u16-amed-sportif-faaliyetler-spor-kulubu-u16-c429891",
+        "host_name": "Diyarbakır Büyükşehir Belediyespor U16",
+        "guest_name": "Amed Sportif Faaliyetler Spor Kulubü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-16",
+        "vb_time": "20:00",
+        "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-16",
+          "vb_time": "20:00",
+          "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
+          "details": null
         }
       }
     }
@@ -2147,6 +2161,6 @@
   "last_attempt_at": "2026-12-13T12:46:01.263771+00:00",
   "last_success_at": "2026-12-13T12:46:01.263771+00:00",
   "content_changed_at": "2026-12-13T12:46:01.263771+00:00",
-  "volleybox_synced_matches": 39,
-  "volleybox_sync_updated_at": "2026-12-13T15:58:23.139344"
+  "volleybox_synced_matches": 41,
+  "volleybox_sync_updated_at": "2026-12-13T20:24:46.916209"
 }

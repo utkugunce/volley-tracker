@@ -3101,8 +3101,8 @@
         "url": "https://women.volleybox.net/tr/nova-spor-kulubu-u18-vezirkopru-genclik-spor-kulubu-u18-c428590",
         "host_name": "Nova Spor Kulübü U18",
         "guest_name": "Vezirköprü Gençlik Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-12",
         "vb_time": "13:00",
         "vb_hall": "Mustafa Dağıstanlı Spor Salonu",
@@ -3146,8 +3146,8 @@
         "url": "https://women.volleybox.net/tr/vezirkopru-genclik-spor-kulubu-u18-samsunspor-u18-c428589",
         "host_name": "Vezirköprü Gençlik Spor Kulübü U18",
         "guest_name": "Samsunspor U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-13",
         "vb_time": "14:00",
         "vb_hall": "Köprülü Mehmet Paşa Spor Salonu",
@@ -3578,5 +3578,5 @@
   "last_success_at": "2026-12-13T12:46:24.092342+00:00",
   "content_changed_at": "2026-12-13T12:46:24.092342+00:00",
   "volleybox_synced_matches": 72,
-  "volleybox_sync_updated_at": "2026-12-13T15:59:27.995788"
+  "volleybox_sync_updated_at": "2026-12-13T20:25:18.991810"
 }

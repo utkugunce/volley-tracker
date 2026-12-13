@@ -2274,8 +2274,8 @@
         "url": "https://women.volleybox.net/tr/merinos-sk-u16-anadolugucu-spor-kulubu-u16-c426855",
         "host_name": "Merinos SK U16",
         "guest_name": "Anadolugücü Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-13",
         "vb_time": "09:30",
         "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
@@ -2319,8 +2319,8 @@
         "url": "https://women.volleybox.net/tr/zeugma-spor-kulubu-b-u16-merinos-sk-b-u16-c426856",
         "host_name": "Zeugma Spor Kulübü - B U16",
         "guest_name": "Merinos SK - B U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-13",
         "vb_time": "11:00",
         "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
@@ -2505,5 +2505,5 @@
   "last_success_at": "2026-12-13T12:46:00.993623+00:00",
   "content_changed_at": "2026-12-13T12:46:00.993623+00:00",
   "volleybox_synced_matches": 51,
-  "volleybox_sync_updated_at": "2026-12-13T15:58:27.920800"
+  "volleybox_sync_updated_at": "2026-12-13T20:24:49.150779"
 }

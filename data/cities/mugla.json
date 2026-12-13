@@ -969,17 +969,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-13",
-        "vb_time": "15:00",
+        "vb_time": "14:30",
         "vb_hall": "Bodrum Bitez Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-13",
-          "vb_time": "15:00",
+          "vb_time": "14:30",
           "vb_hall": "Bodrum Bitez Spor Salonu",
-          "details": "Saat Değişti (TVF: 14:30 / VB: 15:00)"
+          "details": null
         }
       }
     },
@@ -1497,8 +1497,8 @@
         "url": "https://women.volleybox.net/tr/datca-genclik-ve-spor-kulubu-u18-yesil-marmaris-spor-kulubu-u18-c429119",
         "host_name": "Datça Gençlik Ve Spor Kulübü U18",
         "guest_name": "Yeşil Marmaris Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-12",
         "vb_time": "15:00",
         "vb_hall": "Datça Spor Salonu",
@@ -1933,8 +1933,8 @@
         "url": "https://women.volleybox.net/tr/mugla-sportif-akademi-spor-kulubu-u18-mugla-buyuksehir-belediyesi-spor-kulubu-u18-c429120",
         "host_name": "Muğla Sportif Akademi Spor Kulübü U18",
         "guest_name": "Muğla Büyükşehir Belediyesi Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-12",
         "vb_time": "15:00",
         "vb_hall": "Menteşe Spor Salonu",
@@ -3527,5 +3527,5 @@
   "last_success_at": "2026-12-13T12:46:17.328279+00:00",
   "content_changed_at": "2026-12-13T12:46:17.328279+00:00",
   "volleybox_synced_matches": 68,
-  "volleybox_sync_updated_at": "2026-12-13T15:59:22.667800"
+  "volleybox_sync_updated_at": "2026-12-13T20:25:16.323293"
 }

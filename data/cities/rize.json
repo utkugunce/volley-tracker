@@ -567,8 +567,8 @@
         "url": "https://women.volleybox.net/tr/rize-endustri-meslek-spor-u18-kurtozu-spor-kulubu-u18-c420215",
         "host_name": "Rize DNZ Spor Kulübü U18",
         "guest_name": "Kurtözü Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 2",
+        "has_score": true,
         "vb_date": "2026-12-13",
         "vb_time": "11:00",
         "vb_hall": "Çayeli Yaşar Yılmaz Spor Salonu",
@@ -612,8 +612,8 @@
         "url": "https://women.volleybox.net/tr/caykur-rizespor-u18-fndkl-1974-spor-kulubu-u18-c420216",
         "host_name": "Çaykur Rizespor U18",
         "guest_name": "Superpool Fındıklı 1974 Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-13",
         "vb_time": "12:30",
         "vb_hall": "Çayeli Yaşar Yılmaz Spor Salonu",
@@ -1782,5 +1782,5 @@
   "last_success_at": "2026-12-13T12:46:19.148675+00:00",
   "content_changed_at": "2026-12-13T12:46:19.148675+00:00",
   "volleybox_synced_matches": 38,
-  "volleybox_sync_updated_at": "2026-12-13T15:59:23.506128"
+  "volleybox_sync_updated_at": "2026-12-13T20:25:16.741208"
 }
