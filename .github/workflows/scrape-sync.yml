@@ -4,9 +4,9 @@ on:
 
   schedule:
 
-    # Her gün saat 12:00 TSİ (09:00 UTC)
+    # Her saat 7. dakikada
 
-    - cron: '0 9 * * *'
+    - cron: '7 * * * *'
 
   workflow_dispatch:
 
@@ -22,7 +22,6 @@ permissions:
 
   contents: write
 
-  pull-requests: write
 
   actions: write
 
@@ -131,10 +130,16 @@ jobs:
 
           python scripts/skip_timestamp_only_changes.py --heartbeat-hours 12
 
-      - name: Open data pull request and request CI
+      - name: Publish validated data to main
+        id: publish
+        run: python scripts/publish_data.py
+
+      # Pushes made with GITHUB_TOKEN do not trigger push workflows.
+      - name: Import changed fixtures into Supabase
+        if: steps.publish.outputs.import_data == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/publish_data_pr.py
+        run: gh workflow run supabase-import.yml --ref main
 
       - name: Create sync failure alert
 

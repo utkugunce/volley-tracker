@@ -5,7 +5,7 @@ import { slugify } from "./slugify";
  * Tüm 81 il taramaya dahildir; resmi olmayan ligler (kurumlar, kamu, okul sporları,
  * büyük kadınlar, midi, küçük vb.) tarayıcı seviyesinde anahtar kelimeyle filtrelenir.
  */
-export const HIDDEN_CITY_SLUGS = new Set<string>([]);
+export const HIDDEN_CITY_SLUGS = new Set<string>(["nigde", "usak", "kirikkale"]);
 
 /**
  * Bir ilin veya il slug'ının sitede gizli olup olmadığını kontrol eder.

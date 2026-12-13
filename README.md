@@ -137,7 +137,7 @@ MIT
 - SSR ve `/api/fixtures` aynı `loadFixtures` yükleyicisini kullanır: Supabase → yerelde bilinen skorların korunması → manuel düzeltmeler. Uzak okuma başarısızsa yerel JSON kullanılır. Her yanıt kendi `data_source` bilgisini taşır.
 - `/api/health` yerel snapshot kapsamını ve 24 saatlik güncelliğini denetler; Supabase veya scraper erişiminin canlı testi değildir.
 - `updated_at` kaynak snapshot zamanıdır. `last_attempt_at`, `last_success_at` ve `content_changed_at` ayrı tutulur. Başarısız tarama eski verinin tarihini yenilemez.
-- Kod değişiklikleri özellik dalı ve PR ile incelenir. `main` için gerekli CI kontrolleri ve dal koruması GitHub yönetici ayarlarında etkinleştirilmelidir; depodaki dosyalar bunu tek başına etkinleştirmez.
+- Kod değişiklikleri gerekli kontrollerden, veri güncellemeleri `validate_data_files.py` doğrulamasından geçtikten sonra PR açılmadan doğrudan `main` dalına gönderilir.
 
 ### Test komutları
 

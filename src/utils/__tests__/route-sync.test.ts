@@ -73,12 +73,12 @@ describe("Route Sync & City URL Mapping", () => {
       expect(isValidCitySlug("canakkale")).toBe(true);
       expect(isValidCitySlug("denizli")).toBe(true);
       expect(isValidCitySlug("antalya")).toBe(true);
-      expect(isValidCitySlug("nigde")).toBe(true);
+      expect(isValidCitySlug("nigde")).toBe(false);
       expect(isValidCitySlug("erzurum")).toBe(true);
       expect(isValidCitySlug("isparta")).toBe(true);
       expect(isValidCitySlug("bayburt")).toBe(true);
-      expect(isValidCitySlug("kirikkale")).toBe(true);
-      expect(isValidCitySlug("usak")).toBe(true);
+      expect(isValidCitySlug("kirikkale")).toBe(false);
+      expect(isValidCitySlug("usak")).toBe(false);
       expect(isValidCitySlug("hayali-sehir-xyz-123")).toBe(false);
     });
   });

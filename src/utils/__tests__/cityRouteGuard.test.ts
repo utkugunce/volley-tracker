@@ -63,6 +63,13 @@ describe("isAllowedCitySlug", () => {
 });
 
 describe("evaluateCityRoute — ENGELLENMELİ (gerçek 404)", () => {
+  it.each(["nigde", "usak", "kirikkale"])("%s gizli kalmalı", (slug) => {
+    expect(HIDDEN_CITY_SLUGS.has(slug)).toBe(true);
+    expect(CITY_SLUGS).not.toContain(slug);
+    expect(evaluateCityRoute(`/${slug}`).blocked).toBe(true);
+    expect(evaluateCityRoute(`/fikstur/${slug}`).blocked).toBe(true);
+  });
+
   const cases: [string, string][] = [
     ["/definitely-not-a-page-xyz", "unknown-city"],
     ["/foobar-invalid-city", "unknown-city"],
