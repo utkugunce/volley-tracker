@@ -161,7 +161,7 @@ export async function getSupabaseFixtures(
     city: citySlug === "all" || citySlug === "tumu" || citySlug === "turkiye"
       ? "Tüm İller"
       : cityNames.values().next().value || citySlug,
-    title: "TVF Tüm İller Genç & Yıldız Kızlar Süper Lig",
+    title: "TVF Tüm İller Genç & Yıldız Kızlar",
     updated_at: updatedAt,
     total_matches: matches.length,
     source: "Supabase / TVF İl Temsilcilikleri",

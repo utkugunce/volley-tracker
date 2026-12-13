@@ -115,6 +115,11 @@ describe("Grouping & Group Name Formatting Utilities", () => {
       expect(formatLeagueCategoryTitle("Genç Kızlar Süper Lig", "Genç", "İstanbul")).toBe("Genç Kızlar Süper Lig (U18)");
     });
 
+    it.each(["Kastamonu", "Van", "Yozgat"])("keeps the development leagues in %s", (city) => {
+      expect(formatLeagueCategoryTitle("Genç Kızlar Gelişim Ligi", "Genç", city)).toBe("Genç Kızlar Gelişim Ligi (U18)");
+      expect(formatLeagueCategoryTitle("Yıldız Kızlar Gelişim Ligi", "Yıldız", city)).toBe("Yıldız Kızlar Gelişim Ligi (U16)");
+    });
+
     it("does not duplicate age group code if already present", () => {
       expect(formatLeagueCategoryTitle("Voleybol U18 Ligi")).toBe("Voleybol U18 Ligi");
       expect(formatLeagueCategoryTitle("U16 Gelişim Ligi")).toBe("U16 Gelişim Ligi");

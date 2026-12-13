@@ -250,8 +250,8 @@ export function formatLeagueCategoryTitle(
     lowerAge.includes("mini") ||
     lowerAge.includes("u12");
 
-  // Non-special cities: strictly format as Süper Lig (U18), (U16)
-  if (city && !isSpecialCity) {
+  // Keep the official development league name outside the three metropolitan leagues.
+  if (city && !isSpecialCity && !lowerCat.includes("gelişim ligi")) {
     if (isGenc) return "Genç Kızlar Süper Lig (U18)";
     if (isYildiz) return "Yıldız Kızlar Süper Lig (U16)";
     if (isKucuk) return "Küçük Kızlar Süper Lig (U14)";

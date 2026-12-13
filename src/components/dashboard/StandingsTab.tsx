@@ -31,8 +31,8 @@ export const StandingsTab: React.FC<StandingsTabProps> = ({
   <div className="space-y-4">
     <h1 className="font-display text-lg sm:text-xl font-bold text-ink">
       {data?.city && data.city !== "Tüm İller"
-        ? `${data.city} Puan Durumu · Genç & Yıldız Kızlar Süper Lig`
-        : "Puan Durumu · Genç & Yıldız Kızlar Süper Lig"}
+        ? `${data.city} Puan Durumu · Genç & Yıldız Kızlar`
+        : "Puan Durumu · Genç & Yıldız Kızlar"}
     </h1>
     {Object.keys(activeStandings).length > 0 ? (
       <StandingsTable

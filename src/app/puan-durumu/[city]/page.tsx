@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const cityName = getCityNameFromSlug(citySlug);
 
   const title = `${cityName} Voleybol Puan Durumu ve Lig Sıralaması`;
-  const description = `${cityName} ili TVF Genç ve Yıldız Kızlar Süper Lig güncel puan durumu, averajlar, galibiyet sayıları ve resmi sıralama tablosu.`;
+  const description = `${cityName} ili TVF Genç ve Yıldız Kızlar güncel puan durumu, averajlar, galibiyet sayıları ve resmi sıralama tablosu.`;
   const url = `https://altyapivoleybol.com.tr/puan-durumu/${citySlug}`;
 
   return {
