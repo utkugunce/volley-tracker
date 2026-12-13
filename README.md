@@ -23,7 +23,7 @@ Türkiye Voleybol Federasyonu (TVF) İstanbul yerel liglerindeki **Genç Kızlar
   - Kulüp ve salon bazlı canlı arama.
   - Favori maç/kulüp takibi (⭐).
 - **Veri Senkronizasyonu & Önbellek Mimarisi:**
-  - **Otomatik Zamanlanmış Görev (Cron):** GitHub Actions (`.github/workflows/scrape-sync.yml`) üzerinden saatte bir (`7 * * * *`) TVF 81 il temsilciliği taranarak bültenler otomatik güncellenir; yalnızca veri içeriği gerçekten değiştiyse depoya commit edilir.
+  - **Manuel veri güncellemesi** — GitHub Actions üzerinden `TVF Scraper Sync` iş akışı elle başlatılır. Zamanlanmış tarama yoktur.
   - **Arayüzden Senkronizasyon Durumu:** Web arayüzündeki yenileme butonuna basıldığında sunucu önbelleğindeki en son veriler anında çekilir, son güncelleme zamanı ve senkronizasyon durumu (başarı / önbellek / uyarı) görsel bildirim olarak gösterilir.
   - **Yerel Geliştirme (Local Python):** Yerel ortamda çalışırken `GET /api/fixtures?refresh=1` doğrudan yerel Python tarayıcısını tetikleyebilir. Vercel sunucusuz (serverless) ortamında ise güvenli ve yüksek hızlı CDN/build önbelleği kullanılır.
   - Operasyonel veri kontrolü için `GET /api/health` endpoint'i son veri zamanını, şehir dosyası sayısını, maç toplamını ve GitHub Actions, Blob ve push bildirim yapılandırma durumunu döndürür.
@@ -59,7 +59,7 @@ python scripts/scrape_all_provinces.py
 ```
 
 > [!NOTE]
-> **Geliştirme ve veri güncelleme ayrı işlemlerdir.** Kod kontrolleri canlı kaynaklara yazmadan çalışır. 81 il taraması saatlik workflow veya açık veri güncelleme talebiyle yapılır; iki tarama arasında minimum 60 dakika vardır. `--force` yalnızca açık kullanıcı talebiyle kullanılabilir.
+> **Geliştirme ve veri güncelleme ayrı işlemlerdir.** Kod kontrolleri canlı kaynaklara yazmadan çalışır. 81 il taraması açık veri güncelleme talebiyle yapılır; iki tarama arasında minimum 60 dakika vardır. `--force` yalnızca açık kullanıcı talebiyle kullanılabilir.
 
 ### 4. Arayüzü Başlatma (Next.js)
 ```bash
@@ -156,7 +156,7 @@ python -m playwright install chromium
 python -m pytest tests/e2e/visual_smoke.py -q
 ```
 
-E2E testleri yalnızca yerel uygulamayı okur; scraping veya veri yazımı yapmaz. Sistem Chromium'u için `CHROMIUM_PATH=/usr/bin/chromium` kullanılabilir. Sabit şehir test verileri `tests/fixtures/cities/` altında tutulur; saatlik `data/` güncellemeleri birim testlerini değiştirmez. Güncel veri kontrolleri ayrı CI adımlarıdır.
+E2E testleri yalnızca yerel uygulamayı okur; scraping veya veri yazımı yapmaz. Sistem Chromium'u için `CHROMIUM_PATH=/usr/bin/chromium` kullanılabilir. Sabit şehir test verileri `tests/fixtures/cities/` altında tutulur; `data/` güncellemeleri birim testlerini değiştirmez. Güncel veri kontrolleri ayrı CI adımlarıdır.
 
 
 ### Eski şehir verilerini yerel yenileme
@@ -165,4 +165,4 @@ E2E testleri yalnızca yerel uygulamayı okur; scraping veya veri yazımı yapma
 python scripts/scrape_all_provinces.py --local-only --stale-only --workers 4
 ```
 
-Bu komut yalnızca 24 saatten eski mevcut şehir snapshot'larını seçer; diğer şehirleri korur, 60 dakika sınırını aşmaz ve Volleybox/Supabase entegrasyonlarını çalıştırmaz. Başarısız kaynak okumaları `Önbellek` durumuyla raporlanır; eski verinin tarihi başarı tarihi gibi yenilenmez. Zamanlanmış workflow da TVF toplamasını `--local-only` ile çalıştırır; Volleybox ve Supabase adımları workflow'da ayrı ve açıkça tanımlıdır.
+Bu komut yalnızca 24 saatten eski mevcut şehir snapshot'larını seçer; diğer şehirleri korur, 60 dakika sınırını aşmaz ve Volleybox/Supabase entegrasyonlarını çalıştırmaz. Başarısız kaynak okumaları `Önbellek` durumuyla raporlanır; eski verinin tarihi başarı tarihi gibi yenilenmez. Manuel workflow da TVF toplamasını `--local-only` ile çalıştırır; Volleybox ve Supabase adımları workflow'da ayrı ve açıkça tanımlıdır.

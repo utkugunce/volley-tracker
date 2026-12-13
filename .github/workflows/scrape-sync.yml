@@ -1,13 +1,6 @@
 name: TVF Scraper Sync
 
 on:
-
-  schedule:
-
-    # Her saat 7. dakikada
-
-    - cron: '7 * * * *'
-
   workflow_dispatch:
 
 # Üst üste binen çalışmalar aynı anda commit/push yapmasın

@@ -32,7 +32,7 @@ Bu belge, **Altyapı Voleybol** (`altyapivoleybol.com.tr`) projesinin mimarisini
 | **Test & Kalite** | Vitest 5, React Testing Library, ESLint 9 | Birim, entegrasyon ve snapshot testleri |
 | **Edge & Proxy** | Next.js Edge Middleware (`src/proxy.ts`) | İl rota güvenliği (404), DoS/Bot kalkanı ve Rate Limiting |
 | **PWA & Bildirimler** | Service Worker, Web Push (`web-push`) | `public/sw.js`, `manifest.json`, favori maç push bildirimleri |
-| **Dağıtım** | Vercel (Production) + GitHub Actions CI/CD | Saatlik otomatik cron veri senkronizasyonu |
+| **Dağıtım** | Vercel (Production) + GitHub Actions CI/CD | Manuel veri senkronizasyonu |
 
 ---
 
@@ -68,7 +68,7 @@ scripts/scrape_all_provinces.py ──► scripts/sync_volleybox_matches.py
 
 ```text
 volley-tracker/
-├── .github/workflows/          # CI/CD: build, test, lint, saatlik scraper cron
+├── .github/workflows/          # CI/CD: build, test, lint, manuel tarama
 ├── data/                       # Veri deposu
 │   ├── cities/                 # 81 ilin ayrık JSON dosyaları (istanbul.json, ankara.json...)
 │   ├── cities.json             # Aktif taranan iller listesi ve metaveriler
@@ -131,7 +131,7 @@ volley-tracker/
 - Bu kuralı `src/__tests__/metadata-brand.test.ts` zorunlu kılar.
 
 ### 🛑 Kural 3: 81 İl Scraper Cooldown (1 Saat Kuralı)
-- Kod doğrulaması canlı veri güncellemesinden ayrıdır. 81 il taraması yalnızca saatlik workflow veya açık veri güncelleme talebiyle çalıştırılır.
+- Kod doğrulaması canlı veri güncellemesinden ayrıdır. 81 il taraması yalnızca açık veri güncelleme talebiyle çalıştırılır.
 - İki çekme arasında **en az 60 dakika (1 saat)** bulunmalıdır. Script içinde dahili cooldown kontrolü vardır; süre dolmamışsa işlem güvenle atlanır.
 - **Kullanıcı açıkça manuel olarak istemedikçe** (*"hemen çek"*, *"force"*, *"zorla güncelle"* vb.) script'e **asla `--force` bayrağı verilmez**.
 

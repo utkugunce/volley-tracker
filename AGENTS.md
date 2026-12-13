@@ -49,7 +49,7 @@ if (!authenticatedUser || authenticatedUser.role !== "admin") {
 
 - Mevcut izole checkout'u kullan; kullanıcı istemedikçe worktree oluşturma.
 - Kod değişikliklerinde typecheck, lint, Vitest, Python testleri, şehir listesi ve veri doğrulama kontrollerini çalıştır. Arayüz değişikliklerinde üretim derlemesi ve tarayıcı kontrollerini de çalıştır.
-- Canlı veri güncellemesini kod doğrulamasından ayrı tut. Scraper yalnızca saatlik workflow veya açık veri güncelleme talebiyle çalıştırılır.
+- Canlı veri güncellemesini kod doğrulamasından ayrı tut. Scraper yalnızca açık veri güncelleme talebiyle çalıştırılır.
 - 81 il taramaları arasında minimum 60 dakika korunur. Kullanıcı açıkça beklemeyi kaldırmadıkça `--force` kullanma; API tetiklemeleri de cooldown'a uyar.
 - Profesyonel ligler bağımsız `pro-volley` projesindedir. Bu repo resmi kulüp altyapı ligleriyle sınırlıdır.
 - **Yayınlama kuralı:** Gerekli doğrulama ve testler (kod değişikliklerinde typecheck/lint/test, veri güncellemelerinde `validate_data_files.py`) geçtikten sonra PR açmadan doğrudan `main` dalına commit ve push yapılır.
