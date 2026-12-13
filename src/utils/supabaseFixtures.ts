@@ -49,7 +49,7 @@ export async function getSupabaseFixtures(
   const PAGE_SIZE = 1000;
 
   const fetchMatches = async (): Promise<Record<string, unknown>[] | null> => {
-    let allRows: Record<string, unknown>[] = [];
+    const allRows = new Map<unknown, Record<string, unknown>>();
     let from = 0;
     let hasMore = true;
 
@@ -59,7 +59,8 @@ export async function getSupabaseFixtures(
         .select(
           "id,city_slug,city_name,match_date,match_time,hall,category,age_group,gender,group_name,match_no,home_team,away_team,score,home_score,away_score,set_scores,status,volleybox,source_updated_at,updated_at"
         )
-        .order("match_date");
+        .order("match_date")
+        .order("id"); // Stable page boundaries when many matches share a date.
       if (!isAllCities) {
         query = query.eq("city_slug", citySlug);
       }
@@ -73,14 +74,14 @@ export async function getSupabaseFixtures(
       if (!pageRows || pageRows.length === 0) {
         break;
       }
-      allRows = allRows.concat(pageRows as Record<string, unknown>[]);
+      for (const row of pageRows) allRows.set(row.id, row);
       if (pageRows.length < PAGE_SIZE) {
         hasMore = false;
       } else {
         from += PAGE_SIZE;
       }
     }
-    return allRows;
+    return Array.from(allRows.values());
   };
 
   const fetchStandings = async (): Promise<StandingRow[]> => {
@@ -92,7 +93,7 @@ export async function getSupabaseFixtures(
       let query = isAllCities
         ? supabase.from("standings").select("city_slug,category,rows,source_updated_at,updated_at").order("city_slug")
         : supabase.from("standings").select("city_slug,category,rows,source_updated_at,updated_at").eq("city_slug", citySlug);
-      query = query.range(from, from + PAGE_SIZE - 1);
+      query = query.order("category").range(from, from + PAGE_SIZE - 1);
 
       const { data: pageRows, error } = await query;
       if (error) {

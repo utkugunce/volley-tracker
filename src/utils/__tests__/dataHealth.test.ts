@@ -36,3 +36,13 @@ it("reports upstream_partial when index and some snapshots are fresh while other
   expect(result.freshCount).toBe(3);
   expect(result.stale).toEqual(["data/cities/bilecik.json"]);
 });
+
+it("ignores unlisted historical files but still requires every indexed city", () => {
+  const now = Date.now();
+  const files = [
+    { file: "current", exists: true, updatedAt: new Date(now).toISOString() },
+    { file: "archived", exists: true, updatedAt: "2020-01-01" },
+  ];
+  expect(evaluateDataHealth(files, ["current"], now).healthy).toBe(true);
+  expect(evaluateDataHealth(files, ["current", "missing"], now).missing).toEqual(["missing"]);
+});

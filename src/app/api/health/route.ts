@@ -91,7 +91,7 @@ export async function GET() {
         latestUpdatedAt,
         coverage,
         cityFiles,
-        activeCityFiles: cityFiles,
+        activeCityFiles: citySnapshots.filter(s => s.exists && expected.includes(s.file)).length,
         totalAllowedCities: CITY_SLUGS.length,
         cityMatches,
         snapshots,

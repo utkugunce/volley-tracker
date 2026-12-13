@@ -8,6 +8,7 @@ export function evaluateDataHealth(
 ) {
   const missing = expected.filter(name => !files.some(f => f.file === name && f.exists));
   const stale = files.filter(f => {
+    if (!expected.includes(f.file)) return false;
     const timestamp = f.updatedAt ? Date.parse(f.updatedAt) : NaN;
     return !Number.isFinite(timestamp) || now - timestamp > maxAgeHours * 3_600_000 || timestamp > now + 300_000;
   }).map(f => f.file);
