@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-13T15:45:53.162668",
+  "updated_at": "2026-12-13T15:04:45.870184",
   "city": "Balıkesir",
   "slug": "balikesir",
   "title": "TVF Balıkesir Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 77,
+  "total_matches": 78,
   "source": "https://balikesir.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -640,6 +640,28 @@
       },
       {
         "rank": 2,
+        "team": "Balıkesir Büyükşehir Belediyespor Merkez U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 1,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Balıkesir Voleybol Akademi Spor Kulübü U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 1,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 4,
         "team": "Burhaniye Ören Pegasus Spor Kulübü U16",
         "played": 1,
         "won": 0,
@@ -650,7 +672,7 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 5,
         "team": "Ayvalıkgücü Belediye SK U16",
         "played": 0,
         "won": 0,
@@ -661,30 +683,8 @@
         "form": []
       },
       {
-        "rank": 4,
-        "team": "Ayvalıkspor U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "Balıkesir Büyükşehir Belediyespor Merkez U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 6,
-        "team": "Balıkesir Voleybol Akademi Spor Kulübü U16",
+        "team": "Ayvalıkspor U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -4124,11 +4124,16 @@
       "match_no": "2",
       "home_team": "Balıkesir Büyükşehir Belediyespor Merkez U16",
       "away_team": "Balıkesir Voleybol Akademi Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "21-25",
+        "25-23",
+        "25-12",
+        "25-23"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428880",
@@ -4192,11 +4197,45 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "balikesir-20261217-078",
+      "city": "Balıkesir",
+      "date": "2026-12-17",
+      "time": "19:00",
+      "hall": "Gönen Fahri Dilmaç Ss.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "4",
+      "home_team": "Gönen Karşıyakaspor U16",
+      "away_team": "Balıkesir Büyükşehir Belediyespor Merkez U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-13T12:45:53.176885+00:00",
-  "last_success_at": "2026-12-13T12:45:53.176885+00:00",
-  "content_changed_at": "2026-12-13T12:45:53.176885+00:00",
+  "last_attempt_at": "2026-12-13T15:04:45.908233+00:00",
+  "last_success_at": "2026-12-13T15:04:45.908233+00:00",
+  "content_changed_at": "2026-12-13T15:04:45.908233+00:00",
   "volleybox_synced_matches": 77,
-  "volleybox_sync_updated_at": "2026-12-13T15:58:13.239949"
+  "volleybox_sync_updated_at": "2026-12-13T15:05:45.464927"
 }

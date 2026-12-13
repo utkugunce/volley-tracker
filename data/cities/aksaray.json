@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T15:46:29.890647",
+  "updated_at": "2026-12-13T15:05:24.645584",
   "city": "Aksaray",
   "slug": "aksaray",
   "title": "TVF Aksaray Genç & Yıldız Kızlar Süper Lig",
@@ -32,34 +32,34 @@
       {
         "rank": 1,
         "team": "Kuzeyboru Maxipipe Spor Kulübü U18",
-        "played": 12,
-        "won": 12,
-        "lost": 0,
-        "points": 36,
-        "sets_won": 36,
-        "sets_lost": 0,
+        "played": 14,
+        "won": 13,
+        "lost": 1,
+        "points": 39,
+        "sets_won": 39,
+        "sets_lost": 3,
         "form": []
       },
       {
         "rank": 2,
         "team": "MBA Aksaray Anka Spor Kulübü U18",
-        "played": 13,
-        "won": 11,
+        "played": 14,
+        "won": 12,
         "lost": 2,
-        "points": 33,
-        "sets_won": 33,
+        "points": 36,
+        "sets_won": 36,
         "sets_lost": 6,
         "form": []
       },
       {
         "rank": 3,
         "team": "Aksaray Yıldız Spor Kulübü U18",
-        "played": 13,
+        "played": 14,
         "won": 9,
-        "lost": 4,
+        "lost": 5,
         "points": 27,
         "sets_won": 28,
-        "sets_lost": 13,
+        "sets_lost": 16,
         "form": []
       },
       {
@@ -76,11 +76,11 @@
       {
         "rank": 5,
         "team": "MBA Aksaray Anka Spor Kulübü - C U18",
-        "played": 13,
-        "won": 6,
+        "played": 14,
+        "won": 7,
         "lost": 7,
-        "points": 18,
-        "sets_won": 19,
+        "points": 21,
+        "sets_won": 22,
         "sets_lost": 21,
         "form": []
       },
@@ -98,12 +98,12 @@
       {
         "rank": 7,
         "team": "Kuzeyboru U18",
-        "played": 12,
+        "played": 13,
         "won": 1,
-        "lost": 11,
-        "points": 4,
+        "lost": 12,
+        "points": 1,
         "sets_won": 5,
-        "sets_lost": 33,
+        "sets_lost": 36,
         "form": []
       },
       {
@@ -115,140 +115,6 @@
         "points": 0,
         "sets_won": 3,
         "sets_lost": 39,
-        "form": []
-      }
-    ],
-    "Yıldız Kızlar Süper Lig - Grup": [
-      {
-        "rank": 1,
-        "team": "23 Nisan Akademi Spor Kulübü",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 2,
-        "team": "Aksaray Anka Spor Kulübü (A)",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Aksaray Anka Spor Kulübü (B)",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "Aksaray Anka Spor Kulübü (C)",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "Aksaray Anka Spor Kulübü (D)",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 6,
-        "team": "Aksaray Eğitim Futbol Spor Kulübü",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 7,
-        "team": "Eskil Tuzgölü Spor Kulübü",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 8,
-        "team": "Hg Spor Kulübü",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 9,
-        "team": "Kuzeyboru Maxipipe Spor Kulübü",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 10,
-        "team": "Kuzeyboru Spor Kulübü",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 11,
-        "team": "Lotus Voleybol Spor Kulübü",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 12,
-        "team": "Yıldız Spor Kulübü",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
         "form": []
       }
     ]
@@ -2621,11 +2487,15 @@
       "match_no": "53",
       "home_team": "Aksaray Yıldız Spor Kulübü U18",
       "away_team": "MBA Aksaray Anka Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "17-25",
+        "14-25",
+        "17-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428194",
@@ -2662,11 +2532,16 @@
       "match_no": "54",
       "home_team": "MBA Aksaray Anka Spor Kulübü - C U18",
       "away_team": "Kuzeyboru Maxipipe Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-0",
+        "25-0",
+        "25-0"
+      ],
+      "status": "finished",
+      "forfeit": true,
       "volleybox": {
         "synced": true,
         "match_id": "428193",
@@ -2703,11 +2578,16 @@
       "match_no": "55",
       "home_team": "Kuzeyboru U18",
       "away_team": "Kuzeyboru Maxipipe Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "0-25",
+        "0-25",
+        "0-25"
+      ],
+      "status": "finished",
+      "forfeit": true,
       "volleybox": {
         "synced": true,
         "match_id": "428192",
@@ -2732,9 +2612,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-13T12:46:29.901880+00:00",
-  "last_success_at": "2026-12-13T12:46:29.901880+00:00",
-  "content_changed_at": "2026-12-13T12:46:29.901880+00:00",
+  "last_attempt_at": "2026-12-13T15:05:24.647480+00:00",
+  "last_success_at": "2026-12-13T15:05:24.647480+00:00",
+  "content_changed_at": "2026-12-13T15:05:24.647480+00:00",
   "volleybox_synced_matches": 55,
-  "volleybox_sync_updated_at": "2026-12-13T15:57:51.071327"
+  "volleybox_sync_updated_at": "2026-12-13T15:05:45.386436"
 }

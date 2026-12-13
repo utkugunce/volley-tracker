@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-13T15:46:39.761239+03:00",
+  "updated_at": "2026-12-13T15:05:37.365258+00:00",
   "total_cities": 81,
   "active_cities": 46,
-  "total_matches": 2976,
+  "total_matches": 2977,
   "cities": [
     {
       "ilid": "1",
@@ -99,8 +99,8 @@
       "name": "Balıkesir",
       "slug": "balikesir",
       "url": "https://balikesir.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (77 Maç Mevcut)",
-      "matches_count": 77,
+      "status": "Aktif (78 Maç Mevcut)",
+      "matches_count": 78,
       "standings_count": 11,
       "data_file": "data/cities/balikesir.json"
     },
@@ -681,7 +681,7 @@
       "url": "https://aksaray.voleyboliltemsilciligi.com/PuanDurumu",
       "status": "Aktif (55 Maç Mevcut)",
       "matches_count": 55,
-      "standings_count": 2,
+      "standings_count": 1,
       "data_file": "data/cities/aksaray.json"
     },
     {
