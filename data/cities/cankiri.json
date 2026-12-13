@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:56:11.854595",
+  "updated_at": "2026-12-13T15:45:54.406048",
   "city": "Çankırı",
   "slug": "cankiri",
   "title": "TVF Çankırı Genç & Yıldız Kızlar Süper Lig",
@@ -30,45 +30,45 @@
       {
         "rank": 1,
         "team": "Çankırı Zirve Spor Kulübü U16",
-        "played": 2,
-        "won": 2,
+        "played": 3,
+        "won": 3,
         "lost": 0,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 0,
+        "points": 8,
+        "sets_won": 9,
+        "sets_lost": 2,
         "form": []
       },
       {
         "rank": 2,
         "team": "Çankırı Demirspor U16",
-        "played": 2,
+        "played": 3,
         "won": 2,
-        "lost": 0,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 0,
+        "lost": 1,
+        "points": 7,
+        "sets_won": 8,
+        "sets_lost": 3,
         "form": []
       },
       {
         "rank": 3,
         "team": "Çankırı Demirspor - B U16",
-        "played": 2,
-        "won": 0,
+        "played": 3,
+        "won": 1,
         "lost": 2,
-        "points": 0,
-        "sets_won": 0,
+        "points": 3,
+        "sets_won": 3,
         "sets_lost": 6,
         "form": []
       },
       {
         "rank": 4,
         "team": "Çankırı Zirve Spor Kulübü - B U16",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       }
     ]
@@ -267,11 +267,15 @@
       "match_no": "5",
       "home_team": "Çankırı Zirve Spor Kulübü - B U16",
       "away_team": "Çankırı Demirspor - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "26-28",
+        "14-25",
+        "14-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428167",
@@ -308,11 +312,17 @@
       "match_no": "6",
       "home_team": "Çankırı Zirve Spor Kulübü U16",
       "away_team": "Çankırı Demirspor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "11-25",
+        "25-22",
+        "22-25",
+        "25-12",
+        "15-10"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428166",
@@ -337,9 +347,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T11:56:11.855281+00:00",
-  "last_success_at": "2026-12-12T11:56:11.855281+00:00",
-  "content_changed_at": "2026-12-12T11:56:11.855281+00:00",
+  "last_attempt_at": "2026-12-13T12:45:54.416852+00:00",
+  "last_success_at": "2026-12-13T12:45:54.416852+00:00",
+  "content_changed_at": "2026-12-13T12:45:54.416852+00:00",
   "volleybox_synced_matches": 6,
-  "volleybox_sync_updated_at": "2026-12-12T14:57:19.786355"
+  "volleybox_sync_updated_at": "2026-12-13T15:58:20.912376"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:23:53.633518",
+  "updated_at": "2026-12-13T15:46:18.412558",
   "city": "Niğde",
   "slug": "nigde",
   "title": "TVF Niğde Genç & Yıldız Kızlar Süper Lig",
@@ -29,6 +29,28 @@
     "Yıldız Kızlar Süper Lig - Mahalli Lig Yıldız Kızlar": [
       {
         "rank": 1,
+        "team": "Nahita Spor Kulübü U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Niğde Sev Voleybol Kulübü U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Bor Belediyespor U16",
         "played": 0,
         "won": 0,
@@ -39,30 +61,8 @@
         "form": []
       },
       {
-        "rank": 2,
-        "team": "Nahita Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Niğde Gençlik Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 4,
-        "team": "Niğde Sev Voleybol Kulübü U16",
+        "team": "Niğde Gençlik Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -98,11 +98,15 @@
       "match_no": "1",
       "home_team": "Nahita Spor Kulübü U16",
       "away_team": "Niğde Sev Voleybol Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-17",
+        "25-21",
+        "25-22"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428894",
@@ -332,9 +336,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T11:23:53.634572+00:00",
-  "last_success_at": "2026-12-12T11:23:53.634572+00:00",
-  "content_changed_at": "2026-12-12T11:23:53.634572+00:00",
+  "last_attempt_at": "2026-12-13T12:46:18.487612+00:00",
+  "last_success_at": "2026-12-13T12:46:18.487612+00:00",
+  "content_changed_at": "2026-12-13T12:46:18.487612+00:00",
   "volleybox_synced_matches": 6,
-  "volleybox_sync_updated_at": "2026-12-12T14:31:45.966718"
+  "volleybox_sync_updated_at": "2026-12-13T15:59:22.704555"
 }

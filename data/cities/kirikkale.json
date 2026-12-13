@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:39:59.409695",
+  "updated_at": "2026-12-13T15:46:36.056852",
   "city": "Kırıkkale",
   "slug": "kirikkale",
   "title": "TVF Kırıkkale Genç & Yıldız Kızlar Süper Lig",
@@ -986,7 +986,7 @@
       "id": "kirikkale-20261212-018",
       "city": "Kırıkkale",
       "date": "2026-12-12",
-      "time": "14:00",
+      "time": "16:00",
       "hall": "Yeni Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -1012,14 +1012,14 @@
         "vb_time": "14:00",
         "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-12",
           "vb_time": "14:00",
           "vb_hall": "Kütahya Yeni Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 16:00 / VB: 14:00)"
         }
       }
     },
@@ -1188,9 +1188,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T09:39:59.419900+00:00",
-  "last_success_at": "2026-12-12T09:39:59.419900+00:00",
-  "content_changed_at": "2026-12-12T09:39:59.419900+00:00",
+  "last_attempt_at": "2026-12-13T12:46:36.065896+00:00",
+  "last_success_at": "2026-12-13T12:46:36.065896+00:00",
+  "content_changed_at": "2026-12-13T12:46:36.065896+00:00",
   "volleybox_synced_matches": 22,
-  "volleybox_sync_updated_at": "2026-12-12T12:52:19.228798"
+  "volleybox_sync_updated_at": "2026-12-13T15:58:58.646050"
 }

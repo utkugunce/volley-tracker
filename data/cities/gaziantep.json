@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:56:14.055517",
+  "updated_at": "2026-12-13T15:46:00.953606",
   "city": "Gaziantep",
   "slug": "gaziantep",
   "title": "TVF Gaziantep Genç & Yıldız Kızlar Süper Lig",
@@ -133,34 +133,34 @@
       {
         "rank": 2,
         "team": "Merinos SK U16",
-        "played": 3,
-        "won": 3,
+        "played": 4,
+        "won": 4,
         "lost": 0,
-        "points": 9,
-        "sets_won": 9,
+        "points": 12,
+        "sets_won": 12,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 3,
-        "team": "Anadolugücü Spor Kulübü U16",
-        "played": 4,
-        "won": 3,
+        "team": "Zeugma Spor Kulübü - B U16",
+        "played": 5,
+        "won": 4,
         "lost": 1,
-        "points": 9,
-        "sets_won": 10,
+        "points": 12,
+        "sets_won": 12,
         "sets_lost": 4,
         "form": []
       },
       {
         "rank": 4,
-        "team": "Zeugma Spor Kulübü - B U16",
-        "played": 4,
+        "team": "Anadolugücü Spor Kulübü U16",
+        "played": 5,
         "won": 3,
-        "lost": 1,
+        "lost": 2,
         "points": 9,
-        "sets_won": 9,
-        "sets_lost": 4,
+        "sets_won": 10,
+        "sets_lost": 7,
         "form": []
       },
       {
@@ -210,12 +210,12 @@
       {
         "rank": 9,
         "team": "Merinos SK - B U16",
-        "played": 4,
+        "played": 5,
         "won": 0,
-        "lost": 4,
+        "lost": 5,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 12,
+        "sets_lost": 15,
         "form": []
       }
     ]
@@ -2259,11 +2259,15 @@
       "match_no": "22",
       "home_team": "Merinos SK U16",
       "away_team": "Anadolugücü Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "26-24",
+        "25-16",
+        "25-11"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426855",
@@ -2300,11 +2304,15 @@
       "match_no": "23",
       "home_team": "Zeugma Spor Kulübü - B U16",
       "away_team": "Merinos SK - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-16",
+        "26-24",
+        "25-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426856",
@@ -2493,9 +2501,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T11:56:14.057515+00:00",
-  "last_success_at": "2026-12-12T11:56:14.057515+00:00",
-  "content_changed_at": "2026-12-12T11:56:14.057515+00:00",
+  "last_attempt_at": "2026-12-13T12:46:00.993623+00:00",
+  "last_success_at": "2026-12-13T12:46:00.993623+00:00",
+  "content_changed_at": "2026-12-13T12:46:00.993623+00:00",
   "volleybox_synced_matches": 51,
-  "volleybox_sync_updated_at": "2026-12-12T14:57:25.862932"
+  "volleybox_sync_updated_at": "2026-12-13T15:58:27.920800"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:23:38.721043",
+  "updated_at": "2026-12-13T15:46:08.293262",
   "city": "Kayseri",
   "slug": "kayseri",
   "title": "TVF Kayseri Genç & Yıldız Kızlar Süper Lig",
@@ -388,23 +388,23 @@
       {
         "rank": 1,
         "team": "KVK Voleybol Kulübü U16",
-        "played": 2,
-        "won": 2,
+        "played": 3,
+        "won": 3,
         "lost": 0,
-        "points": 6,
-        "sets_won": 6,
+        "points": 9,
+        "sets_won": 9,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
         "team": "Kayseri Atletik Spor Kulübü U16",
-        "played": 2,
+        "played": 3,
         "won": 2,
-        "lost": 0,
+        "lost": 1,
         "points": 6,
         "sets_won": 6,
-        "sets_lost": 1,
+        "sets_lost": 4,
         "form": []
       },
       {
@@ -444,7 +444,7 @@
       },
       {
         "rank": 2,
-        "team": "İzzet Öksüzkaya Orta Okulu Gençlik ve Spor Kulübü U16",
+        "team": "KVK Voleybol Kulübü - B U16",
         "played": 2,
         "won": 1,
         "lost": 1,
@@ -455,24 +455,24 @@
       },
       {
         "rank": 3,
-        "team": "KVK Voleybol Kulübü - B U16",
-        "played": 1,
-        "won": 0,
+        "team": "İzzet Öksüzkaya Orta Okulu Gençlik ve Spor Kulübü U16",
+        "played": 2,
+        "won": 1,
         "lost": 1,
-        "points": 0,
-        "sets_won": 1,
+        "points": 3,
+        "sets_won": 4,
         "sets_lost": 3,
         "form": []
       },
       {
         "rank": 4,
         "team": "Tomarza Belediye Spor Kulübü U16",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       }
     ]
@@ -3435,11 +3435,15 @@
       "match_no": "6",
       "home_team": "Kayseri Atletik Spor Kulübü U16",
       "away_team": "KVK Voleybol Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "17-25",
+        "13-25",
+        "17-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420020",
@@ -3658,11 +3662,15 @@
       "match_no": "5",
       "home_team": "Tomarza Belediye Spor Kulübü U16",
       "away_team": "KVK Voleybol Kulübü - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "14-25",
+        "11-25",
+        "19-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420025",
@@ -3728,9 +3736,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T11:23:38.725739+00:00",
-  "last_success_at": "2026-12-12T11:23:38.725739+00:00",
-  "content_changed_at": "2026-12-12T11:23:38.725739+00:00",
+  "last_attempt_at": "2026-12-13T12:46:08.363036+00:00",
+  "last_success_at": "2026-12-13T12:46:08.363036+00:00",
+  "content_changed_at": "2026-12-13T12:46:08.363036+00:00",
   "volleybox_synced_matches": 72,
-  "volleybox_sync_updated_at": "2026-12-12T14:30:36.272804"
+  "volleybox_sync_updated_at": "2026-12-13T15:58:58.562124"
 }

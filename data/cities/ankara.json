@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:22:50.543618",
+  "updated_at": "2026-12-13T15:45:57.071587",
   "city": "Ankara",
   "slug": "ankara",
   "title": "TVF Ankara Genç & Yıldız Kızlar Süper Lig",
@@ -6440,9 +6440,9 @@
       }
     },
     {
-      "id": "ankara-20270101-103",
+      "id": "ankara-20270102-103",
       "city": "Ankara",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "time": "10:00",
       "hall": "Batıkent S.S.",
       "category": "Genç Kızlar 1. Ligi",
@@ -6469,14 +6469,14 @@
         "vb_time": "10:00",
         "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
+          "has_diff": true,
+          "date_diff": true,
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-01",
           "vb_time": "10:00",
           "vb_hall": "Batıkent Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2027-01-02 / VB: 2027-01-01)"
         }
       }
     },
@@ -13252,9 +13252,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T11:22:50.559498+00:00",
-  "last_success_at": "2026-12-12T11:22:50.559498+00:00",
-  "content_changed_at": "2026-12-12T11:22:50.559498+00:00",
+  "last_attempt_at": "2026-12-13T12:45:57.151943+00:00",
+  "last_success_at": "2026-12-13T12:45:57.151943+00:00",
+  "content_changed_at": "2026-12-13T12:45:57.151943+00:00",
   "volleybox_synced_matches": 255,
-  "volleybox_sync_updated_at": "2026-12-12T14:25:53.082901"
+  "volleybox_sync_updated_at": "2026-12-13T15:58:05.889897"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:56:06.140925",
+  "updated_at": "2026-12-13T15:45:59.502247",
   "city": "Bursa",
   "slug": "bursa",
   "title": "TVF Bursa Genç & Yıldız Kızlar Süper Lig",
@@ -923,7 +923,7 @@
     "Yıldız Kızlar Süper Lig - Klasman A Grubu": [
       {
         "rank": 1,
-        "team": "MG Spor Kulübü U16",
+        "team": "Bursa Fethiye 1973 Spor Kulübü - B U16",
         "played": 1,
         "won": 1,
         "lost": 0,
@@ -934,6 +934,17 @@
       },
       {
         "rank": 2,
+        "team": "MG Spor Kulübü U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 2,
+        "sets_won": 2,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Bursa Genç Saray Spor Kulübü U16",
         "played": 1,
         "won": 0,
@@ -944,7 +955,18 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 4,
+        "team": "Metin Küçükkenar Fırtına16 Spor Kulübü U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 1,
+        "sets_won": 0,
+        "sets_lost": 2,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Akademi16 Spor Kulübü U16",
         "played": 0,
         "won": 0,
@@ -955,30 +977,8 @@
         "form": []
       },
       {
-        "rank": 4,
-        "team": "Bursa Ayyıldız Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "Bursa Fethiye 1973 Spor Kulübü - B U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 6,
-        "team": "Metin Küçükkenar Fırtına16 Spor Kulübü U16",
+        "team": "Bursa Ayyıldız Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -6452,11 +6452,14 @@
       "match_no": "2",
       "home_team": "Bursa Fethiye 1973 Spor Kulübü - B U16",
       "away_team": "Metin Küçükkenar Fırtına16 Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "2 - 0",
+      "home_score": 2,
+      "away_score": 0,
+      "set_scores": [
+        "25-13",
+        "25-8"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428190",
@@ -6686,9 +6689,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T11:56:06.146090+00:00",
-  "last_success_at": "2026-12-12T11:56:06.146090+00:00",
-  "content_changed_at": "2026-12-12T11:56:06.146090+00:00",
+  "last_attempt_at": "2026-12-13T12:45:59.522891+00:00",
+  "last_success_at": "2026-12-13T12:45:59.522891+00:00",
+  "content_changed_at": "2026-12-13T12:45:59.522891+00:00",
   "volleybox_synced_matches": 124,
-  "volleybox_sync_updated_at": "2026-12-12T14:57:14.320418"
+  "volleybox_sync_updated_at": "2026-12-13T15:58:18.244540"
 }

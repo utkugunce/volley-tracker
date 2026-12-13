@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12T12:39:31.481459",
+  "updated_at": "2026-12-13T15:46:12.062794",
   "city": "Kırklareli",
   "slug": "kirklareli",
   "title": "TVF Kırklareli Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 59,
+  "total_matches": 60,
   "source": "https://kirklareli.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -33,24 +33,24 @@
     "Genç Kızlar Süper Lig - Tek Grup": [
       {
         "rank": 1,
-        "team": "Lüleburgaz Akademi Spor U18",
-        "played": 4,
-        "won": 4,
+        "team": "Kırklareli Gençlik Spor Kulübü U18",
+        "played": 5,
+        "won": 5,
         "lost": 0,
-        "points": 12,
-        "sets_won": 12,
+        "points": 15,
+        "sets_won": 15,
         "sets_lost": 1,
         "form": []
       },
       {
         "rank": 2,
-        "team": "Kırklareli Gençlik Spor Kulübü U18",
-        "played": 3,
-        "won": 3,
-        "lost": 0,
-        "points": 9,
-        "sets_won": 9,
-        "sets_lost": 1,
+        "team": "Lüleburgaz Akademi Spor U18",
+        "played": 5,
+        "won": 4,
+        "lost": 1,
+        "points": 12,
+        "sets_won": 12,
+        "sets_lost": 4,
         "form": []
       },
       {
@@ -78,12 +78,12 @@
       {
         "rank": 5,
         "team": "Lüleburgaz Akademi Spor - C U18",
-        "played": 4,
+        "played": 5,
         "won": 1,
-        "lost": 3,
+        "lost": 4,
         "points": 3,
         "sets_won": 3,
-        "sets_lost": 9,
+        "sets_lost": 12,
         "form": []
       },
       {
@@ -800,7 +800,46 @@
       }
     },
     {
-      "id": "kirklareli-20261213-014",
+      "id": "kirklareli-20261212-014",
+      "city": "Kırklareli",
+      "date": "2026-12-12",
+      "time": "10:00",
+      "hall": "Kırklareli Atatürk Ss",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Tek Grup",
+      "match_no": "14",
+      "home_team": "Kırklareli Gençlik Spor Kulübü U18",
+      "away_team": "Lüleburgaz Akademi Spor - C U18",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-0",
+        "25-0",
+        "25-0"
+      ],
+      "status": "finished",
+      "forfeit": true,
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "kirklareli-20261213-015",
       "city": "Kırklareli",
       "date": "2026-12-13",
       "time": "14:00",
@@ -809,14 +848,18 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "Tek Grup",
-      "match_no": "14",
+      "match_no": "15",
       "home_team": "Kırklareli Gençlik Spor Kulübü U18",
       "away_team": "Lüleburgaz Akademi Spor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-14",
+        "25-14",
+        "28-26"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429109",
@@ -841,7 +884,7 @@
       }
     },
     {
-      "id": "kirklareli-20270202-015",
+      "id": "kirklareli-20270202-016",
       "city": "Kırklareli",
       "date": "2027-02-02",
       "time": "18:30",
@@ -882,7 +925,7 @@
       }
     },
     {
-      "id": "kirklareli-20270203-016",
+      "id": "kirklareli-20270203-017",
       "city": "Kırklareli",
       "date": "2027-02-03",
       "time": "18:30",
@@ -923,7 +966,7 @@
       }
     },
     {
-      "id": "kirklareli-20270203-017",
+      "id": "kirklareli-20270203-018",
       "city": "Kırklareli",
       "date": "2027-02-03",
       "time": "20:00",
@@ -964,7 +1007,7 @@
       }
     },
     {
-      "id": "kirklareli-20270204-018",
+      "id": "kirklareli-20270204-019",
       "city": "Kırklareli",
       "date": "2027-02-04",
       "time": "18:30",
@@ -1005,7 +1048,7 @@
       }
     },
     {
-      "id": "kirklareli-20270205-019",
+      "id": "kirklareli-20270205-020",
       "city": "Kırklareli",
       "date": "2027-02-05",
       "time": "18:30",
@@ -1046,7 +1089,7 @@
       }
     },
     {
-      "id": "kirklareli-20270206-020",
+      "id": "kirklareli-20270206-021",
       "city": "Kırklareli",
       "date": "2027-02-06",
       "time": "16:00",
@@ -1087,7 +1130,7 @@
       }
     },
     {
-      "id": "kirklareli-20270206-021",
+      "id": "kirklareli-20270206-022",
       "city": "Kırklareli",
       "date": "2027-02-06",
       "time": "18:00",
@@ -1128,7 +1171,7 @@
       }
     },
     {
-      "id": "kirklareli-20270208-022",
+      "id": "kirklareli-20270208-023",
       "city": "Kırklareli",
       "date": "2027-02-08",
       "time": "19:30",
@@ -1169,7 +1212,7 @@
       }
     },
     {
-      "id": "kirklareli-20270209-023",
+      "id": "kirklareli-20270209-024",
       "city": "Kırklareli",
       "date": "2027-02-09",
       "time": "19:30",
@@ -1210,7 +1253,7 @@
       }
     },
     {
-      "id": "kirklareli-20270210-024",
+      "id": "kirklareli-20270210-025",
       "city": "Kırklareli",
       "date": "2027-02-10",
       "time": "19:30",
@@ -1251,7 +1294,7 @@
       }
     },
     {
-      "id": "kirklareli-20270211-025",
+      "id": "kirklareli-20270211-026",
       "city": "Kırklareli",
       "date": "2027-02-11",
       "time": "19:30",
@@ -1292,7 +1335,7 @@
       }
     },
     {
-      "id": "kirklareli-20270212-026",
+      "id": "kirklareli-20270212-027",
       "city": "Kırklareli",
       "date": "2027-02-12",
       "time": "19:30",
@@ -1333,7 +1376,7 @@
       }
     },
     {
-      "id": "kirklareli-20270213-027",
+      "id": "kirklareli-20270213-028",
       "city": "Kırklareli",
       "date": "2027-02-13",
       "time": "14:00",
@@ -1374,7 +1417,7 @@
       }
     },
     {
-      "id": "kirklareli-20270213-028",
+      "id": "kirklareli-20270213-029",
       "city": "Kırklareli",
       "date": "2027-02-13",
       "time": "16:00",
@@ -1415,7 +1458,7 @@
       }
     },
     {
-      "id": "kirklareli-20270213-029",
+      "id": "kirklareli-20270213-030",
       "city": "Kırklareli",
       "date": "2027-02-13",
       "time": "19:30",
@@ -1456,7 +1499,7 @@
       }
     },
     {
-      "id": "kirklareli-20270215-030",
+      "id": "kirklareli-20270215-031",
       "city": "Kırklareli",
       "date": "2027-02-15",
       "time": "19:30",
@@ -1497,7 +1540,7 @@
       }
     },
     {
-      "id": "kirklareli-20270217-031",
+      "id": "kirklareli-20270217-032",
       "city": "Kırklareli",
       "date": "2027-02-17",
       "time": "19:30",
@@ -1538,7 +1581,7 @@
       }
     },
     {
-      "id": "kirklareli-20270218-032",
+      "id": "kirklareli-20270218-033",
       "city": "Kırklareli",
       "date": "2027-02-18",
       "time": "19:30",
@@ -1579,7 +1622,7 @@
       }
     },
     {
-      "id": "kirklareli-20270219-033",
+      "id": "kirklareli-20270219-034",
       "city": "Kırklareli",
       "date": "2027-02-19",
       "time": "19:30",
@@ -1620,7 +1663,7 @@
       }
     },
     {
-      "id": "kirklareli-20270220-034",
+      "id": "kirklareli-20270220-035",
       "city": "Kırklareli",
       "date": "2027-02-20",
       "time": "14:00",
@@ -1661,7 +1704,7 @@
       }
     },
     {
-      "id": "kirklareli-20270224-035",
+      "id": "kirklareli-20270224-036",
       "city": "Kırklareli",
       "date": "2027-02-24",
       "time": "19:30",
@@ -1702,7 +1745,7 @@
       }
     },
     {
-      "id": "kirklareli-20270225-036",
+      "id": "kirklareli-20270225-037",
       "city": "Kırklareli",
       "date": "2027-02-25",
       "time": "19:30",
@@ -1743,7 +1786,7 @@
       }
     },
     {
-      "id": "kirklareli-20270226-037",
+      "id": "kirklareli-20270226-038",
       "city": "Kırklareli",
       "date": "2027-02-26",
       "time": "19:30",
@@ -1784,7 +1827,7 @@
       }
     },
     {
-      "id": "kirklareli-20270227-038",
+      "id": "kirklareli-20270227-039",
       "city": "Kırklareli",
       "date": "2027-02-27",
       "time": "13:00",
@@ -1825,7 +1868,7 @@
       }
     },
     {
-      "id": "kirklareli-20270227-039",
+      "id": "kirklareli-20270227-040",
       "city": "Kırklareli",
       "date": "2027-02-27",
       "time": "14:30",
@@ -1866,7 +1909,7 @@
       }
     },
     {
-      "id": "kirklareli-20270302-040",
+      "id": "kirklareli-20270302-041",
       "city": "Kırklareli",
       "date": "2027-03-02",
       "time": "19:30",
@@ -1907,7 +1950,7 @@
       }
     },
     {
-      "id": "kirklareli-20270303-041",
+      "id": "kirklareli-20270303-042",
       "city": "Kırklareli",
       "date": "2027-03-03",
       "time": "19:30",
@@ -1948,7 +1991,7 @@
       }
     },
     {
-      "id": "kirklareli-20270304-042",
+      "id": "kirklareli-20270304-043",
       "city": "Kırklareli",
       "date": "2027-03-04",
       "time": "19:30",
@@ -1989,7 +2032,7 @@
       }
     },
     {
-      "id": "kirklareli-20270305-043",
+      "id": "kirklareli-20270305-044",
       "city": "Kırklareli",
       "date": "2027-03-05",
       "time": "19:30",
@@ -2030,7 +2073,7 @@
       }
     },
     {
-      "id": "kirklareli-20270305-044",
+      "id": "kirklareli-20270305-045",
       "city": "Kırklareli",
       "date": "2027-03-05",
       "time": "19:30",
@@ -2071,7 +2114,7 @@
       }
     },
     {
-      "id": "kirklareli-20270315-045",
+      "id": "kirklareli-20270315-046",
       "city": "Kırklareli",
       "date": "2027-03-15",
       "time": "18:30",
@@ -2112,7 +2155,7 @@
       }
     },
     {
-      "id": "kirklareli-20270316-046",
+      "id": "kirklareli-20270316-047",
       "city": "Kırklareli",
       "date": "2027-03-16",
       "time": "18:30",
@@ -2153,7 +2196,7 @@
       }
     },
     {
-      "id": "kirklareli-20270318-047",
+      "id": "kirklareli-20270318-048",
       "city": "Kırklareli",
       "date": "2027-03-18",
       "time": "18:30",
@@ -2194,7 +2237,7 @@
       }
     },
     {
-      "id": "kirklareli-20270320-048",
+      "id": "kirklareli-20270320-049",
       "city": "Kırklareli",
       "date": "2027-03-20",
       "time": "13:00",
@@ -2235,7 +2278,7 @@
       }
     },
     {
-      "id": "kirklareli-20270320-049",
+      "id": "kirklareli-20270320-050",
       "city": "Kırklareli",
       "date": "2027-03-20",
       "time": "14:30",
@@ -2276,7 +2319,7 @@
       }
     },
     {
-      "id": "kirklareli-20270322-050",
+      "id": "kirklareli-20270322-051",
       "city": "Kırklareli",
       "date": "2027-03-22",
       "time": "19:00",
@@ -2317,7 +2360,7 @@
       }
     },
     {
-      "id": "kirklareli-20270323-051",
+      "id": "kirklareli-20270323-052",
       "city": "Kırklareli",
       "date": "2027-03-23",
       "time": "18:30",
@@ -2358,7 +2401,7 @@
       }
     },
     {
-      "id": "kirklareli-20270324-052",
+      "id": "kirklareli-20270324-053",
       "city": "Kırklareli",
       "date": "2027-03-24",
       "time": "19:00",
@@ -2399,7 +2442,7 @@
       }
     },
     {
-      "id": "kirklareli-20270325-053",
+      "id": "kirklareli-20270325-054",
       "city": "Kırklareli",
       "date": "2027-03-25",
       "time": "19:30",
@@ -2440,7 +2483,7 @@
       }
     },
     {
-      "id": "kirklareli-20270326-054",
+      "id": "kirklareli-20270326-055",
       "city": "Kırklareli",
       "date": "2027-03-26",
       "time": "19:00",
@@ -2481,7 +2524,7 @@
       }
     },
     {
-      "id": "kirklareli-20270327-055",
+      "id": "kirklareli-20270327-056",
       "city": "Kırklareli",
       "date": "2027-03-27",
       "time": "13:00",
@@ -2522,7 +2565,7 @@
       }
     },
     {
-      "id": "kirklareli-20270327-056",
+      "id": "kirklareli-20270327-057",
       "city": "Kırklareli",
       "date": "2027-03-27",
       "time": "14:30",
@@ -2563,7 +2606,7 @@
       }
     },
     {
-      "id": "kirklareli-20270329-057",
+      "id": "kirklareli-20270329-058",
       "city": "Kırklareli",
       "date": "2027-03-29",
       "time": "19:00",
@@ -2604,7 +2647,7 @@
       }
     },
     {
-      "id": "kirklareli-20270330-058",
+      "id": "kirklareli-20270330-059",
       "city": "Kırklareli",
       "date": "2027-03-30",
       "time": "18:00",
@@ -2645,7 +2688,7 @@
       }
     },
     {
-      "id": "kirklareli-20270331-059",
+      "id": "kirklareli-20270331-060",
       "city": "Kırklareli",
       "date": "2027-03-31",
       "time": "19:00",
@@ -2686,9 +2729,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-12T09:39:31.496702+00:00",
-  "last_success_at": "2026-12-12T09:39:31.496702+00:00",
-  "content_changed_at": "2026-12-12T09:39:31.496702+00:00",
+  "last_attempt_at": "2026-12-13T12:46:12.078822+00:00",
+  "last_success_at": "2026-12-13T12:46:12.078822+00:00",
+  "content_changed_at": "2026-12-13T12:46:12.078822+00:00",
   "volleybox_synced_matches": 59,
-  "volleybox_sync_updated_at": "2026-12-12T12:52:20.367094"
+  "volleybox_sync_updated_at": "2026-12-13T15:58:59.819830"
 }
