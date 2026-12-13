@@ -68,7 +68,7 @@ if (!authenticatedUser || authenticatedUser.role !== "admin") {
   ```bash
   python scripts/generate_city_slugs.py --check   # bayatsa exit 1
   ```
-- Gizli iller (`src/utils/hiddenCities.ts`) allowlist'e bilinçli olarak alınmaz → `/nigde`, `/usak`, `/kirikkale` 404 döner. İki liste arasındaki senkronu `src/utils/__tests__/citySlugs.test.ts` korur.
+- Gizli iller (`src/utils/hiddenCities.ts`) allowlist'e bilinçli olarak alınmaz ve 404 döner. Niğde, Uşak ve Kırıkkale resmi kulüp ligleriyle yayındadır. İki liste arasındaki senkronu `src/utils/__tests__/citySlugs.test.ts` korur.
 - Kökünde yalnızca `[slug]/` bulunan dizinler (`takim`, `lig`, `api`, `auth`) statik rota **sayılmaz**; `/takim` gibi adresler şehir slug'ı gibi doğrulanır ve 404 alır.
 
 ## 🏷️ KURAL: `<title>` içinde marka eki tek kez

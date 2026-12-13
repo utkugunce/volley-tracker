@@ -44,12 +44,13 @@ function assert(condition, message) {
 }
 
 async function runGroupA() {
-  console.log("--- GRUP A: Gerçek 404 Denetimi (13 Adres) ---");
+  console.log("--- GRUP A: Gerçek 404 Denetimi ---");
+  for (const city of ["nigde", "usak", "kirikkale"]) {
+    const response = await fetch(`${BASE_URL}/${city}`, { redirect: "manual" });
+    assert(response.status === 200, `/${city} HTTP 200 dönmeli`);
+  }
   const notFoundPaths = [
     "/bayburt",
-    "/usak",
-    "/kirikkale",
-    "/nigde",
     "/definitely-not-a-page-xyz",
     "/foobar-invalid-city",
     "/takim",

@@ -92,7 +92,7 @@ export function evaluateCityRoute(pathname: string): CityRouteDecision {
   const [first, second, third] = segments;
   if (isInternalSegment(first)) return PASS;
 
-  // 1) Tek segment: "/istanbul" geçerli, "/nigde" ve "/uydurma" geçersiz.
+  // 1) Tek segment: "/istanbul" geçerli, "/uydurma" geçersiz.
   if (segments.length === 1) {
     if (looksLikeFile(first)) return PASS; // favicon.ico, sw.js, llms.txt ...
     if (STATIC_ROOT_SEGMENTS.has(first)) return PASS; // /admin, /fikstur, /panel ...

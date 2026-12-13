@@ -10,7 +10,7 @@
  * bir il eklenir de bu dosya yeniden üretilmezse test kırılır.
  *
  * Gizli iller (src/utils/hiddenCities.ts) listeye DAHİL DEĞİLDİR; böylece
- * /nigde, /usak, /kirikkale gerçek bir HTTP 404 döner.
+ * gizli il adresleri gerçek bir HTTP 404 döner.
  */
 
 /** data/cities.json'daki 81 ilden gizli olmayanların slug'ları (alfabetik). */
@@ -63,6 +63,7 @@ export const CITY_SLUGS: readonly string[] = [
   "kastamonu",
   "kayseri",
   "kilis",
+  "kirikkale",
   "kirklareli",
   "kirsehir",
   "kocaeli",
@@ -75,6 +76,7 @@ export const CITY_SLUGS: readonly string[] = [
   "mugla",
   "mus",
   "nevsehir",
+  "nigde",
   "ordu",
   "osmaniye",
   "rize",
@@ -89,6 +91,7 @@ export const CITY_SLUGS: readonly string[] = [
   "tokat",
   "trabzon",
   "tunceli",
+  "usak",
   "van",
   "yalova",
   "yozgat",
