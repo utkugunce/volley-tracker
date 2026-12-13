@@ -7,6 +7,9 @@ import { parseStandingKey } from "@/utils/standingsParsing";
 import { trIncludes, trLower } from "@/utils/turkishLocale";
 import { getVolleyboxLeagueMapping, getVolleyboxMapping } from "@/utils/volleybox";
 import type { XlsxCellValue } from "@/utils/xlsxWriter";
+import hallMappingsRaw from "../../data/hall-mappings.json";
+
+const HALL_MAPPINGS: Record<string, string> = hallMappingsRaw;
 
 export type VolleyboxQueueTab =
   | "missing_scores"
@@ -172,7 +175,8 @@ function normalizeHallForComparison(hall: string): string {
 
 export function doHallsMatch(tvfHall: string, vbHall: string): boolean {
   if (!tvfHall || !vbHall) return false;
-  const h1 = normalizeHallForComparison(tvfHall);
+  const mappedTvfHall = HALL_MAPPINGS[tvfHall.trim()] || tvfHall;
+  const h1 = normalizeHallForComparison(mappedTvfHall);
   const h2 = normalizeHallForComparison(vbHall);
   if (!h1 || !h2) return false;
   if (h1 === h2) return true;
