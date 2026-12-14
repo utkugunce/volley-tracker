@@ -453,8 +453,8 @@
         "url": "https://women.volleybox.net/tr/sivas-yurdum-genclik-spor-kulubu-u18-sivas-l-ozel-darespor-u18-c428596",
         "host_name": "Sivas Yurdum Gençlik Spor Kulübü U18",
         "guest_name": "Sivas İl Özel İdarespor U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-10",
         "vb_time": "16:00",
         "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
@@ -498,8 +498,8 @@
         "url": "https://women.volleybox.net/tr/pars-akademi-spor-kulubu-u18-sivas-genclik-spor-kulubu-u18-c428595",
         "host_name": "Pars Akademi Spor Kulübü U18",
         "guest_name": "Sivas Gençlik Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-10",
         "vb_time": "19:30",
         "vb_hall": "Cumhuriyet Üniversitesi Taha Akgül Spor Salonu",
@@ -684,5 +684,5 @@
   "last_success_at": "2026-12-14T08:37:33.574688+00:00",
   "content_changed_at": "2026-12-14T08:37:33.574688+00:00",
   "volleybox_synced_matches": 12,
-  "volleybox_sync_updated_at": "2026-12-14T08:37:59.319350"
+  "volleybox_sync_updated_at": "2026-12-14T16:58:08.260209"
 }

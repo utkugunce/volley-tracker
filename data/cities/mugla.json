@@ -1543,8 +1543,8 @@
         "url": "https://women.volleybox.net/tr/1907-marmaris-voleybol-spor-kulubu-u18-datca-genclik-ve-spor-kulubu-u18-c429118",
         "host_name": "1907 Marmaris Voleybol Spor Kulübü U18",
         "guest_name": "Datça Gençlik Ve Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-13",
         "vb_time": "14:30",
         "vb_hall": "Amiral Orhan Aydın Spor Salonu",
@@ -1584,8 +1584,8 @@
         "url": "https://women.volleybox.net/tr/yesil-marmaris-spor-kulubu-u18-marmaris-belediyesi-gsk-u18-c429114",
         "host_name": "Yeşil Marmaris Spor Kulübü U18",
         "guest_name": "Marmaris Belediyesi GSK U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-13",
         "vb_time": "17:30",
         "vb_hall": "Amiral Orhan Aydın Spor Salonu",
@@ -3532,5 +3532,5 @@
   "last_success_at": "2026-12-14T08:37:21.555476+00:00",
   "content_changed_at": "2026-12-14T08:37:21.555476+00:00",
   "volleybox_synced_matches": 68,
-  "volleybox_sync_updated_at": "2026-12-14T08:37:59.658203"
+  "volleybox_sync_updated_at": "2026-12-14T16:58:02.918429"
 }

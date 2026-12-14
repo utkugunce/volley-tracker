@@ -662,18 +662,25 @@
       "status": "finished",
       "forfeit": true,
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "437659",
+        "url": "https://women.volleybox.net/tr/van-demir-spor-kulubu-u18-altn-parmak-spor-kulubu-u18-c437659",
+        "host_name": "Van Demir Spor Kulübü U18",
+        "guest_name": "Altın Parmak Spor Kulübü U18",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-12-12",
+        "vb_time": "15:00",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-12",
+          "vb_time": "15:00",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2191,6 +2198,6 @@
   "last_attempt_at": "2026-12-14T08:37:38.120858+00:00",
   "last_success_at": "2026-12-14T08:37:38.120858+00:00",
   "content_changed_at": "2026-12-14T08:37:38.120858+00:00",
-  "volleybox_synced_matches": 44,
-  "volleybox_sync_updated_at": "2026-12-14T08:37:59.543716"
+  "volleybox_synced_matches": 45,
+  "volleybox_sync_updated_at": "2026-12-14T16:58:14.434924"
 }
