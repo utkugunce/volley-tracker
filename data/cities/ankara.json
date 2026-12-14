@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-13T15:04:45.917472",
+  "updated_at": "2026-12-14T08:36:53.959458+00:00",
   "city": "Ankara",
   "slug": "ankara",
   "title": "TVF Ankara Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 255,
+  "total_matches": 254,
   "source": "https://ankara.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -411,7 +411,7 @@
         "played": 2,
         "won": 0,
         "lost": 2,
-        "points": 0,
+        "points": -3,
         "sets_won": 0,
         "sets_lost": 6,
         "form": []
@@ -490,7 +490,7 @@
         "played": 1,
         "won": 0,
         "lost": 1,
-        "points": 0,
+        "points": -3,
         "sets_won": 0,
         "sets_lost": 3,
         "form": []
@@ -648,7 +648,7 @@
         "played": 1,
         "won": 0,
         "lost": 1,
-        "points": 0,
+        "points": -3,
         "sets_won": 0,
         "sets_lost": 3,
         "form": []
@@ -1337,7 +1337,7 @@
         "played": 2,
         "won": 0,
         "lost": 2,
-        "points": 0,
+        "points": -3,
         "sets_won": 0,
         "sets_lost": 6,
         "form": []
@@ -1668,7 +1668,7 @@
         "played": 2,
         "won": 0,
         "lost": 2,
-        "points": 0,
+        "points": -6,
         "sets_won": 0,
         "sets_lost": 6,
         "form": []
@@ -5689,7 +5689,41 @@
       }
     },
     {
-      "id": "ankara-20261230-086",
+      "id": "ankara-20261228-086",
+      "city": "Ankara",
+      "date": "2026-12-28",
+      "time": "19:30",
+      "hall": "Mamak S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "3. Grup",
+      "match_no": "8",
+      "home_team": "Eryaman Yıldızları Spor Kulübü U18",
+      "away_team": "Epik Ankara Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "ankara-20261230-087",
       "city": "Ankara",
       "date": "2026-12-30",
       "time": "18:00",
@@ -5698,7 +5732,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "3. Grup",
-      "match_no": "8",
+      "match_no": "9",
       "home_team": "Eryaman Gelişim SK - B U18",
       "away_team": "TMS Voleybol Spor Kulübü - B U18",
       "score": "- : -",
@@ -5725,47 +5759,6 @@
           "vb_date": "2026-12-30",
           "vb_time": "18:00",
           "vb_hall": "Mamak Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "ankara-20261230-087",
-      "city": "Ankara",
-      "date": "2026-12-30",
-      "time": "19:30",
-      "hall": "Batıkent S.S.",
-      "category": "Genç Kızlar 1. Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "3. Grup",
-      "match_no": "9",
-      "home_team": "Eryaman Yıldızları Spor Kulübü U18",
-      "away_team": "Epik Ankara Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "429080",
-        "url": "https://women.volleybox.net/tr/eryaman-yldzlar-spor-kulubu-u18-epik-ankara-spor-kulubu-u18-c429080",
-        "host_name": "Eryaman Yıldızları Spor Kulübü U18",
-        "guest_name": "Epik Ankara Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-30",
-        "vb_time": "19:30",
-        "vb_hall": "Batıkent Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-30",
-          "vb_time": "19:30",
-          "vb_hall": "Batıkent Spor Salonu",
           "details": null
         }
       }
@@ -6280,25 +6273,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "428877",
-        "url": "https://women.volleybox.net/tr/karsyaka-ankara-sk-u18-mamak-gelisim-spor-kulubu-b-u18-c428877",
-        "host_name": "Karşıyaka Ankara SK U18",
-        "guest_name": "Mamak Gelişim Spor Kulübü - B U18",
-        "score": "3 - 0",
-        "has_score": true,
-        "vb_date": "2026-11-13",
-        "vb_time": "19:30",
-        "vb_hall": "Mamak Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-13",
-          "vb_time": "19:30",
-          "vb_hall": "Mamak Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -6417,25 +6403,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "428876",
-        "url": "https://women.volleybox.net/tr/baskent-eryamangucu-u18-karsyaka-ankara-sk-u18-c428876",
-        "host_name": "Başkent Eryamangücü U18",
-        "guest_name": "Karşıyaka Ankara SK U18",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-11-17",
-        "vb_time": "14:00",
-        "vb_hall": "Mamak Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-17",
-          "vb_time": "14:00",
-          "vb_hall": "Mamak Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -7671,48 +7650,7 @@
       }
     },
     {
-      "id": "ankara-20270102-131",
-      "city": "Ankara",
-      "date": "2027-01-02",
-      "time": "18:00",
-      "hall": "Mamak S.S.",
-      "category": "Genç Kızlar 1. Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "8. Grup",
-      "match_no": "8",
-      "home_team": "Meteoroloji Spor Kulübü U18",
-      "away_team": "Nesibe Aydın Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "429067",
-        "url": "https://women.volleybox.net/tr/meteoroloji-spor-kulubu-u18-nesibe-aydn-spor-kulubu-u18-c429067",
-        "host_name": "Meteoroloji Spor Kulübü U18",
-        "guest_name": "Nesibe Aydın Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2027-01-02",
-        "vb_time": "18:00",
-        "vb_hall": "Mamak Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-02",
-          "vb_time": "18:00",
-          "vb_hall": "Mamak Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "ankara-20261101-132",
+      "id": "ankara-20261101-131",
       "city": "Ankara",
       "date": "2026-11-01",
       "time": "14:00",
@@ -7757,7 +7695,7 @@
       }
     },
     {
-      "id": "ankara-20261107-133",
+      "id": "ankara-20261107-132",
       "city": "Ankara",
       "date": "2026-11-07",
       "time": "18:00",
@@ -7802,7 +7740,7 @@
       }
     },
     {
-      "id": "ankara-20261108-134",
+      "id": "ankara-20261108-133",
       "city": "Ankara",
       "date": "2026-11-08",
       "time": "18:00",
@@ -7848,7 +7786,7 @@
       }
     },
     {
-      "id": "ankara-20261118-135",
+      "id": "ankara-20261118-134",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "16:00",
@@ -7894,7 +7832,7 @@
       }
     },
     {
-      "id": "ankara-20261118-136",
+      "id": "ankara-20261118-135",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "18:00",
@@ -7941,7 +7879,7 @@
       }
     },
     {
-      "id": "ankara-20261118-137",
+      "id": "ankara-20261118-136",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "18:00",
@@ -7986,7 +7924,7 @@
       }
     },
     {
-      "id": "ankara-20270102-138",
+      "id": "ankara-20270102-137",
       "city": "Ankara",
       "date": "2027-01-02",
       "time": "14:00",
@@ -8027,7 +7965,7 @@
       }
     },
     {
-      "id": "ankara-20270102-139",
+      "id": "ankara-20270102-138",
       "city": "Ankara",
       "date": "2027-01-02",
       "time": "16:00",
@@ -8068,7 +8006,7 @@
       }
     },
     {
-      "id": "ankara-20270102-140",
+      "id": "ankara-20270102-139",
       "city": "Ankara",
       "date": "2027-01-02",
       "time": "18:00",
@@ -8109,7 +8047,7 @@
       }
     },
     {
-      "id": "ankara-20261107-141",
+      "id": "ankara-20261107-140",
       "city": "Ankara",
       "date": "2026-11-07",
       "time": "10:00",
@@ -8155,7 +8093,7 @@
       }
     },
     {
-      "id": "ankara-20261118-142",
+      "id": "ankara-20261118-141",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "16:00",
@@ -8200,7 +8138,7 @@
       }
     },
     {
-      "id": "ankara-20261118-143",
+      "id": "ankara-20261118-142",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "18:00",
@@ -8245,7 +8183,7 @@
       }
     },
     {
-      "id": "ankara-20261119-144",
+      "id": "ankara-20261119-143",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "18:00",
@@ -8290,7 +8228,7 @@
       }
     },
     {
-      "id": "ankara-20261121-145",
+      "id": "ankara-20261121-144",
       "city": "Ankara",
       "date": "2026-11-21",
       "time": "14:00",
@@ -8335,7 +8273,7 @@
       }
     },
     {
-      "id": "ankara-20261122-146",
+      "id": "ankara-20261122-145",
       "city": "Ankara",
       "date": "2026-11-22",
       "time": "12:00",
@@ -8382,7 +8320,7 @@
       }
     },
     {
-      "id": "ankara-20270103-147",
+      "id": "ankara-20270103-146",
       "city": "Ankara",
       "date": "2027-01-03",
       "time": "10:00",
@@ -8423,7 +8361,7 @@
       }
     },
     {
-      "id": "ankara-20270103-148",
+      "id": "ankara-20270103-147",
       "city": "Ankara",
       "date": "2027-01-03",
       "time": "12:00",
@@ -8464,7 +8402,7 @@
       }
     },
     {
-      "id": "ankara-20270103-149",
+      "id": "ankara-20270103-148",
       "city": "Ankara",
       "date": "2027-01-03",
       "time": "14:00",
@@ -8505,7 +8443,7 @@
       }
     },
     {
-      "id": "ankara-20261106-150",
+      "id": "ankara-20261106-149",
       "city": "Ankara",
       "date": "2026-11-06",
       "time": "18:00",
@@ -8550,7 +8488,7 @@
       }
     },
     {
-      "id": "ankara-20261118-151",
+      "id": "ankara-20261118-150",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "14:00",
@@ -8595,7 +8533,7 @@
       }
     },
     {
-      "id": "ankara-20261118-152",
+      "id": "ankara-20261118-151",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "16:00",
@@ -8640,7 +8578,7 @@
       }
     },
     {
-      "id": "ankara-20261119-153",
+      "id": "ankara-20261119-152",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "12:00",
@@ -8686,7 +8624,7 @@
       }
     },
     {
-      "id": "ankara-20261122-154",
+      "id": "ankara-20261122-153",
       "city": "Ankara",
       "date": "2026-11-22",
       "time": "10:00",
@@ -8731,7 +8669,7 @@
       }
     },
     {
-      "id": "ankara-20261122-155",
+      "id": "ankara-20261122-154",
       "city": "Ankara",
       "date": "2026-11-22",
       "time": "16:00",
@@ -8777,7 +8715,7 @@
       }
     },
     {
-      "id": "ankara-20270103-156",
+      "id": "ankara-20270103-155",
       "city": "Ankara",
       "date": "2027-01-03",
       "time": "10:00",
@@ -8818,7 +8756,7 @@
       }
     },
     {
-      "id": "ankara-20270103-157",
+      "id": "ankara-20270103-156",
       "city": "Ankara",
       "date": "2027-01-03",
       "time": "16:00",
@@ -8859,7 +8797,7 @@
       }
     },
     {
-      "id": "ankara-20270103-158",
+      "id": "ankara-20270103-157",
       "city": "Ankara",
       "date": "2027-01-03",
       "time": "18:00",
@@ -8900,7 +8838,7 @@
       }
     },
     {
-      "id": "ankara-20261108-159",
+      "id": "ankara-20261108-158",
       "city": "Ankara",
       "date": "2026-11-08",
       "time": "10:00",
@@ -8947,7 +8885,7 @@
       }
     },
     {
-      "id": "ankara-20261108-160",
+      "id": "ankara-20261108-159",
       "city": "Ankara",
       "date": "2026-11-08",
       "time": "12:00",
@@ -8992,7 +8930,7 @@
       }
     },
     {
-      "id": "ankara-20261108-161",
+      "id": "ankara-20261108-160",
       "city": "Ankara",
       "date": "2026-11-08",
       "time": "14:00",
@@ -9038,7 +8976,7 @@
       }
     },
     {
-      "id": "ankara-20261119-162",
+      "id": "ankara-20261119-161",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "10:00",
@@ -9083,7 +9021,7 @@
       }
     },
     {
-      "id": "ankara-20261119-163",
+      "id": "ankara-20261119-162",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "18:00",
@@ -9128,7 +9066,7 @@
       }
     },
     {
-      "id": "ankara-20270103-164",
+      "id": "ankara-20270103-163",
       "city": "Ankara",
       "date": "2027-01-03",
       "time": "12:00",
@@ -9169,7 +9107,7 @@
       }
     },
     {
-      "id": "ankara-20270103-165",
+      "id": "ankara-20270103-164",
       "city": "Ankara",
       "date": "2027-01-03",
       "time": "14:00",
@@ -9210,7 +9148,7 @@
       }
     },
     {
-      "id": "ankara-20261107-166",
+      "id": "ankara-20261107-165",
       "city": "Ankara",
       "date": "2026-11-07",
       "time": "14:00",
@@ -9255,7 +9193,7 @@
       }
     },
     {
-      "id": "ankara-20261108-167",
+      "id": "ankara-20261108-166",
       "city": "Ankara",
       "date": "2026-11-08",
       "time": "16:00",
@@ -9300,7 +9238,7 @@
       }
     },
     {
-      "id": "ankara-20261113-168",
+      "id": "ankara-20261113-167",
       "city": "Ankara",
       "date": "2026-11-13",
       "time": "19:30",
@@ -9346,7 +9284,7 @@
       }
     },
     {
-      "id": "ankara-20261118-169",
+      "id": "ankara-20261118-168",
       "city": "Ankara",
       "date": "2026-11-18",
       "time": "12:00",
@@ -9392,7 +9330,7 @@
       }
     },
     {
-      "id": "ankara-20261119-170",
+      "id": "ankara-20261119-169",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "12:00",
@@ -9438,7 +9376,7 @@
       }
     },
     {
-      "id": "ankara-20261119-171",
+      "id": "ankara-20261119-170",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "18:00",
@@ -9483,7 +9421,7 @@
       }
     },
     {
-      "id": "ankara-20261226-172",
+      "id": "ankara-20261226-171",
       "city": "Ankara",
       "date": "2026-12-26",
       "time": "18:00",
@@ -9524,7 +9462,7 @@
       }
     },
     {
-      "id": "ankara-20270103-173",
+      "id": "ankara-20270103-172",
       "city": "Ankara",
       "date": "2027-01-03",
       "time": "16:00",
@@ -9565,7 +9503,7 @@
       }
     },
     {
-      "id": "ankara-20270103-174",
+      "id": "ankara-20270103-173",
       "city": "Ankara",
       "date": "2027-01-03",
       "time": "18:00",
@@ -9606,7 +9544,7 @@
       }
     },
     {
-      "id": "ankara-20260921-175",
+      "id": "ankara-20260921-174",
       "city": "Ankara",
       "date": "2026-09-21",
       "time": "18:00",
@@ -9651,7 +9589,7 @@
       }
     },
     {
-      "id": "ankara-20260922-176",
+      "id": "ankara-20260922-175",
       "city": "Ankara",
       "date": "2026-09-22",
       "time": "18:00",
@@ -9697,7 +9635,7 @@
       }
     },
     {
-      "id": "ankara-20261003-177",
+      "id": "ankara-20261003-176",
       "city": "Ankara",
       "date": "2026-10-03",
       "time": "10:00",
@@ -9743,7 +9681,7 @@
       }
     },
     {
-      "id": "ankara-20261006-178",
+      "id": "ankara-20261006-177",
       "city": "Ankara",
       "date": "2026-10-06",
       "time": "18:00",
@@ -9788,7 +9726,7 @@
       }
     },
     {
-      "id": "ankara-20261012-179",
+      "id": "ankara-20261012-178",
       "city": "Ankara",
       "date": "2026-10-12",
       "time": "18:00",
@@ -9833,7 +9771,7 @@
       }
     },
     {
-      "id": "ankara-20261013-180",
+      "id": "ankara-20261013-179",
       "city": "Ankara",
       "date": "2026-10-13",
       "time": "18:00",
@@ -9878,7 +9816,7 @@
       }
     },
     {
-      "id": "ankara-20261028-181",
+      "id": "ankara-20261028-180",
       "city": "Ankara",
       "date": "2026-10-28",
       "time": "18:00",
@@ -9923,7 +9861,7 @@
       }
     },
     {
-      "id": "ankara-20261029-182",
+      "id": "ankara-20261029-181",
       "city": "Ankara",
       "date": "2026-10-29",
       "time": "19:30",
@@ -9969,7 +9907,7 @@
       }
     },
     {
-      "id": "ankara-20261101-183",
+      "id": "ankara-20261101-182",
       "city": "Ankara",
       "date": "2026-11-01",
       "time": "10:00",
@@ -10016,7 +9954,7 @@
       }
     },
     {
-      "id": "ankara-20261101-184",
+      "id": "ankara-20261101-183",
       "city": "Ankara",
       "date": "2026-11-01",
       "time": "12:00",
@@ -10061,7 +9999,7 @@
       }
     },
     {
-      "id": "ankara-20260921-185",
+      "id": "ankara-20260921-184",
       "city": "Ankara",
       "date": "2026-09-21",
       "time": "19:30",
@@ -10106,7 +10044,7 @@
       }
     },
     {
-      "id": "ankara-20260922-186",
+      "id": "ankara-20260922-185",
       "city": "Ankara",
       "date": "2026-09-22",
       "time": "18:00",
@@ -10151,7 +10089,7 @@
       }
     },
     {
-      "id": "ankara-20261006-187",
+      "id": "ankara-20261006-186",
       "city": "Ankara",
       "date": "2026-10-06",
       "time": "19:30",
@@ -10196,7 +10134,7 @@
       }
     },
     {
-      "id": "ankara-20261006-188",
+      "id": "ankara-20261006-187",
       "city": "Ankara",
       "date": "2026-10-06",
       "time": "19:30",
@@ -10241,7 +10179,7 @@
       }
     },
     {
-      "id": "ankara-20261013-189",
+      "id": "ankara-20261013-188",
       "city": "Ankara",
       "date": "2026-10-13",
       "time": "19:30",
@@ -10287,7 +10225,7 @@
       }
     },
     {
-      "id": "ankara-20261013-190",
+      "id": "ankara-20261013-189",
       "city": "Ankara",
       "date": "2026-10-13",
       "time": "19:30",
@@ -10333,7 +10271,7 @@
       }
     },
     {
-      "id": "ankara-20261028-191",
+      "id": "ankara-20261028-190",
       "city": "Ankara",
       "date": "2026-10-28",
       "time": "19:30",
@@ -10378,7 +10316,7 @@
       }
     },
     {
-      "id": "ankara-20261029-192",
+      "id": "ankara-20261029-191",
       "city": "Ankara",
       "date": "2026-10-29",
       "time": "14:00",
@@ -10424,7 +10362,7 @@
       }
     },
     {
-      "id": "ankara-20261105-193",
+      "id": "ankara-20261105-192",
       "city": "Ankara",
       "date": "2026-11-05",
       "time": "19:30",
@@ -10469,7 +10407,7 @@
       }
     },
     {
-      "id": "ankara-20261105-194",
+      "id": "ankara-20261105-193",
       "city": "Ankara",
       "date": "2026-11-05",
       "time": "19:30",
@@ -10515,7 +10453,7 @@
       }
     },
     {
-      "id": "ankara-20260921-195",
+      "id": "ankara-20260921-194",
       "city": "Ankara",
       "date": "2026-09-21",
       "time": "18:00",
@@ -10562,7 +10500,7 @@
       }
     },
     {
-      "id": "ankara-20260925-196",
+      "id": "ankara-20260925-195",
       "city": "Ankara",
       "date": "2026-09-25",
       "time": "18:00",
@@ -10608,7 +10546,7 @@
       }
     },
     {
-      "id": "ankara-20261003-197",
+      "id": "ankara-20261003-196",
       "city": "Ankara",
       "date": "2026-10-03",
       "time": "16:00",
@@ -10655,7 +10593,7 @@
       }
     },
     {
-      "id": "ankara-20261006-198",
+      "id": "ankara-20261006-197",
       "city": "Ankara",
       "date": "2026-10-06",
       "time": "18:00",
@@ -10700,7 +10638,7 @@
       }
     },
     {
-      "id": "ankara-20261012-199",
+      "id": "ankara-20261012-198",
       "city": "Ankara",
       "date": "2026-10-12",
       "time": "18:00",
@@ -10745,7 +10683,7 @@
       }
     },
     {
-      "id": "ankara-20261014-200",
+      "id": "ankara-20261014-199",
       "city": "Ankara",
       "date": "2026-10-14",
       "time": "19:30",
@@ -10790,7 +10728,7 @@
       }
     },
     {
-      "id": "ankara-20261029-201",
+      "id": "ankara-20261029-200",
       "city": "Ankara",
       "date": "2026-10-29",
       "time": "16:00",
@@ -10837,7 +10775,7 @@
       }
     },
     {
-      "id": "ankara-20261029-202",
+      "id": "ankara-20261029-201",
       "city": "Ankara",
       "date": "2026-10-29",
       "time": "18:00",
@@ -10882,7 +10820,7 @@
       }
     },
     {
-      "id": "ankara-20261105-203",
+      "id": "ankara-20261105-202",
       "city": "Ankara",
       "date": "2026-11-05",
       "time": "18:00",
@@ -10929,7 +10867,7 @@
       }
     },
     {
-      "id": "ankara-20261105-204",
+      "id": "ankara-20261105-203",
       "city": "Ankara",
       "date": "2026-11-05",
       "time": "18:00",
@@ -10974,7 +10912,7 @@
       }
     },
     {
-      "id": "ankara-20260922-205",
+      "id": "ankara-20260922-204",
       "city": "Ankara",
       "date": "2026-09-22",
       "time": "19:30",
@@ -11019,7 +10957,7 @@
       }
     },
     {
-      "id": "ankara-20260922-206",
+      "id": "ankara-20260922-205",
       "city": "Ankara",
       "date": "2026-09-22",
       "time": "19:30",
@@ -11065,7 +11003,7 @@
       }
     },
     {
-      "id": "ankara-20261003-207",
+      "id": "ankara-20261003-206",
       "city": "Ankara",
       "date": "2026-10-03",
       "time": "12:00",
@@ -11111,7 +11049,7 @@
       }
     },
     {
-      "id": "ankara-20261004-208",
+      "id": "ankara-20261004-207",
       "city": "Ankara",
       "date": "2026-10-04",
       "time": "16:00",
@@ -11157,7 +11095,7 @@
       }
     },
     {
-      "id": "ankara-20261026-209",
+      "id": "ankara-20261026-208",
       "city": "Ankara",
       "date": "2026-10-26",
       "time": "18:00",
@@ -11202,7 +11140,7 @@
       }
     },
     {
-      "id": "ankara-20261026-210",
+      "id": "ankara-20261026-209",
       "city": "Ankara",
       "date": "2026-10-26",
       "time": "18:00",
@@ -11247,7 +11185,7 @@
       }
     },
     {
-      "id": "ankara-20260925-211",
+      "id": "ankara-20260925-210",
       "city": "Ankara",
       "date": "2026-09-25",
       "time": "18:00",
@@ -11293,7 +11231,7 @@
       }
     },
     {
-      "id": "ankara-20260925-212",
+      "id": "ankara-20260925-211",
       "city": "Ankara",
       "date": "2026-09-25",
       "time": "19:30",
@@ -11338,7 +11276,7 @@
       }
     },
     {
-      "id": "ankara-20261003-213",
+      "id": "ankara-20261003-212",
       "city": "Ankara",
       "date": "2026-10-03",
       "time": "18:00",
@@ -11383,7 +11321,7 @@
       }
     },
     {
-      "id": "ankara-20261006-214",
+      "id": "ankara-20261006-213",
       "city": "Ankara",
       "date": "2026-10-06",
       "time": "19:30",
@@ -11428,7 +11366,7 @@
       }
     },
     {
-      "id": "ankara-20261012-215",
+      "id": "ankara-20261012-214",
       "city": "Ankara",
       "date": "2026-10-12",
       "time": "19:30",
@@ -11473,7 +11411,7 @@
       }
     },
     {
-      "id": "ankara-20261014-216",
+      "id": "ankara-20261014-215",
       "city": "Ankara",
       "date": "2026-10-14",
       "time": "18:00",
@@ -11519,7 +11457,7 @@
       }
     },
     {
-      "id": "ankara-20261028-217",
+      "id": "ankara-20261028-216",
       "city": "Ankara",
       "date": "2026-10-28",
       "time": "18:00",
@@ -11564,7 +11502,7 @@
       }
     },
     {
-      "id": "ankara-20261029-218",
+      "id": "ankara-20261029-217",
       "city": "Ankara",
       "date": "2026-10-29",
       "time": "19:30",
@@ -11609,7 +11547,7 @@
       }
     },
     {
-      "id": "ankara-20261031-219",
+      "id": "ankara-20261031-218",
       "city": "Ankara",
       "date": "2026-10-31",
       "time": "16:00",
@@ -11654,7 +11592,7 @@
       }
     },
     {
-      "id": "ankara-20261101-220",
+      "id": "ankara-20261101-219",
       "city": "Ankara",
       "date": "2026-11-01",
       "time": "14:00",
@@ -11699,7 +11637,7 @@
       }
     },
     {
-      "id": "ankara-20260921-221",
+      "id": "ankara-20260921-220",
       "city": "Ankara",
       "date": "2026-09-21",
       "time": "19:30",
@@ -11745,7 +11683,7 @@
       }
     },
     {
-      "id": "ankara-20260924-222",
+      "id": "ankara-20260924-221",
       "city": "Ankara",
       "date": "2026-09-24",
       "time": "19:30",
@@ -11790,7 +11728,7 @@
       }
     },
     {
-      "id": "ankara-20261003-223",
+      "id": "ankara-20261003-222",
       "city": "Ankara",
       "date": "2026-10-03",
       "time": "18:00",
@@ -11836,7 +11774,7 @@
       }
     },
     {
-      "id": "ankara-20261006-224",
+      "id": "ankara-20261006-223",
       "city": "Ankara",
       "date": "2026-10-06",
       "time": "18:00",
@@ -11882,7 +11820,7 @@
       }
     },
     {
-      "id": "ankara-20261012-225",
+      "id": "ankara-20261012-224",
       "city": "Ankara",
       "date": "2026-10-12",
       "time": "19:30",
@@ -11928,7 +11866,7 @@
       }
     },
     {
-      "id": "ankara-20261013-226",
+      "id": "ankara-20261013-225",
       "city": "Ankara",
       "date": "2026-10-13",
       "time": "18:00",
@@ -11974,7 +11912,7 @@
       }
     },
     {
-      "id": "ankara-20261030-227",
+      "id": "ankara-20261030-226",
       "city": "Ankara",
       "date": "2026-10-30",
       "time": "19:30",
@@ -12019,7 +11957,7 @@
       }
     },
     {
-      "id": "ankara-20261101-228",
+      "id": "ankara-20261101-227",
       "city": "Ankara",
       "date": "2026-11-01",
       "time": "16:00",
@@ -12065,7 +12003,7 @@
       }
     },
     {
-      "id": "ankara-20261119-229",
+      "id": "ankara-20261119-228",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "10:00",
@@ -12110,7 +12048,7 @@
       }
     },
     {
-      "id": "ankara-20261119-230",
+      "id": "ankara-20261119-229",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "14:00",
@@ -12155,7 +12093,7 @@
       }
     },
     {
-      "id": "ankara-20261123-231",
+      "id": "ankara-20261123-230",
       "city": "Ankara",
       "date": "2026-11-23",
       "time": "18:00",
@@ -12201,7 +12139,7 @@
       }
     },
     {
-      "id": "ankara-20261208-232",
+      "id": "ankara-20261208-231",
       "city": "Ankara",
       "date": "2026-12-08",
       "time": "19:30",
@@ -12246,7 +12184,7 @@
       }
     },
     {
-      "id": "ankara-20261209-233",
+      "id": "ankara-20261209-232",
       "city": "Ankara",
       "date": "2026-12-09",
       "time": "18:00",
@@ -12291,7 +12229,7 @@
       }
     },
     {
-      "id": "ankara-20261209-234",
+      "id": "ankara-20261209-233",
       "city": "Ankara",
       "date": "2026-12-09",
       "time": "18:00",
@@ -12336,7 +12274,7 @@
       }
     },
     {
-      "id": "ankara-20261222-235",
+      "id": "ankara-20261222-234",
       "city": "Ankara",
       "date": "2026-12-22",
       "time": "19:30",
@@ -12377,7 +12315,7 @@
       }
     },
     {
-      "id": "ankara-20261223-236",
+      "id": "ankara-20261223-235",
       "city": "Ankara",
       "date": "2026-12-23",
       "time": "18:00",
@@ -12418,7 +12356,7 @@
       }
     },
     {
-      "id": "ankara-20261223-237",
+      "id": "ankara-20261223-236",
       "city": "Ankara",
       "date": "2026-12-23",
       "time": "19:30",
@@ -12459,7 +12397,7 @@
       }
     },
     {
-      "id": "ankara-20261123-238",
+      "id": "ankara-20261123-237",
       "city": "Ankara",
       "date": "2026-11-23",
       "time": "19:30",
@@ -12504,7 +12442,7 @@
       }
     },
     {
-      "id": "ankara-20261124-239",
+      "id": "ankara-20261124-238",
       "city": "Ankara",
       "date": "2026-11-24",
       "time": "19:30",
@@ -12549,7 +12487,7 @@
       }
     },
     {
-      "id": "ankara-20261127-240",
+      "id": "ankara-20261127-239",
       "city": "Ankara",
       "date": "2026-11-27",
       "time": "18:00",
@@ -12595,7 +12533,7 @@
       }
     },
     {
-      "id": "ankara-20261209-241",
+      "id": "ankara-20261209-240",
       "city": "Ankara",
       "date": "2026-12-09",
       "time": "19:30",
@@ -12640,7 +12578,7 @@
       }
     },
     {
-      "id": "ankara-20261209-242",
+      "id": "ankara-20261209-241",
       "city": "Ankara",
       "date": "2026-12-09",
       "time": "19:30",
@@ -12686,7 +12624,7 @@
       }
     },
     {
-      "id": "ankara-20261210-243",
+      "id": "ankara-20261210-242",
       "city": "Ankara",
       "date": "2026-12-10",
       "time": "19:30",
@@ -12731,7 +12669,7 @@
       }
     },
     {
-      "id": "ankara-20261221-244",
+      "id": "ankara-20261221-243",
       "city": "Ankara",
       "date": "2026-12-21",
       "time": "19:30",
@@ -12772,7 +12710,7 @@
       }
     },
     {
-      "id": "ankara-20261223-245",
+      "id": "ankara-20261223-244",
       "city": "Ankara",
       "date": "2026-12-23",
       "time": "18:00",
@@ -12813,7 +12751,7 @@
       }
     },
     {
-      "id": "ankara-20261223-246",
+      "id": "ankara-20261223-245",
       "city": "Ankara",
       "date": "2026-12-23",
       "time": "19:30",
@@ -12854,7 +12792,7 @@
       }
     },
     {
-      "id": "ankara-20261119-247",
+      "id": "ankara-20261119-246",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "12:00",
@@ -12901,7 +12839,7 @@
       }
     },
     {
-      "id": "ankara-20261119-248",
+      "id": "ankara-20261119-247",
       "city": "Ankara",
       "date": "2026-11-19",
       "time": "16:00",
@@ -12947,7 +12885,7 @@
       }
     },
     {
-      "id": "ankara-20261123-249",
+      "id": "ankara-20261123-248",
       "city": "Ankara",
       "date": "2026-11-23",
       "time": "19:30",
@@ -12992,7 +12930,7 @@
       }
     },
     {
-      "id": "ankara-20261207-250",
+      "id": "ankara-20261207-249",
       "city": "Ankara",
       "date": "2026-12-07",
       "time": "19:30",
@@ -13037,7 +12975,7 @@
       }
     },
     {
-      "id": "ankara-20261208-251",
+      "id": "ankara-20261208-250",
       "city": "Ankara",
       "date": "2026-12-08",
       "time": "18:00",
@@ -13083,7 +13021,7 @@
       }
     },
     {
-      "id": "ankara-20261210-252",
+      "id": "ankara-20261210-251",
       "city": "Ankara",
       "date": "2026-12-10",
       "time": "18:00",
@@ -13129,7 +13067,7 @@
       }
     },
     {
-      "id": "ankara-20261221-253",
+      "id": "ankara-20261221-252",
       "city": "Ankara",
       "date": "2026-12-21",
       "time": "18:00",
@@ -13170,7 +13108,7 @@
       }
     },
     {
-      "id": "ankara-20261222-254",
+      "id": "ankara-20261222-253",
       "city": "Ankara",
       "date": "2026-12-22",
       "time": "18:00",
@@ -13211,7 +13149,7 @@
       }
     },
     {
-      "id": "ankara-20261224-255",
+      "id": "ankara-20261224-254",
       "city": "Ankara",
       "date": "2026-12-24",
       "time": "18:00",
@@ -13252,9 +13190,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-13T15:04:45.928238+00:00",
-  "last_success_at": "2026-12-13T15:04:45.928238+00:00",
-  "content_changed_at": "2026-12-13T15:04:45.928238+00:00",
-  "volleybox_synced_matches": 255,
-  "volleybox_sync_updated_at": "2026-12-13T20:24:38.410264"
+  "last_attempt_at": "2026-12-14T08:36:53.965626+00:00",
+  "last_success_at": "2026-12-14T08:36:53.965626+00:00",
+  "content_changed_at": "2026-12-14T08:36:53.965626+00:00",
+  "volleybox_synced_matches": 251,
+  "volleybox_sync_updated_at": "2026-12-14T08:37:59.428848"
 }

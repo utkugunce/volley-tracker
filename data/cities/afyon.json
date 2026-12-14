@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T15:45:49.504984",
+  "updated_at": "2026-12-14T08:36:50.355953+00:00",
   "city": "Afyonkarahisar",
   "slug": "afyon",
   "title": "TVF Afyonkarahisar Genç & Yıldız Kızlar Süper Lig",
@@ -135,23 +135,23 @@
       {
         "rank": 1,
         "team": "Afyon Gençlik Ve Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
+        "played": 1,
+        "won": 1,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 1,
         "form": []
       },
       {
         "rank": 2,
         "team": "Afyon Zirve Spor Kulübü U18",
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
+        "sets_won": 1,
+        "sets_lost": 3,
         "form": []
       }
     ],
@@ -181,23 +181,23 @@
       {
         "rank": 3,
         "team": "Afyon Gençlik Ve Spor Kulübü U16",
-        "played": 4,
-        "won": 1,
+        "played": 5,
+        "won": 2,
         "lost": 3,
-        "points": 4,
-        "sets_won": 5,
-        "sets_lost": 10,
+        "points": 7,
+        "sets_won": 8,
+        "sets_lost": 11,
         "form": []
       },
       {
         "rank": 4,
         "team": "E.M.A Spor Kulübü U16",
-        "played": 4,
+        "played": 5,
         "won": 0,
-        "lost": 4,
+        "lost": 5,
         "points": 0,
-        "sets_won": 2,
-        "sets_lost": 12,
+        "sets_won": 3,
+        "sets_lost": 15,
         "form": []
       }
     ]
@@ -942,11 +942,16 @@
       "match_no": "1",
       "home_team": "Afyon Gençlik Ve Spor Kulübü U18",
       "away_team": "Afyon Zirve Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "26-24",
+        "25-21",
+        "23-25",
+        "25-22"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429054",
@@ -1347,11 +1352,16 @@
       "match_no": "9",
       "home_team": "Afyon Gençlik Ve Spor Kulübü U16",
       "away_team": "E.M.A Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-21",
+        "25-21",
+        "22-25",
+        "25-18"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428874",
@@ -1376,9 +1386,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-13T12:45:49.521370+00:00",
-  "last_success_at": "2026-12-13T12:45:49.521370+00:00",
-  "content_changed_at": "2026-12-13T12:45:49.521370+00:00",
+  "last_attempt_at": "2026-12-14T08:36:50.356677+00:00",
+  "last_success_at": "2026-12-14T08:36:50.356677+00:00",
+  "content_changed_at": "2026-12-14T08:36:50.356677+00:00",
   "volleybox_synced_matches": 26,
-  "volleybox_sync_updated_at": "2026-12-13T20:24:30.178325"
+  "volleybox_sync_updated_at": "2026-12-14T08:37:59.809393"
 }

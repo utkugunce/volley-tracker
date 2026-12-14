@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T21:40:59.342153+03:00",
+  "updated_at": "2026-12-14T08:37:13.239964+00:00",
   "city": "İstanbul",
   "slug": "istanbul",
   "title": "TVF İstanbul Genç & Yıldız Ligleri",
@@ -902,41 +902,24 @@
       {
         "rank": 1,
         "team": "Anadolu Marmara SK U18",
-        "played": 2,
-        "won": 2,
+        "played": 3,
+        "won": 3,
         "lost": 0,
-        "points": 6,
-        "sets_won": 6,
+        "points": 9,
+        "sets_won": 9,
         "sets_lost": 0,
         "set_ratio": "MAX",
-        "points_won": 150,
-        "points_lost": 80,
-        "point_ratio": "1.875",
+        "points_won": 226,
+        "points_lost": 134,
+        "point_ratio": "1.687",
         "form": [
+          "W",
           "W",
           "W"
         ]
       },
       {
         "rank": 2,
-        "team": "Süreyyapaşa Gençlik Ve Spor Kulübü U18",
-        "played": 2,
-        "won": 2,
-        "lost": 0,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 1,
-        "set_ratio": "6.000",
-        "points_won": 176,
-        "points_lost": 150,
-        "point_ratio": "1.173",
-        "form": [
-          "W",
-          "W"
-        ]
-      },
-      {
-        "rank": 3,
         "team": "Pendik Güzelyalı Voleybol Kulübü U18",
         "played": 3,
         "won": 2,
@@ -952,6 +935,25 @@
           "L",
           "W",
           "W"
+        ]
+      },
+      {
+        "rank": 3,
+        "team": "Süreyyapaşa Gençlik Ve Spor Kulübü U18",
+        "played": 3,
+        "won": 2,
+        "lost": 1,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 4,
+        "set_ratio": "1.500",
+        "points_won": 230,
+        "points_lost": 226,
+        "point_ratio": "1.018",
+        "form": [
+          "W",
+          "W",
+          "L"
         ]
       },
       {
@@ -2951,25 +2953,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "398139",
-        "url": "https://women.volleybox.net/tr/tuzla-rekor-spor-kulubu-u16-robert-spor-kulubu-u16-c398139",
-        "host_name": "Tuzla Rekor Spor Kulübü U16",
-        "guest_name": "Roberteam Spor U16",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-09-14",
-        "vb_time": "18:00",
-        "vb_hall": "Yakacık İTO Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-09-14",
-          "vb_time": "18:00",
-          "vb_hall": "Yakacık İTO Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -3180,25 +3175,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "398151",
-        "url": "https://women.volleybox.net/tr/eczacbas-b-u16-marmara-akademi-atletik-spor-kulubu-u16-c398151",
-        "host_name": "Eczacıbaşı - B U16",
-        "guest_name": "Marmara Akademi Atletik Spor Kulübü U16",
-        "score": "3 - 2",
-        "has_score": true,
-        "vb_date": "2026-09-15",
-        "vb_time": "18:00",
-        "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-09-15",
-          "vb_time": "18:00",
-          "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -4729,25 +4717,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "402189",
-        "url": "https://women.volleybox.net/tr/marmara-akademi-atletik-spor-kulubu-u16-vakfbank-u16-c402189",
-        "host_name": "Marmara Akademi Atletik Spor Kulübü U16",
-        "guest_name": "VakıfBank U16",
-        "score": "1 - 3",
-        "has_score": true,
-        "vb_date": "2026-09-28",
-        "vb_time": "19:30",
-        "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-09-28",
-          "vb_time": "19:30",
-          "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -4909,25 +4890,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "402178",
-        "url": "https://women.volleybox.net/tr/robert-spor-kulubu-u16-galatasaray-u16-c402178",
-        "host_name": "Roberteam Spor U16",
-        "guest_name": "Galatasaray U16",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-09-29",
-        "vb_time": "19:30",
-        "vb_hall": "Tozkoparan Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-09-29",
-          "vb_time": "19:30",
-          "vb_hall": "Tozkoparan Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -6501,25 +6475,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "408009",
-        "url": "https://women.volleybox.net/tr/eczacbas-u16-robert-spor-kulubu-u16-c408009",
-        "host_name": "Eczacıbaşı U16",
-        "guest_name": "Roberteam Spor U16",
-        "score": "3 - 0",
-        "has_score": true,
-        "vb_date": "2026-10-13",
-        "vb_time": "19:30",
-        "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-10-13",
-          "vb_time": "19:30",
-          "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -6592,25 +6559,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "408020",
-        "url": "https://women.volleybox.net/tr/smac-sk-u16-marmara-akademi-atletik-spor-kulubu-u16-c408020",
-        "host_name": "Smaç SK U16",
-        "guest_name": "Marmara Akademi Atletik Spor Kulübü U16",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-10-13",
-        "vb_time": "19:30",
-        "vb_hall": "Halkalı Ata Sporları Merkezi",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-10-13",
-          "vb_time": "19:30",
-          "vb_hall": "Halkalı Ata Sporları Merkezi",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -9176,25 +9136,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "419948",
-        "url": "https://women.volleybox.net/tr/robert-spor-kulubu-silivri-cagrbey-sk-c419948",
-        "host_name": "Roberteam Spor U16",
-        "guest_name": "Silivri Çağrıbey SK U16",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-11-11",
-        "vb_time": "19:30",
-        "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-11",
-          "vb_time": "19:30",
-          "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -9676,25 +9629,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "419961",
-        "url": "https://women.volleybox.net/tr/ulus-spor-akademisi-u18-bahcelievler-voleybol-kulubu-u18-c419961",
-        "host_name": "Ulus Spor Akademisi U18",
-        "guest_name": "Bahçelievler Voleybol Kulübü U18",
-        "score": "3 - 0",
-        "has_score": true,
-        "vb_date": "2026-11-17",
-        "vb_time": "13:00",
-        "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-17",
-          "vb_time": "13:00",
-          "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -11179,25 +11125,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "424020",
-        "url": "https://women.volleybox.net/tr/bahcelievler-belediyespor-u16-robert-spor-kulubu-u16-c424020",
-        "host_name": "Bahçelievler Belediyespor U16",
-        "guest_name": "Roberteam Spor U16",
-        "score": "1 - 3",
-        "has_score": true,
-        "vb_date": "2026-12-01",
-        "vb_time": "18:00",
-        "vb_hall": "Tozkoparan Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-01",
-          "vb_time": "18:00",
-          "vb_hall": "Tozkoparan Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -11540,25 +11479,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "424023",
-        "url": "https://women.volleybox.net/tr/marmara-akademi-atletik-spor-kulubu-u16-pegasus-spor-kulubu-u16-c424023",
-        "host_name": "Marmara Akademi Atletik Spor Kulübü U16",
-        "guest_name": "Pegasus Spor Kulübü U16",
-        "score": "3 - 0",
-        "has_score": true,
-        "vb_date": "2026-12-03",
-        "vb_time": "19:30",
-        "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-03",
-          "vb_time": "19:30",
-          "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -12222,25 +12154,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "426948",
-        "url": "https://women.volleybox.net/tr/eyupsultan-belediyesi-sk-b-u16-marmara-akademi-atletik-spor-kulubu-u16-c426948",
-        "host_name": "Eyüpsultan Belediyesi SK - B U16",
-        "guest_name": "Marmara Akademi Atletik Spor Kulübü U16",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-12-09",
-        "vb_time": "19:30",
-        "vb_hall": "Halkalı Ata Sporları Merkezi",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-09",
-          "vb_time": "19:30",
-          "vb_hall": "Halkalı Ata Sporları Merkezi",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -12584,25 +12509,18 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": true,
-        "match_id": "428061",
-        "url": "https://women.volleybox.net/tr/robert-spor-kulubu-u16-turk-hava-yollar-sk-u16-c428061",
-        "host_name": "Roberteam Spor U16",
-        "guest_name": "Türk Hava Yolları SK U16",
-        "score": "2 - 3",
-        "has_score": true,
-        "vb_date": "2026-12-11",
-        "vb_time": "19:30",
-        "vb_hall": "Halkalı Ata Sporları Merkezi",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-11",
-          "vb_time": "19:30",
-          "vb_hall": "Halkalı Ata Sporları Merkezi",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -13345,11 +13263,15 @@
       "match_no": "10",
       "home_team": "Süreyyapaşa Gençlik Ve Spor Kulübü U18",
       "away_team": "Anadolu Marmara SK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "14-25",
+        "16-25",
+        "24-26"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428074",
@@ -14194,9 +14116,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-13T18:40:59.379863+00:00",
-  "last_success_at": "2026-12-13T18:40:59.379863+00:00",
-  "content_changed_at": "2026-12-13T18:40:59.379863+00:00",
-  "volleybox_synced_matches": 259,
-  "volleybox_sync_updated_at": "2026-12-13T20:24:55.530607"
+  "last_attempt_at": "2026-12-14T08:37:13.250966+00:00",
+  "last_success_at": "2026-12-14T08:37:13.250966+00:00",
+  "content_changed_at": "2026-12-14T08:37:13.250966+00:00",
+  "volleybox_synced_matches": 247,
+  "volleybox_sync_updated_at": "2026-12-14T08:37:59.625366"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T15:46:13.601131",
+  "updated_at": "2026-12-14T08:37:21.044467+00:00",
   "city": "Konya",
   "slug": "konya",
   "title": "TVF Konya Genç & Yıldız Kızlar Süper Lig",
@@ -106,7 +106,7 @@
         "played": 6,
         "won": 1,
         "lost": 5,
-        "points": 0,
+        "points": -3,
         "sets_won": 3,
         "sets_lost": 16,
         "form": []
@@ -198,7 +198,7 @@
         "played": 6,
         "won": 0,
         "lost": 6,
-        "points": 0,
+        "points": -3,
         "sets_won": 1,
         "sets_lost": 18,
         "form": []
@@ -290,7 +290,7 @@
         "played": 2,
         "won": 0,
         "lost": 2,
-        "points": 0,
+        "points": -6,
         "sets_won": 0,
         "sets_lost": 6,
         "form": []
@@ -2804,9 +2804,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-13T12:46:13.615496+00:00",
-  "last_success_at": "2026-12-13T12:46:13.615496+00:00",
-  "content_changed_at": "2026-12-13T12:46:13.615496+00:00",
+  "last_attempt_at": "2026-12-14T08:37:21.061630+00:00",
+  "last_success_at": "2026-12-14T08:37:21.061630+00:00",
+  "content_changed_at": "2026-12-14T08:37:21.061630+00:00",
   "volleybox_synced_matches": 50,
-  "volleybox_sync_updated_at": "2026-12-13T20:25:13.143533"
+  "volleybox_sync_updated_at": "2026-12-14T08:37:59.772415"
 }

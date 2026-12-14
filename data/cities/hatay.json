@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T15:46:05.802601",
+  "updated_at": "2026-12-14T08:37:10.537058+00:00",
   "city": "Hatay",
   "slug": "hatay",
   "title": "TVF Hatay Genç & Yıldız Kızlar Süper Lig",
@@ -71,7 +71,7 @@
         "played": 6,
         "won": 0,
         "lost": 6,
-        "points": 0,
+        "points": -6,
         "sets_won": 0,
         "sets_lost": 18,
         "form": []
@@ -117,7 +117,7 @@
         "played": 6,
         "won": 0,
         "lost": 6,
-        "points": 0,
+        "points": -1,
         "sets_won": 4,
         "sets_lost": 18,
         "form": []
@@ -240,24 +240,24 @@
       },
       {
         "rank": 2,
-        "team": "Hatay Yıldızlar Spor Kulübü U18",
-        "played": 1,
-        "won": 1,
+        "team": "Vipark Gençlik Ve Spor U18",
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 0,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 1,
         "form": []
       },
       {
         "rank": 3,
-        "team": "Vipark Gençlik Ve Spor U18",
-        "played": 1,
+        "team": "Hatay Yıldızlar Spor Kulübü U18",
+        "played": 2,
         "won": 1,
-        "lost": 0,
+        "lost": 1,
         "points": 3,
-        "sets_won": 3,
-        "sets_lost": 0,
+        "sets_won": 4,
+        "sets_lost": 3,
         "form": []
       },
       {
@@ -310,7 +310,7 @@
         "played": 1,
         "won": 0,
         "lost": 1,
-        "points": 0,
+        "points": -3,
         "sets_won": 0,
         "sets_lost": 3,
         "form": []
@@ -3419,11 +3419,16 @@
       "match_no": "6",
       "home_team": "Vipark Gençlik Ve Spor U18",
       "away_team": "Hatay Yıldızlar Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "21-25",
+        "25-16",
+        "25-21",
+        "25-22"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428617",
@@ -6978,9 +6983,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-13T12:46:05.858178+00:00",
-  "last_success_at": "2026-12-13T12:46:05.858178+00:00",
-  "content_changed_at": "2026-12-13T12:46:05.858178+00:00",
+  "last_attempt_at": "2026-12-14T08:37:10.540580+00:00",
+  "last_success_at": "2026-12-14T08:37:10.540580+00:00",
+  "content_changed_at": "2026-12-14T08:37:10.540580+00:00",
   "volleybox_synced_matches": 147,
-  "volleybox_sync_updated_at": "2026-12-13T20:24:52.029300"
+  "volleybox_sync_updated_at": "2026-12-14T08:37:59.703082"
 }
