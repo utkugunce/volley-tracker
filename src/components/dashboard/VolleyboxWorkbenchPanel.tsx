@@ -503,7 +503,10 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
                             Saat: {disc.vb_time || "?"} → <strong>{m.time}</strong>
                           </span>
                         )}
-                        {disc?.hall_diff && (
+                        {disc?.hall_diff &&
+                          (!disc.vb_hall ||
+                            (vbHall || m.hall).trim().toLocaleLowerCase("tr-TR") !==
+                              disc.vb_hall.trim().toLocaleLowerCase("tr-TR")) && (
                           <span className="px-2 py-0.5 rounded bg-surface border border-amber-500/40 text-amber-200 font-sans">
                             Salon: {disc.vb_hall || "?"} → <strong>{vbHall || m.hall}</strong>
                           </span>

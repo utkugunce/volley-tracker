@@ -501,7 +501,14 @@ export function buildVolleyboxWorkbenchData(
 
     // Queue 2: Bulletin discrepancy between TVF and Volleybox (schedule changed)
     if (m.volleybox?.synced && m.volleybox?.discrepancy?.has_diff) {
-      discrepancies.push(m);
+      const disc = m.volleybox.discrepancy;
+      const resolvedHall = getResolvedVolleyboxHallName(m.hall, effectiveCity, matches, m.volleybox?.vb_hall);
+      const effectiveHallDiff = Boolean(
+        disc.hall_diff && (!disc.vb_hall || trLower(resolvedHall) !== trLower(disc.vb_hall.trim()))
+      );
+      if (disc.date_diff || disc.time_diff || effectiveHallDiff) {
+        discrepancies.push(m);
+      }
     }
 
     // Queue 3: Dated TVF matches not yet entered on Volleybox

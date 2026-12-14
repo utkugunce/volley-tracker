@@ -673,14 +673,14 @@
         "vb_time": "20:00",
         "vb_hall": "Hüsnü Tandoğan Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
+          "hall_diff": false,
           "vb_date": "2026-12-18",
           "vb_time": "20:00",
           "vb_hall": "Hüsnü Tandoğan Spor Salonu",
-          "details": "Salon Değişti (TVF: H.T.S.S / VB: Hüsnü Tandoğan Spor Salonu)"
+          "details": null
         }
       }
     },
@@ -1618,14 +1618,14 @@
         "vb_time": "18:30",
         "vb_hall": "Hüsnü Tandoğan Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
+          "hall_diff": false,
           "vb_date": "2026-12-16",
           "vb_time": "18:30",
           "vb_hall": "Hüsnü Tandoğan Spor Salonu",
-          "details": "Salon Değişti (TVF: H.T.S.S / VB: Hüsnü Tandoğan Spor Salonu)"
+          "details": null
         }
       }
     },
@@ -1659,14 +1659,14 @@
         "vb_time": "20:00",
         "vb_hall": "Hüsnü Tandoğan Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
+          "hall_diff": false,
           "vb_date": "2026-12-16",
           "vb_time": "20:00",
           "vb_hall": "Hüsnü Tandoğan Spor Salonu",
-          "details": "Salon Değişti (TVF: H.T.S.S / VB: Hüsnü Tandoğan Spor Salonu)"
+          "details": null
         }
       }
     },
@@ -1757,5 +1757,5 @@
   "last_success_at": "2026-12-14T08:37:13.114071+00:00",
   "content_changed_at": "2026-12-14T08:37:13.114071+00:00",
   "volleybox_synced_matches": 34,
-  "volleybox_sync_updated_at": "2026-12-14T16:57:37.375738"
+  "volleybox_sync_updated_at": "2026-12-14T17:12:49.510901"
 }

@@ -581,6 +581,9 @@ HALL_ALIASES = {
     "sehit turgut solak": "sehit turgut solak",
     "h gemici": "hasan gemici",
     "hasan gemici": "hasan gemici",
+    "htss": "husnu tandogan",
+    "h t s s": "husnu tandogan",
+    "husnu tandogan": "husnu tandogan",
 }
 
 
