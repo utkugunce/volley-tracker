@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14T08:37:03.923504+00:00",
+  "updated_at": "2026-12-15T12:32:15.535659+03:00",
   "city": "Burdur",
   "slug": "burdur",
   "title": "TVF Burdur Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 34,
+  "total_matches": 40,
   "source": "https://burdur.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -22,6 +22,7 @@
     ],
     "halls": [
       "Tümü",
+      "Bucak S.S.",
       "Merkez S.S.",
       "Çavdır Spor Salonu"
     ]
@@ -59,6 +60,41 @@
         "points": 0,
         "sets_won": 0,
         "sets_lost": 3,
+        "form": []
+      }
+    ],
+    "Genç Kızlar 1. Ligi - B Grubu": [
+      {
+        "rank": 1,
+        "team": "BAMBAŞKA SPOR KULÜBÜ",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "BURDURBAHÇEŞEHİR SPOR KULÜBÜ",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "GÜNEŞSPOR SPOR KULÜBÜ",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
         "form": []
       }
     ],
@@ -412,7 +448,211 @@
       }
     },
     {
-      "id": "burdur-20261104-007",
+      "id": "burdur-20261217-007",
+      "city": "Burdur",
+      "date": "2026-12-17",
+      "time": "18:30",
+      "hall": "Merkez S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "1",
+      "home_team": "GÜNEŞSPOR SPOR KULÜBÜ",
+      "away_team": "BURDURBAHÇEŞEHİR SPOR KULÜBÜ",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "burdur-20261226-008",
+      "city": "Burdur",
+      "date": "2026-12-26",
+      "time": "15:00",
+      "hall": "Bucak S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "2",
+      "home_team": "BAMBAŞKA SPOR KULÜBÜ",
+      "away_team": "GÜNEŞSPOR SPOR KULÜBÜ",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "burdur-20270102-009",
+      "city": "Burdur",
+      "date": "2027-01-02",
+      "time": "10:00",
+      "hall": "Merkez S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "3",
+      "home_team": "BURDURBAHÇEŞEHİR SPOR KULÜBÜ",
+      "away_team": "BAMBAŞKA SPOR KULÜBÜ",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "burdur-20270108-010",
+      "city": "Burdur",
+      "date": "2027-01-08",
+      "time": "18:30",
+      "hall": "Merkez S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "4",
+      "home_team": "BURDURBAHÇEŞEHİR SPOR KULÜBÜ",
+      "away_team": "GÜNEŞSPOR SPOR KULÜBÜ",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "burdur-20270109-011",
+      "city": "Burdur",
+      "date": "2027-01-09",
+      "time": "12:00",
+      "hall": "Merkez S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "5",
+      "home_team": "GÜNEŞSPOR SPOR KULÜBÜ",
+      "away_team": "BAMBAŞKA SPOR KULÜBÜ",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "burdur-20270116-012",
+      "city": "Burdur",
+      "date": "2027-01-16",
+      "time": "15:00",
+      "hall": "Bucak S.S.",
+      "category": "Genç Kızlar 1. Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "6",
+      "home_team": "BAMBAŞKA SPOR KULÜBÜ",
+      "away_team": "BURDURBAHÇEŞEHİR SPOR KULÜBÜ",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "burdur-20261104-013",
       "city": "Burdur",
       "date": "2026-11-04",
       "time": "18:30",
@@ -457,7 +697,7 @@
       }
     },
     {
-      "id": "burdur-20261105-008",
+      "id": "burdur-20261105-014",
       "city": "Burdur",
       "date": "2026-11-05",
       "time": "18:30",
@@ -504,7 +744,7 @@
       }
     },
     {
-      "id": "burdur-20261109-009",
+      "id": "burdur-20261109-015",
       "city": "Burdur",
       "date": "2026-11-09",
       "time": "18:30",
@@ -549,7 +789,7 @@
       }
     },
     {
-      "id": "burdur-20261110-010",
+      "id": "burdur-20261110-016",
       "city": "Burdur",
       "date": "2026-11-10",
       "time": "18:30",
@@ -596,7 +836,7 @@
       }
     },
     {
-      "id": "burdur-20261114-011",
+      "id": "burdur-20261114-017",
       "city": "Burdur",
       "date": "2026-11-14",
       "time": "14:00",
@@ -641,7 +881,7 @@
       }
     },
     {
-      "id": "burdur-20261116-012",
+      "id": "burdur-20261116-018",
       "city": "Burdur",
       "date": "2026-11-16",
       "time": "18:30",
@@ -688,7 +928,7 @@
       }
     },
     {
-      "id": "burdur-20261123-013",
+      "id": "burdur-20261123-019",
       "city": "Burdur",
       "date": "2026-11-23",
       "time": "18:30",
@@ -733,7 +973,7 @@
       }
     },
     {
-      "id": "burdur-20261124-014",
+      "id": "burdur-20261124-020",
       "city": "Burdur",
       "date": "2026-11-24",
       "time": "18:30",
@@ -779,7 +1019,7 @@
       }
     },
     {
-      "id": "burdur-20261202-015",
+      "id": "burdur-20261202-021",
       "city": "Burdur",
       "date": "2026-12-02",
       "time": "18:30",
@@ -824,7 +1064,7 @@
       }
     },
     {
-      "id": "burdur-20261203-016",
+      "id": "burdur-20261203-022",
       "city": "Burdur",
       "date": "2026-12-03",
       "time": "18:30",
@@ -869,7 +1109,7 @@
       }
     },
     {
-      "id": "burdur-20261205-017",
+      "id": "burdur-20261205-023",
       "city": "Burdur",
       "date": "2026-12-05",
       "time": "13:00",
@@ -914,7 +1154,7 @@
       }
     },
     {
-      "id": "burdur-20261205-018",
+      "id": "burdur-20261205-024",
       "city": "Burdur",
       "date": "2026-12-05",
       "time": "15:00",
@@ -960,7 +1200,7 @@
       }
     },
     {
-      "id": "burdur-20261106-019",
+      "id": "burdur-20261106-025",
       "city": "Burdur",
       "date": "2026-11-06",
       "time": "18:30",
@@ -1005,7 +1245,7 @@
       }
     },
     {
-      "id": "burdur-20261107-020",
+      "id": "burdur-20261107-026",
       "city": "Burdur",
       "date": "2026-11-07",
       "time": "15:00",
@@ -1050,7 +1290,7 @@
       }
     },
     {
-      "id": "burdur-20261113-021",
+      "id": "burdur-20261113-027",
       "city": "Burdur",
       "date": "2026-11-13",
       "time": "18:30",
@@ -1095,7 +1335,7 @@
       }
     },
     {
-      "id": "burdur-20261114-022",
+      "id": "burdur-20261114-028",
       "city": "Burdur",
       "date": "2026-11-14",
       "time": "12:00",
@@ -1140,7 +1380,7 @@
       }
     },
     {
-      "id": "burdur-20261115-023",
+      "id": "burdur-20261115-029",
       "city": "Burdur",
       "date": "2026-11-15",
       "time": "13:00",
@@ -1186,7 +1426,7 @@
       }
     },
     {
-      "id": "burdur-20261119-024",
+      "id": "burdur-20261119-030",
       "city": "Burdur",
       "date": "2026-11-19",
       "time": "18:30",
@@ -1231,7 +1471,7 @@
       }
     },
     {
-      "id": "burdur-20261121-025",
+      "id": "burdur-20261121-031",
       "city": "Burdur",
       "date": "2026-11-21",
       "time": "15:00",
@@ -1276,7 +1516,7 @@
       }
     },
     {
-      "id": "burdur-20261127-026",
+      "id": "burdur-20261127-032",
       "city": "Burdur",
       "date": "2026-11-27",
       "time": "18:30",
@@ -1321,7 +1561,7 @@
       }
     },
     {
-      "id": "burdur-20261128-027",
+      "id": "burdur-20261128-033",
       "city": "Burdur",
       "date": "2026-11-28",
       "time": "15:00",
@@ -1366,7 +1606,7 @@
       }
     },
     {
-      "id": "burdur-20261205-028",
+      "id": "burdur-20261205-034",
       "city": "Burdur",
       "date": "2026-12-05",
       "time": "13:00",
@@ -1411,7 +1651,7 @@
       }
     },
     {
-      "id": "burdur-20261206-029",
+      "id": "burdur-20261206-035",
       "city": "Burdur",
       "date": "2026-12-06",
       "time": "10:00",
@@ -1457,7 +1697,7 @@
       }
     },
     {
-      "id": "burdur-20261207-030",
+      "id": "burdur-20261207-036",
       "city": "Burdur",
       "date": "2026-12-07",
       "time": "18:30",
@@ -1502,7 +1742,7 @@
       }
     },
     {
-      "id": "burdur-20261212-031",
+      "id": "burdur-20261212-037",
       "city": "Burdur",
       "date": "2026-12-12",
       "time": "10:00",
@@ -1548,7 +1788,7 @@
       }
     },
     {
-      "id": "burdur-20261212-032",
+      "id": "burdur-20261212-038",
       "city": "Burdur",
       "date": "2026-12-12",
       "time": "12:00",
@@ -1594,7 +1834,7 @@
       }
     },
     {
-      "id": "burdur-20261220-033",
+      "id": "burdur-20261220-039",
       "city": "Burdur",
       "date": "2026-12-20",
       "time": "10:00",
@@ -1635,7 +1875,7 @@
       }
     },
     {
-      "id": "burdur-20261220-034",
+      "id": "burdur-20261220-040",
       "city": "Burdur",
       "date": "2026-12-20",
       "time": "12:00",
@@ -1676,9 +1916,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-14T08:37:03.924492+00:00",
-  "last_success_at": "2026-12-14T08:37:03.924492+00:00",
-  "content_changed_at": "2026-12-14T08:37:03.924492+00:00",
+  "last_attempt_at": "2026-12-15T09:32:15.547302+00:00",
+  "last_success_at": "2026-12-15T09:32:15.547302+00:00",
+  "content_changed_at": "2026-12-15T09:32:15.547302+00:00",
   "volleybox_synced_matches": 34,
-  "volleybox_sync_updated_at": "2026-12-14T16:56:55.009315"
+  "volleybox_sync_updated_at": "2026-12-15T12:33:20.109084"
 }

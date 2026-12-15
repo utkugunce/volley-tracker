@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T08:37:02.159916+00:00",
+  "updated_at": "2026-12-15T12:32:17.237616+03:00",
   "city": "Denizli",
   "slug": "denizli",
   "title": "TVF Denizli Genç & Yıldız Kızlar Süper Lig",
@@ -145,11 +145,11 @@
       {
         "rank": 2,
         "team": "Denizli Büyükşehir Belediyespor U16",
-        "played": 7,
-        "won": 6,
+        "played": 8,
+        "won": 7,
         "lost": 1,
-        "points": 18,
-        "sets_won": 18,
+        "points": 21,
+        "sets_won": 21,
         "sets_lost": 4,
         "form": []
       },
@@ -200,12 +200,12 @@
       {
         "rank": 7,
         "team": "Hierapolis Spor Kulübü U16",
-        "played": 8,
+        "played": 9,
         "won": 2,
-        "lost": 6,
+        "lost": 7,
         "points": 7,
         "sets_won": 11,
-        "sets_lost": 20,
+        "sets_lost": 23,
         "form": []
       },
       {
@@ -3650,11 +3650,15 @@
       "match_no": "40",
       "home_team": "Hierapolis Spor Kulübü U16",
       "away_team": "Denizli Büyükşehir Belediyespor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "18-25",
+        "25-27",
+        "12-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428082",
@@ -3884,9 +3888,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-14T08:37:02.164577+00:00",
-  "last_success_at": "2026-12-14T08:37:02.164577+00:00",
-  "content_changed_at": "2026-12-14T08:37:02.164577+00:00",
+  "last_attempt_at": "2026-12-15T09:32:17.260812+00:00",
+  "last_success_at": "2026-12-15T09:32:17.260812+00:00",
+  "content_changed_at": "2026-12-15T09:32:17.260812+00:00",
   "volleybox_synced_matches": 81,
-  "volleybox_sync_updated_at": "2026-12-14T16:57:03.725171"
+  "volleybox_sync_updated_at": "2026-12-15T12:33:20.280402"
 }

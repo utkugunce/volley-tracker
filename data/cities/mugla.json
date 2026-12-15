@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T08:37:21.553643+00:00",
+  "updated_at": "2026-12-15T12:32:38.309817+03:00",
   "city": "Muğla",
   "slug": "mugla",
   "title": "TVF Muğla Genç & Yıldız Kızlar Süper Lig",
@@ -70,24 +70,24 @@
       },
       {
         "rank": 4,
-        "team": "Milas Belediye Spor Kulübü - B U18",
-        "played": 3,
-        "won": 0,
+        "team": "Bodrum İhtisasspor - B U18",
+        "played": 4,
+        "won": 1,
         "lost": 3,
-        "points": 1,
-        "sets_won": 2,
-        "sets_lost": 9,
+        "points": 3,
+        "sets_won": 4,
+        "sets_lost": 10,
         "form": []
       },
       {
         "rank": 5,
-        "team": "Bodrum İhtisasspor - B U18",
-        "played": 3,
+        "team": "Milas Belediye Spor Kulübü - B U18",
+        "played": 4,
         "won": 0,
-        "lost": 3,
-        "points": 0,
-        "sets_won": 1,
-        "sets_lost": 9,
+        "lost": 4,
+        "points": 1,
+        "sets_won": 3,
+        "sets_lost": 12,
         "form": []
       }
     ],
@@ -187,11 +187,11 @@
       {
         "rank": 1,
         "team": "Fethiye Zirve Spor Kulübü U18",
-        "played": 3,
-        "won": 3,
+        "played": 4,
+        "won": 4,
         "lost": 0,
-        "points": 9,
-        "sets_won": 9,
+        "points": 12,
+        "sets_won": 12,
         "sets_lost": 0,
         "form": []
       },
@@ -220,12 +220,12 @@
       {
         "rank": 4,
         "team": "Dalaman Master Akademi Spor Kulübü U18",
-        "played": 3,
+        "played": 4,
         "won": 0,
-        "lost": 3,
+        "lost": 4,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 9,
+        "sets_lost": 12,
         "form": []
       }
     ],
@@ -955,11 +955,16 @@
       "match_no": "11",
       "home_team": "Bodrum İhtisasspor - B U18",
       "away_team": "Milas Belediye Spor Kulübü - B U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-21",
+        "19-25",
+        "25-16",
+        "25-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429116",
@@ -1576,7 +1581,11 @@
       "score": "0 - 3",
       "home_score": 0,
       "away_score": 3,
-      "set_scores": [],
+      "set_scores": [
+        "7-25",
+        "18-25",
+        "10-25"
+      ],
       "status": "finished",
       "volleybox": {
         "synced": true,
@@ -2284,11 +2293,15 @@
       "match_no": "8",
       "home_team": "Dalaman Master Akademi Spor Kulübü U18",
       "away_team": "Fethiye Zirve Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "11-25",
+        "18-25",
+        "10-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429117",
@@ -3528,9 +3541,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-14T08:37:21.555476+00:00",
-  "last_success_at": "2026-12-14T08:37:21.555476+00:00",
-  "content_changed_at": "2026-12-14T08:37:21.555476+00:00",
+  "last_attempt_at": "2026-12-15T09:32:38.323454+00:00",
+  "last_success_at": "2026-12-15T09:32:38.323454+00:00",
+  "content_changed_at": "2026-12-15T09:32:38.323454+00:00",
   "volleybox_synced_matches": 68,
-  "volleybox_sync_updated_at": "2026-12-14T16:58:02.918429"
+  "volleybox_sync_updated_at": "2026-12-15T12:33:27.192691"
 }

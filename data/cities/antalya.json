@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14T08:36:49.062001+00:00",
+  "updated_at": "2026-12-15T12:32:07.346220+03:00",
   "city": "Antalya",
   "slug": "antalya",
   "title": "TVF Antalya Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 107,
+  "total_matches": 115,
   "source": "https://antalya.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -179,6 +179,96 @@
         "points": 1,
         "sets_won": 3,
         "sets_lost": 15,
+        "form": []
+      }
+    ],
+    "Genç Kızlar Süper Lig - Çeyrek Final": [
+      {
+        "rank": 1,
+        "team": "07 Mega Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "07 Zenit Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Akdeniz Bilgi Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Antalya Açı Koleji Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 5,
+        "team": "Antalyaspor U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 6,
+        "team": "Elit Akdeniz Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 7,
+        "team": "Gazipaşa Gençlerbirliği Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 8,
+        "team": "Alanya MASK Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
         "form": []
       }
     ],
@@ -427,6 +517,96 @@
         "points": -3,
         "sets_won": 1,
         "sets_lost": 15,
+        "form": []
+      }
+    ],
+    "Yıldız Kızlar Süper Lig - Çeyrek Final": [
+      {
+        "rank": 1,
+        "team": "07 Anka Spor Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "07 Mega Spor Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Akdeniz Bilgi Spor Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Antalya 1907 Spor Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 5,
+        "team": "Antalya Açı Koleji Spor Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 6,
+        "team": "Gazipaşa Gençlerbirliği Spor Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 7,
+        "team": "Alanya MASK Spor Kulübü",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 8,
+        "team": "Vera Spor Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
         "form": []
       }
     ]
@@ -2072,7 +2252,143 @@
       }
     },
     {
-      "id": "antalya-20260922-037",
+      "id": "antalya-20261226-037",
+      "city": "Antalya",
+      "date": "2026-12-26",
+      "time": "11:00",
+      "hall": "Kepez Ç.A.S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Çeyrek Final",
+      "match_no": "1",
+      "home_team": "07 Zenit Spor Kulübü U18",
+      "away_team": "07 Mega Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "antalya-20261226-038",
+      "city": "Antalya",
+      "date": "2026-12-26",
+      "time": "12:30",
+      "hall": "Kepez Ç.A.S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Çeyrek Final",
+      "match_no": "2",
+      "home_team": "Akdeniz Bilgi Spor Kulübü U18",
+      "away_team": "Antalya Açı Koleji Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "antalya-20261226-039",
+      "city": "Antalya",
+      "date": "2026-12-26",
+      "time": "14:00",
+      "hall": "Kepez Ç.A.S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Çeyrek Final",
+      "match_no": "3",
+      "home_team": "Gazipaşa Gençlerbirliği Spor Kulübü U18",
+      "away_team": "Elit Akdeniz Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "antalya-20261226-040",
+      "city": "Antalya",
+      "date": "2026-12-26",
+      "time": "15:30",
+      "hall": "Kepez Ç.A.S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Çeyrek Final",
+      "match_no": "4",
+      "home_team": "Alanya MASK Spor Kulübü U18",
+      "away_team": "Antalyaspor U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "antalya-20260922-041",
       "city": "Antalya",
       "date": "2026-09-22",
       "time": "18:30",
@@ -2117,7 +2433,7 @@
       }
     },
     {
-      "id": "antalya-20260922-038",
+      "id": "antalya-20260922-042",
       "city": "Antalya",
       "date": "2026-09-22",
       "time": "19:00",
@@ -2162,7 +2478,7 @@
       }
     },
     {
-      "id": "antalya-20260922-039",
+      "id": "antalya-20260922-043",
       "city": "Antalya",
       "date": "2026-09-22",
       "time": "20:00",
@@ -2207,7 +2523,7 @@
       }
     },
     {
-      "id": "antalya-20260922-040",
+      "id": "antalya-20260922-044",
       "city": "Antalya",
       "date": "2026-09-22",
       "time": "20:30",
@@ -2252,7 +2568,7 @@
       }
     },
     {
-      "id": "antalya-20260926-041",
+      "id": "antalya-20260926-045",
       "city": "Antalya",
       "date": "2026-09-26",
       "time": "13:00",
@@ -2297,7 +2613,7 @@
       }
     },
     {
-      "id": "antalya-20260926-042",
+      "id": "antalya-20260926-046",
       "city": "Antalya",
       "date": "2026-09-26",
       "time": "14:30",
@@ -2343,7 +2659,7 @@
       }
     },
     {
-      "id": "antalya-20260929-043",
+      "id": "antalya-20260929-047",
       "city": "Antalya",
       "date": "2026-09-29",
       "time": "18:30",
@@ -2388,7 +2704,7 @@
       }
     },
     {
-      "id": "antalya-20260929-044",
+      "id": "antalya-20260929-048",
       "city": "Antalya",
       "date": "2026-09-29",
       "time": "19:00",
@@ -2433,7 +2749,7 @@
       }
     },
     {
-      "id": "antalya-20261008-045",
+      "id": "antalya-20261008-049",
       "city": "Antalya",
       "date": "2026-10-08",
       "time": "18:30",
@@ -2478,7 +2794,7 @@
       }
     },
     {
-      "id": "antalya-20261008-046",
+      "id": "antalya-20261008-050",
       "city": "Antalya",
       "date": "2026-10-08",
       "time": "19:00",
@@ -2523,7 +2839,7 @@
       }
     },
     {
-      "id": "antalya-20261008-047",
+      "id": "antalya-20261008-051",
       "city": "Antalya",
       "date": "2026-10-08",
       "time": "20:00",
@@ -2568,7 +2884,7 @@
       }
     },
     {
-      "id": "antalya-20261008-048",
+      "id": "antalya-20261008-052",
       "city": "Antalya",
       "date": "2026-10-08",
       "time": "20:30",
@@ -2613,7 +2929,7 @@
       }
     },
     {
-      "id": "antalya-20261015-049",
+      "id": "antalya-20261015-053",
       "city": "Antalya",
       "date": "2026-10-15",
       "time": "19:00",
@@ -2659,7 +2975,7 @@
       }
     },
     {
-      "id": "antalya-20261017-050",
+      "id": "antalya-20261017-054",
       "city": "Antalya",
       "date": "2026-10-17",
       "time": "11:00",
@@ -2704,7 +3020,7 @@
       }
     },
     {
-      "id": "antalya-20261105-051",
+      "id": "antalya-20261105-055",
       "city": "Antalya",
       "date": "2026-11-05",
       "time": "18:30",
@@ -2750,7 +3066,7 @@
       }
     },
     {
-      "id": "antalya-20261105-052",
+      "id": "antalya-20261105-056",
       "city": "Antalya",
       "date": "2026-11-05",
       "time": "19:00",
@@ -2797,7 +3113,7 @@
       }
     },
     {
-      "id": "antalya-20261107-053",
+      "id": "antalya-20261107-057",
       "city": "Antalya",
       "date": "2026-11-07",
       "time": "11:00",
@@ -2842,7 +3158,7 @@
       }
     },
     {
-      "id": "antalya-20261115-054",
+      "id": "antalya-20261115-058",
       "city": "Antalya",
       "date": "2026-11-15",
       "time": "11:00",
@@ -2889,7 +3205,7 @@
       }
     },
     {
-      "id": "antalya-20261116-055",
+      "id": "antalya-20261116-059",
       "city": "Antalya",
       "date": "2026-11-16",
       "time": "11:00",
@@ -2934,7 +3250,7 @@
       }
     },
     {
-      "id": "antalya-20261117-056",
+      "id": "antalya-20261117-060",
       "city": "Antalya",
       "date": "2026-11-17",
       "time": "13:00",
@@ -2979,7 +3295,7 @@
       }
     },
     {
-      "id": "antalya-20261118-057",
+      "id": "antalya-20261118-061",
       "city": "Antalya",
       "date": "2026-11-18",
       "time": "11:00",
@@ -3025,7 +3341,7 @@
       }
     },
     {
-      "id": "antalya-20261120-058",
+      "id": "antalya-20261120-062",
       "city": "Antalya",
       "date": "2026-11-20",
       "time": "10:00",
@@ -3070,7 +3386,7 @@
       }
     },
     {
-      "id": "antalya-20261120-059",
+      "id": "antalya-20261120-063",
       "city": "Antalya",
       "date": "2026-11-20",
       "time": "11:30",
@@ -3115,7 +3431,7 @@
       }
     },
     {
-      "id": "antalya-20261128-060",
+      "id": "antalya-20261128-064",
       "city": "Antalya",
       "date": "2026-11-28",
       "time": "12:30",
@@ -3160,7 +3476,7 @@
       }
     },
     {
-      "id": "antalya-20261201-061",
+      "id": "antalya-20261201-065",
       "city": "Antalya",
       "date": "2026-12-01",
       "time": "19:00",
@@ -3205,7 +3521,7 @@
       }
     },
     {
-      "id": "antalya-20261206-062",
+      "id": "antalya-20261206-066",
       "city": "Antalya",
       "date": "2026-12-06",
       "time": "11:30",
@@ -3250,7 +3566,7 @@
       }
     },
     {
-      "id": "antalya-20261207-063",
+      "id": "antalya-20261207-067",
       "city": "Antalya",
       "date": "2026-12-07",
       "time": "18:30",
@@ -3295,7 +3611,7 @@
       }
     },
     {
-      "id": "antalya-20261209-064",
+      "id": "antalya-20261209-068",
       "city": "Antalya",
       "date": "2026-12-09",
       "time": "18:30",
@@ -3340,7 +3656,7 @@
       }
     },
     {
-      "id": "antalya-20260919-065",
+      "id": "antalya-20260919-069",
       "city": "Antalya",
       "date": "2026-09-19",
       "time": "13:00",
@@ -3386,7 +3702,7 @@
       }
     },
     {
-      "id": "antalya-20260925-066",
+      "id": "antalya-20260925-070",
       "city": "Antalya",
       "date": "2026-09-25",
       "time": "18:30",
@@ -3431,7 +3747,7 @@
       }
     },
     {
-      "id": "antalya-20260925-067",
+      "id": "antalya-20260925-071",
       "city": "Antalya",
       "date": "2026-09-25",
       "time": "19:00",
@@ -3477,7 +3793,7 @@
       }
     },
     {
-      "id": "antalya-20260925-068",
+      "id": "antalya-20260925-072",
       "city": "Antalya",
       "date": "2026-09-25",
       "time": "20:00",
@@ -3522,7 +3838,7 @@
       }
     },
     {
-      "id": "antalya-20260925-069",
+      "id": "antalya-20260925-073",
       "city": "Antalya",
       "date": "2026-09-25",
       "time": "20:30",
@@ -3569,7 +3885,7 @@
       }
     },
     {
-      "id": "antalya-20261002-070",
+      "id": "antalya-20261002-074",
       "city": "Antalya",
       "date": "2026-10-02",
       "time": "18:30",
@@ -3616,7 +3932,7 @@
       }
     },
     {
-      "id": "antalya-20261002-071",
+      "id": "antalya-20261002-075",
       "city": "Antalya",
       "date": "2026-10-02",
       "time": "19:00",
@@ -3662,7 +3978,7 @@
       }
     },
     {
-      "id": "antalya-20261013-072",
+      "id": "antalya-20261013-076",
       "city": "Antalya",
       "date": "2026-10-13",
       "time": "18:30",
@@ -3707,7 +4023,7 @@
       }
     },
     {
-      "id": "antalya-20261013-073",
+      "id": "antalya-20261013-077",
       "city": "Antalya",
       "date": "2026-10-13",
       "time": "19:00",
@@ -3754,7 +4070,7 @@
       }
     },
     {
-      "id": "antalya-20261015-074",
+      "id": "antalya-20261015-078",
       "city": "Antalya",
       "date": "2026-10-15",
       "time": "18:30",
@@ -3801,7 +4117,7 @@
       }
     },
     {
-      "id": "antalya-20261022-075",
+      "id": "antalya-20261022-079",
       "city": "Antalya",
       "date": "2026-10-22",
       "time": "18:30",
@@ -3846,7 +4162,7 @@
       }
     },
     {
-      "id": "antalya-20261022-076",
+      "id": "antalya-20261022-080",
       "city": "Antalya",
       "date": "2026-10-22",
       "time": "19:00",
@@ -3892,7 +4208,7 @@
       }
     },
     {
-      "id": "antalya-20261028-077",
+      "id": "antalya-20261028-081",
       "city": "Antalya",
       "date": "2026-10-28",
       "time": "18:30",
@@ -3938,7 +4254,7 @@
       }
     },
     {
-      "id": "antalya-20261028-078",
+      "id": "antalya-20261028-082",
       "city": "Antalya",
       "date": "2026-10-28",
       "time": "19:00",
@@ -3985,7 +4301,7 @@
       }
     },
     {
-      "id": "antalya-20261101-079",
+      "id": "antalya-20261101-083",
       "city": "Antalya",
       "date": "2026-11-01",
       "time": "11:00",
@@ -4031,7 +4347,7 @@
       }
     },
     {
-      "id": "antalya-20261102-080",
+      "id": "antalya-20261102-084",
       "city": "Antalya",
       "date": "2026-11-02",
       "time": "18:30",
@@ -4077,7 +4393,7 @@
       }
     },
     {
-      "id": "antalya-20261107-081",
+      "id": "antalya-20261107-085",
       "city": "Antalya",
       "date": "2026-11-07",
       "time": "12:30",
@@ -4123,7 +4439,7 @@
       }
     },
     {
-      "id": "antalya-20261112-082",
+      "id": "antalya-20261112-086",
       "city": "Antalya",
       "date": "2026-11-12",
       "time": "18:30",
@@ -4168,7 +4484,7 @@
       }
     },
     {
-      "id": "antalya-20261112-083",
+      "id": "antalya-20261112-087",
       "city": "Antalya",
       "date": "2026-11-12",
       "time": "19:00",
@@ -4213,7 +4529,7 @@
       }
     },
     {
-      "id": "antalya-20261116-084",
+      "id": "antalya-20261116-088",
       "city": "Antalya",
       "date": "2026-11-16",
       "time": "12:30",
@@ -4259,7 +4575,7 @@
       }
     },
     {
-      "id": "antalya-20261118-085",
+      "id": "antalya-20261118-089",
       "city": "Antalya",
       "date": "2026-11-18",
       "time": "11:00",
@@ -4305,7 +4621,7 @@
       }
     },
     {
-      "id": "antalya-20261118-086",
+      "id": "antalya-20261118-090",
       "city": "Antalya",
       "date": "2026-11-18",
       "time": "12:30",
@@ -4350,7 +4666,7 @@
       }
     },
     {
-      "id": "antalya-20261121-087",
+      "id": "antalya-20261121-091",
       "city": "Antalya",
       "date": "2026-11-21",
       "time": "11:00",
@@ -4396,7 +4712,7 @@
       }
     },
     {
-      "id": "antalya-20261121-088",
+      "id": "antalya-20261121-092",
       "city": "Antalya",
       "date": "2026-11-21",
       "time": "12:30",
@@ -4442,7 +4758,7 @@
       }
     },
     {
-      "id": "antalya-20261125-089",
+      "id": "antalya-20261125-093",
       "city": "Antalya",
       "date": "2026-11-25",
       "time": "18:30",
@@ -4487,7 +4803,7 @@
       }
     },
     {
-      "id": "antalya-20261128-090",
+      "id": "antalya-20261128-094",
       "city": "Antalya",
       "date": "2026-11-28",
       "time": "11:00",
@@ -4534,7 +4850,7 @@
       }
     },
     {
-      "id": "antalya-20261130-091",
+      "id": "antalya-20261130-095",
       "city": "Antalya",
       "date": "2026-11-30",
       "time": "19:00",
@@ -4579,7 +4895,7 @@
       }
     },
     {
-      "id": "antalya-20261201-092",
+      "id": "antalya-20261201-096",
       "city": "Antalya",
       "date": "2026-12-01",
       "time": "18:30",
@@ -4625,7 +4941,7 @@
       }
     },
     {
-      "id": "antalya-20260919-093",
+      "id": "antalya-20260919-097",
       "city": "Antalya",
       "date": "2026-09-19",
       "time": "10:30",
@@ -4670,7 +4986,7 @@
       }
     },
     {
-      "id": "antalya-20260919-094",
+      "id": "antalya-20260919-098",
       "city": "Antalya",
       "date": "2026-09-19",
       "time": "12:00",
@@ -4715,7 +5031,7 @@
       }
     },
     {
-      "id": "antalya-20260920-095",
+      "id": "antalya-20260920-099",
       "city": "Antalya",
       "date": "2026-09-20",
       "time": "10:30",
@@ -4760,7 +5076,7 @@
       }
     },
     {
-      "id": "antalya-20260920-096",
+      "id": "antalya-20260920-100",
       "city": "Antalya",
       "date": "2026-09-20",
       "time": "12:00",
@@ -4805,7 +5121,7 @@
       }
     },
     {
-      "id": "antalya-20261025-097",
+      "id": "antalya-20261025-101",
       "city": "Antalya",
       "date": "2026-10-25",
       "time": "10:00",
@@ -4850,7 +5166,7 @@
       }
     },
     {
-      "id": "antalya-20261025-098",
+      "id": "antalya-20261025-102",
       "city": "Antalya",
       "date": "2026-10-25",
       "time": "11:30",
@@ -4895,7 +5211,7 @@
       }
     },
     {
-      "id": "antalya-20261107-099",
+      "id": "antalya-20261107-103",
       "city": "Antalya",
       "date": "2026-11-07",
       "time": "12:30",
@@ -4941,7 +5257,7 @@
       }
     },
     {
-      "id": "antalya-20261108-100",
+      "id": "antalya-20261108-104",
       "city": "Antalya",
       "date": "2026-11-08",
       "time": "10:00",
@@ -4986,7 +5302,7 @@
       }
     },
     {
-      "id": "antalya-20261115-101",
+      "id": "antalya-20261115-105",
       "city": "Antalya",
       "date": "2026-11-15",
       "time": "10:00",
@@ -5031,7 +5347,7 @@
       }
     },
     {
-      "id": "antalya-20261116-102",
+      "id": "antalya-20261116-106",
       "city": "Antalya",
       "date": "2026-11-16",
       "time": "11:00",
@@ -5077,7 +5393,7 @@
       }
     },
     {
-      "id": "antalya-20261118-103",
+      "id": "antalya-20261118-107",
       "city": "Antalya",
       "date": "2026-11-18",
       "time": "11:00",
@@ -5122,7 +5438,7 @@
       }
     },
     {
-      "id": "antalya-20261119-104",
+      "id": "antalya-20261119-108",
       "city": "Antalya",
       "date": "2026-11-19",
       "time": "13:30",
@@ -5167,7 +5483,7 @@
       }
     },
     {
-      "id": "antalya-20261121-105",
+      "id": "antalya-20261121-109",
       "city": "Antalya",
       "date": "2026-11-21",
       "time": "18:00",
@@ -5214,7 +5530,7 @@
       }
     },
     {
-      "id": "antalya-20261122-106",
+      "id": "antalya-20261122-110",
       "city": "Antalya",
       "date": "2026-11-22",
       "time": "11:00",
@@ -5261,7 +5577,7 @@
       }
     },
     {
-      "id": "antalya-20261129-107",
+      "id": "antalya-20261129-111",
       "city": "Antalya",
       "date": "2026-11-29",
       "time": "11:00",
@@ -5304,11 +5620,147 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "antalya-20261224-112",
+      "city": "Antalya",
+      "date": "2026-12-24",
+      "time": "18:30",
+      "hall": "Kepez Ç.A.S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Çeyrek Final",
+      "match_no": "1",
+      "home_team": "Alanya MASK Spor Kulübü",
+      "away_team": "Antalya 1907 Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "antalya-20261224-113",
+      "city": "Antalya",
+      "date": "2026-12-24",
+      "time": "19:00",
+      "hall": "Kepez Turgut Özal S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Çeyrek Final",
+      "match_no": "2",
+      "home_team": "07 Mega Spor Kulübü U16",
+      "away_team": "07 Anka Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "antalya-20261224-114",
+      "city": "Antalya",
+      "date": "2026-12-24",
+      "time": "20:00",
+      "hall": "Kepez Ç.A.S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Çeyrek Final",
+      "match_no": "3",
+      "home_team": "Antalya Açı Koleji Spor Kulübü U16",
+      "away_team": "Gazipaşa Gençlerbirliği Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "antalya-20261224-115",
+      "city": "Antalya",
+      "date": "2026-12-24",
+      "time": "20:30",
+      "hall": "Kepez Turgut Özal S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Çeyrek Final",
+      "match_no": "4",
+      "home_team": "Akdeniz Bilgi Spor Kulübü U16",
+      "away_team": "Vera Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-14T08:36:49.065127+00:00",
-  "last_success_at": "2026-12-14T08:36:49.065127+00:00",
-  "content_changed_at": "2026-12-14T08:36:49.065127+00:00",
+  "last_attempt_at": "2026-12-15T09:32:07.363337+00:00",
+  "last_success_at": "2026-12-15T09:32:07.363337+00:00",
+  "content_changed_at": "2026-12-15T09:32:07.363337+00:00",
   "volleybox_synced_matches": 107,
-  "volleybox_sync_updated_at": "2026-12-14T16:56:50.596266"
+  "volleybox_sync_updated_at": "2026-12-15T12:33:19.987733"
 }

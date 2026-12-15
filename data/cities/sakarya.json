@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T08:37:26.910845+00:00",
+  "updated_at": "2026-12-15T12:32:39.175440+03:00",
   "city": "Sakarya",
   "slug": "sakarya",
   "title": "TVF Sakarya Genç & Yıldız Kızlar Süper Lig",
@@ -253,28 +253,50 @@
     "Yıldız Kızlar Süper Lig - B Grubu": [
       {
         "rank": 1,
-        "team": "Alaağaç Spor U16",
-        "played": 0,
-        "won": 0,
+        "team": "Serdivan Belediyesi Spor Kulübü - B U16",
+        "played": 1,
+        "won": 1,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
+        "points": 3,
+        "sets_won": 3,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
         "team": "Asaş Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
+        "played": 1,
+        "won": 1,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 1,
         "form": []
       },
       {
         "rank": 3,
+        "team": "Saraçhane 54 Spor Kulübü U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 1,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Alaağaç Spor U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Kargenç Çevre Ve Spor Kulübü U16",
         "played": 0,
         "won": 0,
@@ -285,30 +307,8 @@
         "form": []
       },
       {
-        "rank": 4,
-        "team": "Sakarya Gelişim Spor Kulübü - C U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "Saraçhane 54 Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 6,
-        "team": "Serdivan Belediyesi Spor Kulübü - B U16",
+        "team": "Sakarya Gelişim Spor Kulübü - C U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -3181,11 +3181,15 @@
       "match_no": "1",
       "home_team": "Alaağaç Spor U16",
       "away_team": "Serdivan Belediyesi Spor Kulübü - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "14-25",
+        "23-25",
+        "19-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428898",
@@ -3222,11 +3226,16 @@
       "match_no": "2",
       "home_team": "Asaş Spor Kulübü U16",
       "away_team": "Saraçhane 54 Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-18",
+        "26-24",
+        "19-25",
+        "25-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428897",
@@ -4399,9 +4408,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-14T08:37:26.913951+00:00",
-  "last_success_at": "2026-12-14T08:37:26.913951+00:00",
-  "content_changed_at": "2026-12-14T08:37:26.913951+00:00",
+  "last_attempt_at": "2026-12-15T09:32:39.193641+00:00",
+  "last_success_at": "2026-12-15T09:32:39.193641+00:00",
+  "content_changed_at": "2026-12-15T09:32:39.193641+00:00",
   "volleybox_synced_matches": 96,
-  "volleybox_sync_updated_at": "2026-12-14T16:58:06.089965"
+  "volleybox_sync_updated_at": "2026-12-15T12:33:27.242322"
 }
