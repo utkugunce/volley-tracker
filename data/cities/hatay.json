@@ -3458,7 +3458,7 @@
       "city": "Hatay",
       "date": "2026-12-19",
       "time": "13:30",
-      "hall": "Antakya Merkez S.S",
+      "hall": "Antakya Spor Salonu",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -3492,7 +3492,7 @@
       "city": "Hatay",
       "date": "2026-12-19",
       "time": "15:00",
-      "hall": "Antakya Merkez S.S",
+      "hall": "Antakya Spor Salonu",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -7064,5 +7064,14 @@
   "last_success_at": "2026-12-15T19:35:27.962761+00:00",
   "content_changed_at": "2026-12-15T19:35:27.962761+00:00",
   "volleybox_synced_matches": 147,
-  "volleybox_sync_updated_at": "2026-12-15T22:48:42.791287"
+  "volleybox_sync_updated_at": "2026-12-15T22:48:42.791287",
+  "halls": [
+    "Antakya Spor Salonu",
+    "Erzin Spor Salonu",
+    "Payas Spor Salonu",
+    "Samandağ Kapalı Spor Salonu",
+    "Toki S.S",
+    "İskenderun Sakarya Spor Salonu",
+    "İskenderun Spor Salonu"
+  ]
 }

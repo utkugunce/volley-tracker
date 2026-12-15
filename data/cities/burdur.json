@@ -486,7 +486,7 @@
       "city": "Burdur",
       "date": "2026-12-26",
       "time": "15:00",
-      "hall": "Bucak S.S.",
+      "hall": "Bucak Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
@@ -622,7 +622,7 @@
       "city": "Burdur",
       "date": "2027-01-16",
       "time": "15:00",
-      "hall": "Bucak S.S.",
+      "hall": "Bucak Spor Salonu",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
@@ -1920,5 +1920,10 @@
   "last_success_at": "2026-12-15T19:35:14.729952+00:00",
   "content_changed_at": "2026-12-15T19:35:14.729952+00:00",
   "volleybox_synced_matches": 34,
-  "volleybox_sync_updated_at": "2026-12-15T23:16:30.370645"
+  "volleybox_sync_updated_at": "2026-12-15T23:16:30.370645",
+  "halls": [
+    "Bucak Spor Salonu",
+    "Merkez S.S.",
+    "Çavdır Spor Salonu"
+  ]
 }

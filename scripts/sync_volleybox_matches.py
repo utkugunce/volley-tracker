@@ -584,6 +584,11 @@ HALL_ALIASES = {
     "htss": "husnu tandogan",
     "h t s s": "husnu tandogan",
     "husnu tandogan": "husnu tandogan",
+    "dipss": "damat ibrahim pasa",
+    "d i p s s": "damat ibrahim pasa",
+    "damat ibrahim pasa": "damat ibrahim pasa",
+    "urgupspsl": "urgup",
+    "urgup sp sl": "urgup",
 }
 
 

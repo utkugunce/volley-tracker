@@ -145,7 +145,7 @@
       "city": "Isparta",
       "date": "2026-12-21",
       "time": "18:00",
-      "hall": "Işıkkent",
+      "hall": "Işıkkent Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -179,5 +179,8 @@
   "last_success_at": "2026-12-15T19:35:27.575930+00:00",
   "content_changed_at": "2026-12-15T19:35:27.575930+00:00",
   "volleybox_synced_matches": 0,
-  "volleybox_sync_updated_at": "2026-12-15T23:16:43.624214"
+  "volleybox_sync_updated_at": "2026-12-15T23:16:43.624214",
+  "halls": [
+    "Işıkkent Spor Salonu"
+  ]
 }
