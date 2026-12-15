@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T12:32:10.301051+03:00",
+  "updated_at": "2026-12-15T22:35:09.405241+03:00",
   "city": "Ankara",
   "slug": "ankara",
   "title": "TVF Ankara Genç & Yıldız Kızlar Süper Lig",
@@ -4957,18 +4957,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "428574",
+        "url": "https://women.volleybox.net/tr/ankara-basketbol-spor-kulubu-b-u18-ankara-kartal-spor-u18-c428574",
+        "host_name": "Ankara Basketbol Spor Kulübü - B U18",
+        "guest_name": "Ankara Kartal Spor U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-30",
+        "vb_time": "19:30",
+        "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": false,
+          "hall_diff": true,
+          "vb_date": "2026-12-30",
+          "vb_time": "19:30",
+          "vb_hall": "Mamak Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-01-02 / VB: 2026-12-30) | Salon Değişti (TVF: Batıkent S.S. / VB: Mamak Spor Salonu)"
         }
       }
     },
@@ -5316,14 +5323,14 @@
         "vb_time": "14:00",
         "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
+          "time_diff": true,
+          "hall_diff": true,
           "vb_date": "2026-12-26",
           "vb_time": "14:00",
           "vb_hall": "Mamak Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 16:00 / VB: 14:00) | Salon Değişti (TVF: Refika Aksoy İlkokulu / VB: Mamak Spor Salonu)"
         }
       }
     },
@@ -6273,18 +6280,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428877",
+        "url": "https://women.volleybox.net/tr/karsyaka-ankara-sk-u18-mamak-gelisim-spor-kulubu-b-u18-c428877",
+        "host_name": "Karşıyaka Ankara SK U18",
+        "guest_name": "Mamak Gelişim Spor Kulübü - B U18",
+        "score": "3 - 0",
+        "has_score": true,
+        "vb_date": "2026-11-13",
+        "vb_time": "19:30",
+        "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-13",
+          "vb_time": "19:30",
+          "vb_hall": "Mamak Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6403,18 +6417,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "428876",
+        "url": "https://women.volleybox.net/tr/baskent-eryamangucu-u18-karsyaka-ankara-sk-u18-c428876",
+        "host_name": "Başkent Eryamangücü U18",
+        "guest_name": "Karşıyaka Ankara SK U18",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-11-17",
+        "vb_time": "14:00",
+        "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-17",
+          "vb_time": "14:00",
+          "vb_hall": "Mamak Spor Salonu",
+          "details": null
         }
       }
     },
@@ -13190,9 +13211,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-15T09:32:10.383371+00:00",
-  "last_success_at": "2026-12-15T09:32:10.383371+00:00",
-  "content_changed_at": "2026-12-15T09:32:10.383371+00:00",
-  "volleybox_synced_matches": 251,
-  "volleybox_sync_updated_at": "2026-12-15T12:33:19.918287"
+  "last_attempt_at": "2026-12-15T19:35:09.421556+00:00",
+  "last_success_at": "2026-12-15T19:35:09.421556+00:00",
+  "content_changed_at": "2026-12-15T19:35:09.421556+00:00",
+  "volleybox_synced_matches": 254,
+  "volleybox_sync_updated_at": "2026-12-15T22:48:14.014813"
 }

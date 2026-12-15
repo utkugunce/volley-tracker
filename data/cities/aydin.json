@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T12:32:11.397388+03:00",
+  "updated_at": "2026-12-15T22:35:09.606124+03:00",
   "city": "Aydın",
   "slug": "aydin",
   "title": "TVF Aydın Genç & Yıldız Kızlar Süper Lig",
@@ -89,6 +89,28 @@
     "Genç Kızlar 1. Ligi - Yarı Final Grubu": [
       {
         "rank": 1,
+        "team": "Söke Voleybol Spor Kulübü U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Aydın Gençlik Ve Spor İl Müdürlüğü Spor Kulübü U18",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Aydın Büyükşehir Belediyespor U18",
         "played": 0,
         "won": 0,
@@ -99,30 +121,8 @@
         "form": []
       },
       {
-        "rank": 2,
-        "team": "Aydın Gençlik Ve Spor İl Müdürlüğü Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Efeler Altın Smaç Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 4,
-        "team": "Söke Voleybol Spor Kulübü U18",
+        "team": "Efeler Altın Smaç Spor Kulübü U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -1094,11 +1094,15 @@
       "match_no": "2",
       "home_team": "Söke Voleybol Spor Kulübü U18",
       "away_team": "Aydın Gençlik Ve Spor İl Müdürlüğü Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-18",
+        "25-14",
+        "25-11"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426835",
@@ -1205,9 +1209,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-15T09:32:11.414461+00:00",
-  "last_success_at": "2026-12-15T09:32:11.414461+00:00",
-  "content_changed_at": "2026-12-15T09:32:11.414461+00:00",
+  "last_attempt_at": "2026-12-15T19:35:09.615667+00:00",
+  "last_success_at": "2026-12-15T19:35:09.615667+00:00",
+  "content_changed_at": "2026-12-15T19:35:09.615667+00:00",
   "volleybox_synced_matches": 24,
-  "volleybox_sync_updated_at": "2026-12-15T12:33:20.012134"
+  "volleybox_sync_updated_at": "2026-12-15T22:48:17.962384"
 }

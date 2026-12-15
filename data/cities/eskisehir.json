@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T12:32:24.179892+03:00",
+  "updated_at": "2026-12-15T22:35:26.613180+03:00",
   "city": "Eskişehir",
   "slug": "eskisehir",
   "title": "TVF Eskişehir Genç & Yıldız Kızlar Süper Lig",
@@ -170,27 +170,38 @@
       {
         "rank": 1,
         "team": "Şehir Koleji Eğitim Kültür SK U18",
-        "played": 3,
-        "won": 3,
+        "played": 4,
+        "won": 4,
         "lost": 0,
-        "points": 9,
-        "sets_won": 9,
+        "points": 12,
+        "sets_won": 12,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
         "team": "Eskişehir DSİ Bentspor U18",
-        "played": 3,
+        "played": 4,
         "won": 3,
-        "lost": 0,
+        "lost": 1,
         "points": 9,
         "sets_won": 9,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       },
       {
         "rank": 3,
+        "team": "Eskişehir Ata Spor Kulübü U18",
+        "played": 4,
+        "won": 2,
+        "lost": 2,
+        "points": 5,
+        "sets_won": 6,
+        "sets_lost": 8,
+        "form": []
+      },
+      {
+        "rank": 4,
         "team": "Eskişehir Yıldız Spor Kulübü U18",
         "played": 4,
         "won": 1,
@@ -201,25 +212,14 @@
         "form": []
       },
       {
-        "rank": 4,
-        "team": "Eskişehir Ata Spor Kulübü U18",
-        "played": 3,
-        "won": 1,
-        "lost": 2,
-        "points": 2,
-        "sets_won": 3,
-        "sets_lost": 8,
-        "form": []
-      },
-      {
         "rank": 5,
         "team": "Anadolu Üniversitesi Spor Kulübü U18",
-        "played": 3,
+        "played": 4,
         "won": 0,
-        "lost": 3,
+        "lost": 4,
         "points": 1,
         "sets_won": 2,
-        "sets_lost": 9,
+        "sets_lost": 12,
         "form": []
       }
     ],
@@ -2003,11 +2003,15 @@
       "match_no": "9",
       "home_team": "Anadolu Üniversitesi Spor Kulübü U18",
       "away_team": "Eskişehir Ata Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "14-25",
+        "22-25",
+        "24-26"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428196",
@@ -2044,11 +2048,15 @@
       "match_no": "10",
       "home_team": "Şehir Koleji Eğitim Kültür SK U18",
       "away_team": "Eskişehir DSİ Bentspor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-22",
+        "25-17",
+        "25-21"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428195",
@@ -5491,11 +5499,11 @@
       }
     },
     {
-      "id": "eskisehir-20261218-105",
+      "id": "eskisehir-20261219-105",
       "city": "Eskişehir",
-      "date": "2026-12-18",
-      "time": "20:00",
-      "hall": "Kemal Unakıtan",
+      "date": "2026-12-19",
+      "time": "15:00",
+      "hall": "Şehit Anıl Gül",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -5520,21 +5528,21 @@
         "vb_time": "20:00",
         "vb_hall": "Kemal Unakıtan Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": true,
           "vb_date": "2026-12-18",
           "vb_time": "20:00",
           "vb_hall": "Kemal Unakıtan Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-19 / VB: 2026-12-18) | Saat Değişti (TVF: 15:00 / VB: 20:00) | Salon Değişti (TVF: Şehit Anıl Gül / VB: Kemal Unakıtan Spor Salonu)"
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-15T09:32:24.241189+00:00",
-  "last_success_at": "2026-12-15T09:32:24.241189+00:00",
-  "content_changed_at": "2026-12-15T09:32:24.241189+00:00",
+  "last_attempt_at": "2026-12-15T19:35:26.632248+00:00",
+  "last_success_at": "2026-12-15T19:35:26.632248+00:00",
+  "content_changed_at": "2026-12-15T19:35:26.632248+00:00",
   "volleybox_synced_matches": 105,
-  "volleybox_sync_updated_at": "2026-12-15T12:33:20.379611"
+  "volleybox_sync_updated_at": "2026-12-15T22:48:35.867218"
 }

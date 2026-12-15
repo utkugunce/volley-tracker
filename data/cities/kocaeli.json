@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T12:32:30.235645+03:00",
+  "updated_at": "2026-12-15T22:35:36.309461+03:00",
   "city": "Kocaeli",
   "slug": "kocaeli",
   "title": "TVF Kocaeli Genç & Yıldız Kızlar Süper Lig",
@@ -6566,10 +6566,10 @@
       }
     },
     {
-      "id": "kocaeli-20261218-137",
+      "id": "kocaeli-20261221-137",
       "city": "Kocaeli",
-      "date": "2026-12-18",
-      "time": "20:00",
+      "date": "2026-12-21",
+      "time": "18:30",
       "hall": "Gebze Ss",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
@@ -6577,7 +6577,7 @@
       "group": "Yarı Final A Grubu",
       "match_no": "4",
       "home_team": "Gebze Gençlik Voleybol Kulübü U18",
-      "away_team": "Nicomedia Akademi Spor Kulübü U18",
+      "away_team": "Darıca Çınaraltı Gençlik ve Spor Kulübü U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -6585,24 +6585,24 @@
       "status": "upcoming",
       "volleybox": {
         "synced": true,
-        "match_id": "428144",
-        "url": "https://women.volleybox.net/tr/gebze-genclik-voleybol-kulubu-u18-nicomedia-akademi-spor-kulubu-u18-c428144",
+        "match_id": "428140",
+        "url": "https://women.volleybox.net/tr/gebze-genclik-voleybol-kulubu-u18-darca-cnaralt-genclik-ve-spor-kulubu-u18-c428140",
         "host_name": "Gebze Gençlik Voleybol Kulübü U18",
-        "guest_name": "Nicomedia Akademi Spor Kulübü U18",
+        "guest_name": "Darıca Çınaraltı Gençlik ve Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-18",
-        "vb_time": "20:00",
+        "vb_date": "2026-12-22",
+        "vb_time": "18:30",
         "vb_hall": "Gebze Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
+          "has_diff": true,
+          "date_diff": true,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-18",
-          "vb_time": "20:00",
+          "vb_date": "2026-12-22",
+          "vb_time": "18:30",
           "vb_hall": "Gebze Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-21 / VB: 2026-12-22)"
         }
       }
     },
@@ -6648,9 +6648,9 @@
       }
     },
     {
-      "id": "kocaeli-20261222-139",
+      "id": "kocaeli-20261228-139",
       "city": "Kocaeli",
-      "date": "2026-12-22",
+      "date": "2026-12-28",
       "time": "18:30",
       "hall": "Gebze Ss",
       "category": "Genç Kızlar Süper Lig",
@@ -6659,7 +6659,7 @@
       "group": "Yarı Final A Grubu",
       "match_no": "6",
       "home_team": "Gebze Gençlik Voleybol Kulübü U18",
-      "away_team": "Darıca Çınaraltı Gençlik ve Spor Kulübü U18",
+      "away_team": "Nicomedia Akademi Spor Kulübü U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -6667,24 +6667,24 @@
       "status": "upcoming",
       "volleybox": {
         "synced": true,
-        "match_id": "428140",
-        "url": "https://women.volleybox.net/tr/gebze-genclik-voleybol-kulubu-u18-darca-cnaralt-genclik-ve-spor-kulubu-u18-c428140",
+        "match_id": "428144",
+        "url": "https://women.volleybox.net/tr/gebze-genclik-voleybol-kulubu-u18-nicomedia-akademi-spor-kulubu-u18-c428144",
         "host_name": "Gebze Gençlik Voleybol Kulübü U18",
-        "guest_name": "Darıca Çınaraltı Gençlik ve Spor Kulübü U18",
+        "guest_name": "Nicomedia Akademi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-22",
-        "vb_time": "18:30",
+        "vb_date": "2026-12-18",
+        "vb_time": "20:00",
         "vb_hall": "Gebze Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
-          "vb_date": "2026-12-22",
-          "vb_time": "18:30",
+          "vb_date": "2026-12-18",
+          "vb_time": "20:00",
           "vb_hall": "Gebze Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-28 / VB: 2026-12-18) | Saat Değişti (TVF: 18:30 / VB: 20:00)"
         }
       }
     },
@@ -6948,9 +6948,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-15T09:32:30.254123+00:00",
-  "last_success_at": "2026-12-15T09:32:30.254123+00:00",
-  "content_changed_at": "2026-12-15T09:32:30.254123+00:00",
+  "last_attempt_at": "2026-12-15T19:35:36.413999+00:00",
+  "last_success_at": "2026-12-15T19:35:36.413999+00:00",
+  "content_changed_at": "2026-12-15T19:35:36.413999+00:00",
   "volleybox_synced_matches": 145,
-  "volleybox_sync_updated_at": "2026-12-15T12:33:27.027357"
+  "volleybox_sync_updated_at": "2026-12-15T22:49:20.300000"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T12:32:30.564694+03:00",
+  "updated_at": "2026-12-15T22:35:44.725561+03:00",
   "city": "Manisa",
   "slug": "manisa",
   "title": "TVF Manisa Genç & Yıldız Kızlar Süper Lig",
@@ -172,6 +172,28 @@
     "Genç Kızlar Süper Lig - Final Etabı": [
       {
         "rank": 1,
+        "team": "Manisa Büyükşehir Belediyespor Kulübü U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Turgutlu Belediyespor U18",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Akhisargücü Spor Kulübü U18",
         "played": 0,
         "won": 0,
@@ -182,30 +204,8 @@
         "form": []
       },
       {
-        "rank": 2,
-        "team": "Manisa Büyükşehir Belediyespor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Salihli Değerli Zamanlar Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 4,
-        "team": "Turgutlu Belediyespor U18",
+        "team": "Salihli Değerli Zamanlar Spor Kulübü U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -2444,11 +2444,15 @@
       "match_no": "1",
       "home_team": "Manisa Büyükşehir Belediyespor Kulübü U18",
       "away_team": "Turgutlu Belediyespor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-21",
+        "25-23",
+        "28-26"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429111",
@@ -2514,9 +2518,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-15T09:32:30.583744+00:00",
-  "last_success_at": "2026-12-15T09:32:30.583744+00:00",
-  "content_changed_at": "2026-12-15T09:32:30.583744+00:00",
+  "last_attempt_at": "2026-12-15T19:35:44.738661+00:00",
+  "last_success_at": "2026-12-15T19:35:44.738661+00:00",
+  "content_changed_at": "2026-12-15T19:35:44.738661+00:00",
   "volleybox_synced_matches": 51,
-  "volleybox_sync_updated_at": "2026-12-15T12:33:27.131969"
+  "volleybox_sync_updated_at": "2026-12-15T22:49:25.510271"
 }

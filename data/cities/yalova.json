@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T12:33:01.161505+03:00",
+  "updated_at": "2026-12-15T22:35:57.481686+03:00",
   "city": "Yalova",
   "slug": "yalova",
   "title": "TVF Yalova Genç & Yıldız Kızlar Süper Lig",
@@ -1479,18 +1479,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "399656",
+        "url": "https://women.volleybox.net/tr/yalova-atakent-spor-kulubu-u16-yalova-genclik-ve-spor-l-mudurlugu-sk-u16-c399656",
+        "host_name": "Yalova Atakent Spor Kulübü U16",
+        "guest_name": "Yalova Gençlik Ve Spor İl Müdürlüğü SK U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-26",
+        "vb_time": "12:00",
+        "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": true,
+          "vb_date": "2026-12-26",
+          "vb_time": "12:00",
+          "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2026-12-27 / VB: 2026-12-26) | Saat Değişti (TVF: 14:00 / VB: 12:00) | Salon Değişti (TVF: 90.Yıl S.S. / VB: Şehit Osman Altınkuyu Spor Salonu)"
         }
       }
     },
@@ -1513,18 +1520,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "399650",
+        "url": "https://women.volleybox.net/tr/yalova-elit-akademi-spor-kulubu-u16-yalova-voleybol-spor-kulubu-u16-c399650",
+        "host_name": "Yalova Elit Akademi Spor Kulübü U16",
+        "guest_name": "Yalova Voleybol Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-26",
+        "vb_time": "14:00",
+        "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": true,
+          "vb_date": "2026-12-26",
+          "vb_time": "14:00",
+          "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2026-12-27 / VB: 2026-12-26) | Saat Değişti (TVF: 16:00 / VB: 14:00) | Salon Değişti (TVF: 90.Yıl S.S. / VB: Şehit Osman Altınkuyu Spor Salonu)"
         }
       }
     },
@@ -1547,18 +1561,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "400387",
+        "url": "https://women.volleybox.net/tr/altn-manset-spor-kulubu-u16-koru-akademi-spor-kulubu-u16-c400387",
+        "host_name": "Altın Manşet Spor Kulübü U16",
+        "guest_name": "Koru Akademi Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-26",
+        "vb_time": "16:00",
+        "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": true,
+          "vb_date": "2026-12-26",
+          "vb_time": "16:00",
+          "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2026-12-27 / VB: 2026-12-26) | Saat Değişti (TVF: 18:00 / VB: 16:00) | Salon Değişti (TVF: 90.Yıl S.S. / VB: Şehit Osman Altınkuyu Spor Salonu)"
         }
       }
     },
@@ -2301,9 +2322,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-15T09:33:01.177475+00:00",
-  "last_success_at": "2026-12-15T09:33:01.177475+00:00",
-  "content_changed_at": "2026-12-15T09:33:01.177475+00:00",
-  "volleybox_synced_matches": 47,
-  "volleybox_sync_updated_at": "2026-12-15T12:33:27.348713"
+  "last_attempt_at": "2026-12-15T19:35:57.592420+00:00",
+  "last_success_at": "2026-12-15T19:35:57.592420+00:00",
+  "content_changed_at": "2026-12-15T19:35:57.592420+00:00",
+  "volleybox_synced_matches": 50,
+  "volleybox_sync_updated_at": "2026-12-15T22:49:40.353949"
 }

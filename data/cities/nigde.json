@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T12:32:36.825070+03:00",
+  "updated_at": "2026-12-15T22:35:45.473665+03:00",
   "city": "Niğde",
   "slug": "nigde",
   "title": "TVF Niğde Genç & Yıldız Kızlar Süper Lig",
@@ -51,6 +51,28 @@
       },
       {
         "rank": 3,
+        "team": "Bor Belediyespor U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 2,
+        "sets_won": 3,
+        "sets_lost": 2,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Niğde Volley Akademi Spor Kulübü U16",
+        "played": 2,
+        "won": 0,
+        "lost": 2,
+        "points": 1,
+        "sets_won": 2,
+        "sets_lost": 6,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Niğde Sev Voleybol Kulübü U16",
         "played": 1,
         "won": 0,
@@ -58,28 +80,6 @@
         "points": 0,
         "sets_won": 0,
         "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "Niğde Volley Akademi Spor Kulübü U16",
-        "played": 1,
-        "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "Bor Belediyespor U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
         "form": []
       }
     ]
@@ -188,11 +188,17 @@
       "match_no": "3",
       "home_team": "Bor Belediyespor U16",
       "away_team": "Niğde Volley Akademi Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "25-15",
+        "25-22",
+        "21-25",
+        "18-25",
+        "17-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428892",
@@ -340,9 +346,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-15T09:32:36.835032+00:00",
-  "last_success_at": "2026-12-15T09:32:36.835032+00:00",
-  "content_changed_at": "2026-12-15T09:32:36.835032+00:00",
+  "last_attempt_at": "2026-12-15T19:35:45.483689+00:00",
+  "last_success_at": "2026-12-15T19:35:45.483689+00:00",
+  "content_changed_at": "2026-12-15T19:35:45.483689+00:00",
   "volleybox_synced_matches": 6,
-  "volleybox_sync_updated_at": "2026-12-15T12:33:27.199986"
+  "volleybox_sync_updated_at": "2026-12-15T22:49:28.011910"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T12:32:43.318206+03:00",
+  "updated_at": "2026-12-15T22:35:50.775741+03:00",
   "city": "Tekirdağ",
   "slug": "tekirdag",
   "title": "TVF Tekirdağ Genç & Yıldız Kızlar Süper Lig",
@@ -410,23 +410,23 @@
       {
         "rank": 1,
         "team": "Çerkezköy Voleybol Akademi Spor Kulübü U16",
-        "played": 2,
-        "won": 2,
+        "played": 3,
+        "won": 3,
         "lost": 0,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 0,
+        "points": 8,
+        "sets_won": 9,
+        "sets_lost": 2,
         "form": []
       },
       {
         "rank": 2,
         "team": "Çağdaş Spor Kulübü U16",
-        "played": 2,
+        "played": 3,
         "won": 2,
-        "lost": 0,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 0,
+        "lost": 1,
+        "points": 7,
+        "sets_won": 8,
+        "sets_lost": 3,
         "form": []
       },
       {
@@ -5525,11 +5525,17 @@
       "match_no": "8",
       "home_team": "Çağdaş Spor Kulübü U16",
       "away_team": "Çerkezköy Voleybol Akademi Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "2 - 3",
+      "home_score": 2,
+      "away_score": 3,
+      "set_scores": [
+        "27-25",
+        "15-25",
+        "25-19",
+        "21-25",
+        "9-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "427082",
@@ -5736,18 +5742,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "427066",
+        "url": "https://women.volleybox.net/tr/tekirdag-voleybol-akademi-spor-kulubu-u16-cerkezkoy-voleybol-akademi-spor-kulubu-u16-c427066",
+        "host_name": "Tekirdağ Voleybol Akademi Spor Kulübü U16",
+        "guest_name": "Çerkezköy Voleybol Akademi Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
+        "vb_date": "2026-12-24",
         "vb_time": null,
-        "vb_hall": null,
+        "vb_hall": "Tekirdağ Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": false,
+          "hall_diff": true,
+          "vb_date": "2026-12-24",
+          "vb_time": null,
+          "vb_hall": "Tekirdağ Atatürk Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2026-12-23 / VB: 2026-12-24) | Salon Değişti (TVF: İsmet İnönü Ss / VB: Tekirdağ Atatürk Spor Salonu)"
         }
       }
     },
@@ -5834,9 +5847,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-15T09:32:43.336245+00:00",
-  "last_success_at": "2026-12-15T09:32:43.336245+00:00",
-  "content_changed_at": "2026-12-15T09:32:43.336245+00:00",
-  "volleybox_synced_matches": 119,
-  "volleybox_sync_updated_at": "2026-12-15T12:33:27.298652"
+  "last_attempt_at": "2026-12-15T19:35:50.795859+00:00",
+  "last_success_at": "2026-12-15T19:35:50.795859+00:00",
+  "content_changed_at": "2026-12-15T19:35:50.795859+00:00",
+  "volleybox_synced_matches": 120,
+  "volleybox_sync_updated_at": "2026-12-15T22:49:38.723800"
 }

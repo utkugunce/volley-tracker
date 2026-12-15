@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T12:32:38.309817+03:00",
+  "updated_at": "2026-12-15T22:35:43.229971+03:00",
   "city": "Muğla",
   "slug": "mugla",
   "title": "TVF Muğla Genç & Yıldız Kızlar Süper Lig",
@@ -1040,33 +1040,26 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "13",
-      "home_team": "Bodrum İhtisasspor U18",
-      "away_team": "Bodrum İhtisasspor - B U18",
+      "home_team": "Bodrum Belediyesi Bodrumspor U18",
+      "away_team": "Bodrum İhtisasspor U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": true,
-        "match_id": "429112",
-        "url": "https://women.volleybox.net/tr/bodrum-htisasspor-u18-bodrum-htisasspor-b-u18-c429112",
-        "host_name": "Bodrum İhtisasspor U18",
-        "guest_name": "Bodrum İhtisasspor - B U18",
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-15",
-        "vb_time": "19:30",
-        "vb_hall": "Bodrum Bitez Spor Salonu",
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-15",
-          "vb_time": "19:30",
-          "vb_hall": "Bodrum Bitez Spor Salonu",
-          "details": null
+          "has_diff": false
         }
       }
     },
@@ -3541,9 +3534,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-15T09:32:38.323454+00:00",
-  "last_success_at": "2026-12-15T09:32:38.323454+00:00",
-  "content_changed_at": "2026-12-15T09:32:38.323454+00:00",
-  "volleybox_synced_matches": 68,
-  "volleybox_sync_updated_at": "2026-12-15T12:33:27.192691"
+  "last_attempt_at": "2026-12-15T19:35:43.243794+00:00",
+  "last_success_at": "2026-12-15T19:35:43.243794+00:00",
+  "content_changed_at": "2026-12-15T19:35:43.243794+00:00",
+  "volleybox_synced_matches": 67,
+  "volleybox_sync_updated_at": "2026-12-15T22:49:27.984731"
 }

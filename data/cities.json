@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T12:33:03.722130+03:00",
+  "updated_at": "2026-12-15T22:35:59.611946+03:00",
   "total_cities": 81,
-  "active_cities": 50,
-  "total_matches": 3127,
+  "active_cities": 51,
+  "total_matches": 3128,
   "cities": [
     {
       "ilid": "1",
@@ -69,8 +69,8 @@
       "name": "Antalya",
       "slug": "antalya",
       "url": "https://antalya.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (115 Maç Mevcut)",
-      "matches_count": 115,
+      "status": "Aktif (113 Maç Mevcut)",
+      "matches_count": 113,
       "standings_count": 7,
       "data_file": "data/cities/antalya.json"
     },
@@ -269,8 +269,8 @@
       "name": "Gaziantep",
       "slug": "gaziantep",
       "url": "https://gaziantep.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (50 Maç Mevcut)",
-      "matches_count": 50,
+      "status": "Aktif (51 Maç Mevcut)",
+      "matches_count": 51,
       "standings_count": 2,
       "data_file": "data/cities/gaziantep.json"
     },
@@ -319,10 +319,10 @@
       "name": "Isparta",
       "slug": "isparta",
       "url": "https://isparta.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Fikstür Açıklanmadı",
-      "matches_count": 0,
-      "standings_count": 0,
-      "data_file": null
+      "status": "Aktif (1 Maç Mevcut)",
+      "matches_count": 1,
+      "standings_count": 1,
+      "data_file": "data/cities/isparta.json"
     },
     {
       "ilid": "33",
@@ -679,8 +679,8 @@
       "name": "Aksaray",
       "slug": "aksaray",
       "url": "https://aksaray.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (67 Maç Mevcut)",
-      "matches_count": 67,
+      "status": "Aktif (68 Maç Mevcut)",
+      "matches_count": 68,
       "standings_count": 2,
       "data_file": "data/cities/aksaray.json"
     },
