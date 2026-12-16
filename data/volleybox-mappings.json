@@ -31142,6 +31142,102 @@
         "Eğirdir 1923 Spor Kulübü",
         "Eğirdir 1923 Spor U16"
       ]
+    },
+    {
+      "internal_name": "Bayırköy Belediye Spor Kulübü",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Bilecik",
+      "city_slug": "bilecik",
+      "matched_as": "Bayırköy Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/bayrkoy-spor-kulubu-u16-t47231",
+      "age_category": "U16",
+      "confidence": "verified",
+      "note": null,
+      "verified_at": "2026-12-16",
+      "aliases": [
+        "Bayırköy Belediye Spor Kulübü",
+        "Bayırköy Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Bilecik Voley 11",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Bilecik",
+      "city_slug": "bilecik",
+      "matched_as": "Bilecik Voley 11 Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/bilecik-voley-11-spor-kulubu-u16-t47229",
+      "age_category": "U16",
+      "confidence": "verified",
+      "note": null,
+      "verified_at": "2026-12-16",
+      "aliases": [
+        "Bilecik Voley 11",
+        "Bilecik Voley 11 Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Bozüyük 1922 Spor Kulübü",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Bilecik",
+      "city_slug": "bilecik",
+      "matched_as": "Bozüyük 1922 SK U16",
+      "volleybox_url": "https://women.volleybox.net/bozuyuk-1922-sk-u16-t47223",
+      "age_category": "U16",
+      "confidence": "verified",
+      "note": null,
+      "verified_at": "2026-12-16",
+      "aliases": [
+        "Bozüyük 1922 Spor Kulübü",
+        "Bozüyük 1922 SK U16"
+      ]
+    },
+    {
+      "internal_name": "Bozüyük Belediyesi Eğitim Ve Spor Kulübü",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Bilecik",
+      "city_slug": "bilecik",
+      "matched_as": "Bozüyük Belediyesi Eğitim Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/bozuyuk-belediyesi-egitim-spor-kulubu-a-u16-t47226",
+      "age_category": "U16",
+      "confidence": "verified",
+      "note": null,
+      "verified_at": "2026-12-16",
+      "aliases": [
+        "Bozüyük Belediyesi Eğitim Ve Spor Kulübü",
+        "Bozüyük Belediyesi Eğitim Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Lefke Akademi Spor Kulübü",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Bilecik",
+      "city_slug": "bilecik",
+      "matched_as": "Lefke Akademi Spor Kulübü U16",
+      "volleybox_url": "https://women.volleybox.net/lefke-akademi-spor-kulubu-u16-t47220",
+      "age_category": "U16",
+      "confidence": "verified",
+      "note": null,
+      "verified_at": "2026-12-16",
+      "aliases": [
+        "Lefke Akademi Spor Kulübü",
+        "Lefke Akademi Spor Kulübü U16"
+      ]
+    },
+    {
+      "internal_name": "Vezirhan Spor Kulübü",
+      "internal_category": "Yıldız Kızlar Süper Lig",
+      "city": "Bilecik",
+      "city_slug": "bilecik",
+      "matched_as": "Vezirhan SK U16",
+      "volleybox_url": "https://women.volleybox.net/vezirhan-sk-u16-t47225",
+      "age_category": "U16",
+      "confidence": "verified",
+      "note": null,
+      "verified_at": "2026-12-16",
+      "aliases": [
+        "Vezirhan Spor Kulübü",
+        "Vezirhan SK U16"
+      ]
     }
   ],
   "leagues": [
@@ -32495,6 +32591,28 @@
       "confidence": "verified",
       "season": "2026/27",
       "verified_at": "2026-12-15"
+    },
+    {
+      "internal_name": "Yıldız Kızlar Süper Lig",
+      "city": "Bilecik",
+      "city_slug": "bilecik",
+      "matched_as": "Bilecik Süper Ligi U16 2026/27",
+      "volleybox_url": "https://women.volleybox.net/women-bilecik-super-ligi-u16-2026-27-o52500",
+      "age_category": "U16",
+      "confidence": "verified",
+      "season": "2026/27",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "internal_name": "Yıldız Kızlar 1. Ligi",
+      "city": "Bilecik",
+      "city_slug": "bilecik",
+      "matched_as": "Bilecik Süper Ligi U16 2026/27",
+      "volleybox_url": "https://women.volleybox.net/women-bilecik-super-ligi-u16-2026-27-o52500",
+      "age_category": "U16",
+      "confidence": "verified",
+      "season": "2026/27",
+      "verified_at": "2026-12-16"
     }
   ],
   "tournaments": [
