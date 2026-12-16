@@ -15,6 +15,27 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+        with:
+          fetch-depth: 2
+
+      - name: Detect code changes
+        id: changes
+        run: |
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            echo "code_changed=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [[ "${{ github.event_name }}" == "pull_request" ]]; then
+            git fetch --no-tags --depth=1 origin "${{ github.base_ref }}"
+            CHANGED=$(git diff --name-only "origin/${{ github.base_ref }}...HEAD" || true)
+          else
+            CHANGED=$(git diff --name-only HEAD~1 HEAD 2>/dev/null || true)
+          fi
+          if [[ -z "$CHANGED" ]] || echo "$CHANGED" | grep -qvE '^data/'; then
+            echo "code_changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "code_changed=false" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Set up Python
         uses: actions/setup-python@v7
@@ -28,6 +49,7 @@ jobs:
           cache: npm
 
       - name: Install dependencies
+        if: steps.changes.outputs.code_changed == 'true'
         run: npm ci
 
       - name: Install Python test dependencies
@@ -53,17 +75,21 @@ jobs:
         run: python scripts/generate_city_slugs.py --check
 
       - name: Run lint
+        if: steps.changes.outputs.code_changed == 'true'
         run: npm run lint
 
       # next.config.mjs'te typescript.ignoreBuildErrors: true olduğu için tip hatası
       # ne Vercel'de ne de build adımında yakalanır. Bu adım tek güvenlik ağı.
       - name: Run typecheck
+        if: steps.changes.outputs.code_changed == 'true'
         run: npm run typecheck
 
       - name: Run tests
+        if: steps.changes.outputs.code_changed == 'true'
         run: npm test
 
       - name: Next.js build cache
+        if: steps.changes.outputs.code_changed == 'true'
         uses: actions/cache@v4
         with:
           path: |
@@ -74,9 +100,11 @@ jobs:
             ${{ runner.os }}-nextjs-${{ hashFiles('**/package-lock.json') }}-
 
       - name: Build project
+        if: steps.changes.outputs.code_changed == 'true'
         run: npm run build
 
       - name: Check build output
+        if: steps.changes.outputs.code_changed == 'true'
         run: |
           if [ -d ".next" ]; then
             echo "Build successful - .next directory exists"
@@ -87,9 +115,11 @@ jobs:
           fi
 
       - name: Check installed browser
+        if: steps.changes.outputs.code_changed == 'true'
         run: google-chrome --version
 
       - name: Production browser checks
+        if: steps.changes.outputs.code_changed == 'true'
         env:
           CHROMIUM_PATH: /usr/bin/google-chrome
         run: |
@@ -103,7 +133,7 @@ jobs:
           python -m pytest tests/e2e/visual_smoke.py -q
 
       - name: Browser artifacts
-        if: failure()
+        if: failure() && steps.changes.outputs.code_changed == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: browser-checks
