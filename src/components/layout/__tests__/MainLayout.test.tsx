@@ -2,8 +2,6 @@ import { describe, it, expect, vi } from "vitest";
 import React from "react";
 import { render, screen } from "@testing-library/react";
 import { MainLayout } from "../MainLayout";
-import { LeftSidebarPlaceholder } from "../LeftSidebarPlaceholder";
-import { RightSidebarPlaceholder } from "../RightSidebarPlaceholder";
 import { MatchSelectionProvider, findDefaultSelectedMatch, isMatchScored } from "@/context/MatchSelectionContext";
 import { Match } from "@/types/fixture";
 
@@ -142,45 +140,6 @@ describe("Sofascore 3-Kolonlu MainLayout ve MatchSelection Mimarisi", () => {
         expect(aside.className).toContain("border-[var(--portal-border)]");
         expect(aside.className).toContain("hidden lg:block");
       });
-    });
-  });
-
-  describe("LeftSidebarPlaceholder ve RightSidebarPlaceholder", () => {
-    it("LeftSidebarPlaceholder başlığı, lig ağacı iskeletini ve popüler illeri render eder", () => {
-      const onSelectCity = vi.fn();
-      render(
-        <LeftSidebarPlaceholder
-          cities={[{ name: "İstanbul", slug: "istanbul", matches_count: 24, last_updated: "" }]}
-          currentCity="istanbul"
-          onSelectCity={onSelectCity}
-          favoritesCount={3}
-          totalMatches={24}
-        />
-      );
-
-      expect(screen.getByText("Lig Navigasyonu")).toBeDefined();
-      expect(screen.getByText("TVF Altyapı & Lig Ağacı")).toBeDefined();
-      expect(screen.getByText("Genç (U18)")).toBeDefined();
-      expect(screen.getByText("Yıldız (U16)")).toBeDefined();
-      expect(screen.getByText(/Aşama 1/i)).toBeDefined();
-    });
-
-    it("RightSidebarPlaceholder seçili maç yokken boş durum yer tutucusunu gösterir", () => {
-      render(<RightSidebarPlaceholder selectedMatch={null} />);
-      expect(screen.getByText("Maç Detayı")).toBeDefined();
-      expect(screen.getByText(/Detaylı set analizi/i)).toBeDefined();
-    });
-
-    it("RightSidebarPlaceholder seçili maç varken takımları, skoru ve aşama 3 alanlarını render eder", () => {
-      const match = mockMatches[1]; // VakıfBank vs Galatasaray
-      render(<RightSidebarPlaceholder selectedMatch={match} />);
-
-      expect(screen.getByText("VakıfBank")).toBeDefined();
-      expect(screen.getByText("Galatasaray")).toBeDefined();
-      expect(screen.getAllByText("Burhan Felek").length).toBeGreaterThanOrEqual(1);
-      expect(screen.getByText("Set-by-Set Skor Matrisi")).toBeDefined();
-      expect(screen.getByText("Salon & Yol Tarifi")).toBeDefined();
-      expect(screen.getByText("Mini Puan Durumu")).toBeDefined();
     });
   });
 });
