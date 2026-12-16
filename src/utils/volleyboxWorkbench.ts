@@ -705,14 +705,24 @@ export function mapGroupToVolleyboxRound(
   }
 
   if (/\bfinal\b/.test(grpLower)) {
-    const letterMatch = grpLower.match(/\b([a-e])\s*\.?\s*(?:grup)?/);
+    const letterMatch =
+      grpLower.match(/\b([a-e])\b(?:\s*\.?\s*(?:grubu?|grup|grb\.?|gr\.?))?$/) ||
+      grpLower.match(/\b([a-e])\s+(?:grubu?|grup|grb\.?|gr\.?)/);
     if (letterMatch && ["A", "B", "E"].includes(letterMatch[1].toUpperCase())) {
       return `Final - Group ${letterMatch[1].toUpperCase()}`;
     }
     const numMatch = grpLower.match(/\b(\d+)\s*\.?\s*grup/);
     if (numMatch) return `Final - Group ${numMatch[1]}`;
     if (isSingleMatchGroup) return "final";
-    if (grpLower.includes("grup") || grpLower.includes("grub") || grpLower.includes("round")) return "Final Round";
+    if (
+      grpLower.includes("grup") ||
+      grpLower.includes("grub") ||
+      grpLower.includes("round") ||
+      grpLower.includes("etab") ||
+      grpLower.includes("etap")
+    ) {
+      return "Final Round";
+    }
     return "final";
   }
 
