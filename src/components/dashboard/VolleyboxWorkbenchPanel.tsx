@@ -5,6 +5,7 @@ import {
   AlertTriangle,
   Check,
   CheckCircle2,
+  ChevronDown,
   ClipboardCopy,
   Database,
   Download,
@@ -12,9 +13,16 @@ import {
   ListChecks,
   Search,
   ShieldAlert,
+  Trophy,
   Users,
+  X,
 } from "lucide-react";
 import type { Match, StandingItem } from "@/types/fixture";
+import { ViewControlDropdown } from "@/components/ViewControlDropdown";
+import { CityGroupBanner } from "@/components/dashboard/CityGroupBanner";
+import { CollapseControlBar } from "@/components/dashboard/CollapseControlBar";
+import { useCollapseControls } from "@/hooks/useCollapseControls";
+import { sortCategoryList } from "@/utils/grouping";
 import { getVolleyboxLeagueMapping } from "@/utils/volleybox";
 import {
   buildVolleyboxExcelRows,
@@ -38,6 +46,7 @@ interface VolleyboxWorkbenchPanelProps {
   isPartialData?: boolean;
   onEnsureFullData?: () => void;
   onSelectMatch?: (match: Match) => void;
+  onSelectCity?: (slug: string) => void;
 }
 
 const DEFAULT_PAGE_SIZE = 15;
@@ -49,6 +58,7 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
   isPartialData = false,
   onEnsureFullData,
   onSelectMatch,
+  onSelectCity,
 }) => {
   const workbench = useMemo(
     () => buildVolleyboxWorkbenchData(matches, standings, city),
@@ -65,9 +75,25 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
   });
 
   const [cityFilter, setCityFilter] = useState<string>("all");
+  const [categoryFilter, setCategoryFilter] = useState<string>("all");
+  const [ageGroupFilter, setAgeGroupFilter] = useState<"all" | "Genç" | "Yıldız">("all");
+  const [hallFilter, setHallFilter] = useState<string>("all");
+  const [searchQuery, setSearchQuery] = useState<string>("");
   const [visibleLimit, setVisibleLimit] = useState<number>(DEFAULT_PAGE_SIZE);
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
   const copyTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const isMatchTab =
+    activeTab === "missing_scores" || activeTab === "discrepancies" || activeTab === "unsynced";
+
+  const resetMatchFilters = () => {
+    setCityFilter("all");
+    setCategoryFilter("all");
+    setAgeGroupFilter("all");
+    setHallFilter("all");
+    setSearchQuery("");
+    setVisibleLimit(DEFAULT_PAGE_SIZE);
+  };
 
   useEffect(() => {
     return () => {
@@ -90,8 +116,7 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
 
   const handleTabChange = (tab: VolleyboxQueueTab) => {
     setActiveTab(tab);
-    setVisibleLimit(DEFAULT_PAGE_SIZE);
-    setCityFilter("all");
+    resetMatchFilters();
     if (isPartialData) {
       onEnsureFullData?.();
     }
@@ -181,97 +206,217 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
     );
   };
 
+  const baseMatchItems = useMemo(() => {
+    if (activeTab === "missing_scores") return workbench.missingScores;
+    if (activeTab === "discrepancies") return workbench.discrepancies;
+    if (activeTab === "unsynced") return workbench.unsynced;
+    return [] as Match[];
+  }, [activeTab, workbench]);
+
+  const { availableCategories, availableHalls } = useMemo(() => {
+    if (!isMatchTab) return { availableCategories: [] as string[], availableHalls: [] as string[] };
+    const catSet = new Set<string>();
+    const hallSet = new Set<string>();
+    for (const m of baseMatchItems) {
+      const effCity = m.city || city || "";
+      if (cityFilter !== "all" && (effCity || "Genel") !== cityFilter) continue;
+      if (m.category) catSet.add(m.category);
+      const vbHall = getResolvedVolleyboxHallName(m.hall, effCity, matches, m.volleybox?.vb_hall) || m.hall;
+      if (vbHall && vbHall !== "TBD") hallSet.add(vbHall);
+    }
+    return {
+      availableCategories: sortCategoryList(Array.from(catSet)),
+      availableHalls: Array.from(hallSet).sort((a, b) => a.localeCompare(b, "tr")),
+    };
+  }, [isMatchTab, baseMatchItems, cityFilter, city, matches]);
+
   const activeItems = useMemo(() => {
     const byCity = <T,>(items: T[], getCity: (item: T) => string | undefined): T[] => {
       if (cityFilter === "all") return items;
       return items.filter((item) => (getCity(item) || city) === cityFilter);
     };
-    if (activeTab === "missing_scores") return byCity(workbench.missingScores, (m) => m.city);
-    if (activeTab === "discrepancies") return byCity(workbench.discrepancies, (m) => m.city);
-    if (activeTab === "unsynced") return byCity(workbench.unsynced, (m) => m.city);
+    if (isMatchTab) {
+      const q = searchQuery.trim().toLocaleLowerCase("tr-TR");
+      return baseMatchItems.filter((m) => {
+        const effCity = m.city || city || "";
+        if (cityFilter !== "all" && (effCity || "Genel") !== cityFilter) return false;
+        if (ageGroupFilter !== "all" && getMatchAgeGroupLabel(m) !== ageGroupFilter) return false;
+        if (categoryFilter !== "all" && (m.category || "") !== categoryFilter) return false;
+        if (hallFilter !== "all") {
+          const vbHall =
+            getResolvedVolleyboxHallName(m.hall, effCity, matches, m.volleybox?.vb_hall) || m.hall;
+          if (vbHall !== hallFilter) return false;
+        }
+        if (q) {
+          const vbHome = getResolvedVolleyboxTeamName(m.home_team, m.category, effCity);
+          const vbAway = getResolvedVolleyboxTeamName(m.away_team, m.category, effCity);
+          const vbHall =
+            getResolvedVolleyboxHallName(m.hall, effCity, matches, m.volleybox?.vb_hall) || m.hall;
+          const haystack = [
+            m.home_team,
+            m.away_team,
+            vbHome,
+            vbAway,
+            m.hall,
+            vbHall,
+            m.group,
+            m.category,
+            effCity,
+          ]
+            .filter(Boolean)
+            .join(" ")
+            .toLocaleLowerCase("tr-TR");
+          if (!haystack.includes(q)) return false;
+        }
+        return true;
+      });
+    }
     if (activeTab === "unmapped_teams") return byCity(workbench.unmappedTeams, (u) => u.city);
     return byCity(workbench.standingsAnomalies, (a) => a.city);
-  }, [activeTab, workbench, cityFilter, city]);
+  }, [
+    activeTab,
+    isMatchTab,
+    baseMatchItems,
+    workbench,
+    cityFilter,
+    city,
+    ageGroupFilter,
+    categoryFilter,
+    hallFilter,
+    searchQuery,
+    matches,
+  ]);
+
+  const isMatchFiltered =
+    cityFilter !== "all" ||
+    categoryFilter !== "all" ||
+    ageGroupFilter !== "all" ||
+    hallFilter !== "all" ||
+    searchQuery.trim().length > 0;
 
   const visibleCount = Math.min(activeItems.length, visibleLimit);
   const hasMore = activeItems.length > visibleLimit;
 
-  const renderCityGroupedMatches = (
-    items: Match[],
-    renderCard: (m: Match) => React.ReactNode,
-    groupByAge = false
-  ) => {
-    const groups: Array<{ cityName: string; items: Match[] }> = [];
-    for (const m of items) {
+  const visibleMatchGroups = useMemo(() => {
+    if (!isMatchTab) {
+      return {
+        groups: [] as Array<{
+          cityName: string;
+          items: Match[];
+          ageGroups: Array<{ key: string; ageLabel: string; items: Match[] }>;
+        }>,
+        cityNames: [] as string[],
+        ageSectionKeys: [] as string[],
+      };
+    }
+    const visibleMatches = activeItems.slice(0, visibleCount) as Match[];
+    const groups: Array<{
+      cityName: string;
+      items: Match[];
+      ageGroups: Array<{ key: string; ageLabel: string; items: Match[] }>;
+    }> = [];
+    for (const m of visibleMatches) {
       const cityName = (m.city || city || "Genel").trim() || "Genel";
       const last = groups[groups.length - 1];
       if (last && last.cityName === cityName) {
         last.items.push(m);
       } else {
-        groups.push({ cityName, items: [m] });
+        groups.push({ cityName, items: [m], ageGroups: [] });
       }
     }
-    return groups.map((g) => {
-      if (!groupByAge) {
-        return (
-          <div key={g.cityName} className="space-y-2">
-            <div className="flex items-center justify-between px-1 pt-1.5 first:pt-0 border-b border-line/40 pb-1">
-              <span className="text-[11px] font-bold uppercase tracking-wider text-sky-300">
-                {g.cityName}
-              </span>
-              <span className="text-[10px] font-scoreboard tabular-nums text-ink-3 font-semibold">
-                {g.items.length} maç
-              </span>
-            </div>
-            <div className="space-y-2">{g.items.map(renderCard)}</div>
-          </div>
-        );
-      }
-
-      const ageGroups: Array<{ ageLabel: string; items: Match[] }> = [];
+    const ageSectionKeys: string[] = [];
+    for (const g of groups) {
       for (const m of g.items) {
         const ageLabel = getMatchAgeGroupLabel(m);
-        const lastAge = ageGroups[ageGroups.length - 1];
+        const lastAge = g.ageGroups[g.ageGroups.length - 1];
         if (lastAge && lastAge.ageLabel === ageLabel) {
           lastAge.items.push(m);
         } else {
-          ageGroups.push({ ageLabel, items: [m] });
+          const key = `${g.cityName}::${ageLabel}`;
+          g.ageGroups.push({ key, ageLabel, items: [m] });
+          ageSectionKeys.push(key);
         }
       }
+    }
+    return {
+      groups,
+      cityNames: groups.map((g) => g.cityName),
+      ageSectionKeys,
+    };
+  }, [isMatchTab, activeItems, visibleCount, city]);
 
+  const cityCollapse = useCollapseControls(visibleMatchGroups.cityNames, false);
+  const ageCollapse = useCollapseControls(visibleMatchGroups.ageSectionKeys, false);
+
+  const renderCityGroupedMatches = (
+    renderCard: (m: Match) => React.ReactNode
+  ) =>
+    visibleMatchGroups.groups.map((g) => {
+      const isCityCollapsed = Boolean(cityCollapse.collapsed[g.cityName]);
       return (
-        <div key={g.cityName} className="space-y-2.5">
-          <div className="flex items-center justify-between px-1 pt-1.5 first:pt-0 border-b border-line/40 pb-1">
-            <span className="text-[11px] font-bold uppercase tracking-wider text-sky-300">
-              {g.cityName}
-            </span>
-            <span className="text-[10px] font-scoreboard tabular-nums text-ink-3 font-semibold">
-              {g.items.length} maç
-            </span>
-          </div>
-          <div className="space-y-2.5">
-            {ageGroups.map((ag) => (
-              <div key={`${g.cityName}-${ag.ageLabel}`} className="space-y-2">
-                <div className="flex items-center justify-between px-1.5">
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-amber-300/90">
-                    {ag.ageLabel === "Genç"
-                      ? "Genç Kızlar (U18)"
-                      : ag.ageLabel === "Yıldız"
-                        ? "Yıldız Kızlar (U16)"
-                        : "Diğer"}
-                  </span>
-                  <span className="text-[10px] font-scoreboard tabular-nums text-ink-3">
-                    {ag.items.length} maç
-                  </span>
-                </div>
-                <div className="space-y-2">{ag.items.map(renderCard)}</div>
-              </div>
-            ))}
-          </div>
+        <div key={g.cityName} className="space-y-2.5 pb-2">
+          <CityGroupBanner
+            cityName={g.cityName}
+            totalMatches={g.items.length}
+            isCollapsed={isCityCollapsed}
+            onToggle={() => cityCollapse.toggle(g.cityName)}
+            noun="maçlarını"
+            isAllCities={Boolean(onSelectCity) && (!city || city === "Tüm İller")}
+            onSelectCity={onSelectCity ?? (() => {})}
+          />
+          {!isCityCollapsed && (
+            <div className="space-y-2.5 pl-0 sm:pl-1">
+              {g.ageGroups.map((ag) => {
+                const isAgeCollapsed = Boolean(ageCollapse.collapsed[ag.key]);
+                const ageTitle =
+                  ag.ageLabel === "Genç"
+                    ? "Genç Kızlar (U18)"
+                    : ag.ageLabel === "Yıldız"
+                      ? "Yıldız Kızlar (U16)"
+                      : "Diğer";
+                return (
+                  <div
+                    key={ag.key}
+                    className="rounded-xl border border-line bg-surface-muted overflow-hidden shadow-sm"
+                  >
+                    <div
+                      role="button"
+                      tabIndex={0}
+                      aria-expanded={!isAgeCollapsed}
+                      onClick={() => ageCollapse.toggle(ag.key)}
+                      onKeyDown={(e) => {
+                        if (e.key === "Enter" || e.key === " ") {
+                          e.preventDefault();
+                          ageCollapse.toggle(ag.key);
+                        }
+                      }}
+                      className="flex items-center justify-between px-3 py-2 bg-surface-raised/80 border-b border-line/70 cursor-pointer hover:bg-surface-raised transition-colors"
+                    >
+                      <div className="flex items-center gap-2 min-w-0">
+                        <Trophy size={13} className="text-amber-400 shrink-0" />
+                        <span className="text-xs font-bold text-white truncate">{ageTitle}</span>
+                        <span className="text-[10px] font-scoreboard tabular-nums font-bold px-1.5 py-0.5 rounded-full bg-surface border border-line text-ink-2">
+                          {ag.items.length} maç
+                        </span>
+                      </div>
+                      <ChevronDown
+                        size={14}
+                        className={`text-ink-2 transition-transform shrink-0 ${
+                          isAgeCollapsed ? "-rotate-90" : ""
+                        }`}
+                      />
+                    </div>
+                    {!isAgeCollapsed && (
+                      <div className="divide-y divide-line/60">{ag.items.map(renderCard)}</div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          )}
         </div>
       );
     });
-  };
 
   const unsyncedExportMatches = useMemo(() => {
     if (activeTab === "unsynced") {
@@ -387,7 +532,7 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
           })}
         </div>
 
-        {availableCitiesForTab.length > 1 && (
+        {!isMatchTab && availableCitiesForTab.length > 1 && (
           <div className="flex items-center gap-1.5 shrink-0">
             <label htmlFor="vb-queue-city-filter" className="text-[11px] text-ink-2 font-medium">
               İl:
@@ -412,6 +557,164 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
         )}
       </div>
 
+      {/* Fikstür & Sonuçlar Benzeri Filtre ve Görünüm Barı */}
+      {isMatchTab && baseMatchItems.length > 0 && (
+        <div className="px-3.5 sm:px-4 pt-3 space-y-2.5">
+          <div className="rounded-xl bg-surface-raised/60 border border-line/80 p-2.5 sm:p-3 space-y-2">
+            <div className="flex flex-wrap items-center gap-2 justify-between">
+              {/* Yaş Grubu Hızlı Seçimi */}
+              <div className="inline-flex items-center p-0.5 rounded-xl bg-surface border border-line text-[11px]">
+                {(["all", "Genç", "Yıldız"] as const).map((ag) => (
+                  <button
+                    key={ag}
+                    type="button"
+                    onClick={() => {
+                      setAgeGroupFilter(ag);
+                      setVisibleLimit(DEFAULT_PAGE_SIZE);
+                    }}
+                    className={`px-2.5 py-1 rounded-lg font-bold transition-colors cursor-pointer ${
+                      ageGroupFilter === ag
+                        ? "bg-primary text-primary-fg"
+                        : "text-ink-2 hover:text-white"
+                    }`}
+                  >
+                    {ag === "all" ? "Tümü" : ag === "Genç" ? "Genç (U18)" : "Yıldız (U16)"}
+                  </button>
+                ))}
+              </div>
+
+              {/* Arama + Görünüm Kontrolü */}
+              <div className="flex items-center gap-2 flex-1 min-w-[200px] justify-end">
+                <div className="relative flex-1 max-w-xs">
+                  <Search size={13} className="absolute left-2.5 top-1/2 -translate-y-1/2 text-ink-3" />
+                  <input
+                    type="text"
+                    value={searchQuery}
+                    onChange={(e) => {
+                      setSearchQuery(e.target.value);
+                      setVisibleLimit(DEFAULT_PAGE_SIZE);
+                    }}
+                    placeholder="Takım, salon, grup veya il ara..."
+                    aria-label="İş kuyruğunda ara"
+                    className="w-full pl-8 pr-7 py-1.5 rounded-lg bg-surface border border-line text-xs text-ink placeholder:text-ink-3 focus:outline-none focus:ring-1 focus:ring-primary"
+                  />
+                  {searchQuery && (
+                    <button
+                      type="button"
+                      onClick={() => setSearchQuery("")}
+                      aria-label="Aramayı temizle"
+                      className="absolute right-2 top-1/2 -translate-y-1/2 text-ink-3 hover:text-white cursor-pointer"
+                    >
+                      <X size={12} />
+                    </button>
+                  )}
+                </div>
+
+                {visibleMatchGroups.groups.length > 0 && (
+                  <ViewControlDropdown
+                    hasCities={visibleMatchGroups.cityNames.length > 1}
+                    hasLeagues={visibleMatchGroups.ageSectionKeys.length > 0}
+                    areCitiesCollapsed={cityCollapse.areAllCollapsed}
+                    areLeaguesCollapsed={ageCollapse.areAllCollapsed}
+                    onExpandCities={cityCollapse.expandAll}
+                    onCollapseCities={cityCollapse.collapseAll}
+                    onExpandLeagues={ageCollapse.expandAll}
+                    onCollapseLeagues={ageCollapse.collapseAll}
+                    themeColor="sky"
+                  />
+                )}
+              </div>
+            </div>
+
+            {/* İl, Kategori, Salon Seçicileri */}
+            <div className="flex flex-wrap items-center gap-2">
+              {availableCitiesForTab.length > 1 && (
+                <select
+                  id="vb-queue-city-filter"
+                  aria-label="İl filtresi"
+                  value={cityFilter}
+                  onChange={(e) => {
+                    setCityFilter(e.target.value);
+                    setVisibleLimit(DEFAULT_PAGE_SIZE);
+                  }}
+                  className="px-2.5 py-1 rounded-lg bg-surface border border-line text-xs text-ink focus:outline-none focus:ring-1 focus:ring-primary"
+                >
+                  <option value="all">Tüm İller ({baseMatchItems.length})</option>
+                  {availableCitiesForTab.map((cName) => (
+                    <option key={cName} value={cName}>
+                      {cName}
+                    </option>
+                  ))}
+                </select>
+              )}
+
+              {availableCategories.length > 1 && (
+                <select
+                  aria-label="Kategori filtresi"
+                  value={categoryFilter}
+                  onChange={(e) => {
+                    setCategoryFilter(e.target.value);
+                    setVisibleLimit(DEFAULT_PAGE_SIZE);
+                  }}
+                  className="px-2.5 py-1 rounded-lg bg-surface border border-line text-xs text-ink focus:outline-none focus:ring-1 focus:ring-primary"
+                >
+                  <option value="all">Tüm Kategoriler</option>
+                  {availableCategories.map((cat) => (
+                    <option key={cat} value={cat}>
+                      {cat}
+                    </option>
+                  ))}
+                </select>
+              )}
+
+              {availableHalls.length > 1 && (
+                <select
+                  aria-label="Salon filtresi"
+                  value={hallFilter}
+                  onChange={(e) => {
+                    setHallFilter(e.target.value);
+                    setVisibleLimit(DEFAULT_PAGE_SIZE);
+                  }}
+                  className="px-2.5 py-1 rounded-lg bg-surface border border-line text-xs text-ink focus:outline-none focus:ring-1 focus:ring-primary max-w-[220px]"
+                >
+                  <option value="all">Tüm Salonlar</option>
+                  {availableHalls.map((h) => (
+                    <option key={h} value={h}>
+                      {h}
+                    </option>
+                  ))}
+                </select>
+              )}
+
+              {isMatchFiltered && (
+                <button
+                  type="button"
+                  onClick={resetMatchFilters}
+                  className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-rose-500/15 hover:bg-rose-500/25 text-rose-300 border border-rose-500/30 text-[11px] font-bold transition-colors cursor-pointer"
+                >
+                  <X size={11} />
+                  <span>Filtreleri Sıfırla ({activeItems.length})</span>
+                </button>
+              )}
+            </div>
+          </div>
+
+          {visibleMatchGroups.groups.length > 0 && (
+            <CollapseControlBar
+              variant="fixtures"
+              cityCount={visibleMatchGroups.cityNames.length}
+              leagueCount={visibleMatchGroups.ageSectionKeys.length}
+              areAllCitiesCollapsed={cityCollapse.areAllCollapsed}
+              areAllLeaguesCollapsed={ageCollapse.areAllCollapsed}
+              onExpandCities={cityCollapse.expandAll}
+              onCollapseCities={cityCollapse.collapseAll}
+              onExpandLeagues={ageCollapse.expandAll}
+              onCollapseLeagues={ageCollapse.collapseAll}
+            />
+          )}
+        </div>
+      )}
+
       {/* Queue Body */}
       <div className="p-3.5 sm:p-4 space-y-2">
         {activeItems.length === 0 ? (
@@ -432,7 +735,7 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
         ) : (
           <div className="space-y-2">
             {activeTab === "missing_scores" &&
-              renderCityGroupedMatches(activeItems.slice(0, visibleCount) as Match[], (m) => {
+              renderCityGroupedMatches((m) => {
                 const effCity = m.city || city || "";
                 const vbHome = getResolvedVolleyboxTeamName(m.home_team, m.category, effCity);
                 const vbAway = getResolvedVolleyboxTeamName(m.away_team, m.category, effCity);
@@ -449,7 +752,7 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
                   <div
                     key={m.id}
                     onClick={() => onSelectMatch?.(m)}
-                    className="p-2.5 sm:p-3 rounded-xl bg-surface-raised/60 hover:bg-surface-raised border border-line/70 flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 transition-colors cursor-pointer"
+                    className="p-2.5 sm:p-3 bg-surface/40 hover:bg-surface-raised/80 flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 transition-colors cursor-pointer"
                   >
                     <div className="min-w-0 space-y-1">
                       <div className="flex items-center gap-1.5 flex-wrap text-[11px]">
@@ -507,10 +810,10 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
                     </div>
                   </div>
                 );
-              }, true)}
+              })}
 
             {activeTab === "discrepancies" &&
-              renderCityGroupedMatches(activeItems.slice(0, visibleCount) as Match[], (m) => {
+              renderCityGroupedMatches((m) => {
                 const effCity = m.city || city || "";
                 const vbHome = getResolvedVolleyboxTeamName(m.home_team, m.category, effCity);
                 const vbAway = getResolvedVolleyboxTeamName(m.away_team, m.category, effCity);
@@ -526,7 +829,7 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
                   <div
                     key={m.id}
                     onClick={() => onSelectMatch?.(m)}
-                    className="p-2.5 sm:p-3 rounded-xl bg-amber-950/20 hover:bg-amber-950/35 border border-amber-500/40 flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 transition-colors cursor-pointer"
+                    className="p-2.5 sm:p-3 bg-amber-950/15 hover:bg-amber-950/30 flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 transition-colors cursor-pointer"
                   >
                     <div className="min-w-0 space-y-1">
                       <div className="flex items-center gap-1.5 flex-wrap text-[11px]">
@@ -585,10 +888,10 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
                     </div>
                   </div>
                 );
-              }, true)}
+              })}
 
             {activeTab === "unsynced" &&
-              renderCityGroupedMatches(activeItems.slice(0, visibleCount) as Match[], (m) => {
+              renderCityGroupedMatches((m) => {
                 const effCity = m.city || city || "";
                 const vbHome = getResolvedVolleyboxTeamName(m.home_team, m.category, effCity);
                 const vbAway = getResolvedVolleyboxTeamName(m.away_team, m.category, effCity);
@@ -601,7 +904,7 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
                   <div
                     key={m.id}
                     onClick={() => onSelectMatch?.(m)}
-                    className="p-2.5 sm:p-3 rounded-xl bg-surface-raised/60 hover:bg-surface-raised border border-line/70 flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 transition-colors cursor-pointer"
+                    className="p-2.5 sm:p-3 bg-surface/40 hover:bg-surface-raised/80 flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 transition-colors cursor-pointer"
                   >
                     <div className="min-w-0 space-y-1">
                       <div className="flex items-center gap-1.5 flex-wrap text-[11px]">

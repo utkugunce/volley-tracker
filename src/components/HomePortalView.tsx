@@ -434,6 +434,7 @@ export const HomePortalView: React.FC<HomePortalViewProps> = ({
               isPartialData={isPartialData}
               onEnsureFullData={onEnsureFullData}
               onSelectMatch={onSelectMatch}
+              onSelectCity={onSelectCity}
             />
 
             {/* BÖLÜM 1: BUGÜNÜN MAÇLARI (BELİRGİN SPOTLIGHT HERO KARTI) */}

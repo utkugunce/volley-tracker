@@ -91,4 +91,58 @@ describe("VolleyboxWorkbenchPanel", () => {
     expect(href).toContain("https://women.volleybox.net/tr/");
     expect(href.endsWith("/matches")).toBe(true);
   });
+
+  it("renders Fikstür/Sonuçlar style view & filter controls and filters by age group and search", () => {
+    const matches: Match[] = [
+      {
+        id: "m-genc",
+        city: "İstanbul",
+        date: "2026-10-25",
+        time: "14:00",
+        hall: "Burhan Felek",
+        category: "Genç Kızlar Süper Lig",
+        age_group: "Genç",
+        gender: "Kız",
+        group: "A Grubu",
+        match_no: "1",
+        home_team: "VakıfBank",
+        away_team: "Eczacıbaşı",
+        status: "finished",
+        home_score: 3,
+        away_score: 0,
+        volleybox: { synced: true, has_score: false, match_id: 1 },
+      },
+      {
+        id: "m-yildiz",
+        city: "İstanbul",
+        date: "2026-10-25",
+        time: "16:00",
+        hall: "50. Yıl",
+        category: "Yıldız Kızlar Süper Lig",
+        age_group: "Yıldız",
+        gender: "Kız",
+        group: "B Grubu",
+        match_no: "2",
+        home_team: "Fenerbahçe",
+        away_team: "Galatasaray",
+        status: "finished",
+        home_score: 3,
+        away_score: 1,
+        volleybox: { synced: true, has_score: false, match_id: 2 },
+      },
+    ];
+
+    render(<VolleyboxWorkbenchPanel matches={matches} city="İstanbul" />);
+
+    expect(screen.getByLabelText("Görünüm seçenekleri")).toBeInTheDocument();
+    expect(screen.getByLabelText("İş kuyruğunda ara")).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole("button", { name: "Yıldız (U16)" }));
+    expect(screen.queryByText(/VakıfBank/i)).not.toBeInTheDocument();
+    expect(screen.getByText(/Fenerbahçe/i)).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole("button", { name: /Filtreleri Sıfırla/i }));
+    expect(screen.getByText(/VakıfBank/i)).toBeInTheDocument();
+    expect(screen.getByText(/Fenerbahçe/i)).toBeInTheDocument();
+  });
 });
