@@ -1170,7 +1170,7 @@ def scrape_single_city(city_info):
     halls_set = set()
     match_counter = 1
 
-    if subdomain in ("mersin", "adana"):
+    if subdomain in ("adana",):
         target_kumes = [
             ("GKSL", "Genç Kızlar Süper Lig", "Genç"),
         ]
@@ -1434,13 +1434,13 @@ def scrape_single_city(city_info):
             "total_matches": len(city_matches),
             "source": f"https://{subdomain}.voleyboliltemsilciligi.com",
             "filters": {
-                "categories": ["Tümü", "Genç Kızlar Süper Lig"] if subdomain in ("mersin", "adana") else (
+                "categories": ["Tümü", "Genç Kızlar Süper Lig"] if subdomain in ("adana",) else (
                     ["Tümü", "Genç Kızlar Süper Lig", "Yıldız Kızlar Süper Lig"] if subdomain in ("manisa", "tekirdag") else (
                         ["Tümü", "Genç Kızlar Süper Lig", "Genç Kızlar 1. Lig 1. Bölge", "Genç Kızlar 1. Lig 2. Bölge", "Genç Kızlar 1. Lig 3. Bölge", "Genç Kızlar 1. Lig 4. Bölge", "Genç Kızlar 1. Lig 5. Bölge", "Yıldız Kızlar Süper Lig"]
                         if subdomain == "istanbul" else ["Tümü", "Genç Kızlar Süper Lig", "Genç Kızlar 1. Ligi", "Yıldız Kızlar Süper Lig"]
                     )
                 ),
-                "age_groups": ["Tümü", "Genç"] if subdomain in ("mersin", "adana") else ["Tümü", "Genç", "Yıldız"],
+                "age_groups": ["Tümü", "Genç"] if subdomain in ("adana",) else ["Tümü", "Genç", "Yıldız"],
                 "genders": ["Kız"],
                 "halls": ["Tümü"] + sorted(list(halls_set)),
             },

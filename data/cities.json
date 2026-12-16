@@ -2,7 +2,7 @@
   "updated_at": "2026-12-16T10:08:37.231304+03:00",
   "total_cities": 81,
   "active_cities": 51,
-  "total_matches": 3171,
+  "total_matches": 3196,
   "cities": [
     {
       "ilid": "1",
@@ -329,9 +329,9 @@
       "name": "Mersin",
       "slug": "mersin",
       "url": "https://mersin.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (33 Maç Mevcut)",
-      "matches_count": 33,
-      "standings_count": 2,
+      "status": "Aktif (58 Maç Mevcut)",
+      "matches_count": 58,
+      "standings_count": 3,
       "data_file": "data/cities/mersin.json"
     },
     {

@@ -1,24 +1,28 @@
 {
-  "updated_at": "2026-12-16T10:07:58.393316+03:00",
+  "updated_at": "2026-12-16T10:54:02.657956+03:00",
   "city": "Mersin",
   "slug": "mersin",
   "title": "TVF Mersin Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 33,
+  "total_matches": 58,
   "source": "https://mersin.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
       "Tümü",
-      "Genç Kızlar Süper Lig"
+      "Genç Kızlar Süper Lig",
+      "Genç Kızlar 1. Ligi",
+      "Yıldız Kızlar Süper Lig"
     ],
     "age_groups": [
       "Tümü",
-      "Genç"
+      "Genç",
+      "Yıldız"
     ],
     "genders": [
       "Kız"
     ],
     "halls": [
       "Tümü",
+      "500 Kişilik S.S",
       "Mersinli Ahmet S.S."
     ]
   },
@@ -156,6 +160,118 @@
         "points": 0,
         "sets_won": 0,
         "sets_lost": 6,
+        "form": []
+      }
+    ],
+    "Yıldız Kızlar Süper Lig - A Grubu": [
+      {
+        "rank": 1,
+        "team": "Yenişehir Gençlerbirliği Sk A",
+        "played": 4,
+        "won": 4,
+        "lost": 0,
+        "points": 12,
+        "sets_won": 12,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Mev Toros Sk",
+        "played": 3,
+        "won": 3,
+        "lost": 0,
+        "points": 9,
+        "sets_won": 9,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Tarsus Akkaya Sk",
+        "played": 4,
+        "won": 2,
+        "lost": 2,
+        "points": 7,
+        "sets_won": 8,
+        "sets_lost": 6,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Mersin İhtisas Sk",
+        "played": 2,
+        "won": 2,
+        "lost": 0,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 5,
+        "team": "Mezitli Belediye Sk",
+        "played": 3,
+        "won": 2,
+        "lost": 1,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 6,
+        "team": "Tarsus Gelecek Sk",
+        "played": 3,
+        "won": 2,
+        "lost": 1,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 4,
+        "form": []
+      },
+      {
+        "rank": 7,
+        "team": "Yenişehir Gençlerbirliği Sk B",
+        "played": 3,
+        "won": 2,
+        "lost": 1,
+        "points": 4,
+        "sets_won": 6,
+        "sets_lost": 7,
+        "form": []
+      },
+      {
+        "rank": 8,
+        "team": "Toroslar Belediyesi Sk",
+        "played": 4,
+        "won": 1,
+        "lost": 3,
+        "points": 4,
+        "sets_won": 5,
+        "sets_lost": 9,
+        "form": []
+      },
+      {
+        "rank": 9,
+        "team": "Alsancak Sk",
+        "played": 4,
+        "won": 1,
+        "lost": 3,
+        "points": 3,
+        "sets_won": 4,
+        "sets_lost": 9,
+        "form": []
+      },
+      {
+        "rank": 10,
+        "team": "Gala 1905 Sk",
+        "played": 8,
+        "won": 0,
+        "lost": 8,
+        "points": -24,
+        "sets_won": 0,
+        "sets_lost": 24,
         "form": []
       }
     ]
@@ -1639,11 +1755,918 @@
           "has_diff": false
         }
       }
+    },
+    {
+      "id": "mersin-20261201-034",
+      "city": "Mersin",
+      "date": "2026-12-01",
+      "time": "17:15",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "1",
+      "home_team": "Yenişehir Gençlerbirliği Sk B",
+      "away_team": "Toroslar Belediyesi Sk",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "22-25",
+        "25-17",
+        "25-15",
+        "19-25",
+        "15-12"
+      ],
+      "status": "finished",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261201-035",
+      "city": "Mersin",
+      "date": "2026-12-01",
+      "time": "19:00",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "2",
+      "home_team": "Alsancak Sk",
+      "away_team": "Yenişehir Gençlerbirliği Sk A",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "14-25",
+        "11-25",
+        "14-25"
+      ],
+      "status": "finished",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261203-036",
+      "city": "Mersin",
+      "date": "2026-12-03",
+      "time": "19:00",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "3",
+      "home_team": "Tarsus Akkaya Sk",
+      "away_team": "Mersin İhtisas Sk",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "19-25",
+        "16-25",
+        "21-25"
+      ],
+      "status": "finished",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261204-037",
+      "city": "Mersin",
+      "date": "2026-12-04",
+      "time": "17:15",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "4",
+      "home_team": "Gala 1905 Sk",
+      "away_team": "Tarsus Gelecek Sk",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [],
+      "status": "finished",
+      "forfeit": true,
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261205-038",
+      "city": "Mersin",
+      "date": "2026-12-05",
+      "time": "17:00",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "5",
+      "home_team": "Mezitli Belediye Sk",
+      "away_team": "Gala 1905 Sk",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [],
+      "status": "finished",
+      "forfeit": true,
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261207-039",
+      "city": "Mersin",
+      "date": "2026-12-07",
+      "time": "19:00",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "6",
+      "home_team": "Toroslar Belediyesi Sk",
+      "away_team": "Tarsus Akkaya Sk",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "20-25",
+        "19-25",
+        "14-25"
+      ],
+      "status": "finished",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261208-040",
+      "city": "Mersin",
+      "date": "2026-12-08",
+      "time": "09:00",
+      "hall": "500 Kişilik S.S",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "7",
+      "home_team": "Gala 1905 Sk",
+      "away_team": "Mersin İhtisas Sk",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [],
+      "status": "finished",
+      "forfeit": true,
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261208-041",
+      "city": "Mersin",
+      "date": "2026-12-08",
+      "time": "10:00",
+      "hall": "500 Kişilik S.S",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "8",
+      "home_team": "Toroslar Belediyesi Sk",
+      "away_team": "Gala 1905 Sk",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [],
+      "status": "finished",
+      "forfeit": true,
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261208-042",
+      "city": "Mersin",
+      "date": "2026-12-08",
+      "time": "11:00",
+      "hall": "500 Kişilik S.S",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "9",
+      "home_team": "Gala 1905 Sk",
+      "away_team": "Tarsus Akkaya Sk",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [],
+      "status": "finished",
+      "forfeit": true,
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261208-043",
+      "city": "Mersin",
+      "date": "2026-12-08",
+      "time": "12:00",
+      "hall": "500 Kişilik S.S",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "10",
+      "home_team": "Mev Toros Sk",
+      "away_team": "Gala 1905 Sk",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [],
+      "status": "finished",
+      "forfeit": true,
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261208-044",
+      "city": "Mersin",
+      "date": "2026-12-08",
+      "time": "13:00",
+      "hall": "500 Kişilik S.S",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "11",
+      "home_team": "Gala 1905 Sk",
+      "away_team": "Alsancak Sk",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [],
+      "status": "finished",
+      "forfeit": true,
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261208-045",
+      "city": "Mersin",
+      "date": "2026-12-08",
+      "time": "14:00",
+      "hall": "500 Kişilik S.S",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "12",
+      "home_team": "Yenişehir Gençlerbirliği Sk A",
+      "away_team": "Gala 1905 Sk",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [],
+      "status": "finished",
+      "forfeit": true,
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261208-046",
+      "city": "Mersin",
+      "date": "2026-12-08",
+      "time": "17:15",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "13",
+      "home_team": "Tarsus Gelecek Sk",
+      "away_team": "Alsancak Sk",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "22-25",
+        "25-18",
+        "25-19",
+        "25-14"
+      ],
+      "status": "finished",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261209-047",
+      "city": "Mersin",
+      "date": "2026-12-09",
+      "time": "19:00",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "14",
+      "home_team": "Mev Toros Sk",
+      "away_team": "Mezitli Belediye Sk",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-22",
+        "25-21",
+        "25-16"
+      ],
+      "status": "finished",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261210-048",
+      "city": "Mersin",
+      "date": "2026-12-10",
+      "time": "17:15",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "15",
+      "home_team": "Yenişehir Gençlerbirliği Sk A",
+      "away_team": "Yenişehir Gençlerbirliği Sk B",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-17",
+        "25-10",
+        "25-18"
+      ],
+      "status": "finished",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261212-049",
+      "city": "Mersin",
+      "date": "2026-12-12",
+      "time": "12:00",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "16",
+      "home_team": "Alsancak Sk",
+      "away_team": "Mezitli Belediye Sk",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "11-25",
+        "15-25",
+        "9-25"
+      ],
+      "status": "finished",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261213-050",
+      "city": "Mersin",
+      "date": "2026-12-13",
+      "time": "14:00",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "17",
+      "home_team": "Mev Toros Sk",
+      "away_team": "Toroslar Belediyesi Sk",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-7",
+        "25-15",
+        "25-15"
+      ],
+      "status": "finished",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261213-051",
+      "city": "Mersin",
+      "date": "2026-12-13",
+      "time": "16:00",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "18",
+      "home_team": "Yenişehir Gençlerbirliği Sk A",
+      "away_team": "Tarsus Gelecek Sk",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-14",
+        "25-11",
+        "25-12"
+      ],
+      "status": "finished",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261213-052",
+      "city": "Mersin",
+      "date": "2026-12-13",
+      "time": "18:00",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "19",
+      "home_team": "Yenişehir Gençlerbirliği Sk B",
+      "away_team": "Tarsus Akkaya Sk",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "9-25",
+        "15-25",
+        "25-19",
+        "25-21",
+        "15-11"
+      ],
+      "status": "finished",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261216-053",
+      "city": "Mersin",
+      "date": "2026-12-16",
+      "time": "17:00",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "20",
+      "home_team": "Tarsus Gelecek Sk",
+      "away_team": "Yenişehir Gençlerbirliği Sk B",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261216-054",
+      "city": "Mersin",
+      "date": "2026-12-16",
+      "time": "19:00",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "21",
+      "home_team": "Mezitli Belediye Sk",
+      "away_team": "Yenişehir Gençlerbirliği Sk A",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261222-055",
+      "city": "Mersin",
+      "date": "2026-12-22",
+      "time": "17:00",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "22",
+      "home_team": "Tarsus Gelecek Sk",
+      "away_team": "Mezitli Belediye Sk",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261222-056",
+      "city": "Mersin",
+      "date": "2026-12-22",
+      "time": "19:00",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "23",
+      "home_team": "Alsancak Sk",
+      "away_team": "Toroslar Belediyesi Sk",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261223-057",
+      "city": "Mersin",
+      "date": "2026-12-23",
+      "time": "17:00",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "24",
+      "home_team": "Mersin İhtisas Sk",
+      "away_team": "Mev Toros Sk",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20261223-058",
+      "city": "Mersin",
+      "date": "2026-12-23",
+      "time": "19:00",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "25",
+      "home_team": "Tarsus Akkaya Sk",
+      "away_team": "Mev Toros Sk",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-16T07:07:58.443137+00:00",
-  "last_success_at": "2026-12-16T07:07:58.443137+00:00",
-  "content_changed_at": "2026-12-16T07:07:58.443137+00:00",
+  "last_attempt_at": "2026-12-16T07:54:02.659461+00:00",
+  "last_success_at": "2026-12-16T07:54:02.659461+00:00",
+  "content_changed_at": "2026-12-16T07:54:02.659461+00:00",
   "volleybox_synced_matches": 32,
-  "volleybox_sync_updated_at": "2026-12-16T10:22:13.366094"
+  "volleybox_sync_updated_at": "2026-12-16T10:54:15.085676"
 }
