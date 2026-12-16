@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T22:35:45.473665+03:00",
+  "updated_at": "2026-12-16T10:08:10.258795+03:00",
   "city": "Niğde",
   "slug": "nigde",
   "title": "TVF Niğde Genç & Yıldız Kızlar Süper Lig",
@@ -30,23 +30,23 @@
       {
         "rank": 1,
         "team": "Niğde Gençlik Spor Kulübü U16",
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 0,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 1,
         "form": []
       },
       {
         "rank": 2,
         "team": "Nahita Spor Kulübü U16",
-        "played": 1,
+        "played": 2,
         "won": 1,
-        "lost": 0,
+        "lost": 1,
         "points": 3,
-        "sets_won": 3,
-        "sets_lost": 0,
+        "sets_won": 4,
+        "sets_lost": 3,
         "form": []
       },
       {
@@ -235,11 +235,16 @@
       "match_no": "4",
       "home_team": "Niğde Gençlik Spor Kulübü U16",
       "away_team": "Nahita Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "23-25",
+        "25-23",
+        "25-14",
+        "26-24"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428891",
@@ -346,9 +351,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-15T19:35:45.483689+00:00",
-  "last_success_at": "2026-12-15T19:35:45.483689+00:00",
-  "content_changed_at": "2026-12-15T19:35:45.483689+00:00",
+  "last_attempt_at": "2026-12-16T07:08:10.267156+00:00",
+  "last_success_at": "2026-12-16T07:08:10.267156+00:00",
+  "content_changed_at": "2026-12-16T07:08:10.267156+00:00",
   "volleybox_synced_matches": 6,
-  "volleybox_sync_updated_at": "2026-12-15T22:49:28.011910"
+  "volleybox_sync_updated_at": "2026-12-16T10:22:15.220923"
 }

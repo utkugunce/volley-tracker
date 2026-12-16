@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T22:35:27.575551+03:00",
+  "updated_at": "2026-12-16T10:08:02.331545+03:00",
   "city": "Isparta",
   "slug": "isparta",
   "title": "TVF Isparta Genç & Yıldız Kızlar Süper Lig",
@@ -22,7 +22,7 @@
     ],
     "halls": [
       "Tümü",
-      "Işıkkent"
+      "Işıkkent Spor Salonu"
     ]
   },
   "standings": {
@@ -40,7 +40,7 @@
       },
       {
         "rank": 2,
-        "team": "Atlantis32 Spor Kulübü A",
+        "team": "Atlantis32 Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -51,7 +51,7 @@
       },
       {
         "rank": 3,
-        "team": "Eğirdir 1923 Spor Kulübü",
+        "team": "Eğirdir 1923 Spor U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -151,8 +151,8 @@
       "gender": "Kız",
       "group": "1. Grup",
       "match_no": "1",
-      "home_team": "Atlantis32 Spor Kulübü A",
-      "away_team": "Eğirdir 1923 Spor Kulübü",
+      "home_team": "Atlantis32 Spor Kulübü U16",
+      "away_team": "Eğirdir 1923 Spor U16",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -175,12 +175,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-15T19:35:27.575930+00:00",
-  "last_success_at": "2026-12-15T19:35:27.575930+00:00",
-  "content_changed_at": "2026-12-15T19:35:27.575930+00:00",
+  "last_attempt_at": "2026-12-16T07:08:02.404473+00:00",
+  "last_success_at": "2026-12-16T07:08:02.404473+00:00",
+  "content_changed_at": "2026-12-16T07:08:02.404473+00:00",
   "volleybox_synced_matches": 0,
-  "volleybox_sync_updated_at": "2026-12-15T23:16:43.624214",
-  "halls": [
-    "Işıkkent Spor Salonu"
-  ]
+  "volleybox_sync_updated_at": "2026-12-16T10:21:26.577009"
 }

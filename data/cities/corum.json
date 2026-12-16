@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T22:35:17.711319+03:00",
+  "updated_at": "2026-12-16T10:07:49.261268+03:00",
   "city": "Çorum",
   "slug": "corum",
   "title": "TVF Çorum Genç & Yıldız Kızlar Süper Lig",
@@ -273,7 +273,7 @@
     "Yıldız Kızlar Süper Lig - C Grubu": [
       {
         "rank": 1,
-        "team": "Çorum Dinamik Spor Kulübü U16",
+        "team": "Çorum Milli Eğitim Spor Kulübü U16",
         "played": 1,
         "won": 1,
         "lost": 0,
@@ -284,24 +284,24 @@
       },
       {
         "rank": 2,
-        "team": "Sungurlu Belediyesi Spor Kulübü U16",
+        "team": "Çorum Dinamik Spor Kulübü U16",
         "played": 1,
-        "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
         "form": []
       },
       {
         "rank": 3,
-        "team": "Çorum Milli Eğitim Spor Kulübü U16",
-        "played": 0,
+        "team": "Sungurlu Belediyesi Spor Kulübü U16",
+        "played": 2,
         "won": 0,
-        "lost": 0,
+        "lost": 2,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 6,
         "form": []
       }
     ],
@@ -1245,11 +1245,15 @@
       "match_no": "2",
       "home_team": "Sungurlu Belediyesi Spor Kulübü U16",
       "away_team": "Çorum Milli Eğitim Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "15-25",
+        "18-25",
+        "13-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429097",
@@ -1438,9 +1442,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-15T19:35:17.745143+00:00",
-  "last_success_at": "2026-12-15T19:35:17.745143+00:00",
-  "content_changed_at": "2026-12-15T19:35:17.745143+00:00",
+  "last_attempt_at": "2026-12-16T07:07:49.408317+00:00",
+  "last_success_at": "2026-12-16T07:07:49.408317+00:00",
+  "content_changed_at": "2026-12-16T07:07:49.408317+00:00",
   "volleybox_synced_matches": 25,
-  "volleybox_sync_updated_at": "2026-12-15T22:48:29.360156"
+  "volleybox_sync_updated_at": "2026-12-16T10:21:13.024324"
 }

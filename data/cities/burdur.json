@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T22:35:14.666534+03:00",
+  "updated_at": "2026-12-16T10:07:45.719771+03:00",
   "city": "Burdur",
   "slug": "burdur",
   "title": "TVF Burdur Genç & Yıldız Kızlar Süper Lig",
@@ -22,7 +22,7 @@
     ],
     "halls": [
       "Tümü",
-      "Bucak S.S.",
+      "Bucak Spor Salonu",
       "Merkez S.S.",
       "Çavdır Spor Salonu"
     ]
@@ -66,7 +66,7 @@
     "Genç Kızlar 1. Ligi - B Grubu": [
       {
         "rank": 1,
-        "team": "BAMBAŞKA SPOR KULÜBÜ",
+        "team": "Bucak Bambaşka Spor Kulübü U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -77,7 +77,7 @@
       },
       {
         "rank": 2,
-        "team": "BURDURBAHÇEŞEHİR SPOR KULÜBÜ",
+        "team": "Burdur Bahçeşehir Koleji Gençlik ve Spor Kulübü U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -88,7 +88,7 @@
       },
       {
         "rank": 3,
-        "team": "GÜNEŞSPOR SPOR KULÜBÜ",
+        "team": "Burdur Güneş Spor Kulübü U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -458,8 +458,8 @@
       "gender": "Kız",
       "group": "B Grubu",
       "match_no": "1",
-      "home_team": "GÜNEŞSPOR SPOR KULÜBÜ",
-      "away_team": "BURDURBAHÇEŞEHİR SPOR KULÜBÜ",
+      "home_team": "Burdur Güneş Spor Kulübü U18",
+      "away_team": "Burdur Bahçeşehir Koleji Gençlik ve Spor Kulübü U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -492,8 +492,8 @@
       "gender": "Kız",
       "group": "B Grubu",
       "match_no": "2",
-      "home_team": "BAMBAŞKA SPOR KULÜBÜ",
-      "away_team": "GÜNEŞSPOR SPOR KULÜBÜ",
+      "home_team": "Bucak Bambaşka Spor Kulübü U18",
+      "away_team": "Burdur Güneş Spor Kulübü U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -526,8 +526,8 @@
       "gender": "Kız",
       "group": "B Grubu",
       "match_no": "3",
-      "home_team": "BURDURBAHÇEŞEHİR SPOR KULÜBÜ",
-      "away_team": "BAMBAŞKA SPOR KULÜBÜ",
+      "home_team": "Burdur Bahçeşehir Koleji Gençlik ve Spor Kulübü U18",
+      "away_team": "Bucak Bambaşka Spor Kulübü U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -560,8 +560,8 @@
       "gender": "Kız",
       "group": "B Grubu",
       "match_no": "4",
-      "home_team": "BURDURBAHÇEŞEHİR SPOR KULÜBÜ",
-      "away_team": "GÜNEŞSPOR SPOR KULÜBÜ",
+      "home_team": "Burdur Bahçeşehir Koleji Gençlik ve Spor Kulübü U18",
+      "away_team": "Burdur Güneş Spor Kulübü U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -594,8 +594,8 @@
       "gender": "Kız",
       "group": "B Grubu",
       "match_no": "5",
-      "home_team": "GÜNEŞSPOR SPOR KULÜBÜ",
-      "away_team": "BAMBAŞKA SPOR KULÜBÜ",
+      "home_team": "Burdur Güneş Spor Kulübü U18",
+      "away_team": "Bucak Bambaşka Spor Kulübü U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -628,8 +628,8 @@
       "gender": "Kız",
       "group": "B Grubu",
       "match_no": "6",
-      "home_team": "BAMBAŞKA SPOR KULÜBÜ",
-      "away_team": "BURDURBAHÇEŞEHİR SPOR KULÜBÜ",
+      "home_team": "Bucak Bambaşka Spor Kulübü U18",
+      "away_team": "Burdur Bahçeşehir Koleji Gençlik ve Spor Kulübü U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -1916,14 +1916,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-15T19:35:14.729952+00:00",
-  "last_success_at": "2026-12-15T19:35:14.729952+00:00",
-  "content_changed_at": "2026-12-15T19:35:14.729952+00:00",
+  "last_attempt_at": "2026-12-16T07:07:45.732636+00:00",
+  "last_success_at": "2026-12-16T07:07:45.732636+00:00",
+  "content_changed_at": "2026-12-16T07:07:45.732636+00:00",
   "volleybox_synced_matches": 34,
-  "volleybox_sync_updated_at": "2026-12-15T23:16:30.370645",
-  "halls": [
-    "Bucak Spor Salonu",
-    "Merkez S.S.",
-    "Çavdır Spor Salonu"
-  ]
+  "volleybox_sync_updated_at": "2026-12-16T10:21:05.364335"
 }

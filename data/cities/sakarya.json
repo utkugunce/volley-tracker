@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T22:35:47.548688+03:00",
+  "updated_at": "2026-12-16T10:08:12.603346+03:00",
   "city": "Sakarya",
   "slug": "sakarya",
   "title": "TVF Sakarya Genç & Yıldız Kızlar Süper Lig",
@@ -162,6 +162,41 @@
       {
         "rank": 3,
         "team": "Asaş Spor Kulübü U18",
+        "played": 2,
+        "won": 1,
+        "lost": 1,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Fener Akademi Spor Kulübü U18",
+        "played": 2,
+        "won": 0,
+        "lost": 2,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 6,
+        "form": []
+      }
+    ],
+    "Yıldız Kızlar Süper Lig - A Grubu": [
+      {
+        "rank": 1,
+        "team": "Sakarya Gelişim Spor Kulübü U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Sakarya Gelişim Spor Kulübü - B U16",
         "played": 1,
         "won": 0,
         "lost": 1,
@@ -171,20 +206,7 @@
         "form": []
       },
       {
-        "rank": 4,
-        "team": "Fener Akademi Spor Kulübü U18",
-        "played": 1,
-        "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
-        "form": []
-      }
-    ],
-    "Yıldız Kızlar Süper Lig - A Grubu": [
-      {
-        "rank": 1,
+        "rank": 3,
         "team": "1954 Hendek Spor Kulübü U16",
         "played": 0,
         "won": 0,
@@ -195,7 +217,7 @@
         "form": []
       },
       {
-        "rank": 2,
+        "rank": 4,
         "team": "Fener Akademi Spor Kulübü U16",
         "played": 0,
         "won": 0,
@@ -206,30 +228,8 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "Sakarya Voleybol SK U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "Sakarya Gelişim Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 5,
-        "team": "Sakarya Gelişim Spor Kulübü - B U16",
+        "team": "Sakarya Voleybol SK U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -1869,11 +1869,15 @@
       "match_no": "3",
       "home_team": "Fener Akademi Spor Kulübü U18",
       "away_team": "Asaş Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "16-25",
+        "16-25",
+        "24-26"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428153",
@@ -1951,11 +1955,15 @@
       "match_no": "1",
       "home_team": "Sakarya Gelişim Spor Kulübü U16",
       "away_team": "Sakarya Gelişim Spor Kulübü - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-22",
+        "25-14",
+        "25-17"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "427053",
@@ -4408,9 +4416,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-15T19:35:47.601469+00:00",
-  "last_success_at": "2026-12-15T19:35:47.601469+00:00",
-  "content_changed_at": "2026-12-15T19:35:47.601469+00:00",
+  "last_attempt_at": "2026-12-16T07:08:12.624750+00:00",
+  "last_success_at": "2026-12-16T07:08:12.624750+00:00",
+  "content_changed_at": "2026-12-16T07:08:12.624750+00:00",
   "volleybox_synced_matches": 96,
-  "volleybox_sync_updated_at": "2026-12-15T22:49:31.286365"
+  "volleybox_sync_updated_at": "2026-12-16T10:22:18.441829"
 }

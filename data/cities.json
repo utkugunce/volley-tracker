@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T22:35:59.611946+03:00",
+  "updated_at": "2026-12-16T10:08:37.231304+03:00",
   "total_cities": 81,
   "active_cities": 51,
-  "total_matches": 3128,
+  "total_matches": 3171,
   "cities": [
     {
       "ilid": "1",
@@ -109,9 +109,9 @@
       "name": "Bilecik",
       "slug": "bilecik",
       "url": "https://bilecik.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (20 Maç Mevcut)",
-      "matches_count": 20,
-      "standings_count": 1,
+      "status": "Aktif (50 Maç Mevcut)",
+      "matches_count": 50,
+      "standings_count": 2,
       "data_file": "data/cities/bilecik.json"
     },
     {
@@ -159,8 +159,8 @@
       "name": "Bursa",
       "slug": "bursa",
       "url": "https://bursa.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (124 Maç Mevcut)",
-      "matches_count": 124,
+      "status": "Aktif (132 Maç Mevcut)",
+      "matches_count": 132,
       "standings_count": 18,
       "data_file": "data/cities/bursa.json"
     },
@@ -329,8 +329,8 @@
       "name": "Mersin",
       "slug": "mersin",
       "url": "https://mersin.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (31 Maç Mevcut)",
-      "matches_count": 31,
+      "status": "Aktif (33 Maç Mevcut)",
+      "matches_count": 33,
       "standings_count": 2,
       "data_file": "data/cities/mersin.json"
     },
@@ -419,8 +419,8 @@
       "name": "Konya",
       "slug": "konya",
       "url": "https://konya.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (50 Maç Mevcut)",
-      "matches_count": 50,
+      "status": "Aktif (53 Maç Mevcut)",
+      "matches_count": 53,
       "standings_count": 10,
       "data_file": "data/cities/konya.json"
     },
