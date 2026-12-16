@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:08:07.444049+03:00",
+  "updated_at": "2026-12-16T12:12:39.186367+03:00",
   "city": "Konya",
   "slug": "konya",
   "title": "TVF Konya Genç & Yıldız Kızlar Süper Lig",
@@ -2640,18 +2640,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "443967",
+        "url": "https://women.volleybox.net/tr/falcon-atletik-spor-kulubu-u18-konya-anka-spor-kulubu-u18-c443967",
+        "host_name": "Falcon Atletik Spor Kulübü U18",
+        "guest_name": "Konya Anka Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-19",
+        "vb_time": "13:00",
+        "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-19",
+          "vb_time": "13:00",
+          "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
+          "details": null
         }
       }
     },
@@ -2674,18 +2681,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "443966",
+        "url": "https://women.volleybox.net/tr/karapnar-anadolu-leoparlar-birlik-akademi-sk-u18-vakf-akademi-spor-kulubu-u18-c443966",
+        "host_name": "Karapınar Anadolu Leoparları Birlik Akademi SK U18",
+        "guest_name": "Vakıf Akademi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-19",
+        "vb_time": "15:00",
+        "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-19",
+          "vb_time": "15:00",
+          "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
+          "details": null
         }
       }
     },
@@ -2890,25 +2904,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "443965",
+        "url": "https://women.volleybox.net/tr/diltas-spor-kulubu-u18-selcuklu-belediyespor-kulubu-u18-c443965",
+        "host_name": "Diltaş Spor Kulübü U18",
+        "guest_name": "Selçuklu Belediyespor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-20",
+        "vb_time": "15:00",
+        "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-20",
+          "vb_time": "15:00",
+          "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-16T07:08:07.455130+00:00",
-  "last_success_at": "2026-12-16T07:08:07.455130+00:00",
-  "content_changed_at": "2026-12-16T07:08:07.455130+00:00",
-  "volleybox_synced_matches": 50,
-  "volleybox_sync_updated_at": "2026-12-16T10:22:08.835241"
+  "last_attempt_at": "2026-12-16T09:12:39.188585+00:00",
+  "last_success_at": "2026-12-16T09:12:39.188585+00:00",
+  "content_changed_at": "2026-12-16T09:12:39.188585+00:00",
+  "volleybox_synced_matches": 53,
+  "volleybox_sync_updated_at": "2026-12-16T12:21:27.015188"
 }

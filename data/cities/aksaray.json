@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:08:27.281850+03:00",
+  "updated_at": "2026-12-16T12:12:33.492355+03:00",
   "city": "Aksaray",
   "slug": "aksaray",
   "title": "TVF Aksaray Genç & Yıldız Kızlar Süper Lig",
@@ -2769,18 +2769,25 @@
       "status": "finished",
       "forfeit": true,
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "443911",
+        "url": "https://women.volleybox.net/tr/kuzeyboru-u18-mba-aksaray-anka-spor-kulubu-b-u18-c443911",
+        "host_name": "Kuzeyboru U18",
+        "guest_name": "MBA Aksaray Anka Spor Kulübü - B U18",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-12-14",
+        "vb_time": "17:30",
+        "vb_hall": "Aksaray Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-14",
+          "vb_time": "17:30",
+          "vb_hall": "Aksaray Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2812,8 +2819,8 @@
         "url": "https://women.volleybox.net/tr/aksaray-yldz-spor-kulubu-u16-lotus-voleybol-spor-kulubu-u16-c439243",
         "host_name": "Aksaray Yıldız Spor Kulübü U16",
         "guest_name": "Lotus Voleybol Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-14",
         "vb_time": "19:00",
         "vb_hall": "Aksaray Spor Salonu",
@@ -2857,8 +2864,8 @@
         "url": "https://women.volleybox.net/tr/kuzeyboru-maxipipe-spor-kulubu-u16-mba-aksaray-anka-spor-kulubu-u16-c439242",
         "host_name": "Kuzeyboru Maxipipe Spor Kulübü U16",
         "guest_name": "MBA Aksaray Anka Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-14",
         "vb_time": "20:30",
         "vb_hall": "Aksaray Spor Salonu",
@@ -3285,9 +3292,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-16T07:08:27.293481+00:00",
-  "last_success_at": "2026-12-16T07:08:27.293481+00:00",
-  "content_changed_at": "2026-12-16T07:08:27.293481+00:00",
-  "volleybox_synced_matches": 67,
-  "volleybox_sync_updated_at": "2026-12-16T10:20:42.437963"
+  "last_attempt_at": "2026-12-16T09:12:33.494823+00:00",
+  "last_success_at": "2026-12-16T09:12:33.494823+00:00",
+  "content_changed_at": "2026-12-16T09:12:33.494823+00:00",
+  "volleybox_synced_matches": 68,
+  "volleybox_sync_updated_at": "2026-12-16T12:13:02.914167"
 }

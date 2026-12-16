@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:08:16.239779+03:00",
+  "updated_at": "2026-12-16T12:12:43.027391+03:00",
   "city": "Tekirdağ",
   "slug": "tekirdag",
   "title": "TVF Tekirdağ Genç & Yıldız Kızlar Süper Lig",
@@ -5495,8 +5495,8 @@
         "url": "https://women.volleybox.net/tr/corlu-yldrm-spor-kulubu-u16-tekirdag-voleybol-akademi-spor-kulubu-u16-c427081",
         "host_name": "Çorlu Yıldırım Spor Kulübü U16",
         "guest_name": "Tekirdağ Voleybol Akademi Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "1 - 3",
+        "has_score": true,
         "vb_date": "2026-12-14",
         "vb_time": "19:00",
         "vb_hall": "Çorlu Spor Salonu",
@@ -5542,8 +5542,8 @@
         "url": "https://women.volleybox.net/tr/cagdas-spor-kulubu-u16-cerkezkoy-voleybol-akademi-spor-kulubu-u16-c427082",
         "host_name": "Çağdaş Spor Kulübü U16",
         "guest_name": "Çerkezköy Voleybol Akademi Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "2 - 3",
+        "has_score": true,
         "vb_date": "2026-12-15",
         "vb_time": "20:00",
         "vb_hall": "Tekirdağ Atatürk Spor Salonu",
@@ -5749,18 +5749,18 @@
         "guest_name": "Çerkezköy Voleybol Akademi Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-24",
-        "vb_time": null,
-        "vb_hall": "Tekirdağ Atatürk Spor Salonu",
+        "vb_date": "2026-12-23",
+        "vb_time": "18:30",
+        "vb_hall": "İsmet İnönü Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
-          "vb_date": "2026-12-24",
-          "vb_time": null,
-          "vb_hall": "Tekirdağ Atatürk Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-23 / VB: 2026-12-24) | Salon Değişti (TVF: İsmet İnönü Ss / VB: Tekirdağ Atatürk Spor Salonu)"
+          "hall_diff": false,
+          "vb_date": "2026-12-23",
+          "vb_time": "18:30",
+          "vb_hall": "İsmet İnönü Kapalı Spor Salonu",
+          "details": null
         }
       }
     },
@@ -5847,9 +5847,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-16T07:08:16.257140+00:00",
-  "last_success_at": "2026-12-16T07:08:16.257140+00:00",
-  "content_changed_at": "2026-12-16T07:08:16.257140+00:00",
+  "last_attempt_at": "2026-12-16T09:12:43.033203+00:00",
+  "last_success_at": "2026-12-16T09:12:43.033203+00:00",
+  "content_changed_at": "2026-12-16T09:12:43.033203+00:00",
   "volleybox_synced_matches": 120,
-  "volleybox_sync_updated_at": "2026-12-16T10:22:26.008365"
+  "volleybox_sync_updated_at": "2026-12-16T12:23:51.589554"
 }

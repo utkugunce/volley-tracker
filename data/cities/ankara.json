@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:07:36.760576+03:00",
+  "updated_at": "2026-12-16T12:12:35.513193+03:00",
   "city": "Ankara",
   "slug": "ankara",
   "title": "TVF Ankara Genç & Yıldız Kızlar Süper Lig",
@@ -4964,18 +4964,18 @@
         "guest_name": "Ankara Kartal Spor U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-30",
+        "vb_date": "2027-01-02",
         "vb_time": "19:30",
-        "vb_hall": "Mamak Spor Salonu",
+        "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
-          "vb_date": "2026-12-30",
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
           "vb_time": "19:30",
-          "vb_hall": "Mamak Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-02 / VB: 2026-12-30) | Salon Değişti (TVF: Batıkent S.S. / VB: Mamak Spor Salonu)"
+          "vb_hall": "Batıkent Spor Salonu",
+          "details": null
         }
       }
     },
@@ -5320,17 +5320,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-26",
-        "vb_time": "14:00",
-        "vb_hall": "Mamak Spor Salonu",
+        "vb_time": "16:00",
+        "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
-          "hall_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
           "vb_date": "2026-12-26",
-          "vb_time": "14:00",
-          "vb_hall": "Mamak Spor Salonu",
-          "details": "Saat Değişti (TVF: 16:00 / VB: 14:00) | Salon Değişti (TVF: Refika Aksoy İlkokulu / VB: Mamak Spor Salonu)"
+          "vb_time": "16:00",
+          "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
+          "details": null
         }
       }
     },
@@ -13211,9 +13211,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-16T07:07:36.775576+00:00",
-  "last_success_at": "2026-12-16T07:07:36.775576+00:00",
-  "content_changed_at": "2026-12-16T07:07:36.775576+00:00",
+  "last_attempt_at": "2026-12-16T09:12:35.522422+00:00",
+  "last_success_at": "2026-12-16T09:12:35.522422+00:00",
+  "content_changed_at": "2026-12-16T09:12:35.522422+00:00",
   "volleybox_synced_matches": 254,
-  "volleybox_sync_updated_at": "2026-12-16T10:20:57.157511"
+  "volleybox_sync_updated_at": "2026-12-16T12:14:09.710923"
 }

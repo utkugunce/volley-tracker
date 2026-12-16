@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:07:56.663359+03:00",
+  "updated_at": "2026-12-16T12:12:36.020163+03:00",
   "city": "Hatay",
   "slug": "hatay",
   "title": "TVF Hatay Genç & Yıldız Kızlar Süper Lig",
@@ -3518,18 +3518,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "443963",
+        "url": "https://women.volleybox.net/tr/antakya-gunes-spor-kulubu-u18-hatay-yldzlar-spor-kulubu-u18-c443963",
+        "host_name": "Antakya Güneş Spor Kulübü U18",
+        "guest_name": "Hatay Yıldızlar Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-19",
+        "vb_time": "13:30",
+        "vb_hall": "Antakya Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-19",
+          "vb_time": "13:30",
+          "vb_hall": "Antakya Spor Salonu",
+          "details": null
         }
       }
     },
@@ -3552,18 +3559,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "443962",
+        "url": "https://women.volleybox.net/tr/vipark-genclik-ve-spor-u18-defne-lider-akademi-spor-kulubu-u18-c443962",
+        "host_name": "Vipark Gençlik Ve Spor U18",
+        "guest_name": "Defne Lider Akademi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-19",
+        "vb_time": "15:00",
+        "vb_hall": "Antakya Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-19",
+          "vb_time": "15:00",
+          "vb_hall": "Antakya Spor Salonu",
+          "details": null
         }
       }
     },
@@ -5563,8 +5577,8 @@
         "url": "https://women.volleybox.net/tr/skenderun-tan-spor-kulubu-u16-skenderun-12-dev-adam-spor-kulubu-b-u16-c426943",
         "host_name": "İskenderun Tan Spor Kulübü U16",
         "guest_name": "İskenderun 12 Dev Adam Spor Kulübü - B U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-14",
         "vb_time": "18:00",
         "vb_hall": "İskenderun Spor Salonu",
@@ -5608,8 +5622,8 @@
         "url": "https://women.volleybox.net/tr/asas-1972-spor-kulubu-u16-skenderun-voleybol-akademi-spor-kulubu-u16-c426942",
         "host_name": "Asaş 1972 Spor Kulübü U16",
         "guest_name": "İskenderun Voleybol Akademi Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-14",
         "vb_time": "19:30",
         "vb_hall": "İskenderun Spor Salonu",
@@ -7106,9 +7120,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-16T07:07:56.824504+00:00",
-  "last_success_at": "2026-12-16T07:07:56.824504+00:00",
-  "content_changed_at": "2026-12-16T07:07:56.824504+00:00",
-  "volleybox_synced_matches": 147,
-  "volleybox_sync_updated_at": "2026-12-16T10:50:17.493226"
+  "last_attempt_at": "2026-12-16T09:12:36.027981+00:00",
+  "last_success_at": "2026-12-16T09:12:36.027981+00:00",
+  "content_changed_at": "2026-12-16T09:12:36.027981+00:00",
+  "volleybox_synced_matches": 149,
+  "volleybox_sync_updated_at": "2026-12-16T12:18:05.633106"
 }
