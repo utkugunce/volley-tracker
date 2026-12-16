@@ -170,6 +170,11 @@ describe("volleybox utility", () => {
       expect(altinay1Lig?.matched_as).toBe("İzmir Altınay Spor Kulübü - B U18");
       expect(altinay1Lig?.volleybox_url).toContain("zmir-altnay-spor-kulubu-b-u18-t41258");
 
+      const altinayFull1Lig = getVolleyboxMapping("İzmir Altınay Spor Kulübü U18", "Genç Kızlar 1. Ligi", undefined, "İzmir");
+      expect(altinayFull1Lig).toBeDefined();
+      expect(altinayFull1Lig?.matched_as).toBe("İzmir Altınay Spor Kulübü - B U18");
+      expect(altinayFull1Lig?.volleybox_url).toContain("zmir-altnay-spor-kulubu-b-u18-t41258");
+
       const kzy1Lig = getVolleyboxMapping("Kzy Bornova", "Genç Kızlar 1. Ligi", undefined, "İzmir");
       expect(kzy1Lig).toBeDefined();
       expect(kzy1Lig?.matched_as).toBe("KZY Bornova Spor Kulübü - B U18");
