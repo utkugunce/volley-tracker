@@ -229,51 +229,50 @@
     ],
     "Genç Kızlar Süper Lig - Çeyrek Final": [
       {
-        "rank": 1,
         "team": "Antakya Güneş Spor Kulübü U18",
-        "played": 2,
-        "won": 2,
-        "lost": 0,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 1,
-        "form": []
-      },
-      {
-        "rank": 2,
-        "team": "Vipark Gençlik Ve Spor U18",
-        "played": 2,
-        "won": 2,
-        "lost": 0,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 1,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Hatay Yıldızlar Spor Kulübü U18",
-        "played": 2,
+        "played": 1,
         "won": 1,
-        "lost": 1,
+        "lost": 0,
         "points": 3,
-        "sets_won": 4,
-        "sets_lost": 3,
-        "form": []
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": [],
+        "rank": 1
       },
       {
-        "rank": 4,
         "team": "Defne Lider Akademi Spor Kulübü U18",
-        "played": 2,
+        "played": 1,
         "won": 1,
-        "lost": 1,
+        "lost": 0,
         "points": 3,
-        "sets_won": 4,
-        "sets_lost": 4,
-        "form": []
+        "sets_won": 3,
+        "sets_lost": 1,
+        "form": [],
+        "rank": 2
       },
       {
-        "rank": 5,
+        "team": "Hatay Yıldızlar Spor Kulübü U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": [],
+        "rank": 3
+      },
+      {
+        "team": "Vipark Gençlik Ve Spor U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": [],
+        "rank": 4
+      },
+      {
         "team": "Hatay Voleybol Spor Kulübü U18",
         "played": 1,
         "won": 0,
@@ -281,21 +280,10 @@
         "points": 0,
         "sets_won": 1,
         "sets_lost": 3,
-        "form": []
+        "form": [],
+        "rank": 5
       },
       {
-        "rank": 6,
-        "team": "İskenderun Tan Spor Kulübü U18",
-        "played": 1,
-        "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 7,
         "team": "İskenderun 12 Dev Adam Spor Kulübü U18",
         "played": 1,
         "won": 0,
@@ -303,10 +291,21 @@
         "points": 0,
         "sets_won": 0,
         "sets_lost": 3,
-        "form": []
+        "form": [],
+        "rank": 6
       },
       {
-        "rank": 8,
+        "team": "İskenderun Tan Spor Kulübü U18",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": [],
+        "rank": 7
+      },
+      {
         "team": "Yükseliş Akademi Spor Kulübü U18",
         "played": 1,
         "won": 0,
@@ -314,7 +313,8 @@
         "points": -3,
         "sets_won": 0,
         "sets_lost": 3,
-        "form": []
+        "form": [],
+        "rank": 8
       }
     ],
     "Yıldız Kızlar Süper Lig - A Grb.": [
@@ -661,6 +661,52 @@
         "sets_won": 0,
         "sets_lost": 0,
         "form": []
+      }
+    ],
+    "Genç Kızlar Süper Lig - Final Grubu": [
+      {
+        "team": "Antakya Güneş Spor Kulübü U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 1,
+        "form": [],
+        "rank": 1
+      },
+      {
+        "team": "Vipark Gençlik Ve Spor U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 1,
+        "form": [],
+        "rank": 2
+      },
+      {
+        "team": "Defne Lider Akademi Spor Kulübü U18",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 1,
+        "sets_lost": 3,
+        "form": [],
+        "rank": 3
+      },
+      {
+        "team": "Hatay Yıldızlar Spor Kulübü U18",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 1,
+        "sets_lost": 3,
+        "form": [],
+        "rank": 4
       }
     ]
   },
@@ -3370,7 +3416,7 @@
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
-      "group": "Çeyrek Final",
+      "group": "Final Grubu",
       "match_no": "5",
       "home_team": "Antakya Güneş Spor Kulübü U18",
       "away_team": "Defne Lider Akademi Spor Kulübü U18",
@@ -3416,7 +3462,7 @@
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
-      "group": "Çeyrek Final",
+      "group": "Final Grubu",
       "match_no": "6",
       "home_team": "Vipark Gençlik Ve Spor U18",
       "away_team": "Hatay Yıldızlar Spor Kulübü U18",
@@ -3462,7 +3508,7 @@
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
-      "group": "Çeyrek Final",
+      "group": "Final Grubu",
       "match_no": "7",
       "home_team": "Antakya Güneş Spor Kulübü U18",
       "away_team": "Hatay Yıldızlar Spor Kulübü U18",
@@ -3496,7 +3542,7 @@
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
-      "group": "Çeyrek Final",
+      "group": "Final Grubu",
       "match_no": "8",
       "home_team": "Vipark Gençlik Ve Spor U18",
       "away_team": "Defne Lider Akademi Spor Kulübü U18",

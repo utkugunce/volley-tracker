@@ -454,6 +454,83 @@ def apply_volleybox_halls(matches: list, halls_set: set, city_name: str = ""):
         halls_set.update(new_halls)
 
 
+def _build_standings_from_matches(matches: list, base_forfeit_points: dict | None = None) -> list:
+    """Verilen maç listesinden TVF puan durumu tablosu üretir."""
+    stats: dict = {}
+    for m in matches:
+        for team_key in ("home_team", "away_team"):
+            t = m.get(team_key)
+            if t and t not in stats:
+                stats[t] = {"team": t, "played": 0, "won": 0, "lost": 0, "points": 0, "sets_won": 0, "sets_lost": 0, "form": []}
+        score = str(m.get("score") or "")
+        parts = re.match(r"^\s*(\d+)\s*[-:]\s*(\d+)\s*$", score)
+        if not parts:
+            continue
+        hs, as_ = int(parts.group(1)), int(parts.group(2))
+        home, away = m.get("home_team"), m.get("away_team")
+        if not home or not away:
+            continue
+        stats[home]["played"] += 1
+        stats[away]["played"] += 1
+        stats[home]["sets_won"] += hs
+        stats[home]["sets_lost"] += as_
+        stats[away]["sets_won"] += as_
+        stats[away]["sets_lost"] += hs
+        if hs > as_:
+            stats[home]["won"] += 1
+            stats[away]["lost"] += 1
+            stats[home]["points"] += 3 if as_ < 2 else 2
+            stats[away]["points"] += 0 if as_ < 2 else 1
+            if m.get("forfeit") and base_forfeit_points and away in base_forfeit_points:
+                stats[away]["points"] = base_forfeit_points[away]
+        elif as_ > hs:
+            stats[away]["won"] += 1
+            stats[home]["lost"] += 1
+            stats[away]["points"] += 3 if hs < 2 else 2
+            stats[home]["points"] += 0 if hs < 2 else 1
+            if m.get("forfeit") and base_forfeit_points and home in base_forfeit_points:
+                stats[home]["points"] = base_forfeit_points[home]
+    rows = sorted(
+        stats.values(),
+        key=lambda r: (
+            -r["points"],
+            -r["won"],
+            -(r["sets_won"] / max(1, r["sets_lost"])),
+            -r["sets_won"],
+            r["team"],
+        ),
+    )
+    for idx, r in enumerate(rows, 1):
+        r["rank"] = idx
+    return rows
+
+
+def split_hatay_quarter_and_final(matches: list, standings: dict):
+    """Hatay il temsilciliğinin aynı 'Çeyrek Final' grubu altına girdiği
+    07-08.12 tek maçlık Çeyrek Final ile 10.12+ 4'lü Final Grubu maçlarını ayırır."""
+    cat = "Genç Kızlar Süper Lig"
+    qf_key = f"{cat} - Çeyrek Final"
+    final_key = f"{cat} - Final Grubu"
+    qf_matches = []
+    final_matches = []
+    for m in matches:
+        if m.get("category") == cat and m.get("group") == "Çeyrek Final":
+            if (m.get("date") or "") >= "2026-12-10":
+                m["group"] = "Final Grubu"
+                final_matches.append(m)
+            else:
+                qf_matches.append(m)
+    if not final_matches:
+        return
+    forfeit_pts = {}
+    for row in standings.get(qf_key, []):
+        if row.get("points", 0) < 0:
+            forfeit_pts[row["team"]] = row["points"]
+    if qf_matches:
+        standings[qf_key] = _build_standings_from_matches(qf_matches, forfeit_pts)
+    standings[final_key] = _build_standings_from_matches(final_matches)
+
+
 def apply_volleybox_names(matches: list, standings: dict, city_name: str = ""):
     """Tüm maç ve puan durumu takımlarını Volleybox'taki resmi adıyla günceller.
     Aynı puan durumu grubunda mükerrer takım isimleri tespit edilirse ve takımların
@@ -1346,6 +1423,8 @@ def scrape_single_city(city_info):
     data_file_rel = None
     if city_matches or city_standings:
         apply_volleybox_names(city_matches, city_standings, name)
+        if subdomain == "hatay":
+            split_hatay_quarter_and_final(city_matches, city_standings)
         apply_volleybox_halls(city_matches, halls_set, name)
         city_payload = {
             "updated_at": datetime.now().astimezone().isoformat(),
