@@ -21,6 +21,7 @@ import {
   buildVolleyboxWorkbenchData,
   formatMatchForVolleyboxCopy,
   formatSetScoresForVolleybox,
+  getMatchAgeGroupLabel,
   getResolvedVolleyboxHallName,
   getResolvedVolleyboxTeamName,
   getVolleyboxTournamentMatchesUrl,
@@ -197,7 +198,8 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
 
   const renderCityGroupedMatches = (
     items: Match[],
-    renderCard: (m: Match) => React.ReactNode
+    renderCard: (m: Match) => React.ReactNode,
+    groupByAge = false
   ) => {
     const groups: Array<{ cityName: string; items: Match[] }> = [];
     for (const m of items) {
@@ -209,19 +211,66 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
         groups.push({ cityName, items: [m] });
       }
     }
-    return groups.map((g) => (
-      <div key={g.cityName} className="space-y-2">
-        <div className="flex items-center justify-between px-1 pt-1.5 first:pt-0 border-b border-line/40 pb-1">
-          <span className="text-[11px] font-bold uppercase tracking-wider text-sky-300">
-            {g.cityName}
-          </span>
-          <span className="text-[10px] font-scoreboard tabular-nums text-ink-3 font-semibold">
-            {g.items.length} maç
-          </span>
+    return groups.map((g) => {
+      if (!groupByAge) {
+        return (
+          <div key={g.cityName} className="space-y-2">
+            <div className="flex items-center justify-between px-1 pt-1.5 first:pt-0 border-b border-line/40 pb-1">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-sky-300">
+                {g.cityName}
+              </span>
+              <span className="text-[10px] font-scoreboard tabular-nums text-ink-3 font-semibold">
+                {g.items.length} maç
+              </span>
+            </div>
+            <div className="space-y-2">{g.items.map(renderCard)}</div>
+          </div>
+        );
+      }
+
+      const ageGroups: Array<{ ageLabel: string; items: Match[] }> = [];
+      for (const m of g.items) {
+        const ageLabel = getMatchAgeGroupLabel(m);
+        const lastAge = ageGroups[ageGroups.length - 1];
+        if (lastAge && lastAge.ageLabel === ageLabel) {
+          lastAge.items.push(m);
+        } else {
+          ageGroups.push({ ageLabel, items: [m] });
+        }
+      }
+
+      return (
+        <div key={g.cityName} className="space-y-2.5">
+          <div className="flex items-center justify-between px-1 pt-1.5 first:pt-0 border-b border-line/40 pb-1">
+            <span className="text-[11px] font-bold uppercase tracking-wider text-sky-300">
+              {g.cityName}
+            </span>
+            <span className="text-[10px] font-scoreboard tabular-nums text-ink-3 font-semibold">
+              {g.items.length} maç
+            </span>
+          </div>
+          <div className="space-y-2.5">
+            {ageGroups.map((ag) => (
+              <div key={`${g.cityName}-${ag.ageLabel}`} className="space-y-2">
+                <div className="flex items-center justify-between px-1.5">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-amber-300/90">
+                    {ag.ageLabel === "Genç"
+                      ? "Genç Kızlar (U18)"
+                      : ag.ageLabel === "Yıldız"
+                        ? "Yıldız Kızlar (U16)"
+                        : "Diğer"}
+                  </span>
+                  <span className="text-[10px] font-scoreboard tabular-nums text-ink-3">
+                    {ag.items.length} maç
+                  </span>
+                </div>
+                <div className="space-y-2">{ag.items.map(renderCard)}</div>
+              </div>
+            ))}
+          </div>
         </div>
-        <div className="space-y-2">{g.items.map(renderCard)}</div>
-      </div>
-    ));
+      );
+    });
   };
 
   const unsyncedExportMatches = useMemo(() => {
@@ -536,7 +585,7 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
                     </div>
                   </div>
                 );
-              })}
+              }, true)}
 
             {activeTab === "unsynced" &&
               renderCityGroupedMatches(activeItems.slice(0, visibleCount) as Match[], (m) => {

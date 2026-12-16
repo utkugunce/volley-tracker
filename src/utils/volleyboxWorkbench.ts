@@ -439,6 +439,26 @@ function getTodayIstanbulDateStr(): string {
   }).format(new Date());
 }
 
+export type WorkbenchAgeGroup = "Genç" | "Yıldız" | "Diğer";
+
+export function getMatchAgeGroupLabel(m: Match): WorkbenchAgeGroup {
+  const txt = trLower(`${m.age_group || ""} ${m.category || ""}`);
+  if (txt.includes("genç") || txt.includes("genc") || /\bu18\b/.test(txt)) {
+    return "Genç";
+  }
+  if (txt.includes("yıldız") || txt.includes("yildiz") || /\bu16\b/.test(txt)) {
+    return "Yıldız";
+  }
+  return "Diğer";
+}
+
+function getMatchAgeGroupOrder(m: Match): number {
+  const grp = getMatchAgeGroupLabel(m);
+  if (grp === "Genç") return 0;
+  if (grp === "Yıldız") return 1;
+  return 2;
+}
+
 /**
  * Classifies all TVF matches & standings into operator queues for Volleybox data entry.
  */
@@ -530,8 +550,18 @@ export function buildVolleyboxWorkbenchData(
     return (b.date || "").localeCompare(a.date || "") || (b.time || "").localeCompare(a.time || "");
   };
 
+  const compareByCityAgeThenNewest = (a: Match, b: Match): number => {
+    const cityA = (a.city || defaultCity || "").trim();
+    const cityB = (b.city || defaultCity || "").trim();
+    const cityCmp = cityA.localeCompare(cityB, "tr");
+    if (cityCmp !== 0) return cityCmp;
+    const ageRankDiff = getMatchAgeGroupOrder(a) - getMatchAgeGroupOrder(b);
+    if (ageRankDiff !== 0) return ageRankDiff;
+    return (b.date || "").localeCompare(a.date || "") || (b.time || "").localeCompare(a.time || "");
+  };
+
   missingScores.sort(compareByCityThenNewest);
-  discrepancies.sort(compareByCityThenNewest);
+  discrepancies.sort(compareByCityAgeThenNewest);
   unsynced.sort(compareByCityThenNewest);
 
   const unmappedTeams = Array.from(unmappedMap.values()).sort(

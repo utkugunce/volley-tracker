@@ -257,6 +257,63 @@ describe("volleyboxWorkbench utility", () => {
     ]);
   });
 
+  it("sorts discrepancies by city, then Genç before Yıldız, then newest to oldest", () => {
+    const matches: Match[] = [
+      makeMatch({
+        id: "ist-yildiz-new",
+        city: "İstanbul",
+        category: "Yıldız Kızlar Süper Lig",
+        age_group: "Yıldız",
+        date: "2026-10-20",
+        volleybox: {
+          synced: true,
+          discrepancy: { has_diff: true, date_diff: true, vb_date: "2026-10-19" },
+        },
+      }),
+      makeMatch({
+        id: "ist-genc-old",
+        city: "İstanbul",
+        category: "Genç Kızlar Süper Lig",
+        age_group: "Genç",
+        date: "2026-10-10",
+        volleybox: {
+          synced: true,
+          discrepancy: { has_diff: true, time_diff: true, vb_time: "12:00" },
+        },
+      }),
+      makeMatch({
+        id: "ist-genc-new",
+        city: "İstanbul",
+        category: "Genç Kızlar Süper Lig",
+        age_group: "Genç",
+        date: "2026-10-18",
+        volleybox: {
+          synced: true,
+          discrepancy: { has_diff: true, time_diff: true, vb_time: "14:00" },
+        },
+      }),
+      makeMatch({
+        id: "ank-yildiz",
+        city: "Ankara",
+        category: "Yıldız Kızlar Süper Lig",
+        age_group: "Yıldız",
+        date: "2026-10-22",
+        volleybox: {
+          synced: true,
+          discrepancy: { has_diff: true, date_diff: true, vb_date: "2026-10-21" },
+        },
+      }),
+    ];
+
+    const result = buildVolleyboxWorkbenchData(matches, undefined, undefined, "2026-10-25");
+    expect(result.discrepancies.map((m) => m.id)).toEqual([
+      "ank-yildiz",
+      "ist-genc-new",
+      "ist-genc-old",
+      "ist-yildiz-new",
+    ]);
+  });
+
   it("detectStandingsAnomalies flags forfeit groups and played/won mismatches", () => {
     const matches: Match[] = [
       makeMatch({
