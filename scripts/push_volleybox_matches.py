@@ -859,6 +859,7 @@ def match_option_for_round(
     city_slug: Optional[str] = None,
     is_third_place: bool = False,
     week: Optional[Any] = None,
+    category: Optional[str] = None,
 ) -> Optional[Dict[str, str]]:
     """
     '- Tur seçin -' menüsündeki seçeneklerden maça uygun turu/grubu seçer.
@@ -986,6 +987,18 @@ def match_option_for_round(
         )
 
         letter_token = (m_letter.group(1) or m_letter.group(2)).strip().upper() if m_letter else None
+        if (city_slug or "").lower() == "bursa" and letter_token:
+            cat_l = (category or "").replace("İ", "i").replace("I", "ı").lower()
+            if "yıldız" in cat_l or "yildiz" in cat_l:
+                if letter_token == "F":
+                    letter_token = "A"
+                elif letter_token == "G":
+                    letter_token = "B"
+            elif "genç" in cat_l or "genc" in cat_l or letter_token == "E":
+                if letter_token == "E":
+                    letter_token = "A"
+                elif letter_token == "F":
+                    letter_token = "B"
         num_token = (m_num.group(1) or m_num.group(2)).strip() if m_num else None
         target = letter_token or num_token
 
@@ -1515,6 +1528,7 @@ def fill_and_submit_match_on_page(
         city_slug=match_item.get("city_slug"),
         is_third_place=match_item.get("is_third_place", False),
         week=match_item.get("week"),
+        category=match_item.get("category"),
     )
 
     # Saha sorgulamasını çalıştır (salon adı, ilk kelimeler, şehir ve ev sahibi takıma göre)

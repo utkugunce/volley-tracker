@@ -739,6 +739,10 @@ def vb_round_to_tr_group_aliases(r_name: str) -> List[str]:
         res.append(f"yari final {grp_letter} grubu".lower())
         res.append(f"yarı final {grp_letter}".lower())
         res.append(f"yari final {grp_letter}".lower())
+        if grp_letter == "A":
+            res.extend(["yarı final e grubu", "yari final e grubu", "yarı final f grubu", "yari final f grubu"])
+        elif grp_letter == "B":
+            res.extend(["yarı final f grubu", "yari final f grubu", "yarı final g grubu", "yari final g grubu"])
     # Tek maçlık 'Semi Final' / 'Semi-Final' -> 'Yarı Final Grubu', 'Yarı Final'
     if re.search(r"^semi[\s\-]finals?$", r_name.strip(), re.I):
         res.extend(["yarı final grubu", "yari final grubu", "yarı final", "yari final", "yarı final etabı", "yari final etabi"])
