@@ -250,10 +250,10 @@ describe("volleyboxWorkbench utility", () => {
 
     const result = buildVolleyboxWorkbenchData(matches, undefined, undefined, "2026-10-20");
     expect(result.missingScores.map((m) => m.id)).toEqual([
-      "ank-new",
       "ank-old",
-      "ist-new",
+      "ank-new",
       "ist-old",
+      "ist-new",
     ]);
   });
 
@@ -311,6 +311,71 @@ describe("volleyboxWorkbench utility", () => {
       "ist-genc-new",
       "ist-genc-old",
       "ist-yildiz-new",
+    ]);
+  });
+
+  it("sorts missingScores by city, then Genç before Yıldız, earliest date first and earliest time first", () => {
+    const matches: Match[] = [
+      makeMatch({
+        id: "ist-yildiz",
+        city: "İstanbul",
+        category: "Yıldız Kızlar Süper Lig",
+        age_group: "Yıldız",
+        date: "2026-10-18",
+        time: "10:00",
+        status: "finished",
+        home_score: 3,
+        away_score: 0,
+        score: "3 - 0",
+        volleybox: { synced: true, has_score: false },
+      }),
+      makeMatch({
+        id: "ist-genc-late-day",
+        city: "İstanbul",
+        category: "Genç Kızlar Süper Lig",
+        age_group: "Genç",
+        date: "2026-10-19",
+        time: "10:00",
+        status: "finished",
+        home_score: 3,
+        away_score: 1,
+        score: "3 - 1",
+        volleybox: { synced: true, has_score: false },
+      }),
+      makeMatch({
+        id: "ist-genc-late",
+        city: "İstanbul",
+        category: "Genç Kızlar Süper Lig",
+        age_group: "Genç",
+        date: "2026-10-18",
+        time: "18:30",
+        status: "finished",
+        home_score: 3,
+        away_score: 1,
+        score: "3 - 1",
+        volleybox: { synced: true, has_score: false },
+      }),
+      makeMatch({
+        id: "ist-genc-early",
+        city: "İstanbul",
+        category: "Genç Kızlar Süper Lig",
+        age_group: "Genç",
+        date: "2026-10-18",
+        time: "11:00",
+        status: "finished",
+        home_score: 3,
+        away_score: 2,
+        score: "3 - 2",
+        volleybox: { synced: true, has_score: false },
+      }),
+    ];
+
+    const result = buildVolleyboxWorkbenchData(matches, undefined, undefined, "2026-10-20");
+    expect(result.missingScores.map((m) => m.id)).toEqual([
+      "ist-genc-early",
+      "ist-genc-late",
+      "ist-genc-late-day",
+      "ist-yildiz",
     ]);
   });
 

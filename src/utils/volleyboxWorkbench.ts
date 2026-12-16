@@ -560,7 +560,17 @@ export function buildVolleyboxWorkbenchData(
     return (b.date || "").localeCompare(a.date || "") || (b.time || "").localeCompare(a.time || "");
   };
 
-  missingScores.sort(compareByCityThenNewest);
+  const compareByCityAgeEarliestFirst = (a: Match, b: Match): number => {
+    const cityA = (a.city || defaultCity || "").trim();
+    const cityB = (b.city || defaultCity || "").trim();
+    const cityCmp = cityA.localeCompare(cityB, "tr");
+    if (cityCmp !== 0) return cityCmp;
+    const ageRankDiff = getMatchAgeGroupOrder(a) - getMatchAgeGroupOrder(b);
+    if (ageRankDiff !== 0) return ageRankDiff;
+    return (a.date || "").localeCompare(b.date || "") || (a.time || "").localeCompare(b.time || "");
+  };
+
+  missingScores.sort(compareByCityAgeEarliestFirst);
   discrepancies.sort(compareByCityAgeThenNewest);
   unsynced.sort(compareByCityThenNewest);
 

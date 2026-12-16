@@ -507,7 +507,7 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
                     </div>
                   </div>
                 );
-              })}
+              }, true)}
 
             {activeTab === "discrepancies" &&
               renderCityGroupedMatches(activeItems.slice(0, visibleCount) as Match[], (m) => {
