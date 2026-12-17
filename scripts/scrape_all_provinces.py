@@ -531,6 +531,48 @@ def split_hatay_quarter_and_final(matches: list, standings: dict):
     standings[final_key] = _build_standings_from_matches(final_matches)
 
 
+def split_diyarbakir_u16_playoffs(matches: list, standings: dict):
+    """Diyarbakır il temsilciliğinin 'Yıldız Final Grubu' altına girdiği
+    16.12 Yarı Final ile 18.12 3.lük Maçı ve Final maçlarını ayırır."""
+    cat = "Yıldız Kızlar 1. Ligi"
+    sf_matches = []
+    losers: set = set()
+    winners: set = set()
+    for m in matches:
+        if m.get("category") == cat and m.get("group") == "Final Grubu":
+            if (m.get("date") or "") == "2026-12-16":
+                m["group"] = "Yarı Final"
+                sf_matches.append(m)
+                score = str(m.get("score") or "")
+                parts = re.match(r"^\s*(\d+)\s*[-:]\s*(\d+)\s*$", score)
+                if parts:
+                    hs, as_ = int(parts.group(1)), int(parts.group(2))
+                    if hs > as_:
+                        winners.add(m.get("home_team"))
+                        losers.add(m.get("away_team"))
+                    elif as_ > hs:
+                        winners.add(m.get("away_team"))
+                        losers.add(m.get("home_team"))
+    if not sf_matches:
+        return
+    for m in matches:
+        if m.get("category") == cat and m.get("group") == "Final Grubu" and (m.get("date") or "") >= "2026-12-18":
+            teams = {m.get("home_team"), m.get("away_team")}
+            if losers and teams <= losers:
+                m["group"] = "3.lük Maçı"
+                m["is_third_place"] = True
+            elif winners and teams <= winners:
+                m["group"] = "Final"
+            elif (m.get("time") or "") == "18:00":
+                m["group"] = "3.lük Maçı"
+                m["is_third_place"] = True
+            else:
+                m["group"] = "Final"
+    old_key = f"{cat} - Final Grubu"
+    if old_key in standings:
+        standings[f"{cat} - Yarı Final"] = standings.pop(old_key)
+
+
 def apply_volleybox_names(matches: list, standings: dict, city_name: str = ""):
     """Tüm maç ve puan durumu takımlarını Volleybox'taki resmi adıyla günceller.
     Aynı puan durumu grubunda mükerrer takım isimleri tespit edilirse ve takımların
@@ -1425,6 +1467,8 @@ def scrape_single_city(city_info):
         apply_volleybox_names(city_matches, city_standings, name)
         if subdomain == "hatay":
             split_hatay_quarter_and_final(city_matches, city_standings)
+        elif subdomain == "diyarbakir":
+            split_diyarbakir_u16_playoffs(city_matches, city_standings)
         apply_volleybox_halls(city_matches, halls_set, name)
         city_payload = {
             "updated_at": datetime.now().astimezone().isoformat(),

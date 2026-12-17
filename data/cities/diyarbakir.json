@@ -258,7 +258,7 @@
         "form": []
       }
     ],
-    "Yıldız Kızlar 1. Ligi - Final Grubu": [
+    "Yıldız Kızlar 1. Ligi - Yarı Final": [
       {
         "rank": 1,
         "team": "Megaron İnşaat Diyarbakır Spor Kulübü U16",
@@ -2084,7 +2084,7 @@
       "category": "Yıldız Kızlar 1. Ligi",
       "age_group": "Yıldız",
       "gender": "Kız",
-      "group": "Final Grubu",
+      "group": "Yarı Final",
       "match_no": "1",
       "home_team": "Megaron İnşaat Diyarbakır Spor Kulübü U16",
       "away_team": "Diyarbakır Voleybolcular Spor Kulübü U16",
@@ -2129,7 +2129,7 @@
       "category": "Yıldız Kızlar 1. Ligi",
       "age_group": "Yıldız",
       "gender": "Kız",
-      "group": "Final Grubu",
+      "group": "Yarı Final",
       "match_no": "2",
       "home_team": "Diyarbakır Büyükşehir Belediyespor U16",
       "away_team": "Amed Sportif Faaliyetler Spor Kulubü U16",
@@ -2174,7 +2174,7 @@
       "category": "Yıldız Kızlar 1. Ligi",
       "age_group": "Yıldız",
       "gender": "Kız",
-      "group": "Final Grubu",
+      "group": "3.lük Maçı",
       "match_no": "3",
       "home_team": "Diyarbakır Büyükşehir Belediyespor U16",
       "away_team": "Diyarbakır Voleybolcular Spor Kulübü U16",
@@ -2197,7 +2197,8 @@
         "discrepancy": {
           "has_diff": false
         }
-      }
+      },
+      "is_third_place": true
     },
     {
       "id": "diyarbakir-20261218-043",
@@ -2208,7 +2209,7 @@
       "category": "Yıldız Kızlar 1. Ligi",
       "age_group": "Yıldız",
       "gender": "Kız",
-      "group": "Final Grubu",
+      "group": "Final",
       "match_no": "4",
       "home_team": "Megaron İnşaat Diyarbakır Spor Kulübü U16",
       "away_team": "Amed Sportif Faaliyetler Spor Kulubü U16",
