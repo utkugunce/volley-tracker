@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:12:36.020163+03:00",
+  "updated_at": "2026-12-17T11:53:06.011648+03:00",
   "city": "Hatay",
   "slug": "hatay",
   "title": "TVF Hatay Genç & Yıldız Kızlar Süper Lig",
@@ -483,23 +483,23 @@
       {
         "rank": 1,
         "team": "Es Akademi Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
+        "played": 1,
+        "won": 1,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
+        "points": 3,
+        "sets_won": 3,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
         "team": "Hatay Yıldızlar Spor Kulübü - B U16",
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       },
       {
@@ -5111,11 +5111,15 @@
       "match_no": "2",
       "home_team": "Es Akademi Spor Kulübü U16",
       "away_team": "Hatay Yıldızlar Spor Kulübü - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-18",
+        "25-13",
+        "25-23"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426940",
@@ -7120,9 +7124,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-16T09:12:36.027981+00:00",
-  "last_success_at": "2026-12-16T09:12:36.027981+00:00",
-  "content_changed_at": "2026-12-16T09:12:36.027981+00:00",
+  "last_attempt_at": "2026-12-17T08:53:06.034087+00:00",
+  "last_success_at": "2026-12-17T08:53:06.034087+00:00",
+  "content_changed_at": "2026-12-17T08:53:06.034087+00:00",
   "volleybox_synced_matches": 149,
-  "volleybox_sync_updated_at": "2026-12-16T12:18:05.633106"
+  "volleybox_sync_updated_at": "2026-12-17T12:07:38.887219"
 }

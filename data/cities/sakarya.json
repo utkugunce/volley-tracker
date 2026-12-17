@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:12:41.641773+03:00",
+  "updated_at": "2026-12-17T11:53:28.620263+03:00",
   "city": "Sakarya",
   "slug": "sakarya",
   "title": "TVF Sakarya Genç & Yıldız Kızlar Süper Lig",
@@ -139,24 +139,24 @@
     "Genç Kızlar Süper Lig - Yarı Final Grubu": [
       {
         "rank": 1,
-        "team": "Sakarya Voleybol SK U18",
-        "played": 1,
-        "won": 1,
+        "team": "Serdivan Belediyesi Spor Kulübü U18",
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
+        "points": 6,
+        "sets_won": 6,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
-        "team": "Serdivan Belediyesi Spor Kulübü U18",
-        "played": 1,
+        "team": "Sakarya Voleybol SK U18",
+        "played": 2,
         "won": 1,
-        "lost": 0,
+        "lost": 1,
         "points": 3,
         "sets_won": 3,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       },
       {
@@ -1914,11 +1914,15 @@
       "match_no": "4",
       "home_team": "Serdivan Belediyesi Spor Kulübü U18",
       "away_team": "Sakarya Voleybol SK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-17",
+        "25-19",
+        "25-18"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428152",
@@ -4416,9 +4420,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-16T09:12:41.645178+00:00",
-  "last_success_at": "2026-12-16T09:12:41.645178+00:00",
-  "content_changed_at": "2026-12-16T09:12:41.645178+00:00",
+  "last_attempt_at": "2026-12-17T08:53:28.641443+00:00",
+  "last_success_at": "2026-12-17T08:53:28.641443+00:00",
+  "content_changed_at": "2026-12-17T08:53:28.641443+00:00",
   "volleybox_synced_matches": 96,
-  "volleybox_sync_updated_at": "2026-12-16T12:23:13.571417"
+  "volleybox_sync_updated_at": "2026-12-17T12:08:22.440485"
 }

@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16T10:07:34.941991+03:00",
+  "updated_at": "2026-12-17T11:52:43.701882+03:00",
   "city": "Afyonkarahisar",
   "slug": "afyon",
   "title": "TVF Afyonkarahisar Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 26,
+  "total_matches": 28,
   "source": "https://afyon.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -152,6 +152,28 @@
         "points": 0,
         "sets_won": 1,
         "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Afyon Belediye Yüntaş SK U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "E.M.A Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
         "form": []
       }
     ],
@@ -976,7 +998,41 @@
       }
     },
     {
-      "id": "afyon-20261003-018",
+      "id": "afyon-20261219-018",
+      "city": "Afyonkarahisar",
+      "date": "2026-12-19",
+      "time": "19:00",
+      "hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "2",
+      "home_team": "Afyon Belediye Yüntaş SK U18",
+      "away_team": "E.M.A Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "afyon-20261003-019",
       "city": "Afyonkarahisar",
       "date": "2026-10-03",
       "time": "16:00",
@@ -1021,7 +1077,7 @@
       }
     },
     {
-      "id": "afyon-20261007-019",
+      "id": "afyon-20261007-020",
       "city": "Afyonkarahisar",
       "date": "2026-10-07",
       "time": "20:00",
@@ -1066,7 +1122,7 @@
       }
     },
     {
-      "id": "afyon-20261010-020",
+      "id": "afyon-20261010-021",
       "city": "Afyonkarahisar",
       "date": "2026-10-10",
       "time": "11:30",
@@ -1113,7 +1169,7 @@
       }
     },
     {
-      "id": "afyon-20261010-021",
+      "id": "afyon-20261010-022",
       "city": "Afyonkarahisar",
       "date": "2026-10-10",
       "time": "13:00",
@@ -1158,7 +1214,7 @@
       }
     },
     {
-      "id": "afyon-20261017-022",
+      "id": "afyon-20261017-023",
       "city": "Afyonkarahisar",
       "date": "2026-10-17",
       "time": "11:30",
@@ -1204,7 +1260,7 @@
       }
     },
     {
-      "id": "afyon-20261024-023",
+      "id": "afyon-20261024-024",
       "city": "Afyonkarahisar",
       "date": "2026-10-24",
       "time": "10:00",
@@ -1250,7 +1306,7 @@
       }
     },
     {
-      "id": "afyon-20261101-024",
+      "id": "afyon-20261101-025",
       "city": "Afyonkarahisar",
       "date": "2026-11-01",
       "time": "10:00",
@@ -1295,7 +1351,7 @@
       }
     },
     {
-      "id": "afyon-20261101-025",
+      "id": "afyon-20261101-026",
       "city": "Afyonkarahisar",
       "date": "2026-11-01",
       "time": "11:30",
@@ -1340,7 +1396,7 @@
       }
     },
     {
-      "id": "afyon-20261213-026",
+      "id": "afyon-20261213-027",
       "city": "Afyonkarahisar",
       "date": "2026-12-13",
       "time": "12:00",
@@ -1384,11 +1440,45 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "afyon-20261220-028",
+      "city": "Afyonkarahisar",
+      "date": "2026-12-20",
+      "time": "09:30",
+      "hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yıldız Kız Süper Lig",
+      "match_no": "10",
+      "home_team": "Afyon Zirve Spor Kulübü U16",
+      "away_team": "Afyon Belediye Yüntaş SK U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-16T07:07:34.951215+00:00",
-  "last_success_at": "2026-12-16T07:07:34.951215+00:00",
-  "content_changed_at": "2026-12-16T07:07:34.951215+00:00",
+  "last_attempt_at": "2026-12-17T08:52:44.030081+00:00",
+  "last_success_at": "2026-12-17T08:52:44.030081+00:00",
+  "content_changed_at": "2026-12-17T08:52:44.030081+00:00",
   "volleybox_synced_matches": 26,
-  "volleybox_sync_updated_at": "2026-12-16T10:20:40.340432"
+  "volleybox_sync_updated_at": "2026-12-17T12:06:16.611083"
 }

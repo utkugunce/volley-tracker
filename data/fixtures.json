@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:12:38.705112+03:00",
+  "updated_at": "2026-12-17T11:53:13.527475+03:00",
   "city": "İstanbul",
   "slug": "istanbul",
   "title": "TVF İstanbul Genç & Yıldız Ligleri",
@@ -978,35 +978,37 @@
       {
         "rank": 5,
         "team": "Ada Yıldızları Spor Kulübü U18",
-        "played": 2,
-        "won": 1,
+        "played": 3,
+        "won": 2,
         "lost": 1,
-        "points": 3,
-        "sets_won": 4,
-        "sets_lost": 3,
-        "set_ratio": "1.333",
-        "points_won": 162,
-        "points_lost": 145,
-        "point_ratio": "1.117",
+        "points": 5,
+        "sets_won": 7,
+        "sets_lost": 5,
+        "set_ratio": "1.400",
+        "points_won": 255,
+        "points_lost": 243,
+        "point_ratio": "1.049",
         "form": [
           "W",
-          "L"
+          "L",
+          "W"
         ]
       },
       {
         "rank": 6,
         "team": "Milan Atletik - B U18",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
-        "points": 1,
-        "sets_won": 2,
-        "sets_lost": 6,
-        "set_ratio": "0.333",
-        "points_won": 166,
-        "points_lost": 182,
-        "point_ratio": "0.912",
+        "lost": 3,
+        "points": 2,
+        "sets_won": 4,
+        "sets_lost": 9,
+        "set_ratio": "0.444",
+        "points_won": 264,
+        "points_lost": 275,
+        "point_ratio": "0.960",
         "form": [
+          "L",
           "L",
           "L"
         ]
@@ -1878,16 +1880,16 @@
       {
         "rank": 1,
         "team": "Galatasaray U16",
-        "played": 6,
-        "won": 6,
+        "played": 7,
+        "won": 7,
         "lost": 0,
-        "points": 18,
-        "sets_won": 18,
+        "points": 21,
+        "sets_won": 21,
         "sets_lost": 0,
         "set_ratio": "MAX",
-        "points_won": 450,
-        "points_lost": 271,
-        "point_ratio": "1.661",
+        "points_won": 525,
+        "points_lost": 317,
+        "point_ratio": "1.656",
         "form": [
           "W",
           "W",
@@ -1941,22 +1943,22 @@
       {
         "rank": 4,
         "team": "Türk Hava Yolları SK U16",
-        "played": 5,
+        "played": 6,
         "won": 4,
-        "lost": 1,
+        "lost": 2,
         "points": 11,
         "sets_won": 12,
-        "sets_lost": 6,
-        "set_ratio": "2.000",
-        "points_won": 403,
-        "points_lost": 383,
-        "point_ratio": "1.052",
+        "sets_lost": 9,
+        "set_ratio": "1.333",
+        "points_won": 449,
+        "points_lost": 458,
+        "point_ratio": "0.980",
         "form": [
-          "W",
           "W",
           "L",
           "W",
-          "W"
+          "W",
+          "L"
         ]
       },
       {
@@ -2152,6 +2154,27 @@
       },
       {
         "rank": 4,
+        "team": "Yeşilyurt Spor Kulübü U16",
+        "played": 6,
+        "won": 4,
+        "lost": 2,
+        "points": 11,
+        "sets_won": 12,
+        "sets_lost": 9,
+        "set_ratio": "1.333",
+        "points_won": 428,
+        "points_lost": 415,
+        "point_ratio": "1.031",
+        "form": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "W"
+        ]
+      },
+      {
+        "rank": 5,
         "team": "Ümraniye Belediyesi Spor Kulübü U16",
         "played": 5,
         "won": 3,
@@ -2169,27 +2192,6 @@
           "W",
           "L",
           "W"
-        ]
-      },
-      {
-        "rank": 5,
-        "team": "Yeşilyurt Spor Kulübü U16",
-        "played": 5,
-        "won": 3,
-        "lost": 2,
-        "points": 8,
-        "sets_won": 9,
-        "sets_lost": 9,
-        "set_ratio": "1.000",
-        "points_won": 353,
-        "points_lost": 387,
-        "point_ratio": "0.912",
-        "form": [
-          "W",
-          "W",
-          "L",
-          "W",
-          "L"
         ]
       },
       {
@@ -2279,16 +2281,16 @@
       {
         "rank": 10,
         "team": "Olimpia 2017 Spor Kulübü U16",
-        "played": 5,
+        "played": 6,
         "won": 0,
-        "lost": 5,
+        "lost": 6,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 15,
-        "set_ratio": "0.067",
-        "points_won": 244,
-        "points_lost": 398,
-        "point_ratio": "0.613",
+        "sets_lost": 18,
+        "set_ratio": "0.056",
+        "points_won": 272,
+        "points_lost": 473,
+        "point_ratio": "0.575",
         "form": [
           "L",
           "L",
@@ -2322,6 +2324,27 @@
       },
       {
         "rank": 2,
+        "team": "Eczacıbaşı - B U16",
+        "played": 6,
+        "won": 5,
+        "lost": 1,
+        "points": 13,
+        "sets_won": 15,
+        "sets_lost": 7,
+        "set_ratio": "2.143",
+        "points_won": 486,
+        "points_lost": 410,
+        "point_ratio": "1.185",
+        "form": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ]
+      },
+      {
+        "rank": 3,
         "team": "İBB Spor Kulübü U16",
         "played": 5,
         "won": 4,
@@ -2338,27 +2361,6 @@
           "W",
           "L",
           "W",
-          "W"
-        ]
-      },
-      {
-        "rank": 3,
-        "team": "Eczacıbaşı - B U16",
-        "played": 5,
-        "won": 4,
-        "lost": 1,
-        "points": 11,
-        "sets_won": 12,
-        "sets_lost": 5,
-        "set_ratio": "2.400",
-        "points_won": 376,
-        "points_lost": 310,
-        "point_ratio": "1.213",
-        "form": [
-          "W",
-          "W",
-          "W",
-          "L",
           "W"
         ]
       },
@@ -2446,19 +2448,20 @@
       {
         "rank": 8,
         "team": "Fenerbahçe - B U16",
-        "played": 4,
+        "played": 5,
         "won": 1,
-        "lost": 3,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 10,
-        "set_ratio": "0.300",
-        "points_won": 252,
-        "points_lost": 310,
-        "point_ratio": "0.813",
+        "lost": 4,
+        "points": 4,
+        "sets_won": 5,
+        "sets_lost": 13,
+        "set_ratio": "0.385",
+        "points_won": 352,
+        "points_lost": 420,
+        "point_ratio": "0.838",
         "form": [
           "L",
           "W",
+          "L",
           "L",
           "L"
         ]
@@ -13581,11 +13584,17 @@
       "match_no": "12",
       "home_team": "Milan Atletik - B U18",
       "away_team": "Ada Yıldızları Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "2 - 3",
+      "home_score": 2,
+      "away_score": 3,
+      "set_scores": [
+        "25-8",
+        "19-25",
+        "25-20",
+        "16-25",
+        "13-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429543",
@@ -13622,11 +13631,15 @@
       "match_no": "29",
       "home_team": "Türk Hava Yolları SK U16",
       "away_team": "Galatasaray U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "13-25",
+        "17-25",
+        "16-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429544",
@@ -13663,11 +13676,15 @@
       "match_no": "28",
       "home_team": "Yeşilyurt Spor Kulübü U16",
       "away_team": "Olimpia 2017 Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-11",
+        "25-9",
+        "25-8"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429541",
@@ -13704,11 +13721,17 @@
       "match_no": "26",
       "home_team": "Fenerbahçe - B U16",
       "away_team": "Eczacıbaşı - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "2 - 3",
+      "home_score": 2,
+      "away_score": 3,
+      "set_scores": [
+        "25-22",
+        "19-25",
+        "24-26",
+        "25-22",
+        "7-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429542",
@@ -14225,9 +14248,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-16T09:12:38.775471+00:00",
-  "last_success_at": "2026-12-16T09:12:38.775471+00:00",
-  "content_changed_at": "2026-12-16T09:12:38.775471+00:00",
+  "last_attempt_at": "2026-12-17T08:53:13.637651+00:00",
+  "last_success_at": "2026-12-17T08:53:13.637651+00:00",
+  "content_changed_at": "2026-12-17T08:53:13.637651+00:00",
   "volleybox_synced_matches": 259,
-  "volleybox_sync_updated_at": "2026-12-16T12:19:06.427410"
+  "volleybox_sync_updated_at": "2026-12-17T12:06:16.091922"
 }

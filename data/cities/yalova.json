@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:12:45.841491+03:00",
+  "updated_at": "2026-12-17T11:53:46.171183+03:00",
   "city": "Yalova",
   "slug": "yalova",
   "title": "TVF Yalova Genç & Yıldız Kızlar Süper Lig",
@@ -110,11 +110,11 @@
       {
         "rank": 3,
         "team": "Altın Manşet Spor Kulübü U16",
-        "played": 2,
-        "won": 1,
+        "played": 3,
+        "won": 2,
         "lost": 1,
-        "points": 3,
-        "sets_won": 3,
+        "points": 6,
+        "sets_won": 6,
         "sets_lost": 3,
         "form": []
       },
@@ -143,12 +143,12 @@
       {
         "rank": 6,
         "team": "Yalova Elit Akademi Spor Kulübü U16",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       }
     ]
@@ -1432,11 +1432,15 @@
       "match_no": "9",
       "home_team": "Altın Manşet Spor Kulübü U16",
       "away_team": "Yalova Elit Akademi Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-8",
+        "25-14",
+        "25-13"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "400393",
@@ -1461,9 +1465,9 @@
       }
     },
     {
-      "id": "yalova-20261227-030",
+      "id": "yalova-20261226-030",
       "city": "Yalova",
-      "date": "2026-12-27",
+      "date": "2026-12-26",
       "time": "14:00",
       "hall": "90.Yıl S.S.",
       "category": "Yıldız Kızlar Süper Lig",
@@ -1490,21 +1494,21 @@
         "vb_time": "14:00",
         "vb_hall": "Yalova 90. Yıl Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
+          "has_diff": true,
+          "date_diff": true,
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-27",
           "vb_time": "14:00",
           "vb_hall": "Yalova 90. Yıl Kapalı Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-26 / VB: 2026-12-27)"
         }
       }
     },
     {
-      "id": "yalova-20261227-031",
+      "id": "yalova-20261226-031",
       "city": "Yalova",
-      "date": "2026-12-27",
+      "date": "2026-12-26",
       "time": "16:00",
       "hall": "90.Yıl S.S.",
       "category": "Yıldız Kızlar Süper Lig",
@@ -1531,21 +1535,21 @@
         "vb_time": "16:00",
         "vb_hall": "Yalova 90. Yıl Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
+          "has_diff": true,
+          "date_diff": true,
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-27",
           "vb_time": "16:00",
           "vb_hall": "Yalova 90. Yıl Kapalı Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-26 / VB: 2026-12-27)"
         }
       }
     },
     {
-      "id": "yalova-20261227-032",
+      "id": "yalova-20261226-032",
       "city": "Yalova",
-      "date": "2026-12-27",
+      "date": "2026-12-26",
       "time": "18:00",
       "hall": "90.Yıl S.S.",
       "category": "Yıldız Kızlar Süper Lig",
@@ -1572,110 +1576,28 @@
         "vb_time": "18:00",
         "vb_hall": "Yalova 90. Yıl Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
+          "has_diff": true,
+          "date_diff": true,
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-27",
           "vb_time": "18:00",
           "vb_hall": "Yalova 90. Yıl Kapalı Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-26 / VB: 2026-12-27)"
         }
       }
     },
     {
-      "id": "yalova-20270109-033",
+      "id": "yalova-20261228-033",
       "city": "Yalova",
-      "date": "2027-01-09",
-      "time": "12:00",
-      "hall": "Ş.O.A.Spor Salonu",
+      "date": "2026-12-28",
+      "time": "18:30",
+      "hall": "90.Yıl S.S.",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "1. Grup",
       "match_no": "13",
-      "home_team": "Yalova Atakent Spor Kulübü U16",
-      "away_team": "Altın Manşet Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "400383",
-        "url": "https://women.volleybox.net/tr/yalova-atakent-spor-kulubu-u16-altn-manset-spor-kulubu-u16-c400383",
-        "host_name": "Yalova Atakent Spor Kulübü U16",
-        "guest_name": "Altın Manşet Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2027-01-09",
-        "vb_time": "12:00",
-        "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-09",
-          "vb_time": "12:00",
-          "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "yalova-20270109-034",
-      "city": "Yalova",
-      "date": "2027-01-09",
-      "time": "14:00",
-      "hall": "Ş.O.A.Spor Salonu",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
-      "gender": "Kız",
-      "group": "1. Grup",
-      "match_no": "14",
-      "home_team": "Yalova Voleybol Spor Kulübü U16",
-      "away_team": "Koru Akademi Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "400381",
-        "url": "https://women.volleybox.net/tr/yalova-voleybol-spor-kulubu-u16-koru-akademi-spor-kulubu-u16-c400381",
-        "host_name": "Yalova Voleybol Spor Kulübü U16",
-        "guest_name": "Koru Akademi Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2027-01-09",
-        "vb_time": "14:00",
-        "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-09",
-          "vb_time": "14:00",
-          "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "yalova-20270109-035",
-      "city": "Yalova",
-      "date": "2027-01-09",
-      "time": "16:00",
-      "hall": "Ş.O.A.Spor Salonu",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
-      "gender": "Kız",
-      "group": "1. Grup",
-      "match_no": "15",
       "home_team": "Yalova Gençlik Ve Spor İl Müdürlüğü SK U16",
       "away_team": "Yalova Elit Akademi Spor Kulübü U16",
       "score": "- : -",
@@ -1695,14 +1617,96 @@
         "vb_time": "16:00",
         "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": true,
           "vb_date": "2027-01-09",
           "vb_time": "16:00",
           "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-28 / VB: 2027-01-09) | Saat Değişti (TVF: 18:30 / VB: 16:00) | Salon Değişti (TVF: 90.Yıl S.S. / VB: Şehit Osman Altınkuyu Spor Salonu)"
+        }
+      }
+    },
+    {
+      "id": "yalova-20261228-034",
+      "city": "Yalova",
+      "date": "2026-12-28",
+      "time": "20:30",
+      "hall": "90.Yıl S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "14",
+      "home_team": "Yalova Atakent Spor Kulübü U16",
+      "away_team": "Altın Manşet Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "400383",
+        "url": "https://women.volleybox.net/tr/yalova-atakent-spor-kulubu-u16-altn-manset-spor-kulubu-u16-c400383",
+        "host_name": "Yalova Atakent Spor Kulübü U16",
+        "guest_name": "Altın Manşet Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-09",
+        "vb_time": "12:00",
+        "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": true,
+          "vb_date": "2027-01-09",
+          "vb_time": "12:00",
+          "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2026-12-28 / VB: 2027-01-09) | Saat Değişti (TVF: 20:30 / VB: 12:00) | Salon Değişti (TVF: 90.Yıl S.S. / VB: Şehit Osman Altınkuyu Spor Salonu)"
+        }
+      }
+    },
+    {
+      "id": "yalova-20270110-035",
+      "city": "Yalova",
+      "date": "2027-01-10",
+      "time": "14:00",
+      "hall": "90.Yıl S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "15",
+      "home_team": "Yalova Voleybol Spor Kulübü U16",
+      "away_team": "Koru Akademi Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "400381",
+        "url": "https://women.volleybox.net/tr/yalova-voleybol-spor-kulubu-u16-koru-akademi-spor-kulubu-u16-c400381",
+        "host_name": "Yalova Voleybol Spor Kulübü U16",
+        "guest_name": "Koru Akademi Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-09",
+        "vb_time": "14:00",
+        "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": false,
+          "hall_diff": true,
+          "vb_date": "2027-01-09",
+          "vb_time": "14:00",
+          "vb_hall": "Şehit Osman Altınkuyu Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-01-10 / VB: 2027-01-09) | Salon Değişti (TVF: 90.Yıl S.S. / VB: Şehit Osman Altınkuyu Spor Salonu)"
         }
       }
     },
@@ -2322,9 +2326,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-16T09:12:45.859959+00:00",
-  "last_success_at": "2026-12-16T09:12:45.859959+00:00",
-  "content_changed_at": "2026-12-16T09:12:45.859959+00:00",
+  "last_attempt_at": "2026-12-17T08:53:46.213065+00:00",
+  "last_success_at": "2026-12-17T08:53:46.213065+00:00",
+  "content_changed_at": "2026-12-17T08:53:46.213065+00:00",
   "volleybox_synced_matches": 50,
-  "volleybox_sync_updated_at": "2026-12-16T12:23:58.361761"
+  "volleybox_sync_updated_at": "2026-12-17T12:08:32.340642"
 }

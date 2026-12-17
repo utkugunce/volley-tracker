@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:12:40.098387+03:00",
+  "updated_at": "2026-12-17T11:53:13.060668+03:00",
   "city": "İzmir",
   "slug": "izmir",
   "title": "TVF İzmir Genç & Yıldız Kızlar Süper Lig",
@@ -344,33 +344,33 @@
       {
         "rank": 1,
         "team": "Göztepe SK U18",
-        "played": 5,
-        "won": 5,
+        "played": 6,
+        "won": 6,
         "lost": 0,
-        "points": 15,
-        "sets_won": 15,
-        "sets_lost": 0,
+        "points": 17,
+        "sets_won": 18,
+        "sets_lost": 2,
         "form": []
       },
       {
         "rank": 2,
         "team": "Rota Koleji SK U18",
-        "played": 5,
+        "played": 6,
         "won": 5,
-        "lost": 0,
-        "points": 15,
-        "sets_won": 15,
-        "sets_lost": 1,
+        "lost": 1,
+        "points": 16,
+        "sets_won": 17,
+        "sets_lost": 4,
         "form": []
       },
       {
         "rank": 3,
         "team": "Gelişim Koleji SK U18",
-        "played": 5,
-        "won": 3,
+        "played": 6,
+        "won": 4,
         "lost": 2,
-        "points": 9,
-        "sets_won": 10,
+        "points": 12,
+        "sets_won": 13,
         "sets_lost": 6,
         "form": []
       },
@@ -398,17 +398,6 @@
       },
       {
         "rank": 6,
-        "team": "Özay Voleybol Spor Kulübü U18",
-        "played": 5,
-        "won": 1,
-        "lost": 4,
-        "points": 3,
-        "sets_won": 5,
-        "sets_lost": 13,
-        "form": []
-      },
-      {
-        "rank": 7,
         "team": "Mavişehir Spor Kulübü U18",
         "played": 6,
         "won": 1,
@@ -416,6 +405,17 @@
         "points": 3,
         "sets_won": 4,
         "sets_lost": 15,
+        "form": []
+      },
+      {
+        "rank": 7,
+        "team": "Özay Voleybol Spor Kulübü U18",
+        "played": 6,
+        "won": 1,
+        "lost": 5,
+        "points": 0,
+        "sets_won": 5,
+        "sets_lost": 16,
         "form": []
       }
     ],
@@ -4924,11 +4924,17 @@
       "match_no": "20",
       "home_team": "Rota Koleji SK U18",
       "away_team": "Göztepe SK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "2 - 3",
+      "home_score": 2,
+      "away_score": 3,
+      "set_scores": [
+        "19-25",
+        "23-25",
+        "25-21",
+        "25-21",
+        "11-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423775",
@@ -4965,11 +4971,16 @@
       "match_no": "21",
       "home_team": "Gelişim Koleji SK U18",
       "away_team": "Özay Voleybol Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-0",
+        "25-0",
+        "25-0"
+      ],
+      "status": "finished",
+      "forfeit": true,
       "volleybox": {
         "synced": true,
         "match_id": "423774",
@@ -13518,9 +13529,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-16T09:12:40.110946+00:00",
-  "last_success_at": "2026-12-16T09:12:40.110946+00:00",
-  "content_changed_at": "2026-12-16T09:12:40.110946+00:00",
+  "last_attempt_at": "2026-12-17T08:53:13.230880+00:00",
+  "last_success_at": "2026-12-17T08:53:13.230880+00:00",
+  "content_changed_at": "2026-12-17T08:53:13.230880+00:00",
   "volleybox_synced_matches": 268,
-  "volleybox_sync_updated_at": "2026-12-16T12:20:15.607787"
+  "volleybox_sync_updated_at": "2026-12-17T12:07:56.700013"
 }

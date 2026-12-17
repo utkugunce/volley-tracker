@@ -1,7 +1,7 @@
 {
-  "last_attempt_at": "2026-12-16T07:07:28.088733+00:00",
+  "last_attempt_at": "2026-12-17T08:52:40.016802+00:00",
   "last_success_at": "2026-12-16T07:08:37.249733+00:00",
-  "status": "success",
+  "status": "partial",
   "cities": [
     {
       "slug": "adana",
@@ -13,7 +13,7 @@
     },
     {
       "slug": "afyon",
-      "status": "Aktif (26 Maç Mevcut)"
+      "status": "Aktif (28 Maç Mevcut)"
     },
     {
       "slug": "agri",
@@ -41,7 +41,7 @@
     },
     {
       "slug": "balikesir",
-      "status": "Aktif (78 Maç Mevcut)"
+      "status": "Aktif (83 Maç Mevcut)"
     },
     {
       "slug": "bilecik",
@@ -69,7 +69,7 @@
     },
     {
       "slug": "canakkale",
-      "status": "Aktif (66 Maç Mevcut)"
+      "status": "Aktif (72 Maç Mevcut)"
     },
     {
       "slug": "cankiri",
@@ -85,7 +85,7 @@
     },
     {
       "slug": "diyarbakir",
-      "status": "Aktif (41 Maç Mevcut)"
+      "status": "Aktif (43 Maç Mevcut)"
     },
     {
       "slug": "edirne",
@@ -105,7 +105,7 @@
     },
     {
       "slug": "eskisehir",
-      "status": "Aktif (105 Maç Mevcut)"
+      "status": "Aktif (110 Maç Mevcut)"
     },
     {
       "slug": "gaziantep",
@@ -129,11 +129,11 @@
     },
     {
       "slug": "isparta",
-      "status": "Aktif (1 Maç Mevcut)"
+      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (1 Maç Mevcut)"
     },
     {
       "slug": "mersin",
-      "status": "Aktif (33 Maç Mevcut)"
+      "status": "Aktif (58 Maç Mevcut)"
     },
     {
       "slug": "istanbul",
@@ -193,7 +193,7 @@
     },
     {
       "slug": "mugla",
-      "status": "Aktif (68 Maç Mevcut)"
+      "status": "Aktif (76 Maç Mevcut)"
     },
     {
       "slug": "mus",

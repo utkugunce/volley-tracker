@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T12:12:46.129993+03:00",
+  "updated_at": "2026-12-17T11:53:47.603291+03:00",
   "total_cities": 81,
   "active_cities": 51,
-  "total_matches": 3196,
+  "total_matches": 3224,
   "cities": [
     {
       "ilid": "1",
@@ -29,8 +29,8 @@
       "name": "Afyonkarahisar",
       "slug": "afyon",
       "url": "https://afyon.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (26 Maç Mevcut)",
-      "matches_count": 26,
+      "status": "Aktif (28 Maç Mevcut)",
+      "matches_count": 28,
       "standings_count": 4,
       "data_file": "data/cities/afyon.json"
     },
@@ -99,8 +99,8 @@
       "name": "Balıkesir",
       "slug": "balikesir",
       "url": "https://balikesir.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (78 Maç Mevcut)",
-      "matches_count": 78,
+      "status": "Aktif (83 Maç Mevcut)",
+      "matches_count": 83,
       "standings_count": 11,
       "data_file": "data/cities/balikesir.json"
     },
@@ -169,8 +169,8 @@
       "name": "Çanakkale",
       "slug": "canakkale",
       "url": "https://canakkale.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (66 Maç Mevcut)",
-      "matches_count": 66,
+      "status": "Aktif (72 Maç Mevcut)",
+      "matches_count": 72,
       "standings_count": 9,
       "data_file": "data/cities/canakkale.json"
     },
@@ -209,8 +209,8 @@
       "name": "Diyarbakır",
       "slug": "diyarbakir",
       "url": "https://diyarbakir.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (41 Maç Mevcut)",
-      "matches_count": 41,
+      "status": "Aktif (43 Maç Mevcut)",
+      "matches_count": 43,
       "standings_count": 6,
       "data_file": "data/cities/diyarbakir.json"
     },
@@ -259,9 +259,9 @@
       "name": "Eskişehir",
       "slug": "eskisehir",
       "url": "https://eskisehir.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (105 Maç Mevcut)",
-      "matches_count": 105,
-      "standings_count": 15,
+      "status": "Aktif (110 Maç Mevcut)",
+      "matches_count": 110,
+      "standings_count": 16,
       "data_file": "data/cities/eskisehir.json"
     },
     {
@@ -319,7 +319,7 @@
       "name": "Isparta",
       "slug": "isparta",
       "url": "https://isparta.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (1 Maç Mevcut)",
+      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (1 Maç Mevcut)",
       "matches_count": 1,
       "standings_count": 1,
       "data_file": "data/cities/isparta.json"
@@ -479,8 +479,8 @@
       "name": "Muğla",
       "slug": "mugla",
       "url": "https://mugla.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (68 Maç Mevcut)",
-      "matches_count": 68,
+      "status": "Aktif (76 Maç Mevcut)",
+      "matches_count": 76,
       "standings_count": 11,
       "data_file": "data/cities/mugla.json"
     },
