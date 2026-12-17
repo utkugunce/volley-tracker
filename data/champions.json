@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T09:11:42.636409+00:00",
-  "total": 19,
+  "updated_at": "2026-12-17T10:24:37.283559+00:00",
+  "total": 20,
   "champions": [
     {
       "city": "Diyarbakır",
@@ -549,6 +549,35 @@
           "rank": 3,
           "team": "Sivas Gençlik Spor Kulübü U18",
           "team_url": "https://women.volleybox.net/tr/sivas-genclik-spor-kulubu-u18-t44102",
+          "logo_url": null
+        }
+      ]
+    },
+    {
+      "city": "Sakarya",
+      "city_slug": "sakarya",
+      "category": "Genç Kızlar Süper Lig",
+      "age_category": "U18",
+      "season": "2026/27",
+      "tournament_name": "Sakarya Süper Ligi U18 2026/27",
+      "tournament_url": "https://women.volleybox.net/women-sakarya-super-ligi-u18-2026-27-o51470",
+      "podium": [
+        {
+          "rank": 1,
+          "team": "Serdivan Belediyesi Spor Kulübü U18",
+          "team_url": "https://women.volleybox.net/tr/serdivan-belediyesi-spor-kulubu-u18-t42562",
+          "logo_url": null
+        },
+        {
+          "rank": 2,
+          "team": "Sakarya Voleybol SK U18",
+          "team_url": "https://women.volleybox.net/tr/sakarya-voleybol-sk-u18-t41619",
+          "logo_url": null
+        },
+        {
+          "rank": 3,
+          "team": "Asaş Spor Kulübü U18",
+          "team_url": "https://women.volleybox.net/tr/asas-spor-kulubu-u18-t55263",
           "logo_url": null
         }
       ]
