@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:53:17.737873+03:00",
+  "updated_at": "2026-12-17T14:39:15.624492+03:00",
   "city": "Kocaeli",
   "slug": "kocaeli",
   "title": "TVF Kocaeli Genç & Yıldız Kızlar Süper Lig",
@@ -307,6 +307,17 @@
     "Genç Kızlar Süper Lig - Yarı Final A Grubu": [
       {
         "rank": 1,
+        "team": "Siyah Kuğular Spor Kulübü U18",
+        "played": 2,
+        "won": 2,
+        "lost": 0,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 1,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "Nicomedia Akademi Spor Kulübü U18",
         "played": 1,
         "won": 1,
@@ -314,17 +325,6 @@
         "points": 3,
         "sets_won": 3,
         "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 2,
-        "team": "Siyah Kuğular Spor Kulübü U18",
-        "played": 1,
-        "won": 1,
-        "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 1,
         "form": []
       },
       {
@@ -341,12 +341,12 @@
       {
         "rank": 4,
         "team": "Darıca Çınaraltı Gençlik ve Spor Kulübü U18",
-        "played": 1,
+        "played": 2,
         "won": 0,
-        "lost": 1,
+        "lost": 2,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "form": []
       }
     ],
@@ -6537,11 +6537,15 @@
       "match_no": "3",
       "home_team": "Darıca Çınaraltı Gençlik ve Spor Kulübü U18",
       "away_team": "Siyah Kuğular Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "14-25",
+        "21-25",
+        "17-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428145",
@@ -6591,18 +6595,18 @@
         "guest_name": "Nicomedia Akademi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-28",
+        "vb_date": "2026-12-21",
         "vb_time": "18:30",
         "vb_hall": "Gebze Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-28",
+          "vb_date": "2026-12-21",
           "vb_time": "18:30",
           "vb_hall": "Gebze Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-21 / VB: 2026-12-28)"
+          "details": null
         }
       }
     },
@@ -6673,18 +6677,18 @@
         "guest_name": "Darıca Çınaraltı Gençlik ve Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-21",
+        "vb_date": "2026-12-22",
         "vb_time": "18:30",
-        "vb_hall": "Gebze Spor Salonu",
+        "vb_hall": "Darıca Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
-          "vb_date": "2026-12-21",
+          "hall_diff": false,
+          "vb_date": "2026-12-22",
           "vb_time": "18:30",
-          "vb_hall": "Gebze Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-22 / VB: 2026-12-21) | Salon Değişti (TVF: Darıca Ss / VB: Gebze Spor Salonu)"
+          "vb_hall": "Darıca Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6854,8 +6858,8 @@
         "url": "https://women.volleybox.net/tr/cayrova-belediyesi-egitim-sk-u18-zmit-spor-u18-c428146",
         "host_name": "Çayırova Belediyesi Eğitim SK U18",
         "guest_name": "İzmit Spor U18",
-        "score": null,
-        "has_score": false,
+        "score": "2 - 3",
+        "has_score": true,
         "vb_date": "2026-12-15",
         "vb_time": "19:00",
         "vb_hall": "Çayırova Spor Salonu",
@@ -6939,24 +6943,24 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-22",
-        "vb_time": "18:30",
+        "vb_time": "20:00",
         "vb_hall": "Darıca Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-22",
-          "vb_time": "18:30",
+          "vb_time": "20:00",
           "vb_hall": "Darıca Spor Salonu",
-          "details": "Saat Değişti (TVF: 20:00 / VB: 18:30)"
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-17T08:53:17.755477+00:00",
-  "last_success_at": "2026-12-17T08:53:17.755477+00:00",
-  "content_changed_at": "2026-12-17T08:53:17.755477+00:00",
+  "last_attempt_at": "2026-12-17T11:39:15.641078+00:00",
+  "last_success_at": "2026-12-17T11:39:15.641078+00:00",
+  "content_changed_at": "2026-12-17T11:39:15.641078+00:00",
   "volleybox_synced_matches": 145,
-  "volleybox_sync_updated_at": "2026-12-17T12:08:09.905521"
+  "volleybox_sync_updated_at": "2026-12-17T14:53:39.116136"
 }

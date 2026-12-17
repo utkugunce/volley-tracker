@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:52:43.701882+03:00",
+  "updated_at": "2026-12-17T14:38:44.300310+03:00",
   "city": "Afyonkarahisar",
   "slug": "afyon",
   "title": "TVF Afyonkarahisar Genç & Yıldız Kızlar Süper Lig",
@@ -1016,18 +1016,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444665",
+        "url": "https://women.volleybox.net/tr/afyon-belediye-yuntas-sk-u18-ema-spor-kulubu-u18-c444665",
+        "host_name": "Afyon Belediye Yüntaş SK U18",
+        "guest_name": "E.M.A Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-19",
+        "vb_time": "19:00",
+        "vb_hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-19",
+          "vb_time": "19:00",
+          "vb_hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1460,25 +1467,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444664",
+        "url": "https://women.volleybox.net/tr/afyon-zirve-spor-kulubu-u16-afyon-belediye-yuntas-sk-u16-c444664",
+        "host_name": "Afyon Zirve Spor Kulübü U16",
+        "guest_name": "Afyon Belediye Yüntaş SK U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-20",
+        "vb_time": "09:30",
+        "vb_hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-20",
+          "vb_time": "09:30",
+          "vb_hall": "Prof. Dr. Veysel Eroğlu Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-17T08:52:44.030081+00:00",
-  "last_success_at": "2026-12-17T08:52:44.030081+00:00",
-  "content_changed_at": "2026-12-17T08:52:44.030081+00:00",
-  "volleybox_synced_matches": 26,
-  "volleybox_sync_updated_at": "2026-12-17T12:06:16.611083"
+  "last_attempt_at": "2026-12-17T11:38:44.387450+00:00",
+  "last_success_at": "2026-12-17T11:38:44.387450+00:00",
+  "content_changed_at": "2026-12-17T11:38:44.387450+00:00",
+  "volleybox_synced_matches": 28,
+  "volleybox_sync_updated_at": "2026-12-17T14:52:08.485904"
 }

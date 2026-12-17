@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T11:52:43.060958+03:00",
+  "updated_at": "2026-12-17T14:38:37.938868+03:00",
   "city": "Adana",
   "slug": "adana",
   "title": "TVF Adana Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 24,
+  "total_matches": 28,
   "source": "https://adana.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -1202,11 +1202,147 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "adana-20261219-025",
+      "city": "Adana",
+      "date": "2026-12-19",
+      "time": "11:30",
+      "hall": "Menderes Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "25",
+      "home_team": "Şehit Ahmet Mehmet Oruç Spor Lisesi SK U18",
+      "away_team": "Çukurova Efes Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "adana-20261221-026",
+      "city": "Adana",
+      "date": "2026-12-21",
+      "time": "18:00",
+      "hall": "Yüreğir Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "26",
+      "home_team": "Adana Sporcu Eğitim Merkezi Spor Kulübü U18",
+      "away_team": "ATEM Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "adana-20261221-027",
+      "city": "Adana",
+      "date": "2026-12-21",
+      "time": "19:30",
+      "hall": "Yüreğir Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "27",
+      "home_team": "Adana Büyükşehir Belediyespor Kulübü U18",
+      "away_team": "YP Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "adana-20261222-028",
+      "city": "Adana",
+      "date": "2026-12-22",
+      "time": "19:30",
+      "hall": "Yüreğir Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "28",
+      "home_team": "Adana Tenis Dağ ve Su Sporları Kulübü U18",
+      "away_team": "Kamp Voleybol Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-17T08:52:43.070831+00:00",
-  "last_success_at": "2026-12-17T08:52:43.070831+00:00",
-  "content_changed_at": "2026-12-17T08:52:43.070831+00:00",
+  "last_attempt_at": "2026-12-17T11:38:37.947480+00:00",
+  "last_success_at": "2026-12-17T11:38:37.947480+00:00",
+  "content_changed_at": "2026-12-17T11:38:37.947480+00:00",
   "volleybox_synced_matches": 24,
-  "volleybox_sync_updated_at": "2026-12-17T12:06:16.386944"
+  "volleybox_sync_updated_at": "2026-12-17T14:52:08.245693"
 }

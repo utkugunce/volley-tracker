@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:53:15.848709+03:00",
+  "updated_at": "2026-12-17T14:39:15.353480+03:00",
   "city": "Kastamonu",
   "slug": "kastamonu",
   "title": "TVF Kastamonu Genç & Yıldız Kızlar Süper Lig",
@@ -1616,8 +1616,8 @@
         "url": "https://women.volleybox.net/tr/kastamonu-yurdum-genclik-spor-kulubu-b-u16-saryldz-spor-kulubu-u16-c429918",
         "host_name": "Kastamonu Yurdum Gençlik Spor Kulübü - B U16",
         "guest_name": "Sarıyıldız Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-16",
         "vb_time": "18:30",
         "vb_hall": "Hüsnü Tandoğan Spor Salonu",
@@ -1661,8 +1661,8 @@
         "url": "https://women.volleybox.net/tr/kastamonu-doga-genclik-spor-b-u16-kastamonu-hedef-spor-kulubu-u16-c429917",
         "host_name": "Kastamonu Doğa Gençlik Spor - B U16",
         "guest_name": "Kastamonu Hedef Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-16",
         "vb_time": "20:00",
         "vb_hall": "Hüsnü Tandoğan Spor Salonu",
@@ -1761,9 +1761,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-17T08:53:15.950657+00:00",
-  "last_success_at": "2026-12-17T08:53:15.950657+00:00",
-  "content_changed_at": "2026-12-17T08:53:15.950657+00:00",
+  "last_attempt_at": "2026-12-17T11:39:15.363980+00:00",
+  "last_success_at": "2026-12-17T11:39:15.363980+00:00",
+  "content_changed_at": "2026-12-17T11:39:15.363980+00:00",
   "volleybox_synced_matches": 34,
-  "volleybox_sync_updated_at": "2026-12-17T12:07:57.045812"
+  "volleybox_sync_updated_at": "2026-12-17T14:53:20.382503"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:53:13.060668+03:00",
+  "updated_at": "2026-12-17T14:39:12.062805+03:00",
   "city": "İzmir",
   "slug": "izmir",
   "title": "TVF İzmir Genç & Yıldız Kızlar Süper Lig",
@@ -3955,7 +3955,7 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-17",
-        "vb_time": null,
+        "vb_time": "18:30",
         "vb_hall": "Gaziemir Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -3963,7 +3963,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-17",
-          "vb_time": null,
+          "vb_time": "18:30",
           "vb_hall": "Gaziemir Spor Salonu",
           "details": null
         }
@@ -3996,7 +3996,7 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-17",
-        "vb_time": null,
+        "vb_time": "18:30",
         "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -4004,7 +4004,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-17",
-          "vb_time": null,
+          "vb_time": "18:30",
           "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
           "details": null
         }
@@ -4037,7 +4037,7 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-17",
-        "vb_time": null,
+        "vb_time": "20:00",
         "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -4045,7 +4045,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-17",
-          "vb_time": null,
+          "vb_time": "20:00",
           "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
           "details": null
         }
@@ -4897,7 +4897,7 @@
         "score": "0 - 3",
         "has_score": true,
         "vb_date": "2026-12-15",
-        "vb_time": null,
+        "vb_time": "20:00",
         "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -4905,7 +4905,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-15",
-          "vb_time": null,
+          "vb_time": "20:00",
           "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
           "details": null
         }
@@ -4941,10 +4941,10 @@
         "url": "https://women.volleybox.net/tr/rota-koleji-sk-u18-goztepe-sk-u18-c423775",
         "host_name": "Rota Koleji SK U18",
         "guest_name": "Göztepe SK U18",
-        "score": null,
-        "has_score": false,
+        "score": "2 - 3",
+        "has_score": true,
         "vb_date": "2026-12-16",
-        "vb_time": null,
+        "vb_time": "18:30",
         "vb_hall": "Gaziemir Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -4952,7 +4952,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-16",
-          "vb_time": null,
+          "vb_time": "18:30",
           "vb_hall": "Gaziemir Spor Salonu",
           "details": null
         }
@@ -4987,10 +4987,10 @@
         "url": "https://women.volleybox.net/tr/gelisim-koleji-sk-u18-ozay-voleybol-spor-kulubu-u18-c423774",
         "host_name": "Gelişim Koleji SK U18",
         "guest_name": "Özay Voleybol Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-16",
-        "vb_time": null,
+        "vb_time": "18:30",
         "vb_hall": "Halkapınar Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -4998,7 +4998,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-16",
-          "vb_time": null,
+          "vb_time": "18:30",
           "vb_hall": "Halkapınar Spor Salonu",
           "details": null
         }
@@ -8261,7 +8261,7 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-17",
-        "vb_time": null,
+        "vb_time": "20:00",
         "vb_hall": "Gaziemir Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -8269,7 +8269,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-17",
-          "vb_time": null,
+          "vb_time": "20:00",
           "vb_hall": "Gaziemir Spor Salonu",
           "details": null
         }
@@ -13529,9 +13529,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-17T08:53:13.230880+00:00",
-  "last_success_at": "2026-12-17T08:53:13.230880+00:00",
-  "content_changed_at": "2026-12-17T08:53:13.230880+00:00",
+  "last_attempt_at": "2026-12-17T11:39:12.092740+00:00",
+  "last_success_at": "2026-12-17T11:39:12.092740+00:00",
+  "content_changed_at": "2026-12-17T11:39:12.092740+00:00",
   "volleybox_synced_matches": 268,
-  "volleybox_sync_updated_at": "2026-12-17T12:07:56.700013"
+  "volleybox_sync_updated_at": "2026-12-17T14:53:19.727198"
 }

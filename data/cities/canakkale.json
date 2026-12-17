@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:18:51.410099+03:00",
+  "updated_at": "2026-12-17T14:38:51.586993+03:00",
   "city": "Çanakkale",
   "slug": "canakkale",
   "title": "TVF Çanakkale Genç & Yıldız Kızlar Süper Lig",
@@ -43,7 +43,7 @@
     "Genç Kızlar Süper Lig - A Grubu": [
       {
         "rank": 1,
-        "team": "AS SPOR KULÜBÜ",
+        "team": "As Spor Kulübü U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -54,7 +54,7 @@
       },
       {
         "rank": 2,
-        "team": "Çan Kale Spor Kulübü",
+        "team": "Çan Kale Spor Kulübü U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -89,7 +89,7 @@
     "Genç Kızlar Süper Lig - B Grubu": [
       {
         "rank": 1,
-        "team": "Biga Çiçeklidede Spor Kulübü",
+        "team": "Biga Çiçeklidedespor U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -100,7 +100,7 @@
       },
       {
         "rank": 2,
-        "team": "Çanakkale Belediye Spor Kulübü (A)",
+        "team": "Çanakkale Belediyespor U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -124,7 +124,7 @@
     "Genç Kızlar Süper Lig - C Grubu": [
       {
         "rank": 1,
-        "team": "Biga Gelişim Spor Kulübü",
+        "team": "Biga Gelişim Voleybol Kulübü U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -135,7 +135,7 @@
       },
       {
         "rank": 2,
-        "team": "Çanakkale Belediye Spor Kulübü (B)",
+        "team": "Çanakkale Belediyespor - B U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -146,7 +146,7 @@
       },
       {
         "rank": 3,
-        "team": "Çanakkale Spor Kulübü",
+        "team": "Çanakkalespor U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -453,18 +453,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444677",
+        "url": "https://women.volleybox.net/tr/nehir-spor-kulubu-u18-canakkale-onsekiz-mart-universitesi-spor-kulubu-u18-c444677",
+        "host_name": "Nehir Spor Kulübü U18",
+        "guest_name": "ÇOMÜ Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-21",
+        "vb_time": "20:00",
+        "vb_hall": "Gelibolu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-21",
+          "vb_time": "20:00",
+          "vb_hall": "Gelibolu Spor Salonu",
+          "details": null
         }
       }
     },
@@ -479,26 +486,33 @@
       "gender": "Kız",
       "group": "A Grubu",
       "match_no": "2",
-      "home_team": "Çan Kale Spor Kulübü",
-      "away_team": "AS SPOR KULÜBÜ",
+      "home_team": "Çan Kale Spor Kulübü U18",
+      "away_team": "As Spor Kulübü U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444674",
+        "url": "https://women.volleybox.net/tr/can-kale-spor-kulubu-u18-as-spor-kulubu-u18-c444674",
+        "host_name": "Çan Kale Spor Kulübü U18",
+        "guest_name": "As Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-24",
+        "vb_time": "20:00",
+        "vb_hall": "Çan Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-24",
+          "vb_time": "20:00",
+          "vb_hall": "Çan Spor Salonu",
+          "details": null
         }
       }
     },
@@ -513,26 +527,33 @@
       "gender": "Kız",
       "group": "B Grubu",
       "match_no": "1",
-      "home_team": "Çanakkale Belediye Spor Kulübü (A)",
-      "away_team": "Biga Çiçeklidede Spor Kulübü",
+      "home_team": "Çanakkale Belediyespor U18",
+      "away_team": "Biga Çiçeklidedespor U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444678",
+        "url": "https://women.volleybox.net/tr/canakkale-belediyespor-u18-biga-ciceklidedespor-u18-c444678",
+        "host_name": "Çanakkale Belediyespor U18",
+        "guest_name": "Biga Çiçeklidedespor U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-20",
+        "vb_time": "16:00",
+        "vb_hall": "18 Mart Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-20",
+          "vb_time": "16:00",
+          "vb_hall": "18 Mart Spor Salonu",
+          "details": null
         }
       }
     },
@@ -547,26 +568,33 @@
       "gender": "Kız",
       "group": "C Grubu",
       "match_no": "1",
-      "home_team": "Çanakkale Spor Kulübü",
-      "away_team": "Çanakkale Belediye Spor Kulübü (B)",
+      "home_team": "Çanakkalespor U18",
+      "away_team": "Çanakkale Belediyespor - B U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444676",
+        "url": "https://women.volleybox.net/tr/canakkalespor-u18-canakkale-belediyespor-b-u18-c444676",
+        "host_name": "Çanakkalespor U18",
+        "guest_name": "Çanakkale Belediyespor - B U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-21",
+        "vb_time": "20:30",
+        "vb_hall": "18 Mart Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-21",
+          "vb_time": "20:30",
+          "vb_hall": "18 Mart Spor Salonu",
+          "details": null
         }
       }
     },
@@ -581,26 +609,33 @@
       "gender": "Kız",
       "group": "C Grubu",
       "match_no": "2",
-      "home_team": "Biga Gelişim Spor Kulübü",
-      "away_team": "Çanakkale Spor Kulübü",
+      "home_team": "Biga Gelişim Voleybol Kulübü U18",
+      "away_team": "Çanakkalespor U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444673",
+        "url": "https://women.volleybox.net/tr/biga-gelisim-voleybol-kulubu-u18-canakkalespor-u18-c444673",
+        "host_name": "Biga Gelişim Voleybol Kulübü U18",
+        "guest_name": "Çanakkalespor U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-25",
+        "vb_time": "20:00",
+        "vb_hall": "Biga Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-25",
+          "vb_time": "20:00",
+          "vb_hall": "Biga Kapalı Spor Salonu",
+          "details": null
         }
       }
     },
@@ -623,18 +658,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444675",
+        "url": "https://women.volleybox.net/tr/yesil-bayramic-sk-u18-kepez-spor-kulubu-u18-c444675",
+        "host_name": "Yeşil Bayramiç SK U18",
+        "guest_name": "Kepez Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-24",
+        "vb_time": "20:00",
+        "vb_hall": "Bayramiç Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-24",
+          "vb_time": "20:00",
+          "vb_hall": "Bayramiç Spor Salonu",
+          "details": null
         }
       }
     },
@@ -3642,9 +3684,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-17T09:18:51.416280+00:00",
-  "last_success_at": "2026-12-17T09:18:51.416280+00:00",
-  "content_changed_at": "2026-12-17T09:18:51.416280+00:00",
-  "volleybox_synced_matches": 66,
-  "volleybox_sync_updated_at": "2026-12-17T12:19:12.272966"
+  "last_attempt_at": "2026-12-17T11:38:51.626760+00:00",
+  "last_success_at": "2026-12-17T11:38:51.626760+00:00",
+  "content_changed_at": "2026-12-17T11:38:51.626760+00:00",
+  "volleybox_synced_matches": 72,
+  "volleybox_sync_updated_at": "2026-12-17T14:52:42.450799"
 }

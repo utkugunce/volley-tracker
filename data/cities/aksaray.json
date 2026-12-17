@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:53:37.923924+03:00",
+  "updated_at": "2026-12-17T14:39:27.599951+03:00",
   "city": "Aksaray",
   "slug": "aksaray",
   "title": "TVF Aksaray Genç & Yıldız Kızlar Süper Lig",
@@ -2909,8 +2909,8 @@
         "url": "https://women.volleybox.net/tr/mba-aksaray-anka-spor-kulubu-b-u16-hg-spor-kulubu-u16-c439241",
         "host_name": "MBA Aksaray Anka Spor Kulübü - B U16",
         "guest_name": "HG Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-16",
         "vb_time": "18:30",
         "vb_hall": "Aksaray Merkez Spor Salonu",
@@ -2955,8 +2955,8 @@
         "url": "https://women.volleybox.net/tr/mba-aksaray-anka-spor-kulubu-d-u16-aksaray-egitim-futbol-spor-kulubu-u16-c439240",
         "host_name": "MBA Aksaray Anka Spor Kulübü - D U16",
         "guest_name": "Aksaray Eğitim Futbol Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-16",
         "vb_time": "20:00",
         "vb_hall": "Aksaray Merkez Spor Salonu",
@@ -2998,18 +2998,18 @@
         "guest_name": "Kuzeyboru U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-18",
+        "vb_date": "2026-12-17",
         "vb_time": "18:30",
-        "vb_hall": "Aksaray Merkez Spor Salonu",
+        "vb_hall": "Dağılgan Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
-          "vb_date": "2026-12-18",
+          "hall_diff": false,
+          "vb_date": "2026-12-17",
           "vb_time": "18:30",
-          "vb_hall": "Aksaray Merkez Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-17 / VB: 2026-12-18) | Salon Değişti (TVF: Dağılgan S.S. / VB: Aksaray Merkez Spor Salonu)"
+          "vb_hall": "Dağılgan Spor Salonu",
+          "details": null
         }
       }
     },
@@ -3039,18 +3039,18 @@
         "guest_name": "MBA Aksaray Anka Spor Kulübü - C U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-18",
+        "vb_date": "2026-12-17",
         "vb_time": "20:00",
-        "vb_hall": "Aksaray Merkez Spor Salonu",
+        "vb_hall": "Dağılgan Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
-          "vb_date": "2026-12-18",
+          "hall_diff": false,
+          "vb_date": "2026-12-17",
           "vb_time": "20:00",
-          "vb_hall": "Aksaray Merkez Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-17 / VB: 2026-12-18) | Salon Değişti (TVF: Dağılgan S.S. / VB: Aksaray Merkez Spor Salonu)"
+          "vb_hall": "Dağılgan Spor Salonu",
+          "details": null
         }
       }
     },
@@ -3301,9 +3301,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-17T08:53:37.939782+00:00",
-  "last_success_at": "2026-12-17T08:53:37.939782+00:00",
-  "content_changed_at": "2026-12-17T08:53:37.939782+00:00",
+  "last_attempt_at": "2026-12-17T11:39:27.611035+00:00",
+  "last_success_at": "2026-12-17T11:39:27.611035+00:00",
+  "content_changed_at": "2026-12-17T11:39:27.611035+00:00",
   "volleybox_synced_matches": 68,
-  "volleybox_sync_updated_at": "2026-12-17T12:06:18.758209"
+  "volleybox_sync_updated_at": "2026-12-17T14:52:10.667111"
 }

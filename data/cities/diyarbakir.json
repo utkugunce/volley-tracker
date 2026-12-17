@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:52:57.086973+03:00",
+  "updated_at": "2026-12-17T14:39:01.924098+03:00",
   "city": "Diyarbakır",
   "slug": "diyarbakir",
   "title": "TVF Diyarbakır Genç & Yıldız Kızlar Süper Lig",
@@ -2103,8 +2103,8 @@
         "url": "https://women.volleybox.net/tr/megaron-nsaat-diyarbakr-spor-kulubu-u16-diyarbakr-voleybolcular-spor-kulubu-u16-c429892",
         "host_name": "Megaron İnşaat Diyarbakır Spor Kulübü U16",
         "guest_name": "Diyarbakır Voleybolcular Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-16",
         "vb_time": "18:00",
         "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
@@ -2148,8 +2148,8 @@
         "url": "https://women.volleybox.net/tr/diyarbakr-buyuksehir-belediyespor-u16-amed-sportif-faaliyetler-spor-kulubu-u16-c429891",
         "host_name": "Diyarbakır Büyükşehir Belediyespor U16",
         "guest_name": "Amed Sportif Faaliyetler Spor Kulubü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-16",
         "vb_time": "20:00",
         "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
@@ -2183,22 +2183,29 @@
       "away_score": null,
       "set_scores": [],
       "status": "upcoming",
+      "is_third_place": true,
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444680",
+        "url": "https://women.volleybox.net/tr/diyarbakr-buyuksehir-belediyespor-u16-diyarbakr-voleybolcular-spor-kulubu-u16-c444680",
+        "host_name": "Diyarbakır Büyükşehir Belediyespor U16",
+        "guest_name": "Diyarbakır Voleybolcular Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-18",
+        "vb_time": "18:00",
+        "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-18",
+          "vb_time": "18:00",
+          "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
+          "details": null
         }
-      },
-      "is_third_place": true
+      }
     },
     {
       "id": "diyarbakir-20261218-043",
@@ -2219,25 +2226,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444679",
+        "url": "https://women.volleybox.net/tr/megaron-nsaat-diyarbakr-spor-kulubu-u16-amed-sportif-faaliyetler-spor-kulubu-u16-c444679",
+        "host_name": "Megaron İnşaat Diyarbakır Spor Kulübü U16",
+        "guest_name": "Amed Sportif Faaliyetler Spor Kulubü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-18",
+        "vb_time": "20:00",
+        "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-18",
+          "vb_time": "20:00",
+          "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-17T08:52:57.100771+00:00",
-  "last_success_at": "2026-12-17T08:52:57.100771+00:00",
-  "content_changed_at": "2026-12-17T08:52:57.100771+00:00",
-  "volleybox_synced_matches": 41,
-  "volleybox_sync_updated_at": "2026-12-17T12:07:17.556361"
+  "last_attempt_at": "2026-12-17T11:39:01.935493+00:00",
+  "last_success_at": "2026-12-17T11:39:01.935493+00:00",
+  "content_changed_at": "2026-12-17T11:39:01.935493+00:00",
+  "volleybox_synced_matches": 43,
+  "volleybox_sync_updated_at": "2026-12-17T14:52:44.755557"
 }

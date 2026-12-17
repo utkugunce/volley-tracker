@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:53:07.196080+03:00",
+  "updated_at": "2026-12-17T14:39:04.425267+03:00",
   "city": "Eskişehir",
   "slug": "eskisehir",
   "title": "TVF Eskişehir Genç & Yıldız Kızlar Süper Lig",
@@ -2570,18 +2570,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444685",
+        "url": "https://women.volleybox.net/tr/eskisehir-ds-bentspor-u18-eskisehir-cagdas-kolejliler-spor-kulubu-u18-c444685",
+        "host_name": "Eskişehir DSİ Bentspor U18",
+        "guest_name": "Eskişehir Çağdaş Kolejliler Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-29",
+        "vb_time": "18:30",
+        "vb_hall": "Kemal Unakıtan Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-29",
+          "vb_time": "18:30",
+          "vb_hall": "Kemal Unakıtan Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2604,18 +2611,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444683",
+        "url": "https://women.volleybox.net/tr/sehir-koleji-egitim-kultur-sk-u18-anadolu-kolej-spor-kulubu-u18-c444683",
+        "host_name": "Şehir Koleji Eğitim Kültür SK U18",
+        "guest_name": "Anadolu Kolej Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-30",
+        "vb_time": "18:30",
+        "vb_hall": "Kemal Unakıtan Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-30",
+          "vb_time": "18:30",
+          "vb_hall": "Kemal Unakıtan Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2638,18 +2652,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444682",
+        "url": "https://women.volleybox.net/tr/eskisehir-peyman-sk-u18-eskisehir-ata-spor-kulubu-u18-c444682",
+        "host_name": "Eskişehir Peyman SK U18",
+        "guest_name": "Eskişehir Ata Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-30",
+        "vb_time": "20:00",
+        "vb_hall": "Kemal Unakıtan Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-30",
+          "vb_time": "20:00",
+          "vb_hall": "Kemal Unakıtan Spor Salonu",
+          "details": null
         }
       }
     },
@@ -5728,18 +5749,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444684",
+        "url": "https://women.volleybox.net/tr/anadolu-universitesi-spor-kulubu-u16-eskisehir-voleybol-spor-kulubu-u16-c444684",
+        "host_name": "Anadolu Üniversitesi Spor Kulübü U16",
+        "guest_name": "Eskişehir Voleybol Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-29",
+        "vb_time": "20:00",
+        "vb_hall": "Kemal Unakıtan Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-29",
+          "vb_time": "20:00",
+          "vb_hall": "Kemal Unakıtan Spor Salonu",
+          "details": null
         }
       }
     },
@@ -5762,25 +5790,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444681",
+        "url": "https://women.volleybox.net/tr/eskisehir-ata-spor-kulubu-b-u16-eskisehir-turk-telekom-spor-kulubu-b-u16-c444681",
+        "host_name": "Eskişehir Ata Spor Kulübü - B U16",
+        "guest_name": "Eskişehir Türk Telekom Spor Kulübü - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-01",
+        "vb_time": "20:00",
+        "vb_hall": "Şehit Anıl Gül Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-01",
+          "vb_time": "20:00",
+          "vb_hall": "Şehit Anıl Gül Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-17T08:53:07.222244+00:00",
-  "last_success_at": "2026-12-17T08:53:07.222244+00:00",
-  "content_changed_at": "2026-12-17T08:53:07.222244+00:00",
-  "volleybox_synced_matches": 105,
-  "volleybox_sync_updated_at": "2026-12-17T12:07:26.000852"
+  "last_attempt_at": "2026-12-17T11:39:04.442466+00:00",
+  "last_success_at": "2026-12-17T11:39:04.442466+00:00",
+  "content_changed_at": "2026-12-17T11:39:04.442466+00:00",
+  "volleybox_synced_matches": 110,
+  "volleybox_sync_updated_at": "2026-12-17T14:52:49.548924"
 }

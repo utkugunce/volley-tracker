@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:53:06.011648+03:00",
+  "updated_at": "2026-12-17T14:39:06.435502+03:00",
   "city": "Hatay",
   "slug": "hatay",
   "title": "TVF Hatay Genç & Yıldız Kızlar Süper Lig",
@@ -493,6 +493,28 @@
       },
       {
         "rank": 2,
+        "team": "İskenderun 12 Dev Adam Spor Kulübü U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 2,
+        "sets_won": 3,
+        "sets_lost": 2,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "İskenderun Yurdum Spor U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 1,
+        "sets_won": 2,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 4,
         "team": "Hatay Yıldızlar Spor Kulübü - B U16",
         "played": 1,
         "won": 0,
@@ -500,28 +522,6 @@
         "points": 0,
         "sets_won": 0,
         "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "İskenderun 12 Dev Adam Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "İskenderun Yurdum Spor U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
         "form": []
       }
     ],
@@ -5070,11 +5070,17 @@
       "match_no": "1",
       "home_team": "İskenderun Yurdum Spor U16",
       "away_team": "İskenderun 12 Dev Adam Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "2 - 3",
+      "home_score": 2,
+      "away_score": 3,
+      "set_scores": [
+        "26-24",
+        "22-25",
+        "25-20",
+        "25-27",
+        "14-16"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426941",
@@ -5126,8 +5132,8 @@
         "url": "https://women.volleybox.net/tr/es-akademi-spor-kulubu-u16-hatay-yldzlar-spor-kulubu-b-u16-c426940",
         "host_name": "Es Akademi Spor Kulübü U16",
         "guest_name": "Hatay Yıldızlar Spor Kulübü - B U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-16",
         "vb_time": "19:30",
         "vb_hall": "İskenderun Spor Salonu",
@@ -7124,9 +7130,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-17T08:53:06.034087+00:00",
-  "last_success_at": "2026-12-17T08:53:06.034087+00:00",
-  "content_changed_at": "2026-12-17T08:53:06.034087+00:00",
+  "last_attempt_at": "2026-12-17T11:39:06.556774+00:00",
+  "last_success_at": "2026-12-17T11:39:06.556774+00:00",
+  "content_changed_at": "2026-12-17T11:39:06.556774+00:00",
   "volleybox_synced_matches": 149,
-  "volleybox_sync_updated_at": "2026-12-17T12:07:38.887219"
+  "volleybox_sync_updated_at": "2026-12-17T14:52:56.621599"
 }

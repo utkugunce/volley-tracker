@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:52:46.876670+03:00",
+  "updated_at": "2026-12-17T14:38:46.295950+03:00",
   "city": "Bilecik",
   "slug": "bilecik",
   "title": "TVF Bilecik Genç & Yıldız Kızlar Süper Lig",
@@ -765,24 +765,24 @@
       "status": "upcoming",
       "volleybox": {
         "synced": true,
-        "match_id": "406662",
-        "url": "https://women.volleybox.net/tr/sogut-spor-u18-bozuyuk-belediyesi-egitim-spor-kulubu-u18-c406662",
+        "match_id": "444694",
+        "url": "https://women.volleybox.net/tr/sogut-spor-u18-bozuyuk-belediyesi-egitim-spor-kulubu-u18-c444694",
         "host_name": "Söğüt Spor U18",
         "guest_name": "Bozüyük Belediyesi Eğitim Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-05",
-        "vb_time": "16:00",
+        "vb_date": "2026-12-17",
+        "vb_time": "19:00",
         "vb_hall": "Söğüt Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-05",
-          "vb_time": "16:00",
+          "vb_date": "2026-12-17",
+          "vb_time": "19:00",
           "vb_hall": "Söğüt Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-17 / VB: 2026-12-05) | Saat Değişti (TVF: 19:00 / VB: 16:00)"
+          "details": null
         }
       }
     },
@@ -887,18 +887,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444671",
+        "url": "https://women.volleybox.net/tr/lefke-akademi-spor-kulubu-u18-bozuyuk-belediyesi-egitim-spor-kulubu-u18-c444671",
+        "host_name": "Lefke Akademi Spor Kulübü U18",
+        "guest_name": "Bozüyük Belediyesi Eğitim Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-23",
+        "vb_time": "19:00",
+        "vb_hall": "Osmaneli Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-23",
+          "vb_time": "19:00",
+          "vb_hall": "Osmaneli Spor Salonu",
+          "details": null
         }
       }
     },
@@ -921,18 +928,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444672",
+        "url": "https://women.volleybox.net/tr/sogut-spor-u18-bilecik-voley-11-spor-kulubu-u18-c444672",
+        "host_name": "Söğüt Spor U18",
+        "guest_name": "Bilecik Voley 11 Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-23",
+        "vb_time": "19:00",
+        "vb_hall": "Söğüt Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-23",
+          "vb_time": "19:00",
+          "vb_hall": "Söğüt Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1126,18 +1140,18 @@
         "guest_name": "Bilecik Voley 11 Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-25",
+        "vb_date": "2026-12-28",
         "vb_time": "19:00",
         "vb_hall": "Osmaneli Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-25",
+          "vb_date": "2026-12-28",
           "vb_time": "19:00",
           "vb_hall": "Osmaneli Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-28 / VB: 2026-12-25)"
+          "details": null
         }
       }
     },
@@ -1167,18 +1181,18 @@
         "guest_name": "Bozüyük Belediyesi Eğitim Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-26",
+        "vb_date": "2026-12-28",
         "vb_time": "20:00",
         "vb_hall": "Bilecik İstasyon Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-26",
+          "vb_date": "2026-12-28",
           "vb_time": "20:00",
           "vb_hall": "Bilecik İstasyon Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-28 / VB: 2026-12-26)"
+          "details": null
         }
       }
     },
@@ -1208,18 +1222,18 @@
         "guest_name": "Bayırköy Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-19",
-        "vb_time": "18:30",
+        "vb_date": "2026-12-29",
+        "vb_time": "20:30",
         "vb_hall": "Osmaneli Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-19",
-          "vb_time": "18:30",
+          "vb_date": "2026-12-29",
+          "vb_time": "20:30",
           "vb_hall": "Osmaneli Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-29 / VB: 2026-12-19) | Saat Değişti (TVF: 20:30 / VB: 18:30)"
+          "details": null
         }
       }
     },
@@ -1249,18 +1263,18 @@
         "guest_name": "Bozüyük 1922 SK U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-26",
-        "vb_time": "17:30",
+        "vb_date": "2026-12-30",
+        "vb_time": "19:00",
         "vb_hall": "Bayırköy Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-26",
-          "vb_time": "17:30",
+          "vb_date": "2026-12-30",
+          "vb_time": "19:00",
           "vb_hall": "Bayırköy Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-30 / VB: 2026-12-26) | Saat Değişti (TVF: 19:00 / VB: 17:30)"
+          "details": null
         }
       }
     },
@@ -2151,18 +2165,18 @@
         "guest_name": "Bilecik Voley 11 Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-02-10",
+        "vb_date": "2027-02-12",
         "vb_time": "20:30",
         "vb_hall": "Bozüyük Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-02-10",
+          "vb_date": "2027-02-12",
           "vb_time": "20:30",
           "vb_hall": "Bozüyük Merkez Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-02-12 / VB: 2027-02-10)"
+          "details": null
         }
       }
     },
@@ -2192,18 +2206,18 @@
         "guest_name": "Vezirhan SK U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-02-13",
+        "vb_date": "2027-02-14",
         "vb_time": "12:00",
         "vb_hall": "Bayırköy Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-02-13",
+          "vb_date": "2027-02-14",
           "vb_time": "12:00",
           "vb_hall": "Bayırköy Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-02-14 / VB: 2027-02-13)"
+          "details": null
         }
       }
     },
@@ -2227,31 +2241,31 @@
       "status": "upcoming",
       "volleybox": {
         "synced": true,
-        "match_id": "443918",
-        "url": "https://women.volleybox.net/tr/lefke-akademi-spor-kulubu-u16-bozuyuk-1922-sk-u16-c443918",
+        "match_id": "444706",
+        "url": "https://women.volleybox.net/tr/lefke-akademi-spor-kulubu-u16-bozuyuk-1922-sk-u16-c444706",
         "host_name": "Lefke Akademi Spor Kulübü U16",
         "guest_name": "Bozüyük 1922 SK U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-02-13",
+        "vb_date": "2027-02-14",
         "vb_time": "15:00",
         "vb_hall": "Osmaneli Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-02-13",
+          "vb_date": "2027-02-14",
           "vb_time": "15:00",
           "vb_hall": "Osmaneli Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-02-14 / VB: 2027-02-13)"
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-17T08:52:46.905554+00:00",
-  "last_success_at": "2026-12-17T08:52:46.905554+00:00",
-  "content_changed_at": "2026-12-17T08:52:46.905554+00:00",
-  "volleybox_synced_matches": 48,
-  "volleybox_sync_updated_at": "2026-12-17T12:06:55.090518"
+  "last_attempt_at": "2026-12-17T11:38:46.436135+00:00",
+  "last_success_at": "2026-12-17T11:38:46.436135+00:00",
+  "content_changed_at": "2026-12-17T11:38:46.436135+00:00",
+  "volleybox_synced_matches": 50,
+  "volleybox_sync_updated_at": "2026-12-17T14:52:34.520731"
 }
