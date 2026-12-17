@@ -305,7 +305,7 @@ describe("volleyboxWorkbench utility", () => {
       }),
     ];
 
-    const result = buildVolleyboxWorkbenchData(matches, undefined, undefined, "2026-10-25");
+    const result = buildVolleyboxWorkbenchData(matches, undefined, undefined, "2026-10-01");
     expect(result.discrepancies.map((m) => m.id)).toEqual([
       "ank-yildiz",
       "ist-genc-new",
@@ -376,6 +376,60 @@ describe("volleyboxWorkbench utility", () => {
       "ist-genc-late",
       "ist-genc-late-day",
       "ist-yildiz",
+    ]);
+  });
+
+  it("excludes past-dated unscored matches from discrepancies until a score arrives", () => {
+    const matches: Match[] = [
+      makeMatch({
+        id: "past-unscored-disc",
+        city: "Kırıkkale",
+        date: "2026-12-12",
+        time: "16:00",
+        status: "upcoming",
+        home_score: null,
+        away_score: null,
+        volleybox: {
+          synced: true,
+          has_score: false,
+          discrepancy: { has_diff: true, time_diff: true, vb_time: "14:00" },
+        },
+      }),
+      makeMatch({
+        id: "future-unscored-disc",
+        city: "Kırıkkale",
+        date: "2026-12-20",
+        time: "16:00",
+        status: "upcoming",
+        home_score: null,
+        away_score: null,
+        volleybox: {
+          synced: true,
+          has_score: false,
+          discrepancy: { has_diff: true, time_diff: true, vb_time: "14:00" },
+        },
+      }),
+      makeMatch({
+        id: "past-scored-disc",
+        city: "Kırıkkale",
+        date: "2026-12-12",
+        time: "16:00",
+        status: "finished",
+        home_score: 3,
+        away_score: 0,
+        score: "3 - 0",
+        volleybox: {
+          synced: true,
+          has_score: true,
+          discrepancy: { has_diff: true, time_diff: true, vb_time: "14:00" },
+        },
+      }),
+    ];
+
+    const result = buildVolleyboxWorkbenchData(matches, undefined, undefined, "2026-12-17");
+    expect(result.discrepancies.map((m) => m.id)).toEqual([
+      "future-unscored-disc",
+      "past-scored-disc",
     ]);
   });
 

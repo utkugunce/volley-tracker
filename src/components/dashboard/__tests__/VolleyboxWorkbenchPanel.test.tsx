@@ -38,7 +38,7 @@ describe("VolleyboxWorkbenchPanel", () => {
       {
         id: "m-disc-1",
         city: "İstanbul",
-        date: "2026-10-25",
+        date: "2099-10-25",
         time: "17:45",
         hall: "Hasan Doğan Spor Salonu",
         category: "Genç Kızlar Süper Lig",
@@ -69,7 +69,7 @@ describe("VolleyboxWorkbenchPanel", () => {
 
     render(<VolleyboxWorkbenchPanel matches={matches} city="İstanbul" />);
 
-    const dateBtn = screen.getByRole("button", { name: /Tarih \(2026-10-25\)/i });
+    const dateBtn = screen.getByRole("button", { name: /Tarih \(2099-10-25\)/i });
     const timeBtn = screen.getByRole("button", { name: /Saat \(17:45\)/i });
     const hallBtn = screen.getByRole("button", { name: /Salonu Kopyala/i });
 
@@ -78,7 +78,7 @@ describe("VolleyboxWorkbenchPanel", () => {
     expect(hallBtn).toBeInTheDocument();
 
     fireEvent.click(dateBtn);
-    expect(writeText).toHaveBeenCalledWith("2026-10-25");
+    expect(writeText).toHaveBeenCalledWith("2099-10-25");
 
     fireEvent.click(timeBtn);
     expect(writeText).toHaveBeenCalledWith("17:45");

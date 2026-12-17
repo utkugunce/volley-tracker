@@ -520,7 +520,12 @@ export function buildVolleyboxWorkbenchData(
     }
 
     // Queue 2: Bulletin discrepancy between TVF and Volleybox (schedule changed)
-    if (m.volleybox?.synced && m.volleybox?.discrepancy?.has_diff) {
+    // Past-dated unscored matches cannot have schedule fields edited on Volleybox until a score is entered.
+    if (
+      m.volleybox?.synced &&
+      m.volleybox?.discrepancy?.has_diff &&
+      !(isPastUnscoredMatch(m, todayStr) && !m.volleybox?.has_score)
+    ) {
       const disc = m.volleybox.discrepancy;
       const resolvedHall = getResolvedVolleyboxHallName(m.hall, effectiveCity, matches, m.volleybox?.vb_hall);
       const effectiveHallDiff = Boolean(
