@@ -1469,6 +1469,12 @@ def scrape_single_city(city_info):
             split_hatay_quarter_and_final(city_matches, city_standings)
         elif subdomain == "diyarbakir":
             split_diyarbakir_u16_playoffs(city_matches, city_standings)
+        elif subdomain == "sirnak":
+            # Şırnak il temsilciliği Ocak 2027 maçlarını sehven 2026 yılıyla girmiş
+            for m in city_matches:
+                d_str = m.get("date") or ""
+                if d_str.startswith("2026-01-"):
+                    m["date"] = "2027-" + d_str[5:]
         apply_volleybox_halls(city_matches, halls_set, name)
         city_payload = {
             "updated_at": datetime.now().astimezone().isoformat(),
