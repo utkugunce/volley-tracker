@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:37:37.072925+03:00",
+  "updated_at": "2026-12-18T14:29:36.611964+03:00",
   "city": "Manisa",
   "slug": "manisa",
   "title": "TVF Manisa Genç & Yıldız Kızlar Süper Lig",
@@ -24,7 +24,7 @@
       "Akhisar S.S.",
       "Atatürk S.S.",
       "M.F.Zeyrek S.Kompleksi",
-      "Mcbü Muradiye Kampüs Ss",
+      "Manisa Celal Bayar Üniversitesi Spor Salonu",
       "Muradiye S.S.",
       "Ramiz Turan Ss",
       "Salihli Atatürk S.S.",
@@ -2542,18 +2542,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444884",
+        "url": "https://women.volleybox.net/tr/salihli-degerli-zamanlar-spor-kulubu-u18-manisa-buyuksehir-belediyespor-kulubu-u18-c444884",
+        "host_name": "Salihli Değerli Zamanlar Spor Kulübü U18",
+        "guest_name": "Manisa Büyükşehir Belediyespor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-22",
+        "vb_time": "18:30",
+        "vb_hall": "Manisa Celal Bayar Üniversitesi Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-22",
+          "vb_time": "18:30",
+          "vb_hall": "Manisa Celal Bayar Üniversitesi Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2576,37 +2583,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444883",
+        "url": "https://women.volleybox.net/tr/turgutlu-belediyespor-u18-akhisargucu-spor-kulubu-u18-c444883",
+        "host_name": "Turgutlu Belediyespor U18",
+        "guest_name": "Akhisargücü Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-22",
+        "vb_time": "20:30",
+        "vb_hall": "Manisa Celal Bayar Üniversitesi Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-22",
+          "vb_time": "20:30",
+          "vb_hall": "Manisa Celal Bayar Üniversitesi Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-18T09:37:37.091129+00:00",
-  "last_success_at": "2026-12-18T09:37:37.091129+00:00",
-  "content_changed_at": "2026-12-18T09:37:37.091129+00:00",
-  "volleybox_synced_matches": 51,
-  "volleybox_sync_updated_at": "2026-12-18T12:52:53.585224",
-  "halls": [
-    "Akhisar S.S.",
-    "Atatürk S.S.",
-    "M.F.Zeyrek S.Kompleksi",
-    "Manisa Celal Bayar Üniversitesi Spor Salonu",
-    "Muradiye S.S.",
-    "Ramiz Turan Ss",
-    "Salihli Atatürk S.S.",
-    "Sarıgöl Ss",
-    "Vali Muzaffer Ecemiş S.S.",
-    "Çok Amaçlı S.S."
-  ]
+  "last_attempt_at": "2026-12-18T11:29:36.615718+00:00",
+  "last_success_at": "2026-12-18T11:29:36.615718+00:00",
+  "content_changed_at": "2026-12-18T11:29:36.615718+00:00",
+  "volleybox_synced_matches": 53,
+  "volleybox_sync_updated_at": "2026-12-18T14:38:45.236504"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:37:21.096930+03:00",
+  "updated_at": "2026-12-18T14:29:35.357516+03:00",
   "city": "Gaziantep",
   "slug": "gaziantep",
   "title": "TVF Gaziantep Genç & Yıldız Kızlar Süper Lig",
@@ -1110,18 +1110,18 @@
         "guest_name": "Merinos SK U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-02",
-        "vb_time": "12:30",
-        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
+        "vb_date": "2026-12-26",
+        "vb_time": "09:30",
+        "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
-          "hall_diff": true,
-          "vb_date": "2027-01-02",
-          "vb_time": "12:30",
-          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-26 / VB: 2027-01-02) | Saat Değişti (TVF: 09:30 / VB: 12:30) | Salon Değişti (TVF: Yurt Ss / VB: Gaziantep Dumlupınar Spor Salonu)"
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "09:30",
+          "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1192,18 +1192,18 @@
         "guest_name": "Av. Mahmut Düşün MTAL U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-26",
+        "vb_date": "2027-01-02",
         "vb_time": "09:30",
-        "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
+        "vb_hall": "Karataş Şahinbey Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
-          "vb_date": "2026-12-26",
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
           "vb_time": "09:30",
-          "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-02 / VB: 2026-12-26) | Salon Değişti (TVF: Şahinbey / VB: Gaziantep Üniversitesi Yurt Spor Salonu)"
+          "vb_hall": "Karataş Şahinbey Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1234,17 +1234,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-03",
-        "vb_time": "14:00",
-        "vb_hall": "Karataş Şahinbey Spor Salonu",
+        "vb_time": "11:00",
+        "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
-          "hall_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
           "vb_date": "2027-01-03",
-          "vb_time": "14:00",
-          "vb_hall": "Karataş Şahinbey Spor Salonu",
-          "details": "Saat Değişti (TVF: 11:00 / VB: 14:00) | Salon Değişti (TVF: Yurt Ss / VB: Karataş Şahinbey Spor Salonu)"
+          "vb_time": "11:00",
+          "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1276,16 +1276,16 @@
         "has_score": false,
         "vb_date": "2027-01-17",
         "vb_time": "09:30",
-        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
+        "vb_hall": "Karataş Şahinbey Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
+          "hall_diff": false,
           "vb_date": "2027-01-17",
           "vb_time": "09:30",
-          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
-          "details": "Salon Değişti (TVF: Şahinbey / VB: Gaziantep Dumlupınar Spor Salonu)"
+          "vb_hall": "Karataş Şahinbey Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2486,24 +2486,24 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-27",
-        "vb_time": "11:00",
-        "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
+        "vb_time": "09:30",
+        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
-          "hall_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
           "vb_date": "2026-12-27",
-          "vb_time": "11:00",
-          "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
-          "details": "Saat Değişti (TVF: 09:30 / VB: 11:00) | Salon Değişti (TVF: Dumlupınar Spor Salonu / VB: Gaziantep Üniversitesi Yurt Spor Salonu)"
+          "vb_time": "09:30",
+          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-18T09:37:21.115649+00:00",
-  "last_success_at": "2026-12-18T09:37:21.115649+00:00",
-  "content_changed_at": "2026-12-18T09:37:21.115649+00:00",
+  "last_attempt_at": "2026-12-18T11:29:35.431772+00:00",
+  "last_success_at": "2026-12-18T11:29:35.431772+00:00",
+  "content_changed_at": "2026-12-18T11:29:35.431772+00:00",
   "volleybox_synced_matches": 51,
-  "volleybox_sync_updated_at": "2026-12-18T12:51:58.201244"
+  "volleybox_sync_updated_at": "2026-12-18T14:35:31.061482"
 }

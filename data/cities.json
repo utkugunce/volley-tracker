@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T12:38:01.822725+03:00",
+  "updated_at": "2026-12-18T14:29:44.437684+03:00",
   "total_cities": 81,
   "active_cities": 52,
-  "total_matches": 3267,
+  "total_matches": 3288,
   "cities": [
     {
       "ilid": "1",
@@ -339,8 +339,8 @@
       "name": "İstanbul",
       "slug": "istanbul",
       "url": "https://istanbul.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (259 Maç Mevcut)",
-      "matches_count": 259,
+      "status": "Aktif (280 Maç Mevcut)",
+      "matches_count": 280,
       "standings_count": 15,
       "data_file": "data/cities/istanbul.json"
     },

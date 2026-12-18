@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:37:22.407792+03:00",
+  "updated_at": "2026-12-18T14:29:36.937256+03:00",
   "city": "Diyarbakır",
   "slug": "diyarbakir",
   "title": "TVF Diyarbakır Genç & Yıldız Kızlar Süper Lig",
@@ -2233,25 +2233,25 @@
         "guest_name": "Amed Sportif Faaliyetler Spor Kulubü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-18",
-        "vb_time": "20:00",
+        "vb_date": "2026-12-19",
+        "vb_time": "15:00",
         "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-18",
-          "vb_time": "20:00",
+          "vb_date": "2026-12-19",
+          "vb_time": "15:00",
           "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-19 / VB: 2026-12-18) | Saat Değişti (TVF: 15:00 / VB: 20:00)"
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-18T09:37:22.420326+00:00",
-  "last_success_at": "2026-12-18T09:37:22.420326+00:00",
-  "content_changed_at": "2026-12-18T09:37:22.420326+00:00",
+  "last_attempt_at": "2026-12-18T11:29:36.956998+00:00",
+  "last_success_at": "2026-12-18T11:29:36.956998+00:00",
+  "content_changed_at": "2026-12-18T11:29:36.956998+00:00",
   "volleybox_synced_matches": 43,
-  "volleybox_sync_updated_at": "2026-12-18T12:51:52.446583"
+  "volleybox_sync_updated_at": "2026-12-18T14:34:46.457782"
 }

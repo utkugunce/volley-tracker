@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:37:55.982730+03:00",
+  "updated_at": "2026-12-18T14:29:40.923131+03:00",
   "city": "Van",
   "slug": "van",
   "title": "TVF Van Genç & Yıldız Kızlar Süper Lig",
@@ -627,18 +627,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "444885",
+        "url": "https://women.volleybox.net/tr/altn-parmak-spor-kulubu-b-u18-van-genclik-ve-spor-l-mudurlugu-spor-kulubu-u18-c444885",
+        "host_name": "Altın Parmak Spor Kulübü - B U18",
+        "guest_name": "Van Gençlik ve Spor İl Müdürlüğü Spor Kulübü U18",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-12-12",
+        "vb_time": "13:30",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-12",
+          "vb_time": "13:30",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": null
         }
       }
     },
@@ -788,18 +795,18 @@
         "guest_name": "Altın Parmak Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-20",
-        "vb_time": "11:30",
+        "vb_date": "2026-12-19",
+        "vb_time": "12:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-20",
-          "vb_time": "11:30",
+          "vb_date": "2026-12-19",
+          "vb_time": "12:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-19 / VB: 2026-12-20) | Saat Değişti (TVF: 12:00 / VB: 11:30)"
+          "details": null
         }
       }
     },
@@ -2198,9 +2205,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-18T09:37:56.047999+00:00",
-  "last_success_at": "2026-12-18T09:37:56.047999+00:00",
-  "content_changed_at": "2026-12-18T09:37:56.047999+00:00",
-  "volleybox_synced_matches": 45,
-  "volleybox_sync_updated_at": "2026-12-18T12:53:08.598847"
+  "last_attempt_at": "2026-12-18T11:29:40.951331+00:00",
+  "last_success_at": "2026-12-18T11:29:40.951331+00:00",
+  "content_changed_at": "2026-12-18T11:29:40.951331+00:00",
+  "volleybox_synced_matches": 46,
+  "volleybox_sync_updated_at": "2026-12-18T14:39:56.060692"
 }

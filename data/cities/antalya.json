@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:37:06.115614+03:00",
+  "updated_at": "2026-12-18T14:29:24.923872+03:00",
   "city": "Antalya",
   "slug": "antalya",
   "title": "TVF Antalya Genç & Yıldız Kızlar Süper Lig",
@@ -5751,18 +5751,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444871",
+        "url": "https://women.volleybox.net/tr/antalya-ac-koleji-spor-kulubu-u16-gazipasa-genclerbirligi-spor-kulubu-u16-c444871",
+        "host_name": "Antalya Açı Koleji Spor Kulübü U16",
+        "guest_name": "Gazipaşa Gençlerbirliği Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-26",
+        "vb_time": "12:30",
+        "vb_hall": "Döşemealtı Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "12:30",
+          "vb_hall": "Döşemealtı Spor Salonu",
+          "details": null
         }
       }
     },
@@ -5785,25 +5792,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444872",
+        "url": "https://women.volleybox.net/tr/alanya-mask-spor-kulubu-u16-antalya-1907-spor-kulubu-u16-c444872",
+        "host_name": "Alanya MASK Spor Kulübü U16",
+        "guest_name": "Antalya 1907 Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-26",
+        "vb_time": "12:30",
+        "vb_hall": "Kepez Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "12:30",
+          "vb_hall": "Kepez Çok Amaçlı Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-18T09:37:06.131895+00:00",
-  "last_success_at": "2026-12-18T09:37:06.131895+00:00",
-  "content_changed_at": "2026-12-18T09:37:06.131895+00:00",
-  "volleybox_synced_matches": 113,
-  "volleybox_sync_updated_at": "2026-12-18T12:51:36.326032"
+  "last_attempt_at": "2026-12-18T11:29:24.928734+00:00",
+  "last_success_at": "2026-12-18T11:29:24.928734+00:00",
+  "content_changed_at": "2026-12-18T11:29:24.928734+00:00",
+  "volleybox_synced_matches": 115,
+  "volleybox_sync_updated_at": "2026-12-18T14:31:43.795324"
 }

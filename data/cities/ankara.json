@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:37:09.995456+03:00",
+  "updated_at": "2026-12-18T14:29:30.313568+03:00",
   "city": "Ankara",
   "slug": "ankara",
   "title": "TVF Ankara Genç & Yıldız Kızlar Süper Lig",
@@ -7707,18 +7707,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "444870",
+        "url": "https://women.volleybox.net/tr/kayra-cansn-bat-kartallar-sk-u18-mke-ankaragucu-u18-c444870",
+        "host_name": "Kayra Cansın Batı Kartalları SK U18",
+        "guest_name": "MKE Ankaragücü ALS U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-04",
+        "vb_time": "18:00",
+        "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-04",
+          "vb_time": "18:00",
+          "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
+          "details": null
         }
       }
     },
@@ -7748,18 +7755,18 @@
         "guest_name": "Nesibe Aydın Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-02",
-        "vb_time": "18:00",
-        "vb_hall": "Mamak Spor Salonu",
+        "vb_date": "2027-01-04",
+        "vb_time": "19:30",
+        "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
-          "hall_diff": true,
-          "vb_date": "2027-01-02",
-          "vb_time": "18:00",
-          "vb_hall": "Mamak Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-04 / VB: 2027-01-02) | Saat Değişti (TVF: 19:30 / VB: 18:00) | Salon Değişti (TVF: Refika Aksoy İlkokulu / VB: Mamak Spor Salonu)"
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-04",
+          "vb_time": "19:30",
+          "vb_hall": "Refika Aksoy İlkokulu Spor Salonu",
+          "details": null
         }
       }
     },
@@ -13304,9 +13311,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-18T09:37:10.022609+00:00",
-  "last_success_at": "2026-12-18T09:37:10.022609+00:00",
-  "content_changed_at": "2026-12-18T09:37:10.022609+00:00",
-  "volleybox_synced_matches": 255,
-  "volleybox_sync_updated_at": "2026-12-18T12:51:32.503130"
+  "last_attempt_at": "2026-12-18T11:29:30.328748+00:00",
+  "last_success_at": "2026-12-18T11:29:30.328748+00:00",
+  "content_changed_at": "2026-12-18T11:29:30.328748+00:00",
+  "volleybox_synced_matches": 256,
+  "volleybox_sync_updated_at": "2026-12-18T14:31:20.120370"
 }
