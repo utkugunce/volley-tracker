@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T14:29:44.437684+03:00",
+  "updated_at": "2026-12-18T14:42:49.074481+03:00",
   "total_cities": 81,
   "active_cities": 52,
-  "total_matches": 3288,
+  "total_matches": 3292,
   "cities": [
     {
       "ilid": "1",
@@ -279,8 +279,8 @@
       "name": "Giresun",
       "slug": "giresun",
       "url": "https://giresun.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (41 Maç Mevcut)",
-      "matches_count": 41,
+      "status": "Aktif (45 Maç Mevcut)",
+      "matches_count": 45,
       "standings_count": 2,
       "data_file": "data/cities/giresun.json"
     },
