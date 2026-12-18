@@ -2528,7 +2528,7 @@
       "city": "Manisa",
       "date": "2026-12-22",
       "time": "18:30",
-      "hall": "Mcbü Muradiye Kampüs Ss",
+      "hall": "Manisa Celal Bayar Üniversitesi Spor Salonu",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -2562,7 +2562,7 @@
       "city": "Manisa",
       "date": "2026-12-22",
       "time": "20:30",
-      "hall": "Mcbü Muradiye Kampüs Ss",
+      "hall": "Manisa Celal Bayar Üniversitesi Spor Salonu",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -2596,5 +2596,17 @@
   "last_success_at": "2026-12-18T09:37:37.091129+00:00",
   "content_changed_at": "2026-12-18T09:37:37.091129+00:00",
   "volleybox_synced_matches": 51,
-  "volleybox_sync_updated_at": "2026-12-18T12:52:53.585224"
+  "volleybox_sync_updated_at": "2026-12-18T12:52:53.585224",
+  "halls": [
+    "Akhisar S.S.",
+    "Atatürk S.S.",
+    "M.F.Zeyrek S.Kompleksi",
+    "Manisa Celal Bayar Üniversitesi Spor Salonu",
+    "Muradiye S.S.",
+    "Ramiz Turan Ss",
+    "Salihli Atatürk S.S.",
+    "Sarıgöl Ss",
+    "Vali Muzaffer Ecemiş S.S.",
+    "Çok Amaçlı S.S."
+  ]
 }
