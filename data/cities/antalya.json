@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T14:38:41.757882+03:00",
+  "updated_at": "2026-12-18T12:37:06.115614+03:00",
   "city": "Antalya",
   "slug": "antalya",
   "title": "TVF Antalya Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 113,
+  "total_matches": 115,
   "source": "https://antalya.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -5731,11 +5731,79 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "antalya-20261226-114",
+      "city": "Antalya",
+      "date": "2026-12-26",
+      "time": "12:30",
+      "hall": "Döşemealtı S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Çeyrek Final",
+      "match_no": "3",
+      "home_team": "Antalya Açı Koleji Spor Kulübü U16",
+      "away_team": "Gazipaşa Gençlerbirliği Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "antalya-20261226-115",
+      "city": "Antalya",
+      "date": "2026-12-26",
+      "time": "12:30",
+      "hall": "Kepez Ç.A.S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Çeyrek Final",
+      "match_no": "4",
+      "home_team": "Alanya MASK Spor Kulübü",
+      "away_team": "Antalya 1907 Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-17T11:38:41.774391+00:00",
-  "last_success_at": "2026-12-17T11:38:41.774391+00:00",
-  "content_changed_at": "2026-12-17T11:38:41.774391+00:00",
+  "last_attempt_at": "2026-12-18T09:37:06.131895+00:00",
+  "last_success_at": "2026-12-18T09:37:06.131895+00:00",
+  "content_changed_at": "2026-12-18T09:37:06.131895+00:00",
   "volleybox_synced_matches": 113,
-  "volleybox_sync_updated_at": "2026-12-17T14:52:29.488219"
+  "volleybox_sync_updated_at": "2026-12-18T12:51:36.326032"
 }

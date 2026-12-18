@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T14:39:12.062805+03:00",
+  "updated_at": "2026-12-18T12:37:34.127776+03:00",
   "city": "İzmir",
   "slug": "izmir",
   "title": "TVF İzmir Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 270,
+  "total_matches": 273,
   "source": "https://izmir.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -265,27 +265,38 @@
       {
         "rank": 1,
         "team": "Karşıyaka SK U18",
-        "played": 5,
-        "won": 4,
+        "played": 6,
+        "won": 5,
         "lost": 1,
-        "points": 12,
-        "sets_won": 14,
-        "sets_lost": 5,
+        "points": 15,
+        "sets_won": 17,
+        "sets_lost": 6,
         "form": []
       },
       {
         "rank": 2,
         "team": "Altınordu Voleybol U18",
-        "played": 5,
-        "won": 4,
+        "played": 6,
+        "won": 5,
         "lost": 1,
-        "points": 11,
-        "sets_won": 14,
+        "points": 14,
+        "sets_won": 17,
         "sets_lost": 9,
         "form": []
       },
       {
         "rank": 3,
+        "team": "Parla Voleybol Kulübü U18",
+        "played": 6,
+        "won": 4,
+        "lost": 2,
+        "points": 10,
+        "sets_won": 12,
+        "sets_lost": 12,
+        "form": []
+      },
+      {
+        "rank": 4,
         "team": "Göztepe SK - B U18",
         "played": 6,
         "won": 3,
@@ -296,47 +307,36 @@
         "form": []
       },
       {
-        "rank": 4,
+        "rank": 5,
         "team": "İzmir DSİ Spor U18",
-        "played": 5,
+        "played": 6,
         "won": 3,
-        "lost": 2,
+        "lost": 3,
         "points": 8,
         "sets_won": 10,
-        "sets_lost": 9,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "Parla Voleybol Kulübü U18",
-        "played": 5,
-        "won": 3,
-        "lost": 2,
-        "points": 8,
-        "sets_won": 9,
-        "sets_lost": 10,
+        "sets_lost": 12,
         "form": []
       },
       {
         "rank": 6,
         "team": "İzmir Altınay Spor Kulübü U18",
-        "played": 5,
+        "played": 6,
         "won": 1,
-        "lost": 4,
+        "lost": 5,
         "points": 4,
-        "sets_won": 7,
-        "sets_lost": 13,
+        "sets_won": 8,
+        "sets_lost": 16,
         "form": []
       },
       {
         "rank": 7,
         "team": "Volkan Güç Spor Kulübü - B U18",
-        "played": 5,
+        "played": 6,
         "won": 0,
-        "lost": 5,
-        "points": 1,
-        "sets_won": 5,
-        "sets_lost": 15,
+        "lost": 6,
+        "points": 2,
+        "sets_won": 7,
+        "sets_lost": 18,
         "form": []
       }
     ],
@@ -416,6 +416,74 @@
         "points": 0,
         "sets_won": 5,
         "sets_lost": 16,
+        "form": []
+      }
+    ],
+    "Genç Kızlar Süper Lig - Final Grubu": [
+      {
+        "rank": 1,
+        "team": "Altınordu Voleybol U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Gelişim Koleji SK U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Göztepe SK U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Karşıyaka SK U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 5,
+        "team": "Parla Voleybol Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 6,
+        "team": "Rota Koleji SK U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
         "form": []
       }
     ],
@@ -614,11 +682,11 @@
       {
         "rank": 2,
         "team": "Güzelyalı Spor Kulübü U18",
-        "played": 5,
-        "won": 4,
+        "played": 6,
+        "won": 5,
         "lost": 1,
-        "points": 13,
-        "sets_won": 14,
+        "points": 16,
+        "sets_won": 17,
         "sets_lost": 5,
         "form": []
       },
@@ -669,12 +737,12 @@
       {
         "rank": 7,
         "team": "Anka Spor Kulübü U18",
-        "played": 5,
+        "played": 6,
         "won": 1,
-        "lost": 4,
+        "lost": 5,
         "points": 2,
         "sets_won": 3,
-        "sets_lost": 14,
+        "sets_lost": 17,
         "form": []
       },
       {
@@ -3941,11 +4009,16 @@
       "match_no": "19",
       "home_team": "Karşıyaka SK U18",
       "away_team": "İzmir Altınay Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-12",
+        "25-17",
+        "22-25",
+        "25-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423773",
@@ -3982,11 +4055,15 @@
       "match_no": "20",
       "home_team": "İzmir DSİ Spor U18",
       "away_team": "Altınordu Voleybol U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "20-25",
+        "23-25",
+        "22-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423772",
@@ -4023,11 +4100,17 @@
       "match_no": "21",
       "home_team": "Parla Voleybol Kulübü U18",
       "away_team": "Volkan Güç Spor Kulübü - B U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "26-24",
+        "17-25",
+        "25-17",
+        "17-25",
+        "15-11"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "423771",
@@ -5005,7 +5088,109 @@
       }
     },
     {
-      "id": "izmir-20260922-083",
+      "id": "izmir-20261223-083",
+      "city": "İzmir",
+      "date": "2026-12-23",
+      "time": "18:30",
+      "hall": "Gaziemir Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "1",
+      "home_team": "Göztepe SK U18",
+      "away_team": "Parla Voleybol Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "izmir-20261223-084",
+      "city": "İzmir",
+      "date": "2026-12-23",
+      "time": "18:30",
+      "hall": "Vali Hüseyin Öğütcen S",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "2",
+      "home_team": "Altınordu Voleybol U18",
+      "away_team": "Rota Koleji SK U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "izmir-20261224-085",
+      "city": "İzmir",
+      "date": "2026-12-24",
+      "time": "18:30",
+      "hall": "Vali Hüseyin Öğütcen S",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "3",
+      "home_team": "Karşıyaka SK U18",
+      "away_team": "Gelişim Koleji SK U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "izmir-20260922-086",
       "city": "İzmir",
       "date": "2026-09-22",
       "time": "20:00",
@@ -5051,7 +5236,7 @@
       }
     },
     {
-      "id": "izmir-20260925-084",
+      "id": "izmir-20260925-087",
       "city": "İzmir",
       "date": "2026-09-25",
       "time": "20:00",
@@ -5098,7 +5283,7 @@
       }
     },
     {
-      "id": "izmir-20260927-085",
+      "id": "izmir-20260927-088",
       "city": "İzmir",
       "date": "2026-09-27",
       "time": "11:30",
@@ -5144,7 +5329,7 @@
       }
     },
     {
-      "id": "izmir-20260927-086",
+      "id": "izmir-20260927-089",
       "city": "İzmir",
       "date": "2026-09-27",
       "time": "15:30",
@@ -5190,7 +5375,7 @@
       }
     },
     {
-      "id": "izmir-20261016-087",
+      "id": "izmir-20261016-090",
       "city": "İzmir",
       "date": "2026-10-16",
       "time": "18:30",
@@ -5235,7 +5420,7 @@
       }
     },
     {
-      "id": "izmir-20261017-088",
+      "id": "izmir-20261017-091",
       "city": "İzmir",
       "date": "2026-10-17",
       "time": "12:00",
@@ -5280,7 +5465,7 @@
       }
     },
     {
-      "id": "izmir-20261018-089",
+      "id": "izmir-20261018-092",
       "city": "İzmir",
       "date": "2026-10-18",
       "time": "11:00",
@@ -5325,7 +5510,7 @@
       }
     },
     {
-      "id": "izmir-20261018-090",
+      "id": "izmir-20261018-093",
       "city": "İzmir",
       "date": "2026-10-18",
       "time": "16:30",
@@ -5372,7 +5557,7 @@
       }
     },
     {
-      "id": "izmir-20261028-091",
+      "id": "izmir-20261028-094",
       "city": "İzmir",
       "date": "2026-10-28",
       "time": "18:30",
@@ -5417,7 +5602,7 @@
       }
     },
     {
-      "id": "izmir-20261028-092",
+      "id": "izmir-20261028-095",
       "city": "İzmir",
       "date": "2026-10-28",
       "time": "20:00",
@@ -5462,7 +5647,7 @@
       }
     },
     {
-      "id": "izmir-20261030-093",
+      "id": "izmir-20261030-096",
       "city": "İzmir",
       "date": "2026-10-30",
       "time": "20:00",
@@ -5507,7 +5692,7 @@
       }
     },
     {
-      "id": "izmir-20261101-094",
+      "id": "izmir-20261101-097",
       "city": "İzmir",
       "date": "2026-11-01",
       "time": "11:30",
@@ -5552,7 +5737,7 @@
       }
     },
     {
-      "id": "izmir-20261111-095",
+      "id": "izmir-20261111-098",
       "city": "İzmir",
       "date": "2026-11-11",
       "time": "20:00",
@@ -5597,7 +5782,7 @@
       }
     },
     {
-      "id": "izmir-20261113-096",
+      "id": "izmir-20261113-099",
       "city": "İzmir",
       "date": "2026-11-13",
       "time": "18:30",
@@ -5643,7 +5828,7 @@
       }
     },
     {
-      "id": "izmir-20261114-097",
+      "id": "izmir-20261114-100",
       "city": "İzmir",
       "date": "2026-11-14",
       "time": "13:30",
@@ -5688,7 +5873,7 @@
       }
     },
     {
-      "id": "izmir-20261115-098",
+      "id": "izmir-20261115-101",
       "city": "İzmir",
       "date": "2026-11-15",
       "time": "13:30",
@@ -5735,7 +5920,7 @@
       }
     },
     {
-      "id": "izmir-20261126-099",
+      "id": "izmir-20261126-102",
       "city": "İzmir",
       "date": "2026-11-26",
       "time": "20:00",
@@ -5780,7 +5965,7 @@
       }
     },
     {
-      "id": "izmir-20261126-100",
+      "id": "izmir-20261126-103",
       "city": "İzmir",
       "date": "2026-11-26",
       "time": "20:00",
@@ -5825,7 +6010,7 @@
       }
     },
     {
-      "id": "izmir-20261127-101",
+      "id": "izmir-20261127-104",
       "city": "İzmir",
       "date": "2026-11-27",
       "time": "20:00",
@@ -5871,7 +6056,7 @@
       }
     },
     {
-      "id": "izmir-20261128-102",
+      "id": "izmir-20261128-105",
       "city": "İzmir",
       "date": "2026-11-28",
       "time": "16:30",
@@ -5917,7 +6102,7 @@
       }
     },
     {
-      "id": "izmir-20261207-103",
+      "id": "izmir-20261207-106",
       "city": "İzmir",
       "date": "2026-12-07",
       "time": "20:00",
@@ -5962,7 +6147,7 @@
       }
     },
     {
-      "id": "izmir-20261210-104",
+      "id": "izmir-20261210-107",
       "city": "İzmir",
       "date": "2026-12-10",
       "time": "20:00",
@@ -6007,7 +6192,7 @@
       }
     },
     {
-      "id": "izmir-20261211-105",
+      "id": "izmir-20261211-108",
       "city": "İzmir",
       "date": "2026-12-11",
       "time": "20:00",
@@ -6054,7 +6239,7 @@
       }
     },
     {
-      "id": "izmir-20261220-106",
+      "id": "izmir-20261220-109",
       "city": "İzmir",
       "date": "2026-12-20",
       "time": "11:30",
@@ -6095,7 +6280,7 @@
       }
     },
     {
-      "id": "izmir-20260926-107",
+      "id": "izmir-20260926-110",
       "city": "İzmir",
       "date": "2026-09-26",
       "time": "10:00",
@@ -6142,7 +6327,7 @@
       }
     },
     {
-      "id": "izmir-20260926-108",
+      "id": "izmir-20260926-111",
       "city": "İzmir",
       "date": "2026-09-26",
       "time": "13:00",
@@ -6187,7 +6372,7 @@
       }
     },
     {
-      "id": "izmir-20260926-109",
+      "id": "izmir-20260926-112",
       "city": "İzmir",
       "date": "2026-09-26",
       "time": "16:00",
@@ -6233,7 +6418,7 @@
       }
     },
     {
-      "id": "izmir-20260926-110",
+      "id": "izmir-20260926-113",
       "city": "İzmir",
       "date": "2026-09-26",
       "time": "17:30",
@@ -6278,7 +6463,7 @@
       }
     },
     {
-      "id": "izmir-20261017-111",
+      "id": "izmir-20261017-114",
       "city": "İzmir",
       "date": "2026-10-17",
       "time": "10:30",
@@ -6324,7 +6509,7 @@
       }
     },
     {
-      "id": "izmir-20261017-112",
+      "id": "izmir-20261017-115",
       "city": "İzmir",
       "date": "2026-10-17",
       "time": "17:30",
@@ -6369,7 +6554,7 @@
       }
     },
     {
-      "id": "izmir-20261018-113",
+      "id": "izmir-20261018-116",
       "city": "İzmir",
       "date": "2026-10-18",
       "time": "10:00",
@@ -6416,7 +6601,7 @@
       }
     },
     {
-      "id": "izmir-20261018-114",
+      "id": "izmir-20261018-117",
       "city": "İzmir",
       "date": "2026-10-18",
       "time": "14:00",
@@ -6461,7 +6646,7 @@
       }
     },
     {
-      "id": "izmir-20261026-115",
+      "id": "izmir-20261026-118",
       "city": "İzmir",
       "date": "2026-10-26",
       "time": "18:30",
@@ -6507,7 +6692,7 @@
       }
     },
     {
-      "id": "izmir-20261026-116",
+      "id": "izmir-20261026-119",
       "city": "İzmir",
       "date": "2026-10-26",
       "time": "20:00",
@@ -6553,7 +6738,7 @@
       }
     },
     {
-      "id": "izmir-20261028-117",
+      "id": "izmir-20261028-120",
       "city": "İzmir",
       "date": "2026-10-28",
       "time": "20:00",
@@ -6599,7 +6784,7 @@
       }
     },
     {
-      "id": "izmir-20261030-118",
+      "id": "izmir-20261030-121",
       "city": "İzmir",
       "date": "2026-10-30",
       "time": "18:30",
@@ -6644,7 +6829,7 @@
       }
     },
     {
-      "id": "izmir-20261110-119",
+      "id": "izmir-20261110-122",
       "city": "İzmir",
       "date": "2026-11-10",
       "time": "20:00",
@@ -6689,7 +6874,7 @@
       }
     },
     {
-      "id": "izmir-20261114-120",
+      "id": "izmir-20261114-123",
       "city": "İzmir",
       "date": "2026-11-14",
       "time": "15:30",
@@ -6735,7 +6920,7 @@
       }
     },
     {
-      "id": "izmir-20261115-121",
+      "id": "izmir-20261115-124",
       "city": "İzmir",
       "date": "2026-11-15",
       "time": "12:30",
@@ -6780,7 +6965,7 @@
       }
     },
     {
-      "id": "izmir-20261118-122",
+      "id": "izmir-20261118-125",
       "city": "İzmir",
       "date": "2026-11-18",
       "time": "18:00",
@@ -6825,7 +7010,7 @@
       }
     },
     {
-      "id": "izmir-20261127-123",
+      "id": "izmir-20261127-126",
       "city": "İzmir",
       "date": "2026-11-27",
       "time": "18:30",
@@ -6870,7 +7055,7 @@
       }
     },
     {
-      "id": "izmir-20261127-124",
+      "id": "izmir-20261127-127",
       "city": "İzmir",
       "date": "2026-11-27",
       "time": "18:30",
@@ -6915,7 +7100,7 @@
       }
     },
     {
-      "id": "izmir-20261127-125",
+      "id": "izmir-20261127-128",
       "city": "İzmir",
       "date": "2026-11-27",
       "time": "20:00",
@@ -6960,7 +7145,7 @@
       }
     },
     {
-      "id": "izmir-20261130-126",
+      "id": "izmir-20261130-129",
       "city": "İzmir",
       "date": "2026-11-30",
       "time": "20:00",
@@ -7005,7 +7190,7 @@
       }
     },
     {
-      "id": "izmir-20261210-127",
+      "id": "izmir-20261210-130",
       "city": "İzmir",
       "date": "2026-12-10",
       "time": "20:00",
@@ -7051,7 +7236,7 @@
       }
     },
     {
-      "id": "izmir-20261210-128",
+      "id": "izmir-20261210-131",
       "city": "İzmir",
       "date": "2026-12-10",
       "time": "20:00",
@@ -7096,7 +7281,7 @@
       }
     },
     {
-      "id": "izmir-20261211-129",
+      "id": "izmir-20261211-132",
       "city": "İzmir",
       "date": "2026-12-11",
       "time": "18:30",
@@ -7143,7 +7328,7 @@
       }
     },
     {
-      "id": "izmir-20261213-130",
+      "id": "izmir-20261213-133",
       "city": "İzmir",
       "date": "2026-12-13",
       "time": "10:00",
@@ -7188,7 +7373,7 @@
       }
     },
     {
-      "id": "izmir-20260922-131",
+      "id": "izmir-20260922-134",
       "city": "İzmir",
       "date": "2026-09-22",
       "time": "20:00",
@@ -7235,7 +7420,7 @@
       }
     },
     {
-      "id": "izmir-20260927-132",
+      "id": "izmir-20260927-135",
       "city": "İzmir",
       "date": "2026-09-27",
       "time": "12:30",
@@ -7281,7 +7466,7 @@
       }
     },
     {
-      "id": "izmir-20260927-133",
+      "id": "izmir-20260927-136",
       "city": "İzmir",
       "date": "2026-09-27",
       "time": "14:00",
@@ -7326,7 +7511,7 @@
       }
     },
     {
-      "id": "izmir-20260928-134",
+      "id": "izmir-20260928-137",
       "city": "İzmir",
       "date": "2026-09-28",
       "time": "20:00",
@@ -7371,7 +7556,7 @@
       }
     },
     {
-      "id": "izmir-20261005-135",
+      "id": "izmir-20261005-138",
       "city": "İzmir",
       "date": "2026-10-05",
       "time": "18:30",
@@ -7418,7 +7603,7 @@
       }
     },
     {
-      "id": "izmir-20261006-136",
+      "id": "izmir-20261006-139",
       "city": "İzmir",
       "date": "2026-10-06",
       "time": "18:30",
@@ -7464,7 +7649,7 @@
       }
     },
     {
-      "id": "izmir-20261006-137",
+      "id": "izmir-20261006-140",
       "city": "İzmir",
       "date": "2026-10-06",
       "time": "20:00",
@@ -7509,7 +7694,7 @@
       }
     },
     {
-      "id": "izmir-20261011-138",
+      "id": "izmir-20261011-141",
       "city": "İzmir",
       "date": "2026-10-11",
       "time": "10:00",
@@ -7556,7 +7741,7 @@
       }
     },
     {
-      "id": "izmir-20261026-139",
+      "id": "izmir-20261026-142",
       "city": "İzmir",
       "date": "2026-10-26",
       "time": "20:00",
@@ -7601,7 +7786,7 @@
       }
     },
     {
-      "id": "izmir-20261027-140",
+      "id": "izmir-20261027-143",
       "city": "İzmir",
       "date": "2026-10-27",
       "time": "20:00",
@@ -7647,7 +7832,7 @@
       }
     },
     {
-      "id": "izmir-20261101-141",
+      "id": "izmir-20261101-144",
       "city": "İzmir",
       "date": "2026-11-01",
       "time": "10:00",
@@ -7692,7 +7877,7 @@
       }
     },
     {
-      "id": "izmir-20261101-142",
+      "id": "izmir-20261101-145",
       "city": "İzmir",
       "date": "2026-11-01",
       "time": "14:00",
@@ -7737,7 +7922,7 @@
       }
     },
     {
-      "id": "izmir-20261113-143",
+      "id": "izmir-20261113-146",
       "city": "İzmir",
       "date": "2026-11-13",
       "time": "20:00",
@@ -7783,7 +7968,7 @@
       }
     },
     {
-      "id": "izmir-20261114-144",
+      "id": "izmir-20261114-147",
       "city": "İzmir",
       "date": "2026-11-14",
       "time": "10:30",
@@ -7829,7 +8014,7 @@
       }
     },
     {
-      "id": "izmir-20261115-145",
+      "id": "izmir-20261115-148",
       "city": "İzmir",
       "date": "2026-11-15",
       "time": "13:30",
@@ -7874,7 +8059,7 @@
       }
     },
     {
-      "id": "izmir-20261117-146",
+      "id": "izmir-20261117-149",
       "city": "İzmir",
       "date": "2026-11-17",
       "time": "19:30",
@@ -7920,7 +8105,7 @@
       }
     },
     {
-      "id": "izmir-20261123-147",
+      "id": "izmir-20261123-150",
       "city": "İzmir",
       "date": "2026-11-23",
       "time": "20:00",
@@ -7965,7 +8150,7 @@
       }
     },
     {
-      "id": "izmir-20261127-148",
+      "id": "izmir-20261127-151",
       "city": "İzmir",
       "date": "2026-11-27",
       "time": "20:00",
@@ -8010,7 +8195,7 @@
       }
     },
     {
-      "id": "izmir-20261129-149",
+      "id": "izmir-20261129-152",
       "city": "İzmir",
       "date": "2026-11-29",
       "time": "12:00",
@@ -8055,7 +8240,7 @@
       }
     },
     {
-      "id": "izmir-20261129-150",
+      "id": "izmir-20261129-153",
       "city": "İzmir",
       "date": "2026-11-29",
       "time": "15:30",
@@ -8100,7 +8285,7 @@
       }
     },
     {
-      "id": "izmir-20261211-151",
+      "id": "izmir-20261211-154",
       "city": "İzmir",
       "date": "2026-12-11",
       "time": "20:00",
@@ -8145,7 +8330,7 @@
       }
     },
     {
-      "id": "izmir-20261212-152",
+      "id": "izmir-20261212-155",
       "city": "İzmir",
       "date": "2026-12-12",
       "time": "10:00",
@@ -8190,7 +8375,7 @@
       }
     },
     {
-      "id": "izmir-20261212-153",
+      "id": "izmir-20261212-156",
       "city": "İzmir",
       "date": "2026-12-12",
       "time": "11:30",
@@ -8235,7 +8420,7 @@
       }
     },
     {
-      "id": "izmir-20261217-154",
+      "id": "izmir-20261217-157",
       "city": "İzmir",
       "date": "2026-12-17",
       "time": "20:00",
@@ -8247,11 +8432,15 @@
       "match_no": "24",
       "home_team": "Anka Spor Kulübü U18",
       "away_team": "Güzelyalı Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "14-25",
+        "9-25",
+        "20-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "425672",
@@ -8276,7 +8465,7 @@
       }
     },
     {
-      "id": "izmir-20260919-155",
+      "id": "izmir-20260919-158",
       "city": "İzmir",
       "date": "2026-09-19",
       "time": "17:00",
@@ -8321,7 +8510,7 @@
       }
     },
     {
-      "id": "izmir-20260920-156",
+      "id": "izmir-20260920-159",
       "city": "İzmir",
       "date": "2026-09-20",
       "time": "12:00",
@@ -8367,7 +8556,7 @@
       }
     },
     {
-      "id": "izmir-20260923-157",
+      "id": "izmir-20260923-160",
       "city": "İzmir",
       "date": "2026-09-23",
       "time": "20:00",
@@ -8413,7 +8602,7 @@
       }
     },
     {
-      "id": "izmir-20260925-158",
+      "id": "izmir-20260925-161",
       "city": "İzmir",
       "date": "2026-09-25",
       "time": "20:00",
@@ -8458,7 +8647,7 @@
       }
     },
     {
-      "id": "izmir-20260928-159",
+      "id": "izmir-20260928-162",
       "city": "İzmir",
       "date": "2026-09-28",
       "time": "18:30",
@@ -8503,7 +8692,7 @@
       }
     },
     {
-      "id": "izmir-20261002-160",
+      "id": "izmir-20261002-163",
       "city": "İzmir",
       "date": "2026-10-02",
       "time": "20:00",
@@ -8548,7 +8737,7 @@
       }
     },
     {
-      "id": "izmir-20261005-161",
+      "id": "izmir-20261005-164",
       "city": "İzmir",
       "date": "2026-10-05",
       "time": "20:00",
@@ -8593,7 +8782,7 @@
       }
     },
     {
-      "id": "izmir-20261009-162",
+      "id": "izmir-20261009-165",
       "city": "İzmir",
       "date": "2026-10-09",
       "time": "20:00",
@@ -8638,7 +8827,7 @@
       }
     },
     {
-      "id": "izmir-20261015-163",
+      "id": "izmir-20261015-166",
       "city": "İzmir",
       "date": "2026-10-15",
       "time": "18:30",
@@ -8684,7 +8873,7 @@
       }
     },
     {
-      "id": "izmir-20261016-164",
+      "id": "izmir-20261016-167",
       "city": "İzmir",
       "date": "2026-10-16",
       "time": "20:00",
@@ -8731,7 +8920,7 @@
       }
     },
     {
-      "id": "izmir-20260915-165",
+      "id": "izmir-20260915-168",
       "city": "İzmir",
       "date": "2026-09-15",
       "time": "20:00",
@@ -8777,7 +8966,7 @@
       }
     },
     {
-      "id": "izmir-20260917-166",
+      "id": "izmir-20260917-169",
       "city": "İzmir",
       "date": "2026-09-17",
       "time": "20:00",
@@ -8824,7 +9013,7 @@
       }
     },
     {
-      "id": "izmir-20260920-167",
+      "id": "izmir-20260920-170",
       "city": "İzmir",
       "date": "2026-09-20",
       "time": "16:00",
@@ -8869,7 +9058,7 @@
       }
     },
     {
-      "id": "izmir-20260924-168",
+      "id": "izmir-20260924-171",
       "city": "İzmir",
       "date": "2026-09-24",
       "time": "18:30",
@@ -8914,7 +9103,7 @@
       }
     },
     {
-      "id": "izmir-20260924-169",
+      "id": "izmir-20260924-172",
       "city": "İzmir",
       "date": "2026-09-24",
       "time": "20:00",
@@ -8959,7 +9148,7 @@
       }
     },
     {
-      "id": "izmir-20260926-170",
+      "id": "izmir-20260926-173",
       "city": "İzmir",
       "date": "2026-09-26",
       "time": "16:00",
@@ -9004,7 +9193,7 @@
       }
     },
     {
-      "id": "izmir-20261001-171",
+      "id": "izmir-20261001-174",
       "city": "İzmir",
       "date": "2026-10-01",
       "time": "20:00",
@@ -9049,7 +9238,7 @@
       }
     },
     {
-      "id": "izmir-20261003-172",
+      "id": "izmir-20261003-175",
       "city": "İzmir",
       "date": "2026-10-03",
       "time": "10:00",
@@ -9095,7 +9284,7 @@
       }
     },
     {
-      "id": "izmir-20261004-173",
+      "id": "izmir-20261004-176",
       "city": "İzmir",
       "date": "2026-10-04",
       "time": "16:00",
@@ -9141,7 +9330,7 @@
       }
     },
     {
-      "id": "izmir-20261009-174",
+      "id": "izmir-20261009-177",
       "city": "İzmir",
       "date": "2026-10-09",
       "time": "18:30",
@@ -9186,7 +9375,7 @@
       }
     },
     {
-      "id": "izmir-20261010-175",
+      "id": "izmir-20261010-178",
       "city": "İzmir",
       "date": "2026-10-10",
       "time": "11:30",
@@ -9231,7 +9420,7 @@
       }
     },
     {
-      "id": "izmir-20261010-176",
+      "id": "izmir-20261010-179",
       "city": "İzmir",
       "date": "2026-10-10",
       "time": "16:00",
@@ -9276,7 +9465,7 @@
       }
     },
     {
-      "id": "izmir-20261013-177",
+      "id": "izmir-20261013-180",
       "city": "İzmir",
       "date": "2026-10-13",
       "time": "20:00",
@@ -9323,7 +9512,7 @@
       }
     },
     {
-      "id": "izmir-20261014-178",
+      "id": "izmir-20261014-181",
       "city": "İzmir",
       "date": "2026-10-14",
       "time": "18:30",
@@ -9369,7 +9558,7 @@
       }
     },
     {
-      "id": "izmir-20261014-179",
+      "id": "izmir-20261014-182",
       "city": "İzmir",
       "date": "2026-10-14",
       "time": "20:00",
@@ -9414,7 +9603,7 @@
       }
     },
     {
-      "id": "izmir-20260916-180",
+      "id": "izmir-20260916-183",
       "city": "İzmir",
       "date": "2026-09-16",
       "time": "18:30",
@@ -9459,7 +9648,7 @@
       }
     },
     {
-      "id": "izmir-20260919-181",
+      "id": "izmir-20260919-184",
       "city": "İzmir",
       "date": "2026-09-19",
       "time": "12:00",
@@ -9504,7 +9693,7 @@
       }
     },
     {
-      "id": "izmir-20260921-182",
+      "id": "izmir-20260921-185",
       "city": "İzmir",
       "date": "2026-09-21",
       "time": "20:00",
@@ -9550,7 +9739,7 @@
       }
     },
     {
-      "id": "izmir-20260924-183",
+      "id": "izmir-20260924-186",
       "city": "İzmir",
       "date": "2026-09-24",
       "time": "20:00",
@@ -9596,7 +9785,7 @@
       }
     },
     {
-      "id": "izmir-20260924-184",
+      "id": "izmir-20260924-187",
       "city": "İzmir",
       "date": "2026-09-24",
       "time": "20:00",
@@ -9643,7 +9832,7 @@
       }
     },
     {
-      "id": "izmir-20260925-185",
+      "id": "izmir-20260925-188",
       "city": "İzmir",
       "date": "2026-09-25",
       "time": "18:30",
@@ -9688,7 +9877,7 @@
       }
     },
     {
-      "id": "izmir-20260928-186",
+      "id": "izmir-20260928-189",
       "city": "İzmir",
       "date": "2026-09-28",
       "time": "20:00",
@@ -9733,7 +9922,7 @@
       }
     },
     {
-      "id": "izmir-20260928-187",
+      "id": "izmir-20260928-190",
       "city": "İzmir",
       "date": "2026-09-28",
       "time": "20:00",
@@ -9779,7 +9968,7 @@
       }
     },
     {
-      "id": "izmir-20261001-188",
+      "id": "izmir-20261001-191",
       "city": "İzmir",
       "date": "2026-10-01",
       "time": "18:30",
@@ -9824,7 +10013,7 @@
       }
     },
     {
-      "id": "izmir-20261006-189",
+      "id": "izmir-20261006-192",
       "city": "İzmir",
       "date": "2026-10-06",
       "time": "18:30",
@@ -9870,7 +10059,7 @@
       }
     },
     {
-      "id": "izmir-20261007-190",
+      "id": "izmir-20261007-193",
       "city": "İzmir",
       "date": "2026-10-07",
       "time": "20:00",
@@ -9915,7 +10104,7 @@
       }
     },
     {
-      "id": "izmir-20261008-191",
+      "id": "izmir-20261008-194",
       "city": "İzmir",
       "date": "2026-10-08",
       "time": "20:00",
@@ -9960,7 +10149,7 @@
       }
     },
     {
-      "id": "izmir-20261015-192",
+      "id": "izmir-20261015-195",
       "city": "İzmir",
       "date": "2026-10-15",
       "time": "18:30",
@@ -10007,7 +10196,7 @@
       }
     },
     {
-      "id": "izmir-20261015-193",
+      "id": "izmir-20261015-196",
       "city": "İzmir",
       "date": "2026-10-15",
       "time": "18:30",
@@ -10052,7 +10241,7 @@
       }
     },
     {
-      "id": "izmir-20261015-194",
+      "id": "izmir-20261015-197",
       "city": "İzmir",
       "date": "2026-10-15",
       "time": "20:00",
@@ -10097,7 +10286,7 @@
       }
     },
     {
-      "id": "izmir-20260915-195",
+      "id": "izmir-20260915-198",
       "city": "İzmir",
       "date": "2026-09-15",
       "time": "18:30",
@@ -10143,7 +10332,7 @@
       }
     },
     {
-      "id": "izmir-20260916-196",
+      "id": "izmir-20260916-199",
       "city": "İzmir",
       "date": "2026-09-16",
       "time": "18:30",
@@ -10188,7 +10377,7 @@
       }
     },
     {
-      "id": "izmir-20260921-197",
+      "id": "izmir-20260921-200",
       "city": "İzmir",
       "date": "2026-09-21",
       "time": "18:30",
@@ -10235,7 +10424,7 @@
       }
     },
     {
-      "id": "izmir-20260924-198",
+      "id": "izmir-20260924-201",
       "city": "İzmir",
       "date": "2026-09-24",
       "time": "18:30",
@@ -10281,7 +10470,7 @@
       }
     },
     {
-      "id": "izmir-20260925-199",
+      "id": "izmir-20260925-202",
       "city": "İzmir",
       "date": "2026-09-25",
       "time": "20:00",
@@ -10326,7 +10515,7 @@
       }
     },
     {
-      "id": "izmir-20260929-200",
+      "id": "izmir-20260929-203",
       "city": "İzmir",
       "date": "2026-09-29",
       "time": "18:30",
@@ -10371,7 +10560,7 @@
       }
     },
     {
-      "id": "izmir-20261001-201",
+      "id": "izmir-20261001-204",
       "city": "İzmir",
       "date": "2026-10-01",
       "time": "18:30",
@@ -10417,7 +10606,7 @@
       }
     },
     {
-      "id": "izmir-20261002-202",
+      "id": "izmir-20261002-205",
       "city": "İzmir",
       "date": "2026-10-02",
       "time": "18:30",
@@ -10462,7 +10651,7 @@
       }
     },
     {
-      "id": "izmir-20261004-203",
+      "id": "izmir-20261004-206",
       "city": "İzmir",
       "date": "2026-10-04",
       "time": "15:00",
@@ -10508,7 +10697,7 @@
       }
     },
     {
-      "id": "izmir-20261007-204",
+      "id": "izmir-20261007-207",
       "city": "İzmir",
       "date": "2026-10-07",
       "time": "18:30",
@@ -10555,7 +10744,7 @@
       }
     },
     {
-      "id": "izmir-20261007-205",
+      "id": "izmir-20261007-208",
       "city": "İzmir",
       "date": "2026-10-07",
       "time": "20:00",
@@ -10600,7 +10789,7 @@
       }
     },
     {
-      "id": "izmir-20261008-206",
+      "id": "izmir-20261008-209",
       "city": "İzmir",
       "date": "2026-10-08",
       "time": "18:30",
@@ -10647,7 +10836,7 @@
       }
     },
     {
-      "id": "izmir-20261014-207",
+      "id": "izmir-20261014-210",
       "city": "İzmir",
       "date": "2026-10-14",
       "time": "20:00",
@@ -10693,7 +10882,7 @@
       }
     },
     {
-      "id": "izmir-20261015-208",
+      "id": "izmir-20261015-211",
       "city": "İzmir",
       "date": "2026-10-15",
       "time": "20:00",
@@ -10739,7 +10928,7 @@
       }
     },
     {
-      "id": "izmir-20261016-209",
+      "id": "izmir-20261016-212",
       "city": "İzmir",
       "date": "2026-10-16",
       "time": "18:30",
@@ -10785,7 +10974,7 @@
       }
     },
     {
-      "id": "izmir-20260917-210",
+      "id": "izmir-20260917-213",
       "city": "İzmir",
       "date": "2026-09-17",
       "time": "20:00",
@@ -10830,7 +11019,7 @@
       }
     },
     {
-      "id": "izmir-20260918-211",
+      "id": "izmir-20260918-214",
       "city": "İzmir",
       "date": "2026-09-18",
       "time": "20:00",
@@ -10877,7 +11066,7 @@
       }
     },
     {
-      "id": "izmir-20260918-212",
+      "id": "izmir-20260918-215",
       "city": "İzmir",
       "date": "2026-09-18",
       "time": "20:00",
@@ -10922,7 +11111,7 @@
       }
     },
     {
-      "id": "izmir-20260921-213",
+      "id": "izmir-20260921-216",
       "city": "İzmir",
       "date": "2026-09-21",
       "time": "20:00",
@@ -10967,7 +11156,7 @@
       }
     },
     {
-      "id": "izmir-20260925-214",
+      "id": "izmir-20260925-217",
       "city": "İzmir",
       "date": "2026-09-25",
       "time": "18:30",
@@ -11014,7 +11203,7 @@
       }
     },
     {
-      "id": "izmir-20260925-215",
+      "id": "izmir-20260925-218",
       "city": "İzmir",
       "date": "2026-09-25",
       "time": "20:00",
@@ -11059,7 +11248,7 @@
       }
     },
     {
-      "id": "izmir-20261001-216",
+      "id": "izmir-20261001-219",
       "city": "İzmir",
       "date": "2026-10-01",
       "time": "20:00",
@@ -11104,7 +11293,7 @@
       }
     },
     {
-      "id": "izmir-20261004-217",
+      "id": "izmir-20261004-220",
       "city": "İzmir",
       "date": "2026-10-04",
       "time": "11:30",
@@ -11149,7 +11338,7 @@
       }
     },
     {
-      "id": "izmir-20261004-218",
+      "id": "izmir-20261004-221",
       "city": "İzmir",
       "date": "2026-10-04",
       "time": "17:00",
@@ -11196,7 +11385,7 @@
       }
     },
     {
-      "id": "izmir-20261007-219",
+      "id": "izmir-20261007-222",
       "city": "İzmir",
       "date": "2026-10-07",
       "time": "20:00",
@@ -11241,7 +11430,7 @@
       }
     },
     {
-      "id": "izmir-20261010-220",
+      "id": "izmir-20261010-223",
       "city": "İzmir",
       "date": "2026-10-10",
       "time": "13:30",
@@ -11287,7 +11476,7 @@
       }
     },
     {
-      "id": "izmir-20261011-221",
+      "id": "izmir-20261011-224",
       "city": "İzmir",
       "date": "2026-10-11",
       "time": "11:30",
@@ -11333,7 +11522,7 @@
       }
     },
     {
-      "id": "izmir-20261013-222",
+      "id": "izmir-20261013-225",
       "city": "İzmir",
       "date": "2026-10-13",
       "time": "18:30",
@@ -11378,7 +11567,7 @@
       }
     },
     {
-      "id": "izmir-20261014-223",
+      "id": "izmir-20261014-226",
       "city": "İzmir",
       "date": "2026-10-14",
       "time": "18:30",
@@ -11424,7 +11613,7 @@
       }
     },
     {
-      "id": "izmir-20261016-224",
+      "id": "izmir-20261016-227",
       "city": "İzmir",
       "date": "2026-10-16",
       "time": "20:00",
@@ -11469,7 +11658,7 @@
       }
     },
     {
-      "id": "izmir-20261027-225",
+      "id": "izmir-20261027-228",
       "city": "İzmir",
       "date": "2026-10-27",
       "time": "18:30",
@@ -11514,7 +11703,7 @@
       }
     },
     {
-      "id": "izmir-20261029-226",
+      "id": "izmir-20261029-229",
       "city": "İzmir",
       "date": "2026-10-29",
       "time": "18:30",
@@ -11559,7 +11748,7 @@
       }
     },
     {
-      "id": "izmir-20261029-227",
+      "id": "izmir-20261029-230",
       "city": "İzmir",
       "date": "2026-10-29",
       "time": "20:00",
@@ -11604,7 +11793,7 @@
       }
     },
     {
-      "id": "izmir-20261105-228",
+      "id": "izmir-20261105-231",
       "city": "İzmir",
       "date": "2026-11-05",
       "time": "20:00",
@@ -11650,7 +11839,7 @@
       }
     },
     {
-      "id": "izmir-20261107-229",
+      "id": "izmir-20261107-232",
       "city": "İzmir",
       "date": "2026-11-07",
       "time": "13:30",
@@ -11695,7 +11884,7 @@
       }
     },
     {
-      "id": "izmir-20261112-230",
+      "id": "izmir-20261112-233",
       "city": "İzmir",
       "date": "2026-11-12",
       "time": "18:30",
@@ -11742,7 +11931,7 @@
       }
     },
     {
-      "id": "izmir-20261114-231",
+      "id": "izmir-20261114-234",
       "city": "İzmir",
       "date": "2026-11-14",
       "time": "17:30",
@@ -11787,7 +11976,7 @@
       }
     },
     {
-      "id": "izmir-20261118-232",
+      "id": "izmir-20261118-235",
       "city": "İzmir",
       "date": "2026-11-18",
       "time": "18:00",
@@ -11832,7 +12021,7 @@
       }
     },
     {
-      "id": "izmir-20261119-233",
+      "id": "izmir-20261119-236",
       "city": "İzmir",
       "date": "2026-11-19",
       "time": "18:00",
@@ -11877,7 +12066,7 @@
       }
     },
     {
-      "id": "izmir-20261121-234",
+      "id": "izmir-20261121-237",
       "city": "İzmir",
       "date": "2026-11-21",
       "time": "16:30",
@@ -11924,7 +12113,7 @@
       }
     },
     {
-      "id": "izmir-20261126-235",
+      "id": "izmir-20261126-238",
       "city": "İzmir",
       "date": "2026-11-26",
       "time": "20:00",
@@ -11969,7 +12158,7 @@
       }
     },
     {
-      "id": "izmir-20261130-236",
+      "id": "izmir-20261130-239",
       "city": "İzmir",
       "date": "2026-11-30",
       "time": "18:30",
@@ -12015,7 +12204,7 @@
       }
     },
     {
-      "id": "izmir-20261130-237",
+      "id": "izmir-20261130-240",
       "city": "İzmir",
       "date": "2026-11-30",
       "time": "20:00",
@@ -12060,7 +12249,7 @@
       }
     },
     {
-      "id": "izmir-20261202-238",
+      "id": "izmir-20261202-241",
       "city": "İzmir",
       "date": "2026-12-02",
       "time": "18:30",
@@ -12105,7 +12294,7 @@
       }
     },
     {
-      "id": "izmir-20261203-239",
+      "id": "izmir-20261203-242",
       "city": "İzmir",
       "date": "2026-12-03",
       "time": "20:00",
@@ -12150,7 +12339,7 @@
       }
     },
     {
-      "id": "izmir-20261026-240",
+      "id": "izmir-20261026-243",
       "city": "İzmir",
       "date": "2026-10-26",
       "time": "20:00",
@@ -12196,7 +12385,7 @@
       }
     },
     {
-      "id": "izmir-20261027-241",
+      "id": "izmir-20261027-244",
       "city": "İzmir",
       "date": "2026-10-27",
       "time": "20:00",
@@ -12242,7 +12431,7 @@
       }
     },
     {
-      "id": "izmir-20261030-242",
+      "id": "izmir-20261030-245",
       "city": "İzmir",
       "date": "2026-10-30",
       "time": "20:00",
@@ -12289,7 +12478,7 @@
       }
     },
     {
-      "id": "izmir-20261102-243",
+      "id": "izmir-20261102-246",
       "city": "İzmir",
       "date": "2026-11-02",
       "time": "20:00",
@@ -12336,7 +12525,7 @@
       }
     },
     {
-      "id": "izmir-20261105-244",
+      "id": "izmir-20261105-247",
       "city": "İzmir",
       "date": "2026-11-05",
       "time": "20:00",
@@ -12381,7 +12570,7 @@
       }
     },
     {
-      "id": "izmir-20261109-245",
+      "id": "izmir-20261109-248",
       "city": "İzmir",
       "date": "2026-11-09",
       "time": "18:30",
@@ -12428,7 +12617,7 @@
       }
     },
     {
-      "id": "izmir-20261112-246",
+      "id": "izmir-20261112-249",
       "city": "İzmir",
       "date": "2026-11-12",
       "time": "18:30",
@@ -12473,7 +12662,7 @@
       }
     },
     {
-      "id": "izmir-20261114-247",
+      "id": "izmir-20261114-250",
       "city": "İzmir",
       "date": "2026-11-14",
       "time": "13:30",
@@ -12519,7 +12708,7 @@
       }
     },
     {
-      "id": "izmir-20261116-248",
+      "id": "izmir-20261116-251",
       "city": "İzmir",
       "date": "2026-11-16",
       "time": "19:30",
@@ -12565,7 +12754,7 @@
       }
     },
     {
-      "id": "izmir-20261117-249",
+      "id": "izmir-20261117-252",
       "city": "İzmir",
       "date": "2026-11-17",
       "time": "18:00",
@@ -12611,7 +12800,7 @@
       }
     },
     {
-      "id": "izmir-20261124-250",
+      "id": "izmir-20261124-253",
       "city": "İzmir",
       "date": "2026-11-24",
       "time": "20:00",
@@ -12656,7 +12845,7 @@
       }
     },
     {
-      "id": "izmir-20261125-251",
+      "id": "izmir-20261125-254",
       "city": "İzmir",
       "date": "2026-11-25",
       "time": "18:30",
@@ -12701,7 +12890,7 @@
       }
     },
     {
-      "id": "izmir-20261203-252",
+      "id": "izmir-20261203-255",
       "city": "İzmir",
       "date": "2026-12-03",
       "time": "18:30",
@@ -12746,7 +12935,7 @@
       }
     },
     {
-      "id": "izmir-20261203-253",
+      "id": "izmir-20261203-256",
       "city": "İzmir",
       "date": "2026-12-03",
       "time": "20:00",
@@ -12792,7 +12981,7 @@
       }
     },
     {
-      "id": "izmir-20261206-254",
+      "id": "izmir-20261206-257",
       "city": "İzmir",
       "date": "2026-12-06",
       "time": "16:00",
@@ -12838,7 +13027,7 @@
       }
     },
     {
-      "id": "izmir-20261027-255",
+      "id": "izmir-20261027-258",
       "city": "İzmir",
       "date": "2026-10-27",
       "time": "18:30",
@@ -12883,7 +13072,7 @@
       }
     },
     {
-      "id": "izmir-20261029-256",
+      "id": "izmir-20261029-259",
       "city": "İzmir",
       "date": "2026-10-29",
       "time": "20:00",
@@ -12930,7 +13119,7 @@
       }
     },
     {
-      "id": "izmir-20261104-257",
+      "id": "izmir-20261104-260",
       "city": "İzmir",
       "date": "2026-11-04",
       "time": "20:30",
@@ -12976,7 +13165,7 @@
       }
     },
     {
-      "id": "izmir-20261112-258",
+      "id": "izmir-20261112-261",
       "city": "İzmir",
       "date": "2026-11-12",
       "time": "20:00",
@@ -13022,7 +13211,7 @@
       }
     },
     {
-      "id": "izmir-20261115-259",
+      "id": "izmir-20261115-262",
       "city": "İzmir",
       "date": "2026-11-15",
       "time": "10:30",
@@ -13068,7 +13257,7 @@
       }
     },
     {
-      "id": "izmir-20261118-260",
+      "id": "izmir-20261118-263",
       "city": "İzmir",
       "date": "2026-11-18",
       "time": "20:00",
@@ -13114,7 +13303,7 @@
       }
     },
     {
-      "id": "izmir-20261119-261",
+      "id": "izmir-20261119-264",
       "city": "İzmir",
       "date": "2026-11-19",
       "time": "20:00",
@@ -13159,7 +13348,7 @@
       }
     },
     {
-      "id": "izmir-20261122-262",
+      "id": "izmir-20261122-265",
       "city": "İzmir",
       "date": "2026-11-22",
       "time": "16:30",
@@ -13205,7 +13394,7 @@
       }
     },
     {
-      "id": "izmir-20261203-263",
+      "id": "izmir-20261203-266",
       "city": "İzmir",
       "date": "2026-12-03",
       "time": "18:30",
@@ -13250,7 +13439,7 @@
       }
     },
     {
-      "id": "izmir-20261203-264",
+      "id": "izmir-20261203-267",
       "city": "İzmir",
       "date": "2026-12-03",
       "time": "20:00",
@@ -13297,57 +13486,16 @@
       }
     },
     {
-      "id": "izmir-20261221-265",
+      "id": "izmir-20261221-268",
       "city": "İzmir",
       "date": "2026-12-21",
-      "time": "--:--",
+      "time": "18:30",
       "hall": "Balçova Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "Final Grubu",
       "match_no": "1",
-      "home_team": "Göztepe SK - A U16",
-      "away_team": "Göztepe SK - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "426961",
-        "url": "https://women.volleybox.net/tr/goztepe-sk-u16-goztepe-sk-b-u16-c426961",
-        "host_name": "Göztepe SK U16",
-        "guest_name": "Göztepe SK - B U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-21",
-        "vb_time": null,
-        "vb_hall": "Balçova Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-21",
-          "vb_time": null,
-          "vb_hall": "Balçova Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "izmir-20261221-266",
-      "city": "İzmir",
-      "date": "2026-12-21",
-      "time": "--:--",
-      "hall": "Balçova Spor Salonu",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
-      "gender": "Kız",
-      "group": "Final Grubu",
-      "match_no": "2",
       "home_team": "Rota Koleji SK U16",
       "away_team": "Alfa Gaziemir Voleybol Spor Kulübü U16",
       "score": "- : -",
@@ -13379,7 +13527,48 @@
       }
     },
     {
-      "id": "izmir-20261222-267",
+      "id": "izmir-20261221-269",
+      "city": "İzmir",
+      "date": "2026-12-21",
+      "time": "20:00",
+      "hall": "Balçova Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "2",
+      "home_team": "Göztepe SK - A U16",
+      "away_team": "Göztepe SK - B U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "426961",
+        "url": "https://women.volleybox.net/tr/goztepe-sk-u16-goztepe-sk-b-u16-c426961",
+        "host_name": "Göztepe SK U16",
+        "guest_name": "Göztepe SK - B U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-21",
+        "vb_time": null,
+        "vb_hall": "Balçova Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-21",
+          "vb_time": null,
+          "vb_hall": "Balçova Spor Salonu",
+          "details": null
+        }
+      }
+    },
+    {
+      "id": "izmir-20261222-270",
       "city": "İzmir",
       "date": "2026-12-22",
       "time": "--:--",
@@ -13420,7 +13609,7 @@
       }
     },
     {
-      "id": "izmir-20261228-268",
+      "id": "izmir-20261228-271",
       "city": "İzmir",
       "date": "2026-12-28",
       "time": "--:--",
@@ -13454,7 +13643,7 @@
       }
     },
     {
-      "id": "izmir-20261228-269",
+      "id": "izmir-20261228-272",
       "city": "İzmir",
       "date": "2026-12-28",
       "time": "--:--",
@@ -13488,7 +13677,7 @@
       }
     },
     {
-      "id": "izmir-20261228-270",
+      "id": "izmir-20261228-273",
       "city": "İzmir",
       "date": "2026-12-28",
       "time": "--:--",
@@ -13529,9 +13718,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-17T11:39:12.092740+00:00",
-  "last_success_at": "2026-12-17T11:39:12.092740+00:00",
-  "content_changed_at": "2026-12-17T11:39:12.092740+00:00",
+  "last_attempt_at": "2026-12-18T09:37:34.186781+00:00",
+  "last_success_at": "2026-12-18T09:37:34.186781+00:00",
+  "content_changed_at": "2026-12-18T09:37:34.186781+00:00",
   "volleybox_synced_matches": 268,
-  "volleybox_sync_updated_at": "2026-12-17T14:53:19.727198"
+  "volleybox_sync_updated_at": "2026-12-18T12:52:27.634352"
 }

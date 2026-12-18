@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:38:53.230443+03:00",
+  "updated_at": "2026-12-18T12:37:16.155310+03:00",
   "city": "Bursa",
   "slug": "bursa",
   "title": "TVF Bursa Genç & Yıldız Kızlar Süper Lig",
@@ -1048,51 +1048,51 @@
     "Yıldız Kızlar Süper Lig - Klasman C Grubu": [
       {
         "rank": 1,
-        "team": "Aktif Nesil Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
+        "team": "Öncü Yıldız Spor Kulübü U16",
+        "played": 1,
+        "won": 1,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
+        "points": 2,
+        "sets_won": 2,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
-        "team": "Mesut Kökel Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
+        "team": "Nilüfer Beşevler Spor Kulübü U16",
+        "played": 1,
+        "won": 1,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
+        "points": 2,
+        "sets_won": 2,
+        "sets_lost": 1,
         "form": []
       },
       {
         "rank": 3,
-        "team": "Nilüfer Beşevler Spor Kulübü U16",
-        "played": 0,
+        "team": "Aktif Nesil Spor Kulübü U16",
+        "played": 1,
         "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
+        "lost": 1,
+        "points": 1,
+        "sets_won": 1,
+        "sets_lost": 2,
         "form": []
       },
       {
         "rank": 4,
         "team": "Oksijen Spor Kulübü U16",
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "lost": 0,
-        "points": 0,
+        "lost": 1,
+        "points": 1,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 2,
         "form": []
       },
       {
         "rank": 5,
-        "team": "Öncü Yıldız Spor Kulübü U16",
+        "team": "Mesut Kökel Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -6969,11 +6969,14 @@
       "match_no": "1",
       "home_team": "Oksijen Spor Kulübü U16",
       "away_team": "Öncü Yıldız Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 2",
+      "home_score": 0,
+      "away_score": 2,
+      "set_scores": [
+        "24-26",
+        "16-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428182",
@@ -7010,11 +7013,15 @@
       "match_no": "2",
       "home_team": "Nilüfer Beşevler Spor Kulübü U16",
       "away_team": "Aktif Nesil Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "2 - 1",
+      "home_score": 2,
+      "away_score": 1,
+      "set_scores": [
+        "20-25",
+        "25-20",
+        "15-10"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428181",
@@ -7039,9 +7046,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-17T11:38:53.248151+00:00",
-  "last_success_at": "2026-12-17T11:38:53.248151+00:00",
-  "content_changed_at": "2026-12-17T11:38:53.248151+00:00",
+  "last_attempt_at": "2026-12-18T09:37:16.176841+00:00",
+  "last_success_at": "2026-12-18T09:37:16.176841+00:00",
+  "content_changed_at": "2026-12-18T09:37:16.176841+00:00",
   "volleybox_synced_matches": 132,
-  "volleybox_sync_updated_at": "2026-12-17T14:52:39.745777"
+  "volleybox_sync_updated_at": "2026-12-18T12:51:47.201329"
 }

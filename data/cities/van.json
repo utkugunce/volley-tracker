@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:39:28.156264+03:00",
+  "updated_at": "2026-12-18T12:37:55.982730+03:00",
   "city": "Van",
   "slug": "van",
   "title": "TVF Van Genç & Yıldız Kızlar Süper Lig",
@@ -28,6 +28,17 @@
     "Genç Kızlar Gelişim Ligi - Tek Grup": [
       {
         "rank": 1,
+        "team": "Van Gençlik ve Spor İl Müdürlüğü Spor Kulübü U18",
+        "played": 3,
+        "won": 3,
+        "lost": 0,
+        "points": 9,
+        "sets_won": 9,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "Tuşba Gençlik Merkezi SK U18",
         "played": 2,
         "won": 2,
@@ -38,19 +49,8 @@
         "form": []
       },
       {
-        "rank": 2,
-        "team": "Van Büyükşehir Belediyespor U18",
-        "played": 2,
-        "won": 2,
-        "lost": 0,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 3,
-        "team": "Van Gençlik ve Spor İl Müdürlüğü Spor Kulübü U18",
+        "team": "Van Büyükşehir Belediyespor U18",
         "played": 2,
         "won": 2,
         "lost": 0,
@@ -83,22 +83,22 @@
       },
       {
         "rank": 6,
-        "team": "Altın Parmak Spor Kulübü - B U18",
-        "played": 2,
-        "won": 0,
-        "lost": 2,
-        "points": -3,
-        "sets_won": 0,
-        "sets_lost": 6,
-        "form": []
-      },
-      {
-        "rank": 7,
         "team": "Van Demir Spor Kulübü U18",
         "played": 3,
         "won": 0,
         "lost": 3,
-        "points": -6,
+        "points": -3,
+        "sets_won": 0,
+        "sets_lost": 9,
+        "form": []
+      },
+      {
+        "rank": 7,
+        "team": "Altın Parmak Spor Kulübü - B U18",
+        "played": 3,
+        "won": 0,
+        "lost": 3,
+        "points": -3,
         "sets_won": 0,
         "sets_lost": 9,
         "form": []
@@ -617,11 +617,15 @@
       "match_no": "9",
       "home_team": "Altın Parmak Spor Kulübü - B U18",
       "away_team": "Van Gençlik ve Spor İl Müdürlüğü Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "15-25",
+        "12-25",
+        "18-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": false,
         "match_id": null,
@@ -655,12 +659,11 @@
       "home_score": 0,
       "away_score": 3,
       "set_scores": [
-        "0-25",
-        "0-25",
-        "0-25"
+        "18-25",
+        "13-25",
+        "23-25"
       ],
       "status": "finished",
-      "forfeit": true,
       "volleybox": {
         "synced": true,
         "match_id": "437659",
@@ -763,13 +766,54 @@
       "id": "van-20261219-013",
       "city": "Van",
       "date": "2026-12-19",
-      "time": "13:30",
+      "time": "12:00",
       "hall": "İpekyolu Spor Salonu",
       "category": "Genç Kızlar Gelişim Ligi",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "Tek Grup",
       "match_no": "13",
+      "home_team": "Van Edremit Belediyesi Spor Kulübü U18",
+      "away_team": "Altın Parmak Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "429974",
+        "url": "https://women.volleybox.net/tr/van-edremit-belediyesi-spor-kulubu-u18-altn-parmak-spor-kulubu-u18-c429974",
+        "host_name": "Van Edremit Belediyesi Spor Kulübü U18",
+        "guest_name": "Altın Parmak Spor Kulübü U18",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-20",
+        "vb_time": "11:30",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2026-12-20",
+          "vb_time": "11:30",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2026-12-19 / VB: 2026-12-20) | Saat Değişti (TVF: 12:00 / VB: 11:30)"
+        }
+      }
+    },
+    {
+      "id": "van-20261219-014",
+      "city": "Van",
+      "date": "2026-12-19",
+      "time": "13:30",
+      "hall": "İpekyolu Spor Salonu",
+      "category": "Genç Kızlar Gelişim Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Tek Grup",
+      "match_no": "14",
       "home_team": "Altın Parmak Spor Kulübü - B U18",
       "away_team": "Van Demir Spor Kulübü U18",
       "score": "- : -",
@@ -801,7 +845,7 @@
       }
     },
     {
-      "id": "van-20261219-014",
+      "id": "van-20261219-015",
       "city": "Van",
       "date": "2026-12-19",
       "time": "15:00",
@@ -810,7 +854,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "Tek Grup",
-      "match_no": "14",
+      "match_no": "15",
       "home_team": "Van Büyükşehir Belediyespor U18",
       "away_team": "Van Edremit Belediyesi Spor Kulübü U18",
       "score": "- : -",
@@ -836,47 +880,6 @@
           "hall_diff": false,
           "vb_date": "2026-12-19",
           "vb_time": "15:00",
-          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "van-20261220-015",
-      "city": "Van",
-      "date": "2026-12-20",
-      "time": "11:30",
-      "hall": "İpekyolu Spor Salonu",
-      "category": "Genç Kızlar Gelişim Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "Tek Grup",
-      "match_no": "15",
-      "home_team": "Van Edremit Belediyesi Spor Kulübü U18",
-      "away_team": "Altın Parmak Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "429974",
-        "url": "https://women.volleybox.net/tr/van-edremit-belediyesi-spor-kulubu-u18-altn-parmak-spor-kulubu-u18-c429974",
-        "host_name": "Van Edremit Belediyesi Spor Kulübü U18",
-        "guest_name": "Altın Parmak Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-20",
-        "vb_time": "11:30",
-        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-20",
-          "vb_time": "11:30",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
           "details": null
         }
@@ -2195,9 +2198,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-17T11:39:28.172933+00:00",
-  "last_success_at": "2026-12-17T11:39:28.172933+00:00",
-  "content_changed_at": "2026-12-17T11:39:28.172933+00:00",
+  "last_attempt_at": "2026-12-18T09:37:56.047999+00:00",
+  "last_success_at": "2026-12-18T09:37:56.047999+00:00",
+  "content_changed_at": "2026-12-18T09:37:56.047999+00:00",
   "volleybox_synced_matches": 45,
-  "volleybox_sync_updated_at": "2026-12-17T14:53:59.199894"
+  "volleybox_sync_updated_at": "2026-12-18T12:53:08.598847"
 }

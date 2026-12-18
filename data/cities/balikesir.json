@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:38:46.512156+03:00",
+  "updated_at": "2026-12-18T12:37:08.206590+03:00",
   "city": "Balıkesir",
   "slug": "balikesir",
   "title": "TVF Balıkesir Genç & Yıldız Kızlar Süper Lig",
@@ -629,6 +629,17 @@
     "Yıldız Kızlar Süper Lig - Final Grubu": [
       {
         "rank": 1,
+        "team": "Balıkesir Büyükşehir Belediyespor Merkez U16",
+        "played": 2,
+        "won": 2,
+        "lost": 0,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 1,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "Balıkesir DSİ Spor U16",
         "played": 1,
         "won": 1,
@@ -636,17 +647,6 @@
         "points": 3,
         "sets_won": 3,
         "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 2,
-        "team": "Balıkesir Büyükşehir Belediyespor Merkez U16",
-        "played": 1,
-        "won": 1,
-        "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 1,
         "form": []
       },
       {
@@ -662,7 +662,7 @@
       },
       {
         "rank": 4,
-        "team": "Burhaniye Ören Pegasus Spor Kulübü U16",
+        "team": "Gönen Karşıyakaspor U16",
         "played": 1,
         "won": 0,
         "lost": 1,
@@ -673,6 +673,17 @@
       },
       {
         "rank": 5,
+        "team": "Burhaniye Ören Pegasus Spor Kulübü U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 6,
         "team": "Ayvalıkgücü Belediye SK U16",
         "played": 0,
         "won": 0,
@@ -683,19 +694,8 @@
         "form": []
       },
       {
-        "rank": 6,
-        "team": "Ayvalıkspor U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 7,
-        "team": "Gönen Karşıyakaspor U16",
+        "team": "Ayvalıkspor U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -4211,11 +4211,15 @@
       "match_no": "4",
       "home_team": "Gönen Karşıyakaspor U16",
       "away_team": "Balıkesir Büyükşehir Belediyespor Merkez U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "20-25",
+        "23-25",
+        "19-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429908",
@@ -4373,47 +4377,6 @@
       "gender": "Kız",
       "group": "Final Grubu",
       "match_no": "8",
-      "home_team": "Balıkesir Büyükşehir Belediyespor Merkez U16",
-      "away_team": "Ayvalıkspor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "444667",
-        "url": "https://women.volleybox.net/tr/balkesir-buyuksehir-belediyespor-u16-ayvalkspor-u16-c444667",
-        "host_name": "Balıkesir Büyükşehir Belediyespor Merkez U16",
-        "guest_name": "Ayvalıkspor U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-25",
-        "vb_time": "18:00",
-        "vb_hall": "Kurtdereli Kapalı Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-25",
-          "vb_time": "18:00",
-          "vb_hall": "Kurtdereli Kapalı Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "balikesir-20261225-083",
-      "city": "Balıkesir",
-      "date": "2026-12-25",
-      "time": "19:30",
-      "hall": "Kurtdereli Ss.",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
-      "gender": "Kız",
-      "group": "Final Grubu",
-      "match_no": "9",
       "home_team": "Balıkesir DSİ Spor U16",
       "away_team": "Balıkesir Voleybol Akademi Spor Kulübü U16",
       "score": "- : -",
@@ -4433,21 +4396,62 @@
         "vb_time": "19:30",
         "vb_hall": "Kurtdereli Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-25",
           "vb_time": "19:30",
           "vb_hall": "Kurtdereli Kapalı Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 18:00 / VB: 19:30)"
+        }
+      }
+    },
+    {
+      "id": "balikesir-20261225-083",
+      "city": "Balıkesir",
+      "date": "2026-12-25",
+      "time": "19:30",
+      "hall": "Kurtdereli Ss.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "9",
+      "home_team": "Balıkesir Büyükşehir Belediyespor Merkez U16",
+      "away_team": "Ayvalıkspor U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "444667",
+        "url": "https://women.volleybox.net/tr/balkesir-buyuksehir-belediyespor-u16-ayvalkspor-u16-c444667",
+        "host_name": "Balıkesir Büyükşehir Belediyespor Merkez U16",
+        "guest_name": "Ayvalıkspor U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-25",
+        "vb_time": "18:00",
+        "vb_hall": "Kurtdereli Kapalı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": false,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2026-12-25",
+          "vb_time": "18:00",
+          "vb_hall": "Kurtdereli Kapalı Spor Salonu",
+          "details": "Saat Değişti (TVF: 19:30 / VB: 18:00)"
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-17T11:38:46.555337+00:00",
-  "last_success_at": "2026-12-17T11:38:46.555337+00:00",
-  "content_changed_at": "2026-12-17T11:38:46.555337+00:00",
+  "last_attempt_at": "2026-12-18T09:37:08.220079+00:00",
+  "last_success_at": "2026-12-18T09:37:08.220079+00:00",
+  "content_changed_at": "2026-12-18T09:37:08.220079+00:00",
   "volleybox_synced_matches": 83,
-  "volleybox_sync_updated_at": "2026-12-17T14:52:33.978147"
+  "volleybox_sync_updated_at": "2026-12-18T12:51:41.014923"
 }

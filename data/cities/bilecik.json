@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:38:46.295950+03:00",
+  "updated_at": "2026-12-18T12:37:10.517547+03:00",
   "city": "Bilecik",
   "slug": "bilecik",
   "title": "TVF Bilecik Genç & Yıldız Kızlar Süper Lig",
@@ -34,23 +34,23 @@
       {
         "rank": 1,
         "team": "Bozüyük Belediyesi Eğitim Spor Kulübü U18",
-        "played": 5,
-        "won": 5,
+        "played": 6,
+        "won": 6,
         "lost": 0,
-        "points": 15,
-        "sets_won": 15,
+        "points": 18,
+        "sets_won": 18,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
         "team": "Söğüt Spor U18",
-        "played": 5,
+        "played": 6,
         "won": 4,
-        "lost": 1,
+        "lost": 2,
         "points": 12,
         "sets_won": 12,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "form": []
       },
       {
@@ -758,11 +758,15 @@
       "match_no": "14",
       "home_team": "Söğüt Spor U18",
       "away_team": "Bozüyük Belediyesi Eğitim Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "13-25",
+        "16-25",
+        "21-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444694",
@@ -2263,9 +2267,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-17T11:38:46.436135+00:00",
-  "last_success_at": "2026-12-17T11:38:46.436135+00:00",
-  "content_changed_at": "2026-12-17T11:38:46.436135+00:00",
+  "last_attempt_at": "2026-12-18T09:37:10.529676+00:00",
+  "last_success_at": "2026-12-18T09:37:10.529676+00:00",
+  "content_changed_at": "2026-12-18T09:37:10.529676+00:00",
   "volleybox_synced_matches": 50,
-  "volleybox_sync_updated_at": "2026-12-17T14:52:34.520731"
+  "volleybox_sync_updated_at": "2026-12-18T12:51:41.567036"
 }

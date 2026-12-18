@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T14:39:15.353480+03:00",
+  "updated_at": "2026-12-18T12:37:32.366739+03:00",
   "city": "Kastamonu",
   "slug": "kastamonu",
   "title": "TVF Kastamonu Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 34,
+  "total_matches": 41,
   "source": "https://kastamonu.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -1759,11 +1759,249 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "kastamonu-20261221-035",
+      "city": "Kastamonu",
+      "date": "2026-12-21",
+      "time": "18:30",
+      "hall": "H.T.S.S",
+      "category": "Yıldız Kızlar Gelişim Ligi",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Tek Grup",
+      "match_no": "25",
+      "home_team": "Kastamonu Yurdum Gençlik Spor Kulübü U16",
+      "away_team": "Kastamonu Yurdum Gençlik Spor Kulübü - B U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "kastamonu-20261221-036",
+      "city": "Kastamonu",
+      "date": "2026-12-21",
+      "time": "20:00",
+      "hall": "H.T.S.S",
+      "category": "Yıldız Kızlar Gelişim Ligi",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Tek Grup",
+      "match_no": "26",
+      "home_team": "Kastamonu Doğa Gençlik Spor U16",
+      "away_team": "GMG Kastamonuspor U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "kastamonu-20261223-037",
+      "city": "Kastamonu",
+      "date": "2026-12-23",
+      "time": "18:30",
+      "hall": "H.T.S.S",
+      "category": "Yıldız Kızlar Gelişim Ligi",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Tek Grup",
+      "match_no": "27",
+      "home_team": "Kastamonu Yurdum Gençlik Spor Kulübü - B U16",
+      "away_team": "Kastamonu Hedef Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "kastamonu-20261223-038",
+      "city": "Kastamonu",
+      "date": "2026-12-23",
+      "time": "20:00",
+      "hall": "H.T.S.S",
+      "category": "Yıldız Kızlar Gelişim Ligi",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Tek Grup",
+      "match_no": "28",
+      "home_team": "Kastamonu Yurdum Gençlik Spor Kulübü U16",
+      "away_team": "Kastamonu Doğa Gençlik Spor U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "kastamonu-20261225-039",
+      "city": "Kastamonu",
+      "date": "2026-12-25",
+      "time": "18:30",
+      "hall": "H.T.S.S",
+      "category": "Yıldız Kızlar Gelişim Ligi",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Tek Grup",
+      "match_no": "29",
+      "home_team": "Kastamonu Hedef Spor Kulübü U16",
+      "away_team": "Sarıyıldız Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "kastamonu-20261225-040",
+      "city": "Kastamonu",
+      "date": "2026-12-25",
+      "time": "20:00",
+      "hall": "H.T.S.S",
+      "category": "Yıldız Kızlar Gelişim Ligi",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Tek Grup",
+      "match_no": "30",
+      "home_team": "GMG Kastamonuspor U16",
+      "away_team": "Kastamonu Doğa Gençlik Spor - B U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "kastamonu-20261227-041",
+      "city": "Kastamonu",
+      "date": "2026-12-27",
+      "time": "15:00",
+      "hall": "Tosya",
+      "category": "Yıldız Kızlar Gelişim Ligi",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Tek Grup",
+      "match_no": "31",
+      "home_team": "Tosya Spor U16",
+      "away_team": "Taşköprü Spor U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-17T11:39:15.363980+00:00",
-  "last_success_at": "2026-12-17T11:39:15.363980+00:00",
-  "content_changed_at": "2026-12-17T11:39:15.363980+00:00",
+  "last_attempt_at": "2026-12-18T09:37:32.415287+00:00",
+  "last_success_at": "2026-12-18T09:37:32.415287+00:00",
+  "content_changed_at": "2026-12-18T09:37:32.415287+00:00",
   "volleybox_synced_matches": 34,
-  "volleybox_sync_updated_at": "2026-12-17T14:53:20.382503"
+  "volleybox_sync_updated_at": "2026-12-18T12:52:28.326235"
 }

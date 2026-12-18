@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:39:24.786086+03:00",
+  "updated_at": "2026-12-18T12:37:48.008493+03:00",
   "city": "Samsun",
   "slug": "samsun",
   "title": "TVF Samsun Genç & Yıldız Kızlar Süper Lig",
@@ -306,11 +306,11 @@
       {
         "rank": 1,
         "team": "Samsunspor U18",
-        "played": 2,
-        "won": 2,
+        "played": 3,
+        "won": 3,
         "lost": 0,
-        "points": 6,
-        "sets_won": 6,
+        "points": 9,
+        "sets_won": 9,
         "sets_lost": 0,
         "form": []
       },
@@ -327,6 +327,17 @@
       },
       {
         "rank": 3,
+        "team": "Atakum Atılım Spor Kulübü U18",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 4,
         "team": "Nova Spor Kulübü U18",
         "played": 2,
         "won": 0,
@@ -334,17 +345,6 @@
         "points": 0,
         "sets_won": 0,
         "sets_lost": 6,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "Atakum Atılım Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
         "form": []
       }
     ]
@@ -3221,11 +3221,15 @@
       "match_no": "4",
       "home_team": "Atakum Atılım Spor Kulübü U18",
       "away_team": "Samsunspor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "9-25",
+        "26-28",
+        "16-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428587",
@@ -3578,9 +3582,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-17T11:39:24.795131+00:00",
-  "last_success_at": "2026-12-17T11:39:24.795131+00:00",
-  "content_changed_at": "2026-12-17T11:39:24.795131+00:00",
+  "last_attempt_at": "2026-12-18T09:37:48.020439+00:00",
+  "last_success_at": "2026-12-18T09:37:48.020439+00:00",
+  "content_changed_at": "2026-12-18T09:37:48.020439+00:00",
   "volleybox_synced_matches": 72,
-  "volleybox_sync_updated_at": "2026-12-17T14:53:52.772076"
+  "volleybox_sync_updated_at": "2026-12-18T12:53:01.872429"
 }

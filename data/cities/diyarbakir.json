@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:39:01.924098+03:00",
+  "updated_at": "2026-12-18T12:37:22.407792+03:00",
   "city": "Diyarbakır",
   "slug": "diyarbakir",
   "title": "TVF Diyarbakır Genç & Yıldız Kızlar Süper Lig",
@@ -2208,11 +2208,11 @@
       }
     },
     {
-      "id": "diyarbakir-20261218-043",
+      "id": "diyarbakir-20261219-043",
       "city": "Diyarbakır",
-      "date": "2026-12-18",
-      "time": "20:00",
-      "hall": "Ş.Halit Gürsel",
+      "date": "2026-12-19",
+      "time": "15:00",
+      "hall": "Şehitlik Spor Salonu",
       "category": "Yıldız Kızlar 1. Ligi",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -2237,21 +2237,21 @@
         "vb_time": "20:00",
         "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-18",
           "vb_time": "20:00",
           "vb_hall": "Şehit Polis Halit Gürsel Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2026-12-19 / VB: 2026-12-18) | Saat Değişti (TVF: 15:00 / VB: 20:00)"
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-17T11:39:01.935493+00:00",
-  "last_success_at": "2026-12-17T11:39:01.935493+00:00",
-  "content_changed_at": "2026-12-17T11:39:01.935493+00:00",
+  "last_attempt_at": "2026-12-18T09:37:22.420326+00:00",
+  "last_success_at": "2026-12-18T09:37:22.420326+00:00",
+  "content_changed_at": "2026-12-18T09:37:22.420326+00:00",
   "volleybox_synced_matches": 43,
-  "volleybox_sync_updated_at": "2026-12-17T14:52:44.755557"
+  "volleybox_sync_updated_at": "2026-12-18T12:51:52.446583"
 }

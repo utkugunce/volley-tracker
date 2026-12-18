@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:38:51.586993+03:00",
+  "updated_at": "2026-12-18T12:37:14.189372+03:00",
   "city": "Çanakkale",
   "slug": "canakkale",
   "title": "TVF Çanakkale Genç & Yıldız Kızlar Süper Lig",
@@ -389,6 +389,17 @@
     "Yıldız Kızlar Süper Lig - Final Grubu": [
       {
         "rank": 1,
+        "team": "Çan Kale Spor Kulübü U16",
+        "played": 3,
+        "won": 3,
+        "lost": 0,
+        "points": 8,
+        "sets_won": 9,
+        "sets_lost": 2,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "Çanakkale Onsekiz Mart Üniversitesi Spor Kulübü - B U16",
         "played": 3,
         "won": 2,
@@ -396,17 +407,6 @@
         "points": 7,
         "sets_won": 8,
         "sets_lost": 4,
-        "form": []
-      },
-      {
-        "rank": 2,
-        "team": "Çan Kale Spor Kulübü U16",
-        "played": 2,
-        "won": 2,
-        "lost": 0,
-        "points": 5,
-        "sets_won": 6,
-        "sets_lost": 2,
         "form": []
       },
       {
@@ -423,12 +423,12 @@
       {
         "rank": 4,
         "team": "Parion Spor Kulübü U16",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 1,
         "sets_won": 2,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       }
     ]
@@ -3655,11 +3655,15 @@
       "match_no": "6",
       "home_team": "Parion Spor Kulübü U16",
       "away_team": "Çan Kale Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "16-25",
+        "19-25",
+        "19-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426842",
@@ -3684,9 +3688,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-17T11:38:51.626760+00:00",
-  "last_success_at": "2026-12-17T11:38:51.626760+00:00",
-  "content_changed_at": "2026-12-17T11:38:51.626760+00:00",
+  "last_attempt_at": "2026-12-18T09:37:14.202151+00:00",
+  "last_success_at": "2026-12-18T09:37:14.202151+00:00",
+  "content_changed_at": "2026-12-18T09:37:14.202151+00:00",
   "volleybox_synced_matches": 72,
-  "volleybox_sync_updated_at": "2026-12-17T14:52:42.450799"
+  "volleybox_sync_updated_at": "2026-12-18T12:51:49.991036"
 }

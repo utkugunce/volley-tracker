@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:39:11.243953+03:00",
+  "updated_at": "2026-12-18T12:37:33.767658+03:00",
   "city": "İstanbul",
   "slug": "istanbul",
   "title": "TVF İstanbul Genç & Yıldız Ligleri",
@@ -2091,6 +2091,27 @@
     "Yıldız Kızlar Süper Lig - B Grubu": [
       {
         "rank": 1,
+        "team": "VakıfBank - B U16",
+        "played": 6,
+        "won": 6,
+        "lost": 0,
+        "points": 18,
+        "sets_won": 18,
+        "sets_lost": 0,
+        "set_ratio": "MAX",
+        "points_won": 450,
+        "points_lost": 214,
+        "point_ratio": "2.103",
+        "form": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      {
+        "rank": 2,
         "team": "Fenerbahçe U16",
         "played": 6,
         "won": 6,
@@ -2102,27 +2123,6 @@
         "points_won": 512,
         "points_lost": 354,
         "point_ratio": "1.446",
-        "form": [
-          "W",
-          "W",
-          "W",
-          "W",
-          "W"
-        ]
-      },
-      {
-        "rank": 2,
-        "team": "VakıfBank - B U16",
-        "played": 5,
-        "won": 5,
-        "lost": 0,
-        "points": 15,
-        "sets_won": 15,
-        "sets_lost": 0,
-        "set_ratio": "MAX",
-        "points_won": 375,
-        "points_lost": 184,
-        "point_ratio": "2.038",
         "form": [
           "W",
           "W",
@@ -2197,21 +2197,21 @@
       {
         "rank": 6,
         "team": "Bizimkent Spor Kulübü U16",
-        "played": 5,
+        "played": 6,
         "won": 2,
-        "lost": 3,
+        "lost": 4,
         "points": 7,
         "sets_won": 9,
-        "sets_lost": 9,
-        "set_ratio": "1.000",
-        "points_won": 372,
-        "points_lost": 379,
-        "point_ratio": "0.982",
+        "sets_lost": 12,
+        "set_ratio": "0.750",
+        "points_won": 402,
+        "points_lost": 454,
+        "point_ratio": "0.885",
         "form": [
-          "L",
           "W",
           "L",
           "W",
+          "L",
           "L"
         ]
       },
@@ -2366,6 +2366,27 @@
       },
       {
         "rank": 4,
+        "team": "VakıfBank U16",
+        "played": 5,
+        "won": 4,
+        "lost": 1,
+        "points": 12,
+        "sets_won": 12,
+        "sets_lost": 5,
+        "set_ratio": "2.400",
+        "points_won": 383,
+        "points_lost": 285,
+        "point_ratio": "1.344",
+        "form": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W"
+        ]
+      },
+      {
+        "rank": 5,
         "team": "Marmara Akademi Spor Kulübü U16",
         "played": 5,
         "won": 3,
@@ -2386,7 +2407,7 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 6,
         "team": "Türk Hava Yolları SK - B U16",
         "played": 4,
         "won": 3,
@@ -2403,26 +2424,6 @@
           "L",
           "W",
           "W"
-        ]
-      },
-      {
-        "rank": 6,
-        "team": "VakıfBank U16",
-        "played": 4,
-        "won": 3,
-        "lost": 1,
-        "points": 9,
-        "sets_won": 9,
-        "sets_lost": 5,
-        "set_ratio": "1.800",
-        "points_won": 308,
-        "points_lost": 250,
-        "point_ratio": "1.232",
-        "form": [
-          "W",
-          "W",
-          "W",
-          "L"
         ]
       },
       {
@@ -2469,17 +2470,18 @@
       {
         "rank": 9,
         "team": "Ünsped Spor Kulübü U16",
-        "played": 4,
+        "played": 5,
         "won": 0,
-        "lost": 4,
+        "lost": 5,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 12,
-        "set_ratio": "0.083",
-        "points_won": 254,
-        "points_lost": 317,
-        "point_ratio": "0.801",
+        "sets_lost": 15,
+        "set_ratio": "0.067",
+        "points_won": 289,
+        "points_lost": 392,
+        "point_ratio": "0.737",
         "form": [
+          "L",
           "L",
           "L",
           "L",
@@ -11715,7 +11717,7 @@
       "city": "İstanbul",
       "date": "2026-12-07",
       "time": "18:00",
-      "hall": "Başakşehir Öğrenci Yurdu Spor Salonu",
+      "hall": "Başakşehir Öğrenci Yurdu",
       "category": "Genç Kızlar 1. Lig 5. Bölge",
       "age_group": "Genç",
       "gender": "Kız",
@@ -13768,11 +13770,15 @@
       "match_no": "27",
       "home_team": "Ünsped Spor Kulübü U16",
       "away_team": "VakıfBank U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "10-25",
+        "15-25",
+        "10-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429540",
@@ -13809,11 +13815,15 @@
       "match_no": "29",
       "home_team": "Bizimkent Spor Kulübü U16",
       "away_team": "VakıfBank - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "12-25",
+        "10-25",
+        "8-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429539",
@@ -14248,9 +14258,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-17T11:39:11.432959+00:00",
-  "last_success_at": "2026-12-17T11:39:11.432959+00:00",
-  "content_changed_at": "2026-12-17T11:39:11.432959+00:00",
+  "last_attempt_at": "2026-12-18T09:37:33.926035+00:00",
+  "last_success_at": "2026-12-18T09:37:33.926035+00:00",
+  "content_changed_at": "2026-12-18T09:37:33.926035+00:00",
   "volleybox_synced_matches": 259,
-  "volleybox_sync_updated_at": "2026-12-17T14:52:07.907243"
+  "volleybox_sync_updated_at": "2026-12-18T12:51:14.153129"
 }

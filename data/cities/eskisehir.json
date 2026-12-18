@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T14:39:04.425267+03:00",
+  "updated_at": "2026-12-18T12:37:22.548754+03:00",
   "city": "Eskişehir",
   "slug": "eskisehir",
   "title": "TVF Eskişehir Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 110,
+  "total_matches": 109,
   "source": "https://eskisehir.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -730,17 +730,50 @@
     "Yıldız Kızlar Süper Lig - Final Grubu": [
       {
         "rank": 1,
-        "team": "Anadolu Kolej Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
+        "team": "Eskişehir Peyman SK U16",
+        "played": 1,
+        "won": 1,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
+        "points": 3,
+        "sets_won": 3,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
+        "team": "Şehir Koleji Eğitim Kültür SK U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Anadolu Kolej Spor Kulübü U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Es Voleybol Akademi Spor Kulübü U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Eskişehir DSİ Bentspor U16",
         "played": 0,
         "won": 0,
@@ -751,41 +784,8 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "Es Voleybol Akademi Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "Eskişehir Çağdaş Kolejliler Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "Eskişehir Peyman SK U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 6,
-        "team": "Şehir Koleji Eğitim Kültür SK U16",
+        "team": "Eskişehir Çağdaş Kolejliler Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -5142,11 +5142,15 @@
       "match_no": "1",
       "home_team": "Eskişehir Peyman SK U16",
       "away_team": "Es Voleybol Akademi Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-16",
+        "25-7",
+        "25-14"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "437657",
@@ -5183,11 +5187,15 @@
       "match_no": "2",
       "home_team": "Şehir Koleji Eğitim Kültür SK U16",
       "away_team": "Anadolu Kolej Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-17",
+        "25-18",
+        "25-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "437656",
@@ -5770,52 +5778,11 @@
           "details": null
         }
       }
-    },
-    {
-      "id": "eskisehir-20270101-110",
-      "city": "Eskişehir",
-      "date": "2027-01-01",
-      "time": "20:00",
-      "hall": "Şehit Anıl Gül",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
-      "gender": "Kız",
-      "group": "Klasman A Grubu",
-      "match_no": "10",
-      "home_team": "Eskişehir Ata Spor Kulübü - B U16",
-      "away_team": "Eskişehir Türk Telekom Spor Kulübü - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "444681",
-        "url": "https://women.volleybox.net/tr/eskisehir-ata-spor-kulubu-b-u16-eskisehir-turk-telekom-spor-kulubu-b-u16-c444681",
-        "host_name": "Eskişehir Ata Spor Kulübü - B U16",
-        "guest_name": "Eskişehir Türk Telekom Spor Kulübü - B U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2027-01-01",
-        "vb_time": "20:00",
-        "vb_hall": "Şehit Anıl Gül Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-01",
-          "vb_time": "20:00",
-          "vb_hall": "Şehit Anıl Gül Spor Salonu",
-          "details": null
-        }
-      }
     }
   ],
-  "last_attempt_at": "2026-12-17T11:39:04.442466+00:00",
-  "last_success_at": "2026-12-17T11:39:04.442466+00:00",
-  "content_changed_at": "2026-12-17T11:39:04.442466+00:00",
-  "volleybox_synced_matches": 110,
-  "volleybox_sync_updated_at": "2026-12-17T14:52:49.548924"
+  "last_attempt_at": "2026-12-18T09:37:22.567936+00:00",
+  "last_success_at": "2026-12-18T09:37:22.567936+00:00",
+  "content_changed_at": "2026-12-18T09:37:22.567936+00:00",
+  "volleybox_synced_matches": 109,
+  "volleybox_sync_updated_at": "2026-12-18T12:51:57.237381"
 }
