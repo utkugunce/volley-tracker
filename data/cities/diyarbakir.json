@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:29:36.937256+03:00",
+  "updated_at": "2026-12-19T10:24:27.291644+03:00",
   "city": "Diyarbakır",
   "slug": "diyarbakir",
   "title": "TVF Diyarbakır Genç & Yıldız Kızlar Süper Lig",
@@ -283,24 +283,24 @@
       },
       {
         "rank": 3,
-        "team": "Diyarbakır Büyükşehir Belediyespor U16",
-        "played": 1,
-        "won": 0,
+        "team": "Diyarbakır Voleybolcular Spor Kulübü U16",
+        "played": 2,
+        "won": 1,
         "lost": 1,
-        "points": 0,
-        "sets_won": 0,
+        "points": 3,
+        "sets_won": 3,
         "sets_lost": 3,
         "form": []
       },
       {
         "rank": 4,
-        "team": "Diyarbakır Voleybolcular Spor Kulübü U16",
-        "played": 1,
+        "team": "Diyarbakır Büyükşehir Belediyespor U16",
+        "played": 2,
         "won": 0,
-        "lost": 1,
-        "points": 0,
+        "lost": 2,
+        "points": -3,
         "sets_won": 0,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "form": []
       }
     ]
@@ -2178,11 +2178,16 @@
       "match_no": "3",
       "home_team": "Diyarbakır Büyükşehir Belediyespor U16",
       "away_team": "Diyarbakır Voleybolcular Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "0-25",
+        "0-25",
+        "0-25"
+      ],
+      "status": "finished",
+      "forfeit": true,
       "is_third_place": true,
       "volleybox": {
         "synced": true,
@@ -2249,9 +2254,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-18T11:29:36.956998+00:00",
-  "last_success_at": "2026-12-18T11:29:36.956998+00:00",
-  "content_changed_at": "2026-12-18T11:29:36.956998+00:00",
+  "last_attempt_at": "2026-12-19T07:24:27.305376+00:00",
+  "last_success_at": "2026-12-19T07:24:27.305376+00:00",
+  "content_changed_at": "2026-12-19T07:24:27.305376+00:00",
   "volleybox_synced_matches": 43,
-  "volleybox_sync_updated_at": "2026-12-18T14:34:46.457782"
+  "volleybox_sync_updated_at": "2026-12-19T10:38:51.358616"
 }

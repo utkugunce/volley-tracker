@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T14:42:49.074481+03:00",
+  "updated_at": "2026-12-19T10:25:14.989794+03:00",
   "total_cities": 81,
   "active_cities": 52,
-  "total_matches": 3292,
+  "total_matches": 3314,
   "cities": [
     {
       "ilid": "1",
@@ -59,8 +59,8 @@
       "name": "Ankara",
       "slug": "ankara",
       "url": "https://ankara.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (256 Maç Mevcut)",
-      "matches_count": 256,
+      "status": "Aktif (260 Maç Mevcut)",
+      "matches_count": 260,
       "standings_count": 27,
       "data_file": "data/cities/ankara.json"
     },
@@ -339,8 +339,8 @@
       "name": "İstanbul",
       "slug": "istanbul",
       "url": "https://istanbul.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (280 Maç Mevcut)",
-      "matches_count": 280,
+      "status": "Aktif (282 Maç Mevcut)",
+      "matches_count": 282,
       "standings_count": 15,
       "data_file": "data/cities/istanbul.json"
     },
@@ -399,8 +399,8 @@
       "name": "Kırşehir",
       "slug": "kirsehir",
       "url": "https://kirsehir.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (28 Maç Mevcut)",
-      "matches_count": 28,
+      "status": "Aktif (36 Maç Mevcut)",
+      "matches_count": 36,
       "standings_count": 2,
       "data_file": "data/cities/kirsehir.json"
     },
@@ -519,9 +519,9 @@
       "name": "Ordu",
       "slug": "ordu",
       "url": "https://ordu.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (32 Maç Mevcut)",
-      "matches_count": 32,
-      "standings_count": 2,
+      "status": "Aktif (40 Maç Mevcut)",
+      "matches_count": 40,
+      "standings_count": 4,
       "data_file": "data/cities/ordu.json"
     },
     {

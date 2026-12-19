@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:29:38.634053+03:00",
+  "updated_at": "2026-12-19T10:24:40.507342+03:00",
   "city": "Kastamonu",
   "slug": "kastamonu",
   "title": "TVF Kastamonu Genç & Yıldız Kızlar Süper Lig",
@@ -32,11 +32,11 @@
       {
         "rank": 1,
         "team": "Kastamonu Doğa Gençlik Spor U18",
-        "played": 4,
-        "won": 4,
+        "played": 5,
+        "won": 5,
         "lost": 0,
-        "points": 12,
-        "sets_won": 12,
+        "points": 15,
+        "sets_won": 15,
         "sets_lost": 2,
         "form": []
       },
@@ -54,12 +54,12 @@
       {
         "rank": 3,
         "team": "GMG Kastamonuspor U18",
-        "played": 1,
+        "played": 2,
         "won": 1,
-        "lost": 0,
+        "lost": 1,
         "points": 3,
         "sets_won": 3,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       },
       {
@@ -656,11 +656,15 @@
       "match_no": "10",
       "home_team": "GMG Kastamonuspor U18",
       "away_team": "Kastamonu Doğa Gençlik Spor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "16-25",
+        "21-25",
+        "17-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429916",
@@ -2048,9 +2052,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-18T11:29:38.679322+00:00",
-  "last_success_at": "2026-12-18T11:29:38.679322+00:00",
-  "content_changed_at": "2026-12-18T11:29:38.679322+00:00",
+  "last_attempt_at": "2026-12-19T07:24:40.581804+00:00",
+  "last_success_at": "2026-12-19T07:24:40.581804+00:00",
+  "content_changed_at": "2026-12-19T07:24:40.581804+00:00",
   "volleybox_synced_matches": 41,
-  "volleybox_sync_updated_at": "2026-12-18T14:38:25.976046"
+  "volleybox_sync_updated_at": "2026-12-19T10:39:28.450788"
 }

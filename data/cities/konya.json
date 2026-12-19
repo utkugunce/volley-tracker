@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:42:34.637947+03:00",
+  "updated_at": "2026-12-19T10:24:44.041904+03:00",
   "city": "Konya",
   "slug": "konya",
   "title": "TVF Konya Genç & Yıldız Kızlar Süper Lig",
@@ -26,6 +26,7 @@
       "Ereğli Atatürk Spor Salonu",
       "Kadınhanı Spor Salonu",
       "Karapınar Atatürk Spor Salonu",
+      "Kongre Büyük Salon",
       "Kongre Küçük Salon",
       "Seydişehir Atatürk"
     ]
@@ -2625,8 +2626,8 @@
       "id": "konya-20261219-047",
       "city": "Konya",
       "date": "2026-12-19",
-      "time": "13:00",
-      "hall": "Kongre Küçük Salon",
+      "time": "12:00",
+      "hall": "Kongre Büyük Salon",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -2651,14 +2652,14 @@
         "vb_time": "13:00",
         "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-19",
           "vb_time": "13:00",
           "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
-          "details": null
+          "details": "Saat Değişti (TVF: 12:00 / VB: 13:00)"
         }
       }
     },
@@ -2666,8 +2667,8 @@
       "id": "konya-20261219-048",
       "city": "Konya",
       "date": "2026-12-19",
-      "time": "15:00",
-      "hall": "Kongre Küçük Salon",
+      "time": "14:00",
+      "hall": "Kongre Büyük Salon",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -2692,14 +2693,14 @@
         "vb_time": "15:00",
         "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-19",
           "vb_time": "15:00",
           "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
-          "details": null
+          "details": "Saat Değişti (TVF: 14:00 / VB: 15:00)"
         }
       }
     },
@@ -2927,9 +2928,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-18T11:42:34.669092+00:00",
-  "last_success_at": "2026-12-18T11:42:34.669092+00:00",
-  "content_changed_at": "2026-12-18T11:42:34.669092+00:00",
+  "last_attempt_at": "2026-12-19T07:24:44.059386+00:00",
+  "last_success_at": "2026-12-19T07:24:44.059386+00:00",
+  "content_changed_at": "2026-12-19T07:24:44.059386+00:00",
   "volleybox_synced_matches": 53,
-  "volleybox_sync_updated_at": "2026-12-18T14:46:24.660608"
+  "volleybox_sync_updated_at": "2026-12-19T10:39:38.662557"
 }
