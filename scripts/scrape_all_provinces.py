@@ -83,6 +83,7 @@ EXCLUDED_SLUGS = set()
 EXCLUDED_TOURNAMENT_KEYWORDS = (
     "kurumlar", "kurum", "kamu spor", "kamu",
     "okul spor", "okullar", "okul",
+    "imam hatip", "spor oyunları", "spor oyunlari",
     "büyük kadın", "buyuk kadin", "büyük bayan", "buyuk bayan", "büyükler", "buyukler", "büyük erkek",
     "a takım", "a takim",
     "midi", "küçük", "kucuk", "minik",
