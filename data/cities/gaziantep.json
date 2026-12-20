@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19T10:24:31.194414+03:00",
+  "updated_at": "2026-12-20T17:45:04.574638+03:00",
   "city": "Gaziantep",
   "slug": "gaziantep",
   "title": "TVF Gaziantep Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 51,
+  "total_matches": 52,
   "source": "https://gaziantep.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -22,9 +22,9 @@
     ],
     "halls": [
       "Tümü",
+      "Açıklanacak",
       "Dumlupınar Spor Salonu",
-      "Yurt Ss",
-      "Şahinbey"
+      "Yurt Ss"
     ]
   },
   "standings": {
@@ -133,12 +133,12 @@
       {
         "rank": 2,
         "team": "Merinos SK U16",
-        "played": 4,
-        "won": 4,
+        "played": 5,
+        "won": 5,
         "lost": 0,
-        "points": 12,
-        "sets_won": 12,
-        "sets_lost": 0,
+        "points": 15,
+        "sets_won": 15,
+        "sets_lost": 1,
         "form": []
       },
       {
@@ -154,24 +154,24 @@
       },
       {
         "rank": 4,
-        "team": "Anadolugücü Spor Kulübü U16",
-        "played": 5,
+        "team": "Antepia Spor Kulübü U16",
+        "played": 4,
         "won": 3,
-        "lost": 2,
-        "points": 9,
-        "sets_won": 10,
-        "sets_lost": 7,
+        "lost": 1,
+        "points": 10,
+        "sets_won": 11,
+        "sets_lost": 5,
         "form": []
       },
       {
         "rank": 5,
-        "team": "Antepia Spor Kulübü U16",
-        "played": 3,
-        "won": 2,
-        "lost": 1,
-        "points": 7,
-        "sets_won": 8,
-        "sets_lost": 4,
+        "team": "Anadolugücü Spor Kulübü U16",
+        "played": 6,
+        "won": 3,
+        "lost": 3,
+        "points": 9,
+        "sets_won": 11,
+        "sets_lost": 10,
         "form": []
       },
       {
@@ -188,34 +188,34 @@
       {
         "rank": 7,
         "team": "Gaziantep Büyükşehir Belediyespor U16",
-        "played": 3,
+        "played": 4,
         "won": 2,
-        "lost": 1,
+        "lost": 2,
         "points": 5,
-        "sets_won": 6,
-        "sets_lost": 6,
+        "sets_won": 7,
+        "sets_lost": 9,
         "form": []
       },
       {
         "rank": 8,
         "team": "Doğuş27 Spor Kulübü U16",
-        "played": 7,
-        "won": 0,
+        "played": 8,
+        "won": 1,
         "lost": 7,
-        "points": 1,
-        "sets_won": 3,
-        "sets_lost": 21,
+        "points": 4,
+        "sets_won": 6,
+        "sets_lost": 22,
         "form": []
       },
       {
         "rank": 9,
         "team": "Merinos SK - B U16",
-        "played": 5,
+        "played": 6,
         "won": 0,
-        "lost": 5,
+        "lost": 6,
         "points": 0,
-        "sets_won": 1,
-        "sets_lost": 15,
+        "sets_won": 2,
+        "sets_lost": 18,
         "form": []
       }
     ]
@@ -1170,8 +1170,8 @@
       "id": "gaziantep-20270102-022",
       "city": "Gaziantep",
       "date": "2027-01-02",
-      "time": "09:30",
-      "hall": "Şahinbey",
+      "time": "12:30",
+      "hall": "Açıklanacak",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -1211,8 +1211,8 @@
       "id": "gaziantep-20270103-023",
       "city": "Gaziantep",
       "date": "2027-01-03",
-      "time": "11:00",
-      "hall": "Yurt Ss",
+      "time": "12:30",
+      "hall": "Açıklanacak",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -1249,16 +1249,35 @@
       }
     },
     {
-      "id": "gaziantep-20270117-024",
+      "id": "gaziantep-20270109-024",
       "city": "Gaziantep",
-      "date": "2027-01-17",
+      "date": "2027-01-09",
       "time": "09:30",
-      "hall": "Şahinbey",
+      "hall": "Yurt Ss",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
       "match_no": "24",
+      "home_team": "Merinos SK U18",
+      "away_team": "Antepia Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
+    },
+    {
+      "id": "gaziantep-20270117-025",
+      "city": "Gaziantep",
+      "date": "2027-01-17",
+      "time": "09:30",
+      "hall": "Açıklanacak",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "25",
       "home_team": "Zeugma Spor Kulübü U18",
       "away_team": "Antepia Spor Kulübü U18",
       "score": "- : -",
@@ -1290,7 +1309,7 @@
       }
     },
     {
-      "id": "gaziantep-20261017-025",
+      "id": "gaziantep-20261017-026",
       "city": "Gaziantep",
       "date": "2026-10-17",
       "time": "09:30",
@@ -1335,7 +1354,7 @@
       }
     },
     {
-      "id": "gaziantep-20261017-026",
+      "id": "gaziantep-20261017-027",
       "city": "Gaziantep",
       "date": "2026-10-17",
       "time": "09:30",
@@ -1381,7 +1400,7 @@
       }
     },
     {
-      "id": "gaziantep-20261018-027",
+      "id": "gaziantep-20261018-028",
       "city": "Gaziantep",
       "date": "2026-10-18",
       "time": "09:30",
@@ -1426,7 +1445,7 @@
       }
     },
     {
-      "id": "gaziantep-20261018-028",
+      "id": "gaziantep-20261018-029",
       "city": "Gaziantep",
       "date": "2026-10-18",
       "time": "11:00",
@@ -1473,7 +1492,7 @@
       }
     },
     {
-      "id": "gaziantep-20261024-029",
+      "id": "gaziantep-20261024-030",
       "city": "Gaziantep",
       "date": "2026-10-24",
       "time": "09:30",
@@ -1519,7 +1538,7 @@
       }
     },
     {
-      "id": "gaziantep-20261024-030",
+      "id": "gaziantep-20261024-031",
       "city": "Gaziantep",
       "date": "2026-10-24",
       "time": "09:30",
@@ -1564,7 +1583,7 @@
       }
     },
     {
-      "id": "gaziantep-20261024-031",
+      "id": "gaziantep-20261024-032",
       "city": "Gaziantep",
       "date": "2026-10-24",
       "time": "11:00",
@@ -1611,7 +1630,7 @@
       }
     },
     {
-      "id": "gaziantep-20261114-032",
+      "id": "gaziantep-20261114-033",
       "city": "Gaziantep",
       "date": "2026-11-14",
       "time": "09:30",
@@ -1657,7 +1676,7 @@
       }
     },
     {
-      "id": "gaziantep-20261116-033",
+      "id": "gaziantep-20261116-034",
       "city": "Gaziantep",
       "date": "2026-11-16",
       "time": "11:00",
@@ -1702,7 +1721,7 @@
       }
     },
     {
-      "id": "gaziantep-20261116-034",
+      "id": "gaziantep-20261116-035",
       "city": "Gaziantep",
       "date": "2026-11-16",
       "time": "12:30",
@@ -1747,7 +1766,7 @@
       }
     },
     {
-      "id": "gaziantep-20261116-035",
+      "id": "gaziantep-20261116-036",
       "city": "Gaziantep",
       "date": "2026-11-16",
       "time": "14:00",
@@ -1792,7 +1811,7 @@
       }
     },
     {
-      "id": "gaziantep-20261118-036",
+      "id": "gaziantep-20261118-037",
       "city": "Gaziantep",
       "date": "2026-11-18",
       "time": "11:00",
@@ -1837,7 +1856,7 @@
       }
     },
     {
-      "id": "gaziantep-20261118-037",
+      "id": "gaziantep-20261118-038",
       "city": "Gaziantep",
       "date": "2026-11-18",
       "time": "12:30",
@@ -1882,7 +1901,7 @@
       }
     },
     {
-      "id": "gaziantep-20261120-038",
+      "id": "gaziantep-20261120-039",
       "city": "Gaziantep",
       "date": "2026-11-20",
       "time": "12:30",
@@ -1928,7 +1947,7 @@
       }
     },
     {
-      "id": "gaziantep-20261122-039",
+      "id": "gaziantep-20261122-040",
       "city": "Gaziantep",
       "date": "2026-11-22",
       "time": "09:30",
@@ -1973,7 +1992,7 @@
       }
     },
     {
-      "id": "gaziantep-20261122-040",
+      "id": "gaziantep-20261122-041",
       "city": "Gaziantep",
       "date": "2026-11-22",
       "time": "12:30",
@@ -2018,7 +2037,7 @@
       }
     },
     {
-      "id": "gaziantep-20261129-041",
+      "id": "gaziantep-20261129-042",
       "city": "Gaziantep",
       "date": "2026-11-29",
       "time": "11:00",
@@ -2064,7 +2083,7 @@
       }
     },
     {
-      "id": "gaziantep-20261205-042",
+      "id": "gaziantep-20261205-043",
       "city": "Gaziantep",
       "date": "2026-12-05",
       "time": "09:30",
@@ -2110,7 +2129,7 @@
       }
     },
     {
-      "id": "gaziantep-20261205-043",
+      "id": "gaziantep-20261205-044",
       "city": "Gaziantep",
       "date": "2026-12-05",
       "time": "11:00",
@@ -2156,7 +2175,7 @@
       }
     },
     {
-      "id": "gaziantep-20261206-044",
+      "id": "gaziantep-20261206-045",
       "city": "Gaziantep",
       "date": "2026-12-06",
       "time": "11:00",
@@ -2202,7 +2221,7 @@
       }
     },
     {
-      "id": "gaziantep-20261212-045",
+      "id": "gaziantep-20261212-046",
       "city": "Gaziantep",
       "date": "2026-12-12",
       "time": "11:00",
@@ -2247,7 +2266,7 @@
       }
     },
     {
-      "id": "gaziantep-20261213-046",
+      "id": "gaziantep-20261213-047",
       "city": "Gaziantep",
       "date": "2026-12-13",
       "time": "09:30",
@@ -2292,7 +2311,7 @@
       }
     },
     {
-      "id": "gaziantep-20261213-047",
+      "id": "gaziantep-20261213-048",
       "city": "Gaziantep",
       "date": "2026-12-13",
       "time": "11:00",
@@ -2337,7 +2356,7 @@
       }
     },
     {
-      "id": "gaziantep-20261219-048",
+      "id": "gaziantep-20261219-049",
       "city": "Gaziantep",
       "date": "2026-12-19",
       "time": "09:30",
@@ -2349,11 +2368,16 @@
       "match_no": "24",
       "home_team": "Antepia Spor Kulübü U16",
       "away_team": "Anadolugücü Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-18",
+        "23-25",
+        "25-22",
+        "25-23"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429108",
@@ -2378,7 +2402,7 @@
       }
     },
     {
-      "id": "gaziantep-20261220-049",
+      "id": "gaziantep-20261220-050",
       "city": "Gaziantep",
       "date": "2026-12-20",
       "time": "09:30",
@@ -2390,11 +2414,16 @@
       "match_no": "25",
       "home_team": "Doğuş27 Spor Kulübü U16",
       "away_team": "Merinos SK - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-21",
+        "25-17",
+        "27-29",
+        "25-18"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429107",
@@ -2419,7 +2448,7 @@
       }
     },
     {
-      "id": "gaziantep-20261220-050",
+      "id": "gaziantep-20261220-051",
       "city": "Gaziantep",
       "date": "2026-12-20",
       "time": "11:00",
@@ -2431,11 +2460,16 @@
       "match_no": "26",
       "home_team": "Merinos SK U16",
       "away_team": "Gaziantep Büyükşehir Belediyespor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-17",
+        "19-25",
+        "25-12",
+        "25-18"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429106",
@@ -2460,7 +2494,7 @@
       }
     },
     {
-      "id": "gaziantep-20261227-051",
+      "id": "gaziantep-20261227-052",
       "city": "Gaziantep",
       "date": "2026-12-27",
       "time": "09:30",
@@ -2501,9 +2535,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-19T07:24:31.277431+00:00",
-  "last_success_at": "2026-12-19T07:24:31.277431+00:00",
-  "content_changed_at": "2026-12-19T07:24:31.277431+00:00",
-  "volleybox_synced_matches": 51,
-  "volleybox_sync_updated_at": "2026-12-19T10:39:00.338547"
+  "last_attempt_at": "2026-12-20T14:45:04.637855+00:00",
+  "last_success_at": "2026-12-20T14:45:04.637855+00:00",
+  "content_changed_at": "2026-12-20T14:45:04.637855+00:00"
 }

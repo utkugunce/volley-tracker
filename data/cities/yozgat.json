@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:25:02.633211+03:00",
+  "updated_at": "2026-12-20T17:45:32.955752+03:00",
   "city": "Yozgat",
   "slug": "yozgat",
   "title": "TVF Yozgat Genç & Yıldız Kızlar Süper Lig",
@@ -552,10 +552,10 @@
       }
     },
     {
-      "id": "yozgat-20261214-011",
+      "id": "yozgat-20261212-011",
       "city": "Yozgat",
-      "date": "2026-12-14",
-      "time": "17:30",
+      "date": "2026-12-12",
+      "time": "14:30",
       "hall": "Rıza Kayaalp Spor Salonu",
       "category": "Yıldız Kızlar Gelişim Ligi",
       "age_group": "Yıldız",
@@ -568,35 +568,13 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "430005",
-        "url": "https://women.volleybox.net/tr/capanoglu-spor-kulubu-u16-sorgun-genclik-spor-kulubu-u16-c430005",
-        "host_name": "Çapanoğlu Spor Kulübü U16",
-        "guest_name": "Sorgun Gençlik Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-14",
-        "vb_time": "17:30",
-        "vb_hall": "Rıza Kayaalp Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-14",
-          "vb_time": "17:30",
-          "vb_hall": "Rıza Kayaalp Spor Salonu",
-          "details": null
-        }
-      }
+      "status": "upcoming"
     },
     {
-      "id": "yozgat-20261214-012",
+      "id": "yozgat-20261212-012",
       "city": "Yozgat",
-      "date": "2026-12-14",
-      "time": "19:00",
+      "date": "2026-12-12",
+      "time": "16:00",
       "hall": "Rıza Kayaalp Spor Salonu",
       "category": "Yıldız Kızlar Gelişim Ligi",
       "age_group": "Yıldız",
@@ -609,35 +587,13 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "430004",
-        "url": "https://women.volleybox.net/tr/genc-fidanlar-spor-kulubu-u16-yozgat-merkez-ortaokulu-spor-kulubu-u16-c430004",
-        "host_name": "Genç Fidanlar Spor Kulübü U16",
-        "guest_name": "Yozgat Merkez Ortaokulu Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-14",
-        "vb_time": "19:00",
-        "vb_hall": "Rıza Kayaalp Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-14",
-          "vb_time": "19:00",
-          "vb_hall": "Rıza Kayaalp Spor Salonu",
-          "details": null
-        }
-      }
+      "status": "upcoming"
     },
     {
-      "id": "yozgat-20261215-013",
+      "id": "yozgat-20261213-013",
       "city": "Yozgat",
-      "date": "2026-12-15",
-      "time": "17:30",
+      "date": "2026-12-13",
+      "time": "14:30",
       "hall": "Rıza Kayaalp Spor Salonu",
       "category": "Yıldız Kızlar Gelişim Ligi",
       "age_group": "Yıldız",
@@ -650,35 +606,13 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "430003",
-        "url": "https://women.volleybox.net/tr/yozgat-yurdum-genclik-spor-kulubu-u16-yozgat-merkez-ortaokulu-spor-kulubu-u16-c430003",
-        "host_name": "Yozgat Yurdum Gençlik Spor Kulübü U16",
-        "guest_name": "Yozgat Merkez Ortaokulu Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-15",
-        "vb_time": "17:30",
-        "vb_hall": "Rıza Kayaalp Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-15",
-          "vb_time": "17:30",
-          "vb_hall": "Rıza Kayaalp Spor Salonu",
-          "details": null
-        }
-      }
+      "status": "upcoming"
     },
     {
-      "id": "yozgat-20261215-014",
+      "id": "yozgat-20261213-014",
       "city": "Yozgat",
-      "date": "2026-12-15",
-      "time": "19:00",
+      "date": "2026-12-13",
+      "time": "16:00",
       "hall": "Rıza Kayaalp Spor Salonu",
       "category": "Yıldız Kızlar Gelişim Ligi",
       "age_group": "Yıldız",
@@ -691,34 +625,12 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "430002",
-        "url": "https://women.volleybox.net/tr/capanoglu-spor-kulubu-u16-genc-fidanlar-spor-kulubu-u16-c430002",
-        "host_name": "Çapanoğlu Spor Kulübü U16",
-        "guest_name": "Genç Fidanlar Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-15",
-        "vb_time": "19:00",
-        "vb_hall": "Rıza Kayaalp Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-15",
-          "vb_time": "19:00",
-          "vb_hall": "Rıza Kayaalp Spor Salonu",
-          "details": null
-        }
-      }
+      "status": "upcoming"
     },
     {
-      "id": "yozgat-20261216-015",
+      "id": "yozgat-20261215-015",
       "city": "Yozgat",
-      "date": "2026-12-16",
+      "date": "2026-12-15",
       "time": "17:30",
       "hall": "Rıza Kayaalp Spor Salonu",
       "category": "Yıldız Kızlar Gelişim Ligi",
@@ -726,40 +638,18 @@
       "gender": "Kız",
       "group": "Tek Grup",
       "match_no": "5",
-      "home_team": "Sorgun Gençlik Spor Kulübü U16",
-      "away_team": "Genç Fidanlar Spor Kulübü U16",
+      "home_team": "Yozgat Yurdum Gençlik Spor Kulübü U16",
+      "away_team": "Çapanoğlu Spor Kulübü U16",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "430001",
-        "url": "https://women.volleybox.net/tr/sorgun-genclik-spor-kulubu-u16-genc-fidanlar-spor-kulubu-u16-c430001",
-        "host_name": "Sorgun Gençlik Spor Kulübü U16",
-        "guest_name": "Genç Fidanlar Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-16",
-        "vb_time": "17:30",
-        "vb_hall": "Rıza Kayaalp Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-16",
-          "vb_time": "17:30",
-          "vb_hall": "Rıza Kayaalp Spor Salonu",
-          "details": null
-        }
-      }
+      "status": "upcoming"
     },
     {
-      "id": "yozgat-20261216-016",
+      "id": "yozgat-20261215-016",
       "city": "Yozgat",
-      "date": "2026-12-16",
+      "date": "2026-12-15",
       "time": "19:00",
       "hall": "Rıza Kayaalp Spor Salonu",
       "category": "Yıldız Kızlar Gelişim Ligi",
@@ -767,35 +657,13 @@
       "gender": "Kız",
       "group": "Tek Grup",
       "match_no": "6",
-      "home_team": "Yozgat Yurdum Gençlik Spor Kulübü U16",
-      "away_team": "Çapanoğlu Spor Kulübü U16",
+      "home_team": "Sorgun Gençlik Spor Kulübü U16",
+      "away_team": "Genç Fidanlar Spor Kulübü U16",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "430000",
-        "url": "https://women.volleybox.net/tr/yozgat-yurdum-genclik-spor-kulubu-u16-capanoglu-spor-kulubu-u16-c430000",
-        "host_name": "Yozgat Yurdum Gençlik Spor Kulübü U16",
-        "guest_name": "Çapanoğlu Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-16",
-        "vb_time": "19:00",
-        "vb_hall": "Rıza Kayaalp Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-16",
-          "vb_time": "19:00",
-          "vb_hall": "Rıza Kayaalp Spor Salonu",
-          "details": null
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "yozgat-20261217-017",
@@ -962,9 +830,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-19T07:25:02.677686+00:00",
-  "last_success_at": "2026-12-19T07:25:02.677686+00:00",
-  "content_changed_at": "2026-12-19T07:25:02.677686+00:00",
-  "volleybox_synced_matches": 20,
-  "volleybox_sync_updated_at": "2026-12-19T10:39:48.553470"
+  "last_attempt_at": "2026-12-20T14:45:32.968681+00:00",
+  "last_success_at": "2026-12-20T14:45:32.968681+00:00",
+  "content_changed_at": "2026-12-20T14:45:32.968681+00:00"
 }

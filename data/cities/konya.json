@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:24:44.041904+03:00",
+  "updated_at": "2026-12-20T17:45:20.101737+03:00",
   "city": "Konya",
   "slug": "konya",
   "title": "TVF Konya Genç & Yıldız Kızlar Süper Lig",
@@ -209,44 +209,44 @@
       {
         "rank": 1,
         "team": "Vakıf Akademi Spor Kulübü U18",
-        "played": 2,
-        "won": 2,
+        "played": 3,
+        "won": 3,
         "lost": 0,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 1,
-        "form": []
-      },
-      {
-        "rank": 2,
-        "team": "Konya Anka Spor Kulübü U18",
-        "played": 2,
-        "won": 1,
-        "lost": 1,
-        "points": 3,
-        "sets_won": 4,
+        "points": 8,
+        "sets_won": 9,
         "sets_lost": 3,
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 2,
         "team": "Karapınar Anadolu Leoparları Birlik Akademi SK U18",
-        "played": 2,
+        "played": 3,
         "won": 1,
-        "lost": 1,
+        "lost": 2,
+        "points": 4,
+        "sets_won": 5,
+        "sets_lost": 7,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Konya Anka Spor Kulübü U18",
+        "played": 3,
+        "won": 1,
+        "lost": 2,
         "points": 3,
-        "sets_won": 3,
-        "sets_lost": 4,
+        "sets_won": 4,
+        "sets_lost": 6,
         "form": []
       },
       {
         "rank": 4,
         "team": "Falcon Atletik Spor Kulübü U18",
-        "played": 2,
-        "won": 0,
+        "played": 3,
+        "won": 1,
         "lost": 2,
-        "points": 0,
-        "sets_won": 1,
+        "points": 3,
+        "sets_won": 4,
         "sets_lost": 6,
         "form": []
       }
@@ -2635,11 +2635,15 @@
       "match_no": "5",
       "home_team": "Falcon Atletik Spor Kulübü U18",
       "away_team": "Konya Anka Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-19",
+        "25-14",
+        "28-26"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "443967",
@@ -2676,11 +2680,17 @@
       "match_no": "6",
       "home_team": "Karapınar Anadolu Leoparları Birlik Akademi SK U18",
       "away_team": "Vakıf Akademi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "2 - 3",
+      "home_score": 2,
+      "away_score": 3,
+      "set_scores": [
+        "25-21",
+        "12-25",
+        "15-25",
+        "25-23",
+        "13-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "443966",
@@ -2928,9 +2938,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-19T07:24:44.059386+00:00",
-  "last_success_at": "2026-12-19T07:24:44.059386+00:00",
-  "content_changed_at": "2026-12-19T07:24:44.059386+00:00",
-  "volleybox_synced_matches": 53,
-  "volleybox_sync_updated_at": "2026-12-19T10:39:38.662557"
+  "last_attempt_at": "2026-12-20T14:45:20.187908+00:00",
+  "last_success_at": "2026-12-20T14:45:20.187908+00:00",
+  "content_changed_at": "2026-12-20T14:45:20.187908+00:00"
 }

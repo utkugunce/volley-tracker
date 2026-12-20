@@ -1,7 +1,7 @@
 {
-  "last_attempt_at": "2026-12-19T07:24:08.660479+00:00",
-  "last_success_at": "2026-12-16T07:08:37.249733+00:00",
-  "status": "partial",
+  "last_attempt_at": "2026-12-20T14:44:41.642398+00:00",
+  "last_success_at": "2026-12-20T14:45:37.017845+00:00",
+  "status": "success",
   "cities": [
     {
       "slug": "adana",
@@ -109,7 +109,7 @@
     },
     {
       "slug": "gaziantep",
-      "status": "Aktif (51 Maç Mevcut)"
+      "status": "Aktif (52 Maç Mevcut)"
     },
     {
       "slug": "giresun",
@@ -129,7 +129,7 @@
     },
     {
       "slug": "isparta",
-      "status": "Önbellek: kaynak yeni veri döndürmedi — Aktif (1 Maç Mevcut)"
+      "status": "Aktif (53 Maç Mevcut)"
     },
     {
       "slug": "mersin",
@@ -205,11 +205,11 @@
     },
     {
       "slug": "nigde",
-      "status": "Aktif (6 Maç Mevcut)"
+      "status": "Aktif (8 Maç Mevcut)"
     },
     {
       "slug": "ordu",
-      "status": "Aktif (40 Maç Mevcut)"
+      "status": "Aktif (32 Maç Mevcut)"
     },
     {
       "slug": "rize",

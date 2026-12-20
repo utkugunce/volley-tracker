@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:24:12.488056+03:00",
+  "updated_at": "2026-12-20T17:44:49.575208+03:00",
   "city": "Afyonkarahisar",
   "slug": "afyon",
   "title": "TVF Afyonkarahisar Genç & Yıldız Kızlar Süper Lig",
@@ -134,7 +134,7 @@
     "Genç Kızlar Süper Lig - Final Grubu": [
       {
         "rank": 1,
-        "team": "Afyon Gençlik Ve Spor Kulübü U18",
+        "team": "Afyon Belediye Yüntaş SK U18",
         "played": 1,
         "won": 1,
         "lost": 0,
@@ -145,6 +145,17 @@
       },
       {
         "rank": 2,
+        "team": "Afyon Gençlik Ve Spor Kulübü U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 1,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Afyon Zirve Spor Kulübü U18",
         "played": 1,
         "won": 0,
@@ -155,25 +166,14 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "Afyon Belediye Yüntaş SK U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 4,
         "team": "E.M.A Spor Kulübü U18",
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
+        "sets_won": 1,
+        "sets_lost": 3,
         "form": []
       }
     ],
@@ -1010,11 +1010,16 @@
       "match_no": "2",
       "home_team": "Afyon Belediye Yüntaş SK U18",
       "away_team": "E.M.A Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "24-26",
+        "25-21",
+        "25-22",
+        "25-18"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444665",
@@ -1490,9 +1495,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-19T07:24:12.514046+00:00",
-  "last_success_at": "2026-12-19T07:24:12.514046+00:00",
-  "content_changed_at": "2026-12-19T07:24:12.514046+00:00",
-  "volleybox_synced_matches": 28,
-  "volleybox_sync_updated_at": "2026-12-19T10:38:01.067988"
+  "last_attempt_at": "2026-12-20T14:44:49.586348+00:00",
+  "last_success_at": "2026-12-20T14:44:49.586348+00:00",
+  "content_changed_at": "2026-12-20T14:44:49.586348+00:00"
 }

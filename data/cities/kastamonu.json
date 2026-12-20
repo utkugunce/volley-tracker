@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:24:40.507342+03:00",
+  "updated_at": "2026-12-20T17:45:19.120070+03:00",
   "city": "Kastamonu",
   "slug": "kastamonu",
   "title": "TVF Kastamonu Genç & Yıldız Kızlar Süper Lig",
@@ -121,6 +121,17 @@
     "Yıldız Kızlar Gelişim Ligi - Tek Grup": [
       {
         "rank": 1,
+        "team": "Kastamonu Doğa Gençlik Spor U16",
+        "played": 6,
+        "won": 6,
+        "lost": 0,
+        "points": 18,
+        "sets_won": 18,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "Kastamonu Yurdum Gençlik Spor Kulübü U16",
         "played": 6,
         "won": 6,
@@ -128,17 +139,6 @@
         "points": 18,
         "sets_won": 18,
         "sets_lost": 1,
-        "form": []
-      },
-      {
-        "rank": 2,
-        "team": "Kastamonu Doğa Gençlik Spor U16",
-        "played": 5,
-        "won": 5,
-        "lost": 0,
-        "points": 15,
-        "sets_won": 15,
-        "sets_lost": 0,
         "form": []
       },
       {
@@ -210,23 +210,23 @@
       {
         "rank": 9,
         "team": "Tosya Spor U16",
-        "played": 2,
-        "won": 0,
-        "lost": 2,
-        "points": 0,
-        "sets_won": 1,
-        "sets_lost": 6,
+        "played": 4,
+        "won": 1,
+        "lost": 3,
+        "points": 3,
+        "sets_won": 4,
+        "sets_lost": 9,
         "form": []
       },
       {
         "rank": 10,
         "team": "Kastamonu Doğa Gençlik Spor - B U16",
-        "played": 7,
+        "played": 8,
         "won": 0,
-        "lost": 7,
+        "lost": 8,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 21,
+        "sets_lost": 24,
         "form": []
       }
     ]
@@ -1695,11 +1695,15 @@
       "match_no": "23",
       "home_team": "Tosya Spor U16",
       "away_team": "Kastamonu Doğa Gençlik Spor - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-19",
+        "25-23",
+        "25-13"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "430009",
@@ -1736,11 +1740,15 @@
       "match_no": "24",
       "home_team": "Tosya Spor U16",
       "away_team": "Kastamonu Doğa Gençlik Spor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "6-25",
+        "7-25",
+        "18-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "430008",
@@ -2052,9 +2060,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-19T07:24:40.581804+00:00",
-  "last_success_at": "2026-12-19T07:24:40.581804+00:00",
-  "content_changed_at": "2026-12-19T07:24:40.581804+00:00",
-  "volleybox_synced_matches": 41,
-  "volleybox_sync_updated_at": "2026-12-19T10:39:28.450788"
+  "last_attempt_at": "2026-12-20T14:45:19.149514+00:00",
+  "last_success_at": "2026-12-20T14:45:19.149514+00:00",
+  "content_changed_at": "2026-12-20T14:45:19.149514+00:00"
 }

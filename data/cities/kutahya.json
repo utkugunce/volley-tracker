@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:24:44.298225+03:00",
+  "updated_at": "2026-12-20T17:45:20.451816+03:00",
   "city": "Kütahya",
   "slug": "kutahya",
   "title": "TVF Kütahya Genç & Yıldız Kızlar Süper Lig",
@@ -343,46 +343,46 @@
     "Yıldız Kızlar Süper Lig - Final Grubu": [
       {
         "rank": 1,
-        "team": "Kütahya Gençlik ve Spor İl Müdürlüğü SK U16",
-        "played": 0,
-        "won": 0,
+        "team": "Simav Şeref Koleji Spor Kulübü U16",
+        "played": 3,
+        "won": 3,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
+        "points": 8,
+        "sets_won": 9,
+        "sets_lost": 2,
         "form": []
       },
       {
         "rank": 2,
         "team": "Kütahya Belediyespor U16",
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
+        "lost": 1,
+        "points": 1,
+        "sets_won": 2,
+        "sets_lost": 3,
         "form": []
       },
       {
         "rank": 3,
         "team": "Kütahya Demirspor U16",
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       },
       {
         "rank": 4,
-        "team": "Simav Şeref Koleji Spor Kulübü U16",
-        "played": 0,
+        "team": "Kütahya Gençlik ve Spor İl Müdürlüğü SK U16",
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       }
     ]
@@ -2272,11 +2272,17 @@
       "match_no": "1",
       "home_team": "Simav Şeref Koleji Spor Kulübü U16",
       "away_team": "Kütahya Belediyespor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "25-23",
+        "29-31",
+        "25-17",
+        "20-25",
+        "15-12"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429551",
@@ -2313,11 +2319,15 @@
       "match_no": "2",
       "home_team": "Simav Şeref Koleji Spor Kulübü U16",
       "away_team": "Kütahya Demirspor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-11",
+        "25-21",
+        "25-17"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429549",
@@ -2354,11 +2364,15 @@
       "match_no": "3",
       "home_team": "Simav Şeref Koleji Spor Kulübü U16",
       "away_team": "Kütahya Gençlik ve Spor İl Müdürlüğü SK U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-21",
+        "25-18",
+        "25-8"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429550",
@@ -2752,9 +2766,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-19T07:24:44.309023+00:00",
-  "last_success_at": "2026-12-19T07:24:44.309023+00:00",
-  "content_changed_at": "2026-12-19T07:24:44.309023+00:00",
-  "volleybox_synced_matches": 53,
-  "volleybox_sync_updated_at": "2026-12-19T10:39:39.235758"
+  "last_attempt_at": "2026-12-20T14:45:20.471264+00:00",
+  "last_success_at": "2026-12-20T14:45:20.471264+00:00",
+  "content_changed_at": "2026-12-20T14:45:20.471264+00:00"
 }

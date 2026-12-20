@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:24:20.642118+03:00",
+  "updated_at": "2026-12-20T17:44:53.837674+03:00",
   "city": "Bilecik",
   "slug": "bilecik",
   "title": "TVF Bilecik Genç & Yıldız Kızlar Süper Lig",
@@ -45,45 +45,45 @@
       {
         "rank": 2,
         "team": "Söğüt Spor U18",
-        "played": 6,
-        "won": 4,
+        "played": 7,
+        "won": 5,
         "lost": 2,
-        "points": 12,
-        "sets_won": 12,
+        "points": 15,
+        "sets_won": 15,
         "sets_lost": 6,
         "form": []
       },
       {
         "rank": 3,
         "team": "Bilecik Voley 11 Spor Kulübü U18",
-        "played": 5,
-        "won": 3,
+        "played": 6,
+        "won": 4,
         "lost": 2,
-        "points": 9,
-        "sets_won": 9,
+        "points": 12,
+        "sets_won": 12,
         "sets_lost": 8,
         "form": []
       },
       {
         "rank": 4,
         "team": "Lefke Akademi Spor Kulübü U18",
-        "played": 5,
+        "played": 6,
         "won": 1,
-        "lost": 4,
+        "lost": 5,
         "points": 3,
         "sets_won": 4,
-        "sets_lost": 13,
+        "sets_lost": 16,
         "form": []
       },
       {
         "rank": 5,
         "team": "Bayırköy Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 0,
-        "lost": 6,
+        "lost": 7,
         "points": 0,
         "sets_won": 2,
-        "sets_lost": 18,
+        "sets_lost": 21,
         "form": []
       }
     ],
@@ -803,11 +803,15 @@
       "match_no": "15",
       "home_team": "Söğüt Spor U18",
       "away_team": "Bayırköy Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-18",
+        "25-18",
+        "25-12"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "406665",
@@ -844,11 +848,15 @@
       "match_no": "16",
       "home_team": "Lefke Akademi Spor Kulübü U18",
       "away_team": "Bilecik Voley 11 Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "16-25",
+        "12-25",
+        "21-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "406666",
@@ -2267,9 +2275,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-19T07:24:20.675348+00:00",
-  "last_success_at": "2026-12-19T07:24:20.675348+00:00",
-  "content_changed_at": "2026-12-19T07:24:20.675348+00:00",
-  "volleybox_synced_matches": 50,
-  "volleybox_sync_updated_at": "2026-12-19T10:38:34.565537"
+  "last_attempt_at": "2026-12-20T14:44:53.847031+00:00",
+  "last_success_at": "2026-12-20T14:44:53.847031+00:00",
+  "content_changed_at": "2026-12-20T14:44:53.847031+00:00"
 }

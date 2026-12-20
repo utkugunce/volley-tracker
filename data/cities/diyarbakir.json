@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:24:27.291644+03:00",
+  "updated_at": "2026-12-20T17:45:01.897427+03:00",
   "city": "Diyarbakır",
   "slug": "diyarbakir",
   "title": "TVF Diyarbakır Genç & Yıldız Kızlar Süper Lig",
@@ -262,28 +262,28 @@
       {
         "rank": 1,
         "team": "Megaron İnşaat Diyarbakır Spor Kulübü U16",
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
+        "points": 6,
+        "sets_won": 6,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
-        "team": "Amed Sportif Faaliyetler Spor Kulubü U16",
-        "played": 1,
+        "team": "Diyarbakır Voleybolcular Spor Kulübü U16",
+        "played": 2,
         "won": 1,
-        "lost": 0,
+        "lost": 1,
         "points": 3,
         "sets_won": 3,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       },
       {
         "rank": 3,
-        "team": "Diyarbakır Voleybolcular Spor Kulübü U16",
+        "team": "Amed Sportif Faaliyetler Spor Kulubü U16",
         "played": 2,
         "won": 1,
         "lost": 1,
@@ -2225,11 +2225,15 @@
       "match_no": "4",
       "home_team": "Megaron İnşaat Diyarbakır Spor Kulübü U16",
       "away_team": "Amed Sportif Faaliyetler Spor Kulubü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-15",
+        "25-20",
+        "25-17"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444679",
@@ -2254,9 +2258,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-19T07:24:27.305376+00:00",
-  "last_success_at": "2026-12-19T07:24:27.305376+00:00",
-  "content_changed_at": "2026-12-19T07:24:27.305376+00:00",
-  "volleybox_synced_matches": 43,
-  "volleybox_sync_updated_at": "2026-12-19T10:38:51.358616"
+  "last_attempt_at": "2026-12-20T14:45:01.910257+00:00",
+  "last_success_at": "2026-12-20T14:45:01.910257+00:00",
+  "content_changed_at": "2026-12-20T14:45:01.910257+00:00"
 }

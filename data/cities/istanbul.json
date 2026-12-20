@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:24:41.588783+03:00",
+  "updated_at": "2026-12-20T17:45:16.526489+03:00",
   "city": "İstanbul",
   "slug": "istanbul",
   "title": "TVF İstanbul Genç & Yıldız Ligleri",
@@ -1201,6 +1201,42 @@
     "Genç Kızlar 1. Lig 3. Bölge - B Grubu": [
       {
         "rank": 1,
+        "team": "Dev Adım Spor Kulübü U18",
+        "played": 2,
+        "won": 2,
+        "lost": 0,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 0,
+        "set_ratio": "MAX",
+        "points_won": 150,
+        "points_lost": 61,
+        "point_ratio": "2.459",
+        "form": [
+          "W",
+          "W"
+        ]
+      },
+      {
+        "rank": 2,
+        "team": "Arena Anka Spor Kulübü U18",
+        "played": 2,
+        "won": 2,
+        "lost": 0,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 0,
+        "set_ratio": "MAX",
+        "points_won": 150,
+        "points_lost": 93,
+        "point_ratio": "1.613",
+        "form": [
+          "W",
+          "W"
+        ]
+      },
+      {
+        "rank": 3,
         "team": "Balkan Yeşilbağlar Spor U18",
         "played": 2,
         "won": 2,
@@ -1218,92 +1254,79 @@
         ]
       },
       {
-        "rank": 2,
-        "team": "Arena Anka Spor Kulübü U18",
-        "played": 1,
-        "won": 1,
-        "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 0,
-        "set_ratio": "MAX",
-        "points_won": 75,
-        "points_lost": 31,
-        "point_ratio": "2.419",
-        "form": [
-          "W"
-        ]
-      },
-      {
-        "rank": 3,
-        "team": "Dev Adım Spor Kulübü U18",
-        "played": 1,
-        "won": 1,
-        "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 0,
-        "set_ratio": "MAX",
-        "points_won": 75,
-        "points_lost": 36,
-        "point_ratio": "2.083",
-        "form": [
-          "W"
-        ]
-      },
-      {
         "rank": 4,
         "team": "Turuncu Spor Kulübü U18",
-        "played": 1,
+        "played": 2,
         "won": 1,
-        "lost": 0,
+        "lost": 1,
         "points": 3,
         "sets_won": 3,
-        "sets_lost": 1,
-        "set_ratio": "3.000",
-        "points_won": 99,
-        "points_lost": 75,
-        "point_ratio": "1.320",
+        "sets_lost": 4,
+        "set_ratio": "0.750",
+        "points_won": 161,
+        "points_lost": 150,
+        "point_ratio": "1.073",
         "form": [
-          "W"
-        ]
-      },
-      {
-        "rank": 5,
-        "team": "Kuzey Yıldızları Spor Kulübü - B U18",
-        "played": 1,
-        "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 1,
-        "sets_lost": 3,
-        "set_ratio": "0.333",
-        "points_won": 75,
-        "points_lost": 99,
-        "point_ratio": "0.758",
-        "form": [
+          "W",
           "L"
         ]
       },
       {
-        "rank": 6,
-        "team": "İstanbul Göztepe Akademi Spor Kulübü U18",
-        "played": 1,
-        "won": 0,
+        "rank": 5,
+        "team": "Ateş Spor Kulübü - B U18",
+        "played": 2,
+        "won": 1,
         "lost": 1,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
-        "set_ratio": "MIN",
-        "points_won": 64,
-        "points_lost": 75,
-        "point_ratio": "0.853",
+        "points": 2,
+        "sets_won": 3,
+        "sets_lost": 5,
+        "set_ratio": "0.600",
+        "points_won": 146,
+        "points_lost": 178,
+        "point_ratio": "0.820",
         "form": [
+          "L",
+          "W"
+        ]
+      },
+      {
+        "rank": 6,
+        "team": "Kuzey Yıldızları Spor Kulübü - B U18",
+        "played": 2,
+        "won": 0,
+        "lost": 2,
+        "points": 1,
+        "sets_won": 3,
+        "sets_lost": 6,
+        "set_ratio": "0.500",
+        "points_won": 178,
+        "points_lost": 209,
+        "point_ratio": "0.852",
+        "form": [
+          "L",
           "L"
         ]
       },
       {
         "rank": 7,
+        "team": "İstanbul Göztepe Akademi Spor Kulübü U18",
+        "played": 2,
+        "won": 0,
+        "lost": 2,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 6,
+        "set_ratio": "MIN",
+        "points_won": 89,
+        "points_lost": 150,
+        "point_ratio": "0.593",
+        "form": [
+          "L",
+          "L"
+        ]
+      },
+      {
+        "rank": 8,
         "team": "Çekmeköy İstanbul SK - B U18",
         "played": 2,
         "won": 0,
@@ -1317,23 +1340,6 @@
         "point_ratio": "0.500",
         "form": [
           "L",
-          "L"
-        ]
-      },
-      {
-        "rank": 8,
-        "team": "Ateş Spor Kulübü - B U18",
-        "played": 1,
-        "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
-        "set_ratio": "MIN",
-        "points_won": 36,
-        "points_lost": 75,
-        "point_ratio": "0.480",
-        "form": [
           "L"
         ]
       }
@@ -1673,6 +1679,27 @@
     "Genç Kızlar 1. Lig 5. Bölge - Tek Grup": [
       {
         "rank": 1,
+        "team": "Kuzey Işıkları SK U18",
+        "played": 6,
+        "won": 5,
+        "lost": 1,
+        "points": 15,
+        "sets_won": 16,
+        "sets_lost": 5,
+        "set_ratio": "3.200",
+        "points_won": 492,
+        "points_lost": 415,
+        "point_ratio": "1.186",
+        "form": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W"
+        ]
+      },
+      {
+        "rank": 2,
         "team": "Bağcılar Evren Spor U18",
         "played": 5,
         "won": 5,
@@ -1693,162 +1720,146 @@
         ]
       },
       {
-        "rank": 2,
-        "team": "Kuzey Işıkları SK U18",
+        "rank": 3,
+        "team": "Haliç Akademi SK U18",
         "played": 5,
         "won": 4,
         "lost": 1,
         "points": 12,
         "sets_won": 13,
-        "sets_lost": 5,
-        "set_ratio": "2.600",
-        "points_won": 417,
-        "points_lost": 357,
-        "point_ratio": "1.168",
+        "sets_lost": 4,
+        "set_ratio": "3.250",
+        "points_won": 388,
+        "points_lost": 346,
+        "point_ratio": "1.121",
         "form": [
           "W",
           "W",
           "W",
-          "W",
-          "L"
-        ]
-      },
-      {
-        "rank": 3,
-        "team": "Haliç Akademi SK U18",
-        "played": 4,
-        "won": 3,
-        "lost": 1,
-        "points": 9,
-        "sets_won": 10,
-        "sets_lost": 3,
-        "set_ratio": "3.333",
-        "points_won": 296,
-        "points_lost": 259,
-        "point_ratio": "1.143",
-        "form": [
-          "W",
-          "W",
-          "W",
-          "L"
+          "L",
+          "W"
         ]
       },
       {
         "rank": 4,
-        "team": "İTÜ Geliştirme Vakfı Okulları SK U18",
-        "played": 4,
-        "won": 2,
-        "lost": 2,
-        "points": 6,
-        "sets_won": 7,
-        "sets_lost": 6,
-        "set_ratio": "1.167",
-        "points_won": 287,
-        "points_lost": 274,
-        "point_ratio": "1.047",
+        "team": "Avcılar Yankı Spor Kulübü U18",
+        "played": 6,
+        "won": 3,
+        "lost": 3,
+        "points": 8,
+        "sets_won": 12,
+        "sets_lost": 14,
+        "set_ratio": "0.857",
+        "points_won": 539,
+        "points_lost": 549,
+        "point_ratio": "0.982",
         "form": [
           "L",
-          "W",
           "L",
+          "W",
+          "W",
           "W"
         ]
       },
       {
         "rank": 5,
         "team": "Sarıyer Konak Spor Kulübü U18",
-        "played": 4,
+        "played": 5,
         "won": 2,
-        "lost": 2,
-        "points": 6,
-        "sets_won": 8,
-        "sets_lost": 8,
-        "set_ratio": "1.000",
-        "points_won": 334,
-        "points_lost": 346,
-        "point_ratio": "0.965",
+        "lost": 3,
+        "points": 7,
+        "sets_won": 10,
+        "sets_lost": 11,
+        "set_ratio": "0.909",
+        "points_won": 445,
+        "points_lost": 452,
+        "point_ratio": "0.985",
         "form": [
           "W",
           "L",
           "W",
+          "L",
           "L"
         ]
       },
       {
         "rank": 6,
         "team": "FMV Işık Spor Kulübü U18",
-        "played": 4,
+        "played": 5,
         "won": 2,
-        "lost": 2,
-        "points": 6,
-        "sets_won": 7,
-        "sets_lost": 8,
-        "set_ratio": "0.875",
-        "points_won": 332,
-        "points_lost": 338,
-        "point_ratio": "0.982",
+        "lost": 3,
+        "points": 7,
+        "sets_won": 9,
+        "sets_lost": 11,
+        "set_ratio": "0.818",
+        "points_won": 431,
+        "points_lost": 441,
+        "point_ratio": "0.977",
         "form": [
           "L",
           "L",
           "W",
-          "W"
+          "W",
+          "L"
         ]
       },
       {
         "rank": 7,
-        "team": "Avcılar Yankı Spor Kulübü U18",
+        "team": "İTÜ Geliştirme Vakfı Okulları SK U18",
         "played": 5,
         "won": 2,
         "lost": 3,
         "points": 6,
-        "sets_won": 9,
-        "sets_lost": 12,
-        "set_ratio": "0.750",
-        "points_won": 436,
-        "points_lost": 450,
-        "point_ratio": "0.969",
+        "sets_won": 8,
+        "sets_lost": 9,
+        "set_ratio": "0.889",
+        "points_won": 374,
+        "points_lost": 366,
+        "point_ratio": "1.022",
         "form": [
           "L",
-          "L",
+          "W",
           "L",
           "W",
-          "W"
+          "L"
         ]
       },
       {
         "rank": 8,
         "team": "Atayıldız Spor U18",
-        "played": 4,
-        "won": 1,
+        "played": 5,
+        "won": 2,
         "lost": 3,
-        "points": 3,
-        "sets_won": 4,
-        "sets_lost": 9,
-        "set_ratio": "0.444",
-        "points_won": 258,
-        "points_lost": 309,
-        "point_ratio": "0.835",
+        "points": 5,
+        "sets_won": 7,
+        "sets_lost": 11,
+        "set_ratio": "0.636",
+        "points_won": 364,
+        "points_lost": 420,
+        "point_ratio": "0.867",
         "form": [
           "L",
           "W",
           "L",
-          "L"
+          "L",
+          "W"
         ]
       },
       {
         "rank": 9,
         "team": "Beylikdüzü Beykent Spor Kulübü U18",
-        "played": 5,
+        "played": 6,
         "won": 1,
-        "lost": 4,
+        "lost": 5,
         "points": 3,
         "sets_won": 5,
-        "sets_lost": 13,
-        "set_ratio": "0.385",
-        "points_won": 380,
-        "points_lost": 431,
-        "point_ratio": "0.882",
+        "sets_lost": 16,
+        "set_ratio": "0.313",
+        "points_won": 438,
+        "points_lost": 506,
+        "point_ratio": "0.866",
         "form": [
-          "W",
+          "L",
           "L",
           "L",
           "L",
@@ -1984,6 +1995,27 @@
       },
       {
         "rank": 6,
+        "team": "Silivri Çağrıbey SK U16",
+        "played": 6,
+        "won": 3,
+        "lost": 3,
+        "points": 9,
+        "sets_won": 9,
+        "sets_lost": 10,
+        "set_ratio": "0.900",
+        "points_won": 413,
+        "points_lost": 421,
+        "point_ratio": "0.981",
+        "form": [
+          "L",
+          "W",
+          "W",
+          "L",
+          "W"
+        ]
+      },
+      {
+        "rank": 7,
         "team": "Robert Spor Kulübü U16",
         "played": 6,
         "won": 2,
@@ -1999,27 +2031,6 @@
           "L",
           "L",
           "L",
-          "W",
-          "L"
-        ]
-      },
-      {
-        "rank": 7,
-        "team": "Silivri Çağrıbey SK U16",
-        "played": 5,
-        "won": 2,
-        "lost": 3,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 10,
-        "set_ratio": "0.600",
-        "points_won": 338,
-        "points_lost": 376,
-        "point_ratio": "0.899",
-        "form": [
-          "L",
-          "L",
-          "W",
           "W",
           "L"
         ]
@@ -2048,16 +2059,16 @@
       {
         "rank": 9,
         "team": "Sarıyer Konak Spor Kulübü U16",
-        "played": 5,
+        "played": 6,
         "won": 0,
-        "lost": 5,
+        "lost": 6,
         "points": 1,
         "sets_won": 2,
-        "sets_lost": 15,
-        "set_ratio": "0.133",
-        "points_won": 276,
-        "points_lost": 413,
-        "point_ratio": "0.668",
+        "sets_lost": 18,
+        "set_ratio": "0.111",
+        "points_won": 321,
+        "points_lost": 488,
+        "point_ratio": "0.658",
         "form": [
           "L",
           "L",
@@ -2962,29 +2973,7 @@
         "11-25",
         "11-25"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": true,
-        "match_id": "398139",
-        "url": "https://women.volleybox.net/tr/tuzla-rekor-spor-kulubu-u16-robert-spor-kulubu-u16-c398139",
-        "host_name": "Tuzla Rekor Spor Kulübü U16",
-        "guest_name": "Roberteam Spor U16",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-09-14",
-        "vb_time": "18:00",
-        "vb_hall": "Yakacık İTO Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-09-14",
-          "vb_time": "18:00",
-          "vb_hall": "Yakacık İTO Spor Salonu",
-          "details": null
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "ist-20260914-252",
@@ -3191,29 +3180,7 @@
         "25-17",
         "15-13"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": true,
-        "match_id": "398151",
-        "url": "https://women.volleybox.net/tr/eczacbas-b-u16-marmara-akademi-atletik-spor-kulubu-u16-c398151",
-        "host_name": "Eczacıbaşı - B U16",
-        "guest_name": "Marmara Akademi Atletik Spor Kulübü U16",
-        "score": "3 - 2",
-        "has_score": true,
-        "vb_date": "2026-09-15",
-        "vb_time": "18:00",
-        "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-09-15",
-          "vb_time": "18:00",
-          "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
-          "details": null
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "ist-20260915-254",
@@ -4740,29 +4707,7 @@
         "21-25",
         "13-25"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": true,
-        "match_id": "402189",
-        "url": "https://women.volleybox.net/tr/marmara-akademi-atletik-spor-kulubu-u16-vakfbank-u16-c402189",
-        "host_name": "Marmara Akademi Atletik Spor Kulübü U16",
-        "guest_name": "VakıfBank U16",
-        "score": "1 - 3",
-        "has_score": true,
-        "vb_date": "2026-09-28",
-        "vb_time": "19:30",
-        "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-09-28",
-          "vb_time": "19:30",
-          "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
-          "details": null
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "ist-20260929-188",
@@ -4920,29 +4865,7 @@
         "23-25",
         "14-25"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": true,
-        "match_id": "402178",
-        "url": "https://women.volleybox.net/tr/robert-spor-kulubu-u16-galatasaray-u16-c402178",
-        "host_name": "Roberteam Spor U16",
-        "guest_name": "Galatasaray U16",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-09-29",
-        "vb_time": "19:30",
-        "vb_hall": "Tozkoparan Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-09-29",
-          "vb_time": "19:30",
-          "vb_hall": "Tozkoparan Spor Salonu",
-          "details": null
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "ist-20260929-259",
@@ -6512,29 +6435,7 @@
         "25-14",
         "25-16"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": true,
-        "match_id": "408009",
-        "url": "https://women.volleybox.net/tr/eczacbas-u16-robert-spor-kulubu-u16-c408009",
-        "host_name": "Eczacıbaşı U16",
-        "guest_name": "Roberteam Spor U16",
-        "score": "3 - 0",
-        "has_score": true,
-        "vb_date": "2026-10-13",
-        "vb_time": "19:30",
-        "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-10-13",
-          "vb_time": "19:30",
-          "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
-          "details": null
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "ist-20261013-228",
@@ -6603,29 +6504,7 @@
         "22-25",
         "19-25"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": true,
-        "match_id": "408020",
-        "url": "https://women.volleybox.net/tr/smac-sk-u16-marmara-akademi-atletik-spor-kulubu-u16-c408020",
-        "host_name": "Smaç SK U16",
-        "guest_name": "Marmara Akademi Atletik Spor Kulübü U16",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-10-13",
-        "vb_time": "19:30",
-        "vb_hall": "Halkalı Ata Sporları Merkezi",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-10-13",
-          "vb_time": "19:30",
-          "vb_hall": "Halkalı Ata Sporları Merkezi",
-          "details": null
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "ist-20261014-265",
@@ -9187,29 +9066,7 @@
         "27-29",
         "19-25"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": true,
-        "match_id": "419948",
-        "url": "https://women.volleybox.net/tr/robert-spor-kulubu-silivri-cagrbey-sk-c419948",
-        "host_name": "Roberteam Spor U16",
-        "guest_name": "Silivri Çağrıbey SK U16",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-11-11",
-        "vb_time": "19:30",
-        "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-11",
-          "vb_time": "19:30",
-          "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
-          "details": null
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "ist-20261111-268",
@@ -9687,29 +9544,7 @@
         "25-12",
         "25-17"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": true,
-        "match_id": "419961",
-        "url": "https://women.volleybox.net/tr/ulus-spor-akademisi-u18-bahcelievler-voleybol-kulubu-u18-c419961",
-        "host_name": "Ulus Spor Akademisi U18",
-        "guest_name": "Bahçelievler Voleybol Kulübü U18",
-        "score": "3 - 0",
-        "has_score": true,
-        "vb_date": "2026-11-17",
-        "vb_time": "13:00",
-        "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-11-17",
-          "vb_time": "13:00",
-          "vb_hall": "Şehit Mustafa Özel Spor Kompleksi",
-          "details": null
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "ist-20261117-270",
@@ -11190,29 +11025,7 @@
         "13-25",
         "20-25"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": true,
-        "match_id": "424020",
-        "url": "https://women.volleybox.net/tr/bahcelievler-belediyespor-u16-robert-spor-kulubu-u16-c424020",
-        "host_name": "Bahçelievler Belediyespor U16",
-        "guest_name": "Roberteam Spor U16",
-        "score": "1 - 3",
-        "has_score": true,
-        "vb_date": "2026-12-01",
-        "vb_time": "18:00",
-        "vb_hall": "Tozkoparan Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-01",
-          "vb_time": "18:00",
-          "vb_hall": "Tozkoparan Spor Salonu",
-          "details": null
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "ist-20261201-028",
@@ -11551,29 +11364,7 @@
         "25-13",
         "25-15"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": true,
-        "match_id": "424023",
-        "url": "https://women.volleybox.net/tr/marmara-akademi-atletik-spor-kulubu-u16-pegasus-spor-kulubu-u16-c424023",
-        "host_name": "Marmara Akademi Atletik Spor Kulübü U16",
-        "guest_name": "Pegasus Spor Kulübü U16",
-        "score": "3 - 0",
-        "has_score": true,
-        "vb_date": "2026-12-03",
-        "vb_time": "19:30",
-        "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-03",
-          "vb_time": "19:30",
-          "vb_hall": "TVF 50. Yıl Deniz Esinduy Spor Salonu",
-          "details": null
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "ist-20261204-099",
@@ -12233,29 +12024,7 @@
         "15-25",
         "17-25"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": true,
-        "match_id": "426948",
-        "url": "https://women.volleybox.net/tr/eyupsultan-belediyesi-sk-b-u16-marmara-akademi-atletik-spor-kulubu-u16-c426948",
-        "host_name": "Eyüpsultan Belediyesi SK - B U16",
-        "guest_name": "Marmara Akademi Atletik Spor Kulübü U16",
-        "score": "0 - 3",
-        "has_score": true,
-        "vb_date": "2026-12-09",
-        "vb_time": "19:30",
-        "vb_hall": "Halkalı Ata Sporları Merkezi",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-09",
-          "vb_time": "19:30",
-          "vb_hall": "Halkalı Ata Sporları Merkezi",
-          "details": null
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "ist-20261210-206",
@@ -12595,29 +12364,7 @@
         "16-25",
         "16-18"
       ],
-      "status": "finished",
-      "volleybox": {
-        "synced": true,
-        "match_id": "428061",
-        "url": "https://women.volleybox.net/tr/robert-spor-kulubu-u16-turk-hava-yollar-sk-u16-c428061",
-        "host_name": "Roberteam Spor U16",
-        "guest_name": "Türk Hava Yolları SK U16",
-        "score": "2 - 3",
-        "has_score": true,
-        "vb_date": "2026-12-11",
-        "vb_time": "19:30",
-        "vb_hall": "Halkalı Ata Sporları Merkezi",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-11",
-          "vb_time": "19:30",
-          "vb_hall": "Halkalı Ata Sporları Merkezi",
-          "details": null
-        }
-      }
+      "status": "finished"
     },
     {
       "id": "ist-20261212-109",
@@ -13905,11 +13652,16 @@
       "match_no": "23",
       "home_team": "Haliç Akademi SK U18",
       "away_team": "İTÜ Geliştirme Vakfı Okulları SK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-23",
+        "25-19",
+        "17-25",
+        "25-20"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429537",
@@ -13946,11 +13698,17 @@
       "match_no": "24",
       "home_team": "Atayıldız Spor U18",
       "away_team": "Sarıyer Konak Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "30-28",
+        "18-25",
+        "18-25",
+        "25-22",
+        "15-11"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429536",
@@ -13987,11 +13745,17 @@
       "match_no": "25",
       "home_team": "FMV Işık Spor Kulübü U18",
       "away_team": "Avcılar Yankı Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "2 - 3",
+      "home_score": 2,
+      "away_score": 3,
+      "set_scores": [
+        "21-25",
+        "25-19",
+        "25-19",
+        "16-25",
+        "12-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429535",
@@ -14028,11 +13792,15 @@
       "match_no": "26",
       "home_team": "Beylikdüzü Beykent Spor Kulübü U18",
       "away_team": "Kuzey Işıkları SK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "21-25",
+        "19-25",
+        "18-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429534",
@@ -14069,11 +13837,15 @@
       "match_no": "6",
       "home_team": "Turuncu Spor Kulübü U18",
       "away_team": "Arena Anka Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "22-25",
+        "18-25",
+        "22-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429533",
@@ -14151,11 +13923,15 @@
       "match_no": "7",
       "home_team": "İstanbul Göztepe Akademi Spor Kulübü U18",
       "away_team": "Dev Adım Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "9-25",
+        "7-25",
+        "9-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429530",
@@ -14192,11 +13968,15 @@
       "match_no": "30",
       "home_team": "Sarıyer Konak Spor Kulübü U16",
       "away_team": "Silivri Çağrıbey SK U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "13-25",
+        "13-25",
+        "19-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429529",
@@ -14233,11 +14013,17 @@
       "match_no": "8",
       "home_team": "Ateş Spor Kulübü - B U18",
       "away_team": "Kuzey Yıldızları Spor Kulübü - B U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "26-24",
+        "21-25",
+        "23-25",
+        "25-23",
+        "15-6"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429532",
@@ -14278,22 +14064,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261221-181",
@@ -14312,22 +14083,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261221-213",
@@ -14346,22 +14102,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261221-279",
@@ -14380,22 +14121,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261221-132",
@@ -14414,22 +14140,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261221-152",
@@ -14448,22 +14159,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261221-182",
@@ -14482,22 +14178,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261222-153",
@@ -14516,22 +14197,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261222-214",
@@ -14550,22 +14216,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261222-215",
@@ -14584,22 +14235,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261222-133",
@@ -14618,22 +14254,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261222-134",
@@ -14652,22 +14273,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261222-247",
@@ -14686,22 +14292,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261222-248",
@@ -14720,22 +14311,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261223-280",
@@ -14754,22 +14330,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261223-281",
@@ -14788,22 +14349,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261223-216",
@@ -14822,22 +14368,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261223-282",
@@ -14856,22 +14387,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261224-036",
@@ -14890,22 +14406,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261224-249",
@@ -14924,22 +14425,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261224-065",
@@ -14958,22 +14444,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261224-250",
@@ -14992,22 +14463,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "ist-20261227-251",
@@ -15026,27 +14482,10 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     }
   ],
-  "last_attempt_at": "2026-12-19T07:24:41.632631+00:00",
-  "last_success_at": "2026-12-19T07:24:41.632631+00:00",
-  "content_changed_at": "2026-12-19T07:24:41.632631+00:00",
-  "volleybox_synced_matches": 259,
-  "volleybox_sync_updated_at": "2026-12-19T10:39:19.966181"
+  "last_attempt_at": "2026-12-20T14:45:16.568103+00:00",
+  "last_success_at": "2026-12-20T14:45:16.568103+00:00",
+  "content_changed_at": "2026-12-20T14:45:16.568103+00:00"
 }

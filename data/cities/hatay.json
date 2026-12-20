@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:24:40.578016+03:00",
+  "updated_at": "2026-12-20T17:45:10.030881+03:00",
   "city": "Hatay",
   "slug": "hatay",
   "title": "TVF Hatay Genç & Yıldız Kızlar Süper Lig",
@@ -609,6 +609,17 @@
     "Yıldız Kızlar Süper Lig - H Grb.": [
       {
         "rank": 1,
+        "team": "Hatay Yıldızlar Spor Kulübü U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "Vipark Gençlik Ve Spor U16",
         "played": 1,
         "won": 1,
@@ -619,7 +630,7 @@
         "form": []
       },
       {
-        "rank": 2,
+        "rank": 3,
         "team": "İskenderun Belediye 1939 Spor Kulübü U16",
         "played": 1,
         "won": 0,
@@ -630,30 +641,19 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "Hatay Yıldızlar Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 4,
-        "team": "Mas Smaç Spor Kulübü U16",
-        "played": 0,
+        "team": "Voleybol Teknik Eğitim Spor U16",
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       },
       {
         "rank": 5,
-        "team": "Voleybol Teknik Eğitim Spor U16",
+        "team": "Mas Smaç Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -666,45 +666,45 @@
     "Genç Kızlar Süper Lig - Final Grubu": [
       {
         "team": "Antakya Güneş Spor Kulübü U18",
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
+        "points": 6,
+        "sets_won": 6,
         "sets_lost": 1,
         "form": [],
         "rank": 1
       },
       {
         "team": "Vipark Gençlik Ve Spor U18",
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 1,
+        "points": 5,
+        "sets_won": 6,
+        "sets_lost": 3,
         "form": [],
         "rank": 2
       },
       {
         "team": "Defne Lider Akademi Spor Kulübü U18",
-        "played": 1,
+        "played": 2,
         "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 1,
-        "sets_lost": 3,
+        "lost": 2,
+        "points": 1,
+        "sets_won": 3,
+        "sets_lost": 6,
         "form": [],
         "rank": 3
       },
       {
         "team": "Hatay Yıldızlar Spor Kulübü U18",
-        "played": 1,
+        "played": 2,
         "won": 0,
-        "lost": 1,
+        "lost": 2,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "form": [],
         "rank": 4
       }
@@ -3512,11 +3512,15 @@
       "match_no": "7",
       "home_team": "Antakya Güneş Spor Kulübü U18",
       "away_team": "Hatay Yıldızlar Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-7",
+        "25-17",
+        "25-20"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "443963",
@@ -3553,11 +3557,17 @@
       "match_no": "8",
       "home_team": "Vipark Gençlik Ve Spor U18",
       "away_team": "Defne Lider Akademi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "25-19",
+        "28-26",
+        "20-25",
+        "20-25",
+        "15-13"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "443962",
@@ -6322,11 +6332,15 @@
       "match_no": "1",
       "home_team": "Hatay Yıldızlar Spor Kulübü U16",
       "away_team": "Voleybol Teknik Eğitim Spor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-23",
+        "25-13",
+        "25-8"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426939",
@@ -6367,10 +6381,10 @@
       "home_score": 1,
       "away_score": 3,
       "set_scores": [
-        "19-25",
-        "17-25",
-        "27-25",
-        "24-26"
+        "15-25",
+        "25-17",
+        "10-25",
+        "17-25"
       ],
       "status": "finished",
       "volleybox": {
@@ -7135,9 +7149,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-19T07:24:40.596980+00:00",
-  "last_success_at": "2026-12-19T07:24:40.596980+00:00",
-  "content_changed_at": "2026-12-19T07:24:40.596980+00:00",
-  "volleybox_synced_matches": 149,
-  "volleybox_sync_updated_at": "2026-12-19T10:39:10.017959"
+  "last_attempt_at": "2026-12-20T14:45:10.103376+00:00",
+  "last_success_at": "2026-12-20T14:45:10.103376+00:00",
+  "content_changed_at": "2026-12-20T14:45:10.103376+00:00"
 }

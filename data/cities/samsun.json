@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:24:51.239919+03:00",
+  "updated_at": "2026-12-20T17:45:29.085550+03:00",
   "city": "Samsun",
   "slug": "samsun",
   "title": "TVF Samsun Genç & Yıldız Kızlar Süper Lig",
@@ -317,23 +317,23 @@
       {
         "rank": 2,
         "team": "Vezirköprü Gençlik Spor Kulübü U18",
-        "played": 2,
-        "won": 1,
+        "played": 3,
+        "won": 2,
         "lost": 1,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 3,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 4,
         "form": []
       },
       {
         "rank": 3,
         "team": "Atakum Atılım Spor Kulübü U18",
-        "played": 1,
+        "played": 2,
         "won": 0,
-        "lost": 1,
+        "lost": 2,
         "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
+        "sets_won": 1,
+        "sets_lost": 6,
         "form": []
       },
       {
@@ -3266,11 +3266,16 @@
       "match_no": "5",
       "home_team": "Vezirköprü Gençlik Spor Kulübü U18",
       "away_team": "Atakum Atılım Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-23",
+        "26-28",
+        "25-17",
+        "25-17"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428586",
@@ -3463,7 +3468,7 @@
       "city": "Samsun",
       "date": "2026-12-26",
       "time": "13:00",
-      "hall": "Mustafa Dağıstanlı Ss",
+      "hall": "Bahattin Ekinci Ss",
       "category": "Genç Kızlar 1. Ligi",
       "age_group": "Genç",
       "gender": "Kız",
@@ -3582,9 +3587,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-19T07:24:51.250839+00:00",
-  "last_success_at": "2026-12-19T07:24:51.250839+00:00",
-  "content_changed_at": "2026-12-19T07:24:51.250839+00:00",
-  "volleybox_synced_matches": 72,
-  "volleybox_sync_updated_at": "2026-12-19T10:39:44.883296"
+  "last_attempt_at": "2026-12-20T14:45:29.116414+00:00",
+  "last_success_at": "2026-12-20T14:45:29.116414+00:00",
+  "content_changed_at": "2026-12-20T14:45:29.116414+00:00"
 }
