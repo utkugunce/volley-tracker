@@ -4,12 +4,14 @@ import { getMatchForfeitInfo } from "@/utils/forfeit";
 import { isMatchScored } from "@/utils/matchScoring";
 import { sameGroup } from "@/utils/standingsForm";
 import { parseStandingKey } from "@/utils/standingsParsing";
-import { trIncludes, trLower } from "@/utils/turkishLocale";
+import { trIncludes, trLower, trNormalize } from "@/utils/turkishLocale";
 import { getVolleyboxLeagueMapping, getVolleyboxMapping } from "@/utils/volleybox";
 import type { XlsxCellValue } from "@/utils/xlsxWriter";
 import hallMappingsRaw from "../../data/hall-mappings.json";
 
 const HALL_MAPPINGS: Record<string, string> = hallMappingsRaw;
+const BRACKET_RESULT_RE = /^(?:(?:super\s*lig|mac|eslesme)\s+)?\d+(?:\s*[-–/]\s*\d+)*\s+(?:galibi|maglubu)$/;
+const BRACKET_SEED_RE = /^super\s*lig\s+\d+\s*\.\s*si$/;
 
 export type VolleyboxQueueTab =
   | "missing_scores"
@@ -478,7 +480,12 @@ export function buildVolleyboxWorkbenchData(
 
   const trackUnmappedTeam = (teamName: string, category: string, city: string) => {
     const clean = teamName?.trim();
-    if (!clean || clean === "TBD" || trLower(clean) === "bay") return;
+    if (!clean) return;
+    const normalized = trNormalize(clean);
+    if (
+      normalized === "tbd" || normalized === "bay" ||
+      BRACKET_RESULT_RE.test(normalized) || BRACKET_SEED_RE.test(normalized)
+    ) return;
     const mapping = getVolleyboxMapping(clean, category, undefined, city);
     if (mapping?.volleybox_url) return;
 
