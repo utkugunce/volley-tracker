@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:45:28.771596+03:00",
+  "updated_at": "2026-12-21T12:49:03.297717+03:00",
   "city": "Tekirdağ",
   "slug": "tekirdag",
   "title": "TVF Tekirdağ Genç & Yıldız Kızlar Süper Lig",
@@ -37,34 +37,34 @@
       {
         "rank": 1,
         "team": "Çorlu Belediyesi Spor Kulübü U18",
-        "played": 5,
-        "won": 5,
+        "played": 6,
+        "won": 6,
         "lost": 0,
-        "points": 15,
-        "sets_won": 15,
+        "points": 18,
+        "sets_won": 18,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
         "team": "Kapaklı Site Spor U18",
-        "played": 5,
-        "won": 4,
+        "played": 6,
+        "won": 5,
         "lost": 1,
-        "points": 12,
-        "sets_won": 12,
-        "sets_lost": 4,
+        "points": 14,
+        "sets_won": 15,
+        "sets_lost": 6,
         "form": []
       },
       {
         "rank": 3,
         "team": "Çerkezköy Voleybol Akademi Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 4,
-        "lost": 2,
-        "points": 12,
-        "sets_won": 13,
-        "sets_lost": 6,
+        "lost": 3,
+        "points": 13,
+        "sets_won": 15,
+        "sets_lost": 9,
         "form": []
       },
       {
@@ -81,12 +81,12 @@
       {
         "rank": 5,
         "team": "Çorlu GSB Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 0,
-        "lost": 6,
+        "lost": 7,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 18,
+        "sets_lost": 21,
         "form": []
       }
     ],
@@ -1120,11 +1120,15 @@
       "match_no": "15",
       "home_team": "Çorlu Belediyesi Spor Kulübü U18",
       "away_team": "Çorlu GSB Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-17",
+        "25-17",
+        "25-14"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "427069",
@@ -1161,11 +1165,17 @@
       "match_no": "16",
       "home_team": "Kapaklı Site Spor U18",
       "away_team": "Çerkezköy Voleybol Akademi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "22-25",
+        "25-19",
+        "25-17",
+        "17-25",
+        "15-10"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "427068",
@@ -5868,7 +5878,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-20T14:45:28.788183+00:00",
-  "last_success_at": "2026-12-20T14:45:28.788183+00:00",
-  "content_changed_at": "2026-12-20T14:45:28.788183+00:00"
+  "last_attempt_at": "2026-12-21T09:49:03.309697+00:00",
+  "last_success_at": "2026-12-21T09:49:03.309697+00:00",
+  "content_changed_at": "2026-12-21T09:49:03.309697+00:00"
 }

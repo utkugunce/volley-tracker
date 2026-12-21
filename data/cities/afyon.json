@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:44:49.575208+03:00",
+  "updated_at": "2026-12-21T12:48:26.062170+03:00",
   "city": "Afyonkarahisar",
   "slug": "afyon",
   "title": "TVF Afyonkarahisar Genç & Yıldız Kızlar Süper Lig",
@@ -181,23 +181,23 @@
       {
         "rank": 1,
         "team": "Afyon Zirve Spor Kulübü U16",
-        "played": 4,
+        "played": 5,
         "won": 4,
-        "lost": 0,
-        "points": 12,
-        "sets_won": 12,
-        "sets_lost": 0,
+        "lost": 1,
+        "points": 13,
+        "sets_won": 14,
+        "sets_lost": 3,
         "form": []
       },
       {
         "rank": 2,
         "team": "Afyon Belediye Yüntaş SK U16",
-        "played": 4,
-        "won": 3,
+        "played": 5,
+        "won": 4,
         "lost": 1,
-        "points": 8,
-        "sets_won": 9,
-        "sets_lost": 6,
+        "points": 10,
+        "sets_won": 12,
+        "sets_lost": 8,
         "form": []
       },
       {
@@ -1466,11 +1466,17 @@
       "match_no": "10",
       "home_team": "Afyon Zirve Spor Kulübü U16",
       "away_team": "Afyon Belediye Yüntaş SK U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "2 - 3",
+      "home_score": 2,
+      "away_score": 3,
+      "set_scores": [
+        "25-19",
+        "22-25",
+        "25-15",
+        "16-25",
+        "11-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444664",
@@ -1495,7 +1501,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-20T14:44:49.586348+00:00",
-  "last_success_at": "2026-12-20T14:44:49.586348+00:00",
-  "content_changed_at": "2026-12-20T14:44:49.586348+00:00"
+  "last_attempt_at": "2026-12-21T09:48:26.069745+00:00",
+  "last_success_at": "2026-12-21T09:48:26.069745+00:00",
+  "content_changed_at": "2026-12-21T09:48:26.069745+00:00"
 }

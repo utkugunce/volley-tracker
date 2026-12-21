@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:45:31.982815+03:00",
+  "updated_at": "2026-12-21T12:49:14.472264+03:00",
   "city": "Van",
   "slug": "van",
   "title": "TVF Van Genç & Yıldız Kızlar Süper Lig",
@@ -832,48 +832,7 @@
       }
     },
     {
-      "id": "van-20261219-014",
-      "city": "Van",
-      "date": "2026-12-19",
-      "time": "15:00",
-      "hall": "İpekyolu Spor Salonu",
-      "category": "Genç Kızlar Gelişim Ligi",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "Tek Grup",
-      "match_no": "14",
-      "home_team": "Van Büyükşehir Belediyespor U18",
-      "away_team": "Van Edremit Belediyesi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "429975",
-        "url": "https://women.volleybox.net/tr/van-buyuksehir-belediyespor-u18-van-edremit-belediyesi-spor-kulubu-u18-c429975",
-        "host_name": "Van Büyükşehir Belediyespor U18",
-        "guest_name": "Van Edremit Belediyesi Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-19",
-        "vb_time": "15:00",
-        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-19",
-          "vb_time": "15:00",
-          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "van-20261220-015",
+      "id": "van-20261220-014",
       "city": "Van",
       "date": "2026-12-20",
       "time": "11:30",
@@ -882,7 +841,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "Tek Grup",
-      "match_no": "15",
+      "match_no": "14",
       "home_team": "Van Demir Spor Kulübü U18",
       "away_team": "Van Gençlik ve Spor İl Müdürlüğü Spor Kulübü U18",
       "score": "0 - 3",
@@ -919,7 +878,7 @@
       }
     },
     {
-      "id": "van-20261220-016",
+      "id": "van-20261220-015",
       "city": "Van",
       "date": "2026-12-20",
       "time": "13:30",
@@ -928,7 +887,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "Tek Grup",
-      "match_no": "16",
+      "match_no": "15",
       "home_team": "Tuşba Gençlik Merkezi SK U18",
       "away_team": "Van Büyükşehir Belediyespor U18",
       "score": "1 - 3",
@@ -965,7 +924,7 @@
       }
     },
     {
-      "id": "van-20261226-017",
+      "id": "van-20261226-016",
       "city": "Van",
       "date": "2026-12-26",
       "time": "11:30",
@@ -974,7 +933,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "Tek Grup",
-      "match_no": "17",
+      "match_no": "16",
       "home_team": "Van Edremit Belediyesi Spor Kulübü U18",
       "away_team": "Tuşba Gençlik Merkezi SK U18",
       "score": "- : -",
@@ -984,7 +943,7 @@
       "status": "upcoming"
     },
     {
-      "id": "van-20261227-018",
+      "id": "van-20261227-017",
       "city": "Van",
       "date": "2026-12-27",
       "time": "09:30",
@@ -993,7 +952,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "Tek Grup",
-      "match_no": "18",
+      "match_no": "17",
       "home_team": "Van Gençlik ve Spor İl Müdürlüğü Spor Kulübü U18",
       "away_team": "Van Büyükşehir Belediyespor U18",
       "score": "- : -",
@@ -1025,7 +984,7 @@
       }
     },
     {
-      "id": "van-20261227-019",
+      "id": "van-20261227-018",
       "city": "Van",
       "date": "2026-12-27",
       "time": "11:30",
@@ -1034,7 +993,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "Tek Grup",
-      "match_no": "19",
+      "match_no": "18",
       "home_team": "Altın Parmak Spor Kulübü U18",
       "away_team": "Tuşba Gençlik Merkezi SK U18",
       "score": "- : -",
@@ -1066,7 +1025,7 @@
       }
     },
     {
-      "id": "van-20261227-020",
+      "id": "van-20261227-019",
       "city": "Van",
       "date": "2026-12-27",
       "time": "13:30",
@@ -1075,7 +1034,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "Tek Grup",
-      "match_no": "20",
+      "match_no": "19",
       "home_team": "Altın Parmak Spor Kulübü - B U18",
       "away_team": "Van Edremit Belediyesi Spor Kulübü U18",
       "score": "- : -",
@@ -1105,6 +1064,25 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "van-20270102-020",
+      "city": "Van",
+      "date": "2027-01-02",
+      "time": "13:30",
+      "hall": "İpekyolu Spor Salonu",
+      "category": "Genç Kızlar Gelişim Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Tek Grup",
+      "match_no": "20",
+      "home_team": "Van Büyükşehir Belediyespor U18",
+      "away_team": "Van Edremit Belediyesi Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
     },
     {
       "id": "van-20270103-021",
@@ -2214,7 +2192,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-20T14:45:32.119801+00:00",
-  "last_success_at": "2026-12-20T14:45:32.119801+00:00",
-  "content_changed_at": "2026-12-20T14:45:32.119801+00:00"
+  "last_attempt_at": "2026-12-21T09:49:14.538112+00:00",
+  "last_success_at": "2026-12-21T09:49:14.538112+00:00",
+  "content_changed_at": "2026-12-21T09:49:14.538112+00:00"
 }

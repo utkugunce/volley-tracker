@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20T17:45:07.207649+03:00",
+  "updated_at": "2026-12-21T12:48:42.648196+03:00",
   "city": "Eskişehir",
   "slug": "eskisehir",
   "title": "TVF Eskişehir Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 109,
+  "total_matches": 110,
   "source": "https://eskisehir.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -5757,7 +5757,26 @@
       }
     },
     {
-      "id": "eskisehir-20261229-109",
+      "id": "eskisehir-20261227-109",
+      "city": "Eskişehir",
+      "date": "2026-12-27",
+      "time": "16:00",
+      "hall": "Kemal Unakıtan",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Klasman A Grubu",
+      "match_no": "9",
+      "home_team": "Eskişehir Ata Spor Kulübü - B U16",
+      "away_team": "Eskişehir Türk Telekom Spor Kulübü - B U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
+    },
+    {
+      "id": "eskisehir-20261229-110",
       "city": "Eskişehir",
       "date": "2026-12-29",
       "time": "20:00",
@@ -5766,7 +5785,7 @@
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "Klasman A Grubu",
-      "match_no": "9",
+      "match_no": "10",
       "home_team": "Anadolu Üniversitesi Spor Kulübü U16",
       "away_team": "Eskişehir Voleybol Spor Kulübü U16",
       "score": "- : -",
@@ -5798,7 +5817,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-20T14:45:07.226163+00:00",
-  "last_success_at": "2026-12-20T14:45:07.226163+00:00",
-  "content_changed_at": "2026-12-20T14:45:07.226163+00:00"
+  "last_attempt_at": "2026-12-21T09:48:42.660276+00:00",
+  "last_success_at": "2026-12-21T09:48:42.660276+00:00",
+  "content_changed_at": "2026-12-21T09:48:42.660276+00:00"
 }

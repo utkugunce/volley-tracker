@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:45:32.966748+03:00",
+  "updated_at": "2026-12-21T12:49:14.931263+03:00",
   "city": "Aksaray",
   "slug": "aksaray",
   "title": "TVF Aksaray Genç & Yıldız Kızlar Süper Lig",
@@ -176,18 +176,18 @@
       },
       {
         "rank": 6,
-        "team": "MBA Aksaray Anka Spor Kulübü - C U16",
-        "played": 1,
-        "won": 0,
+        "team": "HG Spor Kulübü U16",
+        "played": 2,
+        "won": 1,
         "lost": 1,
-        "points": 0,
-        "sets_won": 1,
-        "sets_lost": 3,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 4,
         "form": []
       },
       {
         "rank": 7,
-        "team": "Kuzeyboru U16",
+        "team": "23 Nisan Akademi Spor Kulübü U16",
         "played": 1,
         "won": 0,
         "lost": 1,
@@ -198,6 +198,28 @@
       },
       {
         "rank": 8,
+        "team": "MBA Aksaray Anka Spor Kulübü - C U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 1,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 9,
+        "team": "Kuzeyboru U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 1,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 10,
         "team": "Aksaray Eğitim Futbol Spor Kulübü U16",
         "played": 2,
         "won": 0,
@@ -208,7 +230,7 @@
         "form": []
       },
       {
-        "rank": 9,
+        "rank": 11,
         "team": "Lotus Voleybol Spor Kulübü U16",
         "played": 2,
         "won": 0,
@@ -219,7 +241,7 @@
         "form": []
       },
       {
-        "rank": 10,
+        "rank": 12,
         "team": "Eskil Tuzgölü Spor Kulübü U16",
         "played": 1,
         "won": 0,
@@ -227,28 +249,6 @@
         "points": 0,
         "sets_won": 0,
         "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 11,
-        "team": "HG Spor Kulübü U16",
-        "played": 1,
-        "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 12,
-        "team": "23 Nisan Akademi Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
         "form": []
       }
     ]
@@ -3294,11 +3294,16 @@
       "match_no": "12",
       "home_team": "HG Spor Kulübü U16",
       "away_team": "23 Nisan Akademi Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-22",
+        "25-17",
+        "17-25",
+        "25-18"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "439232",
@@ -3815,7 +3820,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-20T14:45:32.980521+00:00",
-  "last_success_at": "2026-12-20T14:45:32.980521+00:00",
-  "content_changed_at": "2026-12-20T14:45:32.980521+00:00"
+  "last_attempt_at": "2026-12-21T09:49:14.946114+00:00",
+  "last_success_at": "2026-12-21T09:49:14.946114+00:00",
+  "content_changed_at": "2026-12-21T09:49:14.946114+00:00"
 }

@@ -1,0 +1,195 @@
+{
+  "updated_at": "2026-12-21T12:48:39.147907+03:00",
+  "city": "Erzurum",
+  "slug": "erzurum",
+  "title": "TVF Erzurum Genç & Yıldız Kızlar Süper Lig",
+  "total_matches": 6,
+  "source": "https://erzurum.voleyboliltemsilciligi.com",
+  "filters": {
+    "categories": [
+      "Tümü",
+      "Genç Kızlar Süper Lig",
+      "Genç Kızlar 1. Ligi",
+      "Yıldız Kızlar Süper Lig"
+    ],
+    "age_groups": [
+      "Tümü",
+      "Genç",
+      "Yıldız"
+    ],
+    "genders": [
+      "Kız"
+    ],
+    "halls": [
+      "Tümü",
+      "Kyk Spor Salonu"
+    ]
+  },
+  "standings": {
+    "Genç Kızlar Süper Lig - 1. Grup": [
+      {
+        "rank": 1,
+        "team": "Efece Spor Kulübü",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Erzurum GSİM SK",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "EÜGSK",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Palandöken Belediye SK",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      }
+    ]
+  },
+  "matches": [
+    {
+      "id": "erzurum-20261221-001",
+      "city": "Erzurum",
+      "date": "2026-12-21",
+      "time": "17:30",
+      "hall": "Kyk Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "1",
+      "home_team": "EÜGSK",
+      "away_team": "Palandöken Belediye SK",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
+    },
+    {
+      "id": "erzurum-20261222-002",
+      "city": "Erzurum",
+      "date": "2026-12-22",
+      "time": "17:30",
+      "hall": "Kyk Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "2",
+      "home_team": "Erzurum GSİM SK",
+      "away_team": "Efece Spor Kulübü",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
+    },
+    {
+      "id": "erzurum-20261223-003",
+      "city": "Erzurum",
+      "date": "2026-12-23",
+      "time": "17:30",
+      "hall": "Kyk Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "3",
+      "home_team": "Efece Spor Kulübü",
+      "away_team": "EÜGSK",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
+    },
+    {
+      "id": "erzurum-20261224-004",
+      "city": "Erzurum",
+      "date": "2026-12-24",
+      "time": "17:30",
+      "hall": "Kyk Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "4",
+      "home_team": "Palandöken Belediye SK",
+      "away_team": "Erzurum GSİM SK",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
+    },
+    {
+      "id": "erzurum-20261226-005",
+      "city": "Erzurum",
+      "date": "2026-12-26",
+      "time": "10:00",
+      "hall": "Kyk Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "5",
+      "home_team": "EÜGSK",
+      "away_team": "Erzurum GSİM SK",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
+    },
+    {
+      "id": "erzurum-20261226-006",
+      "city": "Erzurum",
+      "date": "2026-12-26",
+      "time": "12:00",
+      "hall": "Kyk Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "6",
+      "home_team": "Efece Spor Kulübü",
+      "away_team": "Palandöken Belediye SK",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
+    }
+  ],
+  "last_attempt_at": "2026-12-21T09:48:39.148034+00:00",
+  "last_success_at": "2026-12-21T09:48:39.148034+00:00",
+  "content_changed_at": "2026-12-21T09:48:39.148034+00:00"
+}
