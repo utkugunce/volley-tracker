@@ -1,7 +1,36 @@
 {
-  "updated_at": "2026-12-17T10:24:37.283559+00:00",
-  "total": 20,
+  "updated_at": "2026-12-21T11:51:34.090899+00:00",
+  "total": 21,
   "champions": [
+    {
+      "city": "Diyarbakır",
+      "city_slug": "diyarbakir",
+      "category": "Yıldız Kızlar 1. Ligi",
+      "age_category": "U16",
+      "season": "2026/27",
+      "tournament_name": "Diyarbakır Süper Ligi U16 2026/27",
+      "tournament_url": "https://women.volleybox.net/women-diyarbakr-super-ligi-u16-2026-27-o52252",
+      "podium": [
+        {
+          "rank": 1,
+          "team": "Megaron İnşaat Diyarbakır Spor Kulübü U16",
+          "team_url": "https://women.volleybox.net/megaron-nsaat-diyarbakr-spor-kulubu-u16-t56512",
+          "logo_url": null
+        },
+        {
+          "rank": 2,
+          "team": "Amed Sportif Faaliyetler Spor Kulubü U16",
+          "team_url": "https://women.volleybox.net/amed-sportif-faaliyetler-spor-kulubu-u16-t56514",
+          "logo_url": null
+        },
+        {
+          "rank": 3,
+          "team": "Diyarbakır Voleybolcular Spor Kulübü U16",
+          "team_url": "https://women.volleybox.net/diyarbakr-voleybolcular-spor-kulubu-u16-t56517",
+          "logo_url": null
+        }
+      ]
+    },
     {
       "city": "Diyarbakır",
       "city_slug": "diyarbakir",
