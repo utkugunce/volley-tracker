@@ -478,14 +478,22 @@ export function buildVolleyboxWorkbenchData(
   let validMatchesCount = 0;
   let syncedMatchesCount = 0;
 
+  const isPlaceholderTeam = (teamName?: string | null): boolean => {
+    const clean = teamName?.trim();
+    if (!clean) return false;
+    const normalized = trNormalize(clean);
+    return (
+      normalized === "tbd" ||
+      normalized === "bay" ||
+      BRACKET_RESULT_RE.test(normalized) ||
+      BRACKET_SEED_RE.test(normalized)
+    );
+  };
+
   const trackUnmappedTeam = (teamName: string, category: string, city: string) => {
     const clean = teamName?.trim();
     if (!clean) return;
-    const normalized = trNormalize(clean);
-    if (
-      normalized === "tbd" || normalized === "bay" ||
-      BRACKET_RESULT_RE.test(normalized) || BRACKET_SEED_RE.test(normalized)
-    ) return;
+    if (isPlaceholderTeam(clean)) return;
     const mapping = getVolleyboxMapping(clean, category, undefined, city);
     if (mapping?.volleybox_url) return;
 
@@ -544,8 +552,15 @@ export function buildVolleyboxWorkbenchData(
     }
 
     // Queue 3: Dated TVF matches not yet entered on Volleybox
-    // (excluding unannounced halls and past-dated unscored matches)
-    if (hasValidDate && !m.volleybox?.synced && !isUnannouncedHall(m.hall) && !isPastUnscoredMatch(m, todayStr)) {
+    // (excluding unannounced halls, past-dated unscored matches, and bracket placeholders)
+    if (
+      hasValidDate &&
+      !m.volleybox?.synced &&
+      !isUnannouncedHall(m.hall) &&
+      !isPastUnscoredMatch(m, todayStr) &&
+      !isPlaceholderTeam(m.home_team) &&
+      !isPlaceholderTeam(m.away_team)
+    ) {
       unsynced.push(m);
     }
 

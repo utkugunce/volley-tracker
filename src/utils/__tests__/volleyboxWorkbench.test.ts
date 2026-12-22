@@ -168,7 +168,7 @@ describe("volleyboxWorkbench utility", () => {
     expect(result.counts.syncPercent).toBe(67);
   });
 
-  it("excludes bracket placeholders from unmapped teams while keeping their matches", () => {
+  it("excludes bracket placeholders from unmapped teams and unsynced matches", () => {
     const matches = [
       makeMatch({ home_team: "Süper Lig 1-8 /4-5 Galibi", away_team: "Süper Lig 2-7/3-6 Mağlubu" }),
       makeMatch({ home_team: "SÜPERLİG 1. Sİ", away_team: "32 Bilinmeyen Spor Kulübü" }),
@@ -177,7 +177,7 @@ describe("volleyboxWorkbench utility", () => {
     const result = buildVolleyboxWorkbenchData(matches, undefined, undefined, "2026-10-20");
 
     expect(result.unmappedTeams.map((team) => team.teamName)).toEqual(["32 Bilinmeyen Spor Kulübü"]);
-    expect(result.unsynced).toEqual(matches);
+    expect(result.unsynced).toEqual([]);
   });
 
   it("resolves the Isparta U16 and Erzurum U18 fixture names against Volleybox", () => {
