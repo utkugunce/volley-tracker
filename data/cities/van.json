@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:19:49.459646+03:00",
+  "updated_at": "2026-12-22T13:37:09.472964+03:00",
   "city": "Van",
   "slug": "van",
   "title": "TVF Van Genç & Yıldız Kızlar Süper Lig",
@@ -722,8 +722,8 @@
         "url": "https://women.volleybox.net/tr/van-genclik-ve-spor-l-mudurlugu-spor-kulubu-u18-tusba-genclik-merkezi-sk-u18-c429977",
         "host_name": "Van Gençlik ve Spor İl Müdürlüğü Spor Kulübü U18",
         "guest_name": "Tuşba Gençlik Merkezi SK U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-19",
         "vb_time": "09:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
@@ -769,8 +769,8 @@
         "url": "https://women.volleybox.net/tr/van-edremit-belediyesi-spor-kulubu-u18-altn-parmak-spor-kulubu-u18-c429974",
         "host_name": "Van Edremit Belediyesi Spor Kulübü U18",
         "guest_name": "Altın Parmak Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 2",
+        "has_score": true,
         "vb_date": "2026-12-19",
         "vb_time": "12:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
@@ -814,8 +814,8 @@
         "url": "https://women.volleybox.net/tr/altn-parmak-spor-kulubu-b-u18-van-demir-spor-kulubu-u18-c429976",
         "host_name": "Altın Parmak Spor Kulübü - B U18",
         "guest_name": "Van Demir Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-19",
         "vb_time": "13:30",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
@@ -860,20 +860,20 @@
         "url": "https://women.volleybox.net/tr/van-demir-spor-kulubu-u18-van-genclik-ve-spor-l-mudurlugu-spor-kulubu-u18-c429972",
         "host_name": "Van Demir Spor Kulübü U18",
         "guest_name": "Van Gençlik ve Spor İl Müdürlüğü Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-20",
-        "vb_time": "15:30",
+        "vb_time": "11:30",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-20",
-          "vb_time": "15:30",
+          "vb_time": "11:30",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Saat Değişti (TVF: 11:30 / VB: 15:30)"
+          "details": null
         }
       }
     },
@@ -906,8 +906,8 @@
         "url": "https://women.volleybox.net/tr/tusba-genclik-merkezi-sk-u18-van-buyuksehir-belediyespor-u18-c429973",
         "host_name": "Tuşba Gençlik Merkezi SK U18",
         "guest_name": "Van Büyükşehir Belediyespor U18",
-        "score": null,
-        "has_score": false,
+        "score": "1 - 3",
+        "has_score": true,
         "vb_date": "2026-12-20",
         "vb_time": "13:30",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
@@ -940,7 +940,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445673",
+        "url": "https://women.volleybox.net/tr/van-edremit-belediyesi-spor-kulubu-u18-tusba-genclik-merkezi-sk-u18-c445673",
+        "host_name": "Van Edremit Belediyesi Spor Kulübü U18",
+        "guest_name": "Tuşba Gençlik Merkezi SK U18",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-26",
+        "vb_time": "11:30",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "11:30",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "van-20261227-017",
@@ -1082,7 +1104,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "429975",
+        "url": "https://women.volleybox.net/tr/van-buyuksehir-belediyespor-u18-van-edremit-belediyesi-spor-kulubu-u18-c429975",
+        "host_name": "Van Büyükşehir Belediyespor U18",
+        "guest_name": "Van Edremit Belediyesi Spor Kulübü U18",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-02",
+        "vb_time": "13:30",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-02",
+          "vb_time": "13:30",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "van-20270103-021",
@@ -1114,14 +1158,14 @@
         "vb_time": "11:30",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-03",
           "vb_time": "11:30",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 09:30 / VB: 11:30)"
         }
       }
     },
@@ -1155,14 +1199,14 @@
         "vb_time": "13:30",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-03",
           "vb_time": "13:30",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 11:30 / VB: 13:30)"
         }
       }
     },
@@ -1196,14 +1240,14 @@
         "vb_time": "15:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-03",
           "vb_time": "15:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 13:30 / VB: 15:00)"
         }
       }
     },
@@ -2192,7 +2236,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-21T12:19:49.461639+00:00",
-  "last_success_at": "2026-12-21T12:19:49.461639+00:00",
-  "content_changed_at": "2026-12-21T09:49:14.538112+00:00"
+  "last_attempt_at": "2026-12-22T10:37:09.532695+00:00",
+  "last_success_at": "2026-12-22T10:37:09.532695+00:00",
+  "content_changed_at": "2026-12-22T10:37:09.532695+00:00"
 }

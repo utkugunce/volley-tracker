@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:19:42.551546+03:00",
+  "updated_at": "2026-12-22T13:36:56.153584+03:00",
   "city": "Konya",
   "slug": "konya",
   "title": "TVF Konya Genç & Yıldız Kızlar Süper Lig",
@@ -294,6 +294,52 @@
         "points": -6,
         "sets_won": 0,
         "sets_lost": 6,
+        "form": []
+      }
+    ],
+    "Genç Kızlar Süper Lig - Final Grubu": [
+      {
+        "rank": 1,
+        "team": "Diltaş Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Karapınar Anadolu Leoparları Birlik Akademi SK U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Selçuklu Belediyespor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Vakıf Akademi Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
         "form": []
       }
     ],
@@ -2650,20 +2696,20 @@
         "url": "https://women.volleybox.net/tr/falcon-atletik-spor-kulubu-u18-konya-anka-spor-kulubu-u18-c443967",
         "host_name": "Falcon Atletik Spor Kulübü U18",
         "guest_name": "Konya Anka Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-19",
-        "vb_time": "13:00",
+        "vb_time": "12:00",
         "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-19",
-          "vb_time": "13:00",
+          "vb_time": "12:00",
           "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
-          "details": "Saat Değişti (TVF: 12:00 / VB: 13:00)"
+          "details": null
         }
       }
     },
@@ -2697,20 +2743,20 @@
         "url": "https://women.volleybox.net/tr/karapnar-anadolu-leoparlar-birlik-akademi-sk-u18-vakf-akademi-spor-kulubu-u18-c443966",
         "host_name": "Karapınar Anadolu Leoparları Birlik Akademi SK U18",
         "guest_name": "Vakıf Akademi Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "2 - 3",
+        "has_score": true,
         "vb_date": "2026-12-19",
-        "vb_time": "15:00",
+        "vb_time": "14:00",
         "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-19",
-          "vb_time": "15:00",
+          "vb_time": "14:00",
           "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
-          "details": "Saat Değişti (TVF: 14:00 / VB: 15:00)"
+          "details": null
         }
       }
     },
@@ -2926,8 +2972,8 @@
         "url": "https://women.volleybox.net/tr/diltas-spor-kulubu-u18-selcuklu-belediyespor-kulubu-u18-c443965",
         "host_name": "Diltaş Spor Kulübü U18",
         "guest_name": "Selçuklu Belediyespor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "2 - 3",
+        "has_score": true,
         "vb_date": "2026-12-20",
         "vb_time": "15:00",
         "vb_hall": "Konya Büyükşehir Belediyesi Spor ve Kongre Merkezi",
@@ -2944,7 +2990,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-21T12:19:42.553884+00:00",
-  "last_success_at": "2026-12-21T12:19:42.553884+00:00",
-  "content_changed_at": "2026-12-21T09:48:52.448066+00:00"
+  "last_attempt_at": "2026-12-22T10:36:56.205220+00:00",
+  "last_success_at": "2026-12-22T10:36:56.205220+00:00",
+  "content_changed_at": "2026-12-22T10:36:56.205220+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:19:40.080690+03:00",
+  "updated_at": "2026-12-22T13:36:50.378170+03:00",
   "city": "Kastamonu",
   "slug": "kastamonu",
   "title": "TVF Kastamonu Genç & Yıldız Kızlar Süper Lig",
@@ -122,34 +122,34 @@
       {
         "rank": 1,
         "team": "Kastamonu Doğa Gençlik Spor U16",
-        "played": 6,
-        "won": 6,
+        "played": 7,
+        "won": 7,
         "lost": 0,
-        "points": 18,
-        "sets_won": 18,
+        "points": 21,
+        "sets_won": 21,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
         "team": "Kastamonu Yurdum Gençlik Spor Kulübü U16",
-        "played": 6,
-        "won": 6,
+        "played": 7,
+        "won": 7,
         "lost": 0,
-        "points": 18,
-        "sets_won": 18,
+        "points": 21,
+        "sets_won": 21,
         "sets_lost": 1,
         "form": []
       },
       {
         "rank": 3,
         "team": "GMG Kastamonuspor U16",
-        "played": 5,
+        "played": 6,
         "won": 3,
-        "lost": 2,
+        "lost": 3,
         "points": 9,
         "sets_won": 9,
-        "sets_lost": 8,
+        "sets_lost": 11,
         "form": []
       },
       {
@@ -177,12 +177,12 @@
       {
         "rank": 6,
         "team": "Kastamonu Yurdum Gençlik Spor Kulübü - B U16",
-        "played": 5,
+        "played": 6,
         "won": 2,
-        "lost": 3,
+        "lost": 4,
         "points": 6,
         "sets_won": 6,
-        "sets_lost": 10,
+        "sets_lost": 13,
         "form": []
       },
       {
@@ -671,8 +671,8 @@
         "url": "https://women.volleybox.net/tr/gmg-kastamonuspor-u18-kastamonu-doga-genclik-spor-u18-c429916",
         "host_name": "GMG Kastamonuspor U18",
         "guest_name": "Kastamonu Doğa Gençlik Spor U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-18",
         "vb_time": "20:00",
         "vb_hall": "Hüsnü Tandoğan Spor Salonu",
@@ -1710,8 +1710,8 @@
         "url": "https://women.volleybox.net/tr/tosya-spor-u16-kastamonu-doga-genclik-spor-b-u16-c430009",
         "host_name": "Tosya Spor U16",
         "guest_name": "Kastamonu Doğa Gençlik Spor - B U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-19",
         "vb_time": "12:00",
         "vb_hall": "Tosya Spor Salonu",
@@ -1755,8 +1755,8 @@
         "url": "https://women.volleybox.net/tr/tosya-spor-u16-kastamonu-doga-genclik-spor-u16-c430008",
         "host_name": "Tosya Spor U16",
         "guest_name": "Kastamonu Doğa Gençlik Spor U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-19",
         "vb_time": "15:00",
         "vb_hall": "Tosya Spor Salonu",
@@ -1785,11 +1785,15 @@
       "match_no": "25",
       "home_team": "Kastamonu Yurdum Gençlik Spor Kulübü U16",
       "away_team": "Kastamonu Yurdum Gençlik Spor Kulübü - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-14",
+        "25-20",
+        "25-11"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444882",
@@ -1826,11 +1830,15 @@
       "match_no": "26",
       "home_team": "Kastamonu Doğa Gençlik Spor U16",
       "away_team": "GMG Kastamonuspor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-16",
+        "25-9",
+        "25-18"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444881",
@@ -2060,7 +2068,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-21T12:19:40.137424+00:00",
-  "last_success_at": "2026-12-21T12:19:40.137424+00:00",
-  "content_changed_at": "2026-12-20T14:45:19.149514+00:00"
+  "last_attempt_at": "2026-12-22T10:36:50.403421+00:00",
+  "last_success_at": "2026-12-22T10:36:50.403421+00:00",
+  "content_changed_at": "2026-12-22T10:36:50.403421+00:00"
 }

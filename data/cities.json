@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T12:49:28.083199+03:00",
+  "updated_at": "2026-12-22T13:37:14.732711+03:00",
   "total_cities": 81,
   "active_cities": 53,
-  "total_matches": 3378,
+  "total_matches": 3396,
   "cities": [
     {
       "ilid": "1",
@@ -169,8 +169,8 @@
       "name": "Çanakkale",
       "slug": "canakkale",
       "url": "https://canakkale.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (72 Maç Mevcut)",
-      "matches_count": 72,
+      "status": "Aktif (75 Maç Mevcut)",
+      "matches_count": 75,
       "standings_count": 9,
       "data_file": "data/cities/canakkale.json"
     },
@@ -309,8 +309,8 @@
       "name": "Hatay",
       "slug": "hatay",
       "url": "https://hatay.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (149 Maç Mevcut)",
-      "matches_count": 149,
+      "status": "Aktif (151 Maç Mevcut)",
+      "matches_count": 151,
       "standings_count": 14,
       "data_file": "data/cities/hatay.json"
     },
@@ -339,8 +339,8 @@
       "name": "İstanbul",
       "slug": "istanbul",
       "url": "https://istanbul.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (282 Maç Mevcut)",
-      "matches_count": 282,
+      "status": "Aktif (281 Maç Mevcut)",
+      "matches_count": 281,
       "standings_count": 15,
       "data_file": "data/cities/istanbul.json"
     },
@@ -379,9 +379,9 @@
       "name": "Kayseri",
       "slug": "kayseri",
       "url": "https://kayseri.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (72 Maç Mevcut)",
-      "matches_count": 72,
-      "standings_count": 9,
+      "status": "Aktif (84 Maç Mevcut)",
+      "matches_count": 84,
+      "standings_count": 10,
       "data_file": "data/cities/kayseri.json"
     },
     {
@@ -421,7 +421,7 @@
       "url": "https://konya.voleyboliltemsilciligi.com/PuanDurumu",
       "status": "Aktif (53 Maç Mevcut)",
       "matches_count": 53,
-      "standings_count": 10,
+      "standings_count": 11,
       "data_file": "data/cities/konya.json"
     },
     {
@@ -709,9 +709,9 @@
       "name": "Kırıkkale",
       "slug": "kirikkale",
       "url": "https://kirikkale.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (22 Maç Mevcut)",
-      "matches_count": 22,
-      "standings_count": 7,
+      "status": "Aktif (24 Maç Mevcut)",
+      "matches_count": 24,
+      "standings_count": 8,
       "data_file": "data/cities/kirikkale.json"
     },
     {

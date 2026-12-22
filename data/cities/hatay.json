@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T15:19:38.010611+03:00",
+  "updated_at": "2026-12-22T13:36:41.319879+03:00",
   "city": "Hatay",
   "slug": "hatay",
   "title": "TVF Hatay Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 149,
+  "total_matches": 151,
   "source": "https://hatay.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -574,7 +574,7 @@
     "Yıldız Kızlar Süper Lig - Erzin G Grb.": [
       {
         "rank": 1,
-        "team": "Erzin 2018 Spor Kulübü U16",
+        "team": "Payas Eğitim Spor Kulübü U16",
         "played": 1,
         "won": 1,
         "lost": 0,
@@ -585,24 +585,24 @@
       },
       {
         "rank": 2,
-        "team": "Dörtyol Dokuz Ocak Spor Kulübü U16",
+        "team": "Erzin 2018 Spor Kulübü U16",
         "played": 1,
-        "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
         "form": []
       },
       {
         "rank": 3,
-        "team": "Payas Eğitim Spor Kulübü U16",
-        "played": 0,
+        "team": "Dörtyol Dokuz Ocak Spor Kulübü U16",
+        "played": 2,
         "won": 0,
-        "lost": 0,
+        "lost": 2,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 6,
         "form": []
       }
     ],
@@ -3527,8 +3527,8 @@
         "url": "https://women.volleybox.net/tr/antakya-gunes-spor-kulubu-u18-hatay-yldzlar-spor-kulubu-u18-c443963",
         "host_name": "Antakya Güneş Spor Kulübü U18",
         "guest_name": "Hatay Yıldızlar Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-19",
         "vb_time": "13:30",
         "vb_hall": "Antakya Spor Salonu",
@@ -3574,8 +3574,8 @@
         "url": "https://women.volleybox.net/tr/vipark-genclik-ve-spor-u18-defne-lider-akademi-spor-kulubu-u18-c443962",
         "host_name": "Vipark Gençlik Ve Spor U18",
         "guest_name": "Defne Lider Akademi Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 2",
+        "has_score": true,
         "vb_date": "2026-12-19",
         "vb_time": "15:00",
         "vb_hall": "Antakya Spor Salonu",
@@ -3592,7 +3592,45 @@
       }
     },
     {
-      "id": "hatay-20261229-064",
+      "id": "hatay-20261226-064",
+      "city": "Hatay",
+      "date": "2026-12-26",
+      "time": "14:00",
+      "hall": "Toki S.S",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "9",
+      "home_team": "Defne Lider Akademi Spor Kulübü U18",
+      "away_team": "Hatay Yıldızlar Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
+    },
+    {
+      "id": "hatay-20261226-065",
+      "city": "Hatay",
+      "date": "2026-12-26",
+      "time": "15:30",
+      "hall": "Toki S.S",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "10",
+      "home_team": "Vipark Gençlik Ve Spor U18",
+      "away_team": "Antakya Güneş Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
+    },
+    {
+      "id": "hatay-20261229-066",
       "city": "Hatay",
       "date": "2026-12-29",
       "time": "18:00",
@@ -3633,7 +3671,7 @@
       }
     },
     {
-      "id": "hatay-20270105-065",
+      "id": "hatay-20270105-067",
       "city": "Hatay",
       "date": "2027-01-05",
       "time": "19:30",
@@ -3674,7 +3712,7 @@
       }
     },
     {
-      "id": "hatay-20270112-066",
+      "id": "hatay-20270112-068",
       "city": "Hatay",
       "date": "2027-01-12",
       "time": "18:00",
@@ -3715,7 +3753,7 @@
       }
     },
     {
-      "id": "hatay-20270123-067",
+      "id": "hatay-20270123-069",
       "city": "Hatay",
       "date": "2027-01-23",
       "time": "17:30",
@@ -3756,7 +3794,7 @@
       }
     },
     {
-      "id": "hatay-20270129-068",
+      "id": "hatay-20270129-070",
       "city": "Hatay",
       "date": "2027-01-29",
       "time": "18:00",
@@ -3797,7 +3835,7 @@
       }
     },
     {
-      "id": "hatay-20270206-069",
+      "id": "hatay-20270206-071",
       "city": "Hatay",
       "date": "2027-02-06",
       "time": "14:30",
@@ -3838,7 +3876,7 @@
       }
     },
     {
-      "id": "hatay-20261229-070",
+      "id": "hatay-20261229-072",
       "city": "Hatay",
       "date": "2026-12-29",
       "time": "19:30",
@@ -3879,7 +3917,7 @@
       }
     },
     {
-      "id": "hatay-20270105-071",
+      "id": "hatay-20270105-073",
       "city": "Hatay",
       "date": "2027-01-05",
       "time": "18:00",
@@ -3920,7 +3958,7 @@
       }
     },
     {
-      "id": "hatay-20270121-072",
+      "id": "hatay-20270121-074",
       "city": "Hatay",
       "date": "2027-01-21",
       "time": "18:00",
@@ -3961,7 +3999,7 @@
       }
     },
     {
-      "id": "hatay-20270123-073",
+      "id": "hatay-20270123-075",
       "city": "Hatay",
       "date": "2027-01-23",
       "time": "16:00",
@@ -4002,7 +4040,7 @@
       }
     },
     {
-      "id": "hatay-20270204-074",
+      "id": "hatay-20270204-076",
       "city": "Hatay",
       "date": "2027-02-04",
       "time": "18:00",
@@ -4043,7 +4081,7 @@
       }
     },
     {
-      "id": "hatay-20270206-075",
+      "id": "hatay-20270206-077",
       "city": "Hatay",
       "date": "2027-02-06",
       "time": "13:00",
@@ -4084,7 +4122,7 @@
       }
     },
     {
-      "id": "hatay-20270103-076",
+      "id": "hatay-20270103-078",
       "city": "Hatay",
       "date": "2027-01-03",
       "time": "16:00",
@@ -4125,7 +4163,7 @@
       }
     },
     {
-      "id": "hatay-20270103-077",
+      "id": "hatay-20270103-079",
       "city": "Hatay",
       "date": "2027-01-03",
       "time": "17:30",
@@ -4166,7 +4204,7 @@
       }
     },
     {
-      "id": "hatay-20270110-078",
+      "id": "hatay-20270110-080",
       "city": "Hatay",
       "date": "2027-01-10",
       "time": "16:00",
@@ -4207,7 +4245,7 @@
       }
     },
     {
-      "id": "hatay-20270110-079",
+      "id": "hatay-20270110-081",
       "city": "Hatay",
       "date": "2027-01-10",
       "time": "17:30",
@@ -4248,7 +4286,7 @@
       }
     },
     {
-      "id": "hatay-20270116-080",
+      "id": "hatay-20270116-082",
       "city": "Hatay",
       "date": "2027-01-16",
       "time": "16:00",
@@ -4289,7 +4327,7 @@
       }
     },
     {
-      "id": "hatay-20270116-081",
+      "id": "hatay-20270116-083",
       "city": "Hatay",
       "date": "2027-01-16",
       "time": "17:30",
@@ -4330,7 +4368,7 @@
       }
     },
     {
-      "id": "hatay-20270123-082",
+      "id": "hatay-20270123-084",
       "city": "Hatay",
       "date": "2027-01-23",
       "time": "13:00",
@@ -4371,7 +4409,7 @@
       }
     },
     {
-      "id": "hatay-20270123-083",
+      "id": "hatay-20270123-085",
       "city": "Hatay",
       "date": "2027-01-23",
       "time": "14:30",
@@ -4412,7 +4450,7 @@
       }
     },
     {
-      "id": "hatay-20270129-084",
+      "id": "hatay-20270129-086",
       "city": "Hatay",
       "date": "2027-01-29",
       "time": "10:00",
@@ -4453,7 +4491,7 @@
       }
     },
     {
-      "id": "hatay-20270129-085",
+      "id": "hatay-20270129-087",
       "city": "Hatay",
       "date": "2027-01-29",
       "time": "11:30",
@@ -4494,7 +4532,7 @@
       }
     },
     {
-      "id": "hatay-20270206-086",
+      "id": "hatay-20270206-088",
       "city": "Hatay",
       "date": "2027-02-06",
       "time": "16:00",
@@ -4535,7 +4573,7 @@
       }
     },
     {
-      "id": "hatay-20270206-087",
+      "id": "hatay-20270206-089",
       "city": "Hatay",
       "date": "2027-02-06",
       "time": "17:30",
@@ -4576,10 +4614,10 @@
       }
     },
     {
-      "id": "hatay-20261226-088",
+      "id": "hatay-20261228-090",
       "city": "Hatay",
-      "date": "2026-12-26",
-      "time": "14:00",
+      "date": "2026-12-28",
+      "time": "18:00",
       "hall": "Samandağ Kapalı Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -4592,35 +4630,13 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "426932",
-        "url": "https://women.volleybox.net/tr/samandag-anka-spor-kulubu-u16-yldzlar-samandag-spor-kulubu-u16-c426932",
-        "host_name": "Samandağ Anka Spor Kulübü U16",
-        "guest_name": "Yıldızlar Samandağ Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-26",
-        "vb_time": "14:00",
-        "vb_hall": "Samandağ Kapalı Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-26",
-          "vb_time": "14:00",
-          "vb_hall": "Samandağ Kapalı Spor Salonu",
-          "details": null
-        }
-      }
+      "status": "upcoming"
     },
     {
-      "id": "hatay-20261226-089",
+      "id": "hatay-20261228-091",
       "city": "Hatay",
-      "date": "2026-12-26",
-      "time": "15:30",
+      "date": "2026-12-28",
+      "time": "19:30",
       "hall": "Samandağ Kapalı Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -4633,32 +4649,10 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "426931",
-        "url": "https://women.volleybox.net/tr/antakya-gunes-spor-kulubu-b-u16-samandag-academy-spor-kulubu-u16-c426931",
-        "host_name": "Antakya Güneş Spor Kulübü - B U16",
-        "guest_name": "Samandağ Academy Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-26",
-        "vb_time": "15:30",
-        "vb_hall": "Samandağ Kapalı Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-26",
-          "vb_time": "15:30",
-          "vb_hall": "Samandağ Kapalı Spor Salonu",
-          "details": null
-        }
-      }
+      "status": "upcoming"
     },
     {
-      "id": "hatay-20270108-090",
+      "id": "hatay-20270108-092",
       "city": "Hatay",
       "date": "2027-01-08",
       "time": "18:00",
@@ -4699,7 +4693,7 @@
       }
     },
     {
-      "id": "hatay-20270108-091",
+      "id": "hatay-20270108-093",
       "city": "Hatay",
       "date": "2027-01-08",
       "time": "19:30",
@@ -4740,7 +4734,7 @@
       }
     },
     {
-      "id": "hatay-20270117-092",
+      "id": "hatay-20270117-094",
       "city": "Hatay",
       "date": "2027-01-17",
       "time": "16:00",
@@ -4781,7 +4775,7 @@
       }
     },
     {
-      "id": "hatay-20270117-093",
+      "id": "hatay-20270117-095",
       "city": "Hatay",
       "date": "2027-01-17",
       "time": "17:30",
@@ -4822,7 +4816,7 @@
       }
     },
     {
-      "id": "hatay-20270124-094",
+      "id": "hatay-20270124-096",
       "city": "Hatay",
       "date": "2027-01-24",
       "time": "16:00",
@@ -4863,7 +4857,7 @@
       }
     },
     {
-      "id": "hatay-20270124-095",
+      "id": "hatay-20270124-097",
       "city": "Hatay",
       "date": "2027-01-24",
       "time": "17:30",
@@ -4904,7 +4898,7 @@
       }
     },
     {
-      "id": "hatay-20270128-096",
+      "id": "hatay-20270128-098",
       "city": "Hatay",
       "date": "2027-01-28",
       "time": "13:00",
@@ -4945,7 +4939,7 @@
       }
     },
     {
-      "id": "hatay-20270128-097",
+      "id": "hatay-20270128-099",
       "city": "Hatay",
       "date": "2027-01-28",
       "time": "14:30",
@@ -4986,7 +4980,7 @@
       }
     },
     {
-      "id": "hatay-20270202-098",
+      "id": "hatay-20270202-100",
       "city": "Hatay",
       "date": "2027-02-02",
       "time": "18:00",
@@ -5027,7 +5021,7 @@
       }
     },
     {
-      "id": "hatay-20270202-099",
+      "id": "hatay-20270202-101",
       "city": "Hatay",
       "date": "2027-02-02",
       "time": "19:30",
@@ -5068,7 +5062,7 @@
       }
     },
     {
-      "id": "hatay-20261216-100",
+      "id": "hatay-20261216-102",
       "city": "Hatay",
       "date": "2026-12-16",
       "time": "18:00",
@@ -5115,7 +5109,7 @@
       }
     },
     {
-      "id": "hatay-20261216-101",
+      "id": "hatay-20261216-103",
       "city": "Hatay",
       "date": "2026-12-16",
       "time": "19:30",
@@ -5160,7 +5154,7 @@
       }
     },
     {
-      "id": "hatay-20261220-102",
+      "id": "hatay-20261220-104",
       "city": "Hatay",
       "date": "2026-12-20",
       "time": "13:00",
@@ -5187,8 +5181,8 @@
         "url": "https://women.volleybox.net/tr/hatay-yldzlar-spor-kulubu-b-u16-skenderun-yurdum-spor-u16-c426935",
         "host_name": "Hatay Yıldızlar Spor Kulübü - B U16",
         "guest_name": "İskenderun Yurdum Spor U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-20",
         "vb_time": "13:00",
         "vb_hall": "İskenderun Spor Salonu",
@@ -5205,7 +5199,7 @@
       }
     },
     {
-      "id": "hatay-20261220-103",
+      "id": "hatay-20261220-105",
       "city": "Hatay",
       "date": "2026-12-20",
       "time": "14:30",
@@ -5234,8 +5228,8 @@
         "url": "https://women.volleybox.net/tr/skenderun-12-dev-adam-spor-kulubu-u16-es-akademi-spor-kulubu-u16-c426934",
         "host_name": "İskenderun 12 Dev Adam Spor Kulübü U16",
         "guest_name": "Es Akademi Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "2 - 3",
+        "has_score": true,
         "vb_date": "2026-12-20",
         "vb_time": "14:30",
         "vb_hall": "İskenderun Spor Salonu",
@@ -5252,7 +5246,7 @@
       }
     },
     {
-      "id": "hatay-20261228-104",
+      "id": "hatay-20261228-106",
       "city": "Hatay",
       "date": "2026-12-28",
       "time": "18:00",
@@ -5293,7 +5287,7 @@
       }
     },
     {
-      "id": "hatay-20261228-105",
+      "id": "hatay-20261228-107",
       "city": "Hatay",
       "date": "2026-12-28",
       "time": "19:30",
@@ -5334,7 +5328,7 @@
       }
     },
     {
-      "id": "hatay-20270104-106",
+      "id": "hatay-20270104-108",
       "city": "Hatay",
       "date": "2027-01-04",
       "time": "18:00",
@@ -5375,7 +5369,7 @@
       }
     },
     {
-      "id": "hatay-20270104-107",
+      "id": "hatay-20270104-109",
       "city": "Hatay",
       "date": "2027-01-04",
       "time": "19:30",
@@ -5416,7 +5410,7 @@
       }
     },
     {
-      "id": "hatay-20270113-108",
+      "id": "hatay-20270113-110",
       "city": "Hatay",
       "date": "2027-01-13",
       "time": "18:00",
@@ -5457,7 +5451,7 @@
       }
     },
     {
-      "id": "hatay-20270113-109",
+      "id": "hatay-20270113-111",
       "city": "Hatay",
       "date": "2027-01-13",
       "time": "19:30",
@@ -5498,7 +5492,7 @@
       }
     },
     {
-      "id": "hatay-20270120-110",
+      "id": "hatay-20270120-112",
       "city": "Hatay",
       "date": "2027-01-20",
       "time": "18:00",
@@ -5539,7 +5533,7 @@
       }
     },
     {
-      "id": "hatay-20270120-111",
+      "id": "hatay-20270120-113",
       "city": "Hatay",
       "date": "2027-01-20",
       "time": "19:30",
@@ -5580,7 +5574,7 @@
       }
     },
     {
-      "id": "hatay-20261214-112",
+      "id": "hatay-20261214-114",
       "city": "Hatay",
       "date": "2026-12-14",
       "time": "18:00",
@@ -5625,7 +5619,7 @@
       }
     },
     {
-      "id": "hatay-20261214-113",
+      "id": "hatay-20261214-115",
       "city": "Hatay",
       "date": "2026-12-14",
       "time": "19:30",
@@ -5670,7 +5664,7 @@
       }
     },
     {
-      "id": "hatay-20261220-114",
+      "id": "hatay-20261220-116",
       "city": "Hatay",
       "date": "2026-12-20",
       "time": "10:00",
@@ -5698,8 +5692,8 @@
         "url": "https://women.volleybox.net/tr/skenderun-12-dev-adam-spor-kulubu-b-u16-asas-1972-spor-kulubu-u16-c426937",
         "host_name": "İskenderun 12 Dev Adam Spor Kulübü - B U16",
         "guest_name": "Asaş 1972 Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "1 - 3",
+        "has_score": true,
         "vb_date": "2026-12-20",
         "vb_time": "10:00",
         "vb_hall": "İskenderun Spor Salonu",
@@ -5716,7 +5710,7 @@
       }
     },
     {
-      "id": "hatay-20261220-115",
+      "id": "hatay-20261220-117",
       "city": "Hatay",
       "date": "2026-12-20",
       "time": "11:30",
@@ -5744,8 +5738,8 @@
         "url": "https://women.volleybox.net/tr/skenderun-voleybol-akademi-spor-kulubu-u16-skenderun-tan-spor-kulubu-u16-c426936",
         "host_name": "İskenderun Voleybol Akademi Spor Kulübü U16",
         "guest_name": "İskenderun Tan Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-20",
         "vb_time": "11:30",
         "vb_hall": "İskenderun Spor Salonu",
@@ -5762,7 +5756,7 @@
       }
     },
     {
-      "id": "hatay-20261227-116",
+      "id": "hatay-20261227-118",
       "city": "Hatay",
       "date": "2026-12-27",
       "time": "13:00",
@@ -5803,7 +5797,7 @@
       }
     },
     {
-      "id": "hatay-20261227-117",
+      "id": "hatay-20261227-119",
       "city": "Hatay",
       "date": "2026-12-27",
       "time": "14:30",
@@ -5844,7 +5838,7 @@
       }
     },
     {
-      "id": "hatay-20270110-118",
+      "id": "hatay-20270110-120",
       "city": "Hatay",
       "date": "2027-01-10",
       "time": "13:00",
@@ -5885,7 +5879,7 @@
       }
     },
     {
-      "id": "hatay-20270110-119",
+      "id": "hatay-20270110-121",
       "city": "Hatay",
       "date": "2027-01-10",
       "time": "14:30",
@@ -5926,7 +5920,7 @@
       }
     },
     {
-      "id": "hatay-20270112-120",
+      "id": "hatay-20270112-122",
       "city": "Hatay",
       "date": "2027-01-12",
       "time": "18:00",
@@ -5967,7 +5961,7 @@
       }
     },
     {
-      "id": "hatay-20270112-121",
+      "id": "hatay-20270112-123",
       "city": "Hatay",
       "date": "2027-01-12",
       "time": "19:30",
@@ -6008,7 +6002,7 @@
       }
     },
     {
-      "id": "hatay-20270124-122",
+      "id": "hatay-20270124-124",
       "city": "Hatay",
       "date": "2027-01-24",
       "time": "13:00",
@@ -6049,7 +6043,7 @@
       }
     },
     {
-      "id": "hatay-20270124-123",
+      "id": "hatay-20270124-125",
       "city": "Hatay",
       "date": "2027-01-24",
       "time": "14:30",
@@ -6090,7 +6084,7 @@
       }
     },
     {
-      "id": "hatay-20261212-124",
+      "id": "hatay-20261212-126",
       "city": "Hatay",
       "date": "2026-12-12",
       "time": "11:00",
@@ -6135,7 +6129,7 @@
       }
     },
     {
-      "id": "hatay-20261221-125",
+      "id": "hatay-20261221-127",
       "city": "Hatay",
       "date": "2026-12-21",
       "time": "18:00",
@@ -6147,11 +6141,15 @@
       "match_no": "2",
       "home_team": "Payas Eğitim Spor Kulübü U16",
       "away_team": "Dörtyol Dokuz Ocak Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-18",
+        "26-24",
+        "25-8"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426933",
@@ -6176,7 +6174,7 @@
       }
     },
     {
-      "id": "hatay-20270103-126",
+      "id": "hatay-20270103-128",
       "city": "Hatay",
       "date": "2027-01-03",
       "time": "15:00",
@@ -6217,7 +6215,7 @@
       }
     },
     {
-      "id": "hatay-20270108-127",
+      "id": "hatay-20270108-129",
       "city": "Hatay",
       "date": "2027-01-08",
       "time": "18:00",
@@ -6258,7 +6256,7 @@
       }
     },
     {
-      "id": "hatay-20270117-128",
+      "id": "hatay-20270117-130",
       "city": "Hatay",
       "date": "2027-01-17",
       "time": "10:00",
@@ -6299,7 +6297,7 @@
       }
     },
     {
-      "id": "hatay-20270128-129",
+      "id": "hatay-20270128-131",
       "city": "Hatay",
       "date": "2027-01-28",
       "time": "13:00",
@@ -6340,7 +6338,7 @@
       }
     },
     {
-      "id": "hatay-20261218-130",
+      "id": "hatay-20261218-132",
       "city": "Hatay",
       "date": "2026-12-18",
       "time": "18:00",
@@ -6367,8 +6365,8 @@
         "url": "https://women.volleybox.net/tr/hatay-yldzlar-spor-kulubu-u16-voleybol-teknik-egitim-spor-u16-c426939",
         "host_name": "Hatay Yıldızlar Spor Kulübü U16",
         "guest_name": "Voleybol Teknik Eğitim Spor U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-18",
         "vb_time": "18:00",
         "vb_hall": "İskenderun Spor Salonu",
@@ -6385,7 +6383,7 @@
       }
     },
     {
-      "id": "hatay-20261218-131",
+      "id": "hatay-20261218-133",
       "city": "Hatay",
       "date": "2026-12-18",
       "time": "19:30",
@@ -6413,8 +6411,8 @@
         "url": "https://women.volleybox.net/tr/skenderun-belediye-1939-spor-kulubu-u16-vipark-genclik-ve-spor-u16-c426938",
         "host_name": "İskenderun Belediye 1939 Spor Kulübü U16",
         "guest_name": "Vipark Gençlik Ve Spor U16",
-        "score": null,
-        "has_score": false,
+        "score": "1 - 3",
+        "has_score": true,
         "vb_date": "2026-12-18",
         "vb_time": "19:30",
         "vb_hall": "İskenderun Spor Salonu",
@@ -6431,7 +6429,7 @@
       }
     },
     {
-      "id": "hatay-20261227-132",
+      "id": "hatay-20261227-134",
       "city": "Hatay",
       "date": "2026-12-27",
       "time": "10:00",
@@ -6472,7 +6470,7 @@
       }
     },
     {
-      "id": "hatay-20261227-133",
+      "id": "hatay-20261227-135",
       "city": "Hatay",
       "date": "2026-12-27",
       "time": "11:30",
@@ -6513,7 +6511,7 @@
       }
     },
     {
-      "id": "hatay-20261230-134",
+      "id": "hatay-20261230-136",
       "city": "Hatay",
       "date": "2026-12-30",
       "time": "18:00",
@@ -6554,7 +6552,7 @@
       }
     },
     {
-      "id": "hatay-20261230-135",
+      "id": "hatay-20261230-137",
       "city": "Hatay",
       "date": "2026-12-30",
       "time": "19:30",
@@ -6595,7 +6593,7 @@
       }
     },
     {
-      "id": "hatay-20270103-136",
+      "id": "hatay-20270103-138",
       "city": "Hatay",
       "date": "2027-01-03",
       "time": "10:00",
@@ -6636,7 +6634,7 @@
       }
     },
     {
-      "id": "hatay-20270103-137",
+      "id": "hatay-20270103-139",
       "city": "Hatay",
       "date": "2027-01-03",
       "time": "11:30",
@@ -6677,7 +6675,7 @@
       }
     },
     {
-      "id": "hatay-20270106-138",
+      "id": "hatay-20270106-140",
       "city": "Hatay",
       "date": "2027-01-06",
       "time": "18:00",
@@ -6718,7 +6716,7 @@
       }
     },
     {
-      "id": "hatay-20270106-139",
+      "id": "hatay-20270106-141",
       "city": "Hatay",
       "date": "2027-01-06",
       "time": "19:30",
@@ -6759,7 +6757,7 @@
       }
     },
     {
-      "id": "hatay-20270110-140",
+      "id": "hatay-20270110-142",
       "city": "Hatay",
       "date": "2027-01-10",
       "time": "10:00",
@@ -6800,7 +6798,7 @@
       }
     },
     {
-      "id": "hatay-20270110-141",
+      "id": "hatay-20270110-143",
       "city": "Hatay",
       "date": "2027-01-10",
       "time": "11:30",
@@ -6841,7 +6839,7 @@
       }
     },
     {
-      "id": "hatay-20270115-142",
+      "id": "hatay-20270115-144",
       "city": "Hatay",
       "date": "2027-01-15",
       "time": "18:00",
@@ -6882,7 +6880,7 @@
       }
     },
     {
-      "id": "hatay-20270115-143",
+      "id": "hatay-20270115-145",
       "city": "Hatay",
       "date": "2027-01-15",
       "time": "19:30",
@@ -6923,7 +6921,7 @@
       }
     },
     {
-      "id": "hatay-20270117-144",
+      "id": "hatay-20270117-146",
       "city": "Hatay",
       "date": "2027-01-17",
       "time": "10:00",
@@ -6964,7 +6962,7 @@
       }
     },
     {
-      "id": "hatay-20270117-145",
+      "id": "hatay-20270117-147",
       "city": "Hatay",
       "date": "2027-01-17",
       "time": "11:30",
@@ -7005,7 +7003,7 @@
       }
     },
     {
-      "id": "hatay-20270122-146",
+      "id": "hatay-20270122-148",
       "city": "Hatay",
       "date": "2027-01-22",
       "time": "18:00",
@@ -7046,7 +7044,7 @@
       }
     },
     {
-      "id": "hatay-20270122-147",
+      "id": "hatay-20270122-149",
       "city": "Hatay",
       "date": "2027-01-22",
       "time": "19:30",
@@ -7087,7 +7085,7 @@
       }
     },
     {
-      "id": "hatay-20270124-148",
+      "id": "hatay-20270124-150",
       "city": "Hatay",
       "date": "2027-01-24",
       "time": "10:00",
@@ -7128,7 +7126,7 @@
       }
     },
     {
-      "id": "hatay-20270124-149",
+      "id": "hatay-20270124-151",
       "city": "Hatay",
       "date": "2027-01-24",
       "time": "11:30",
@@ -7169,7 +7167,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-21T12:19:38.032315+00:00",
-  "last_success_at": "2026-12-21T12:19:38.032315+00:00",
-  "content_changed_at": "2026-12-21T09:48:47.058044+00:00"
+  "last_attempt_at": "2026-12-22T10:36:41.351997+00:00",
+  "last_success_at": "2026-12-22T10:36:41.351997+00:00",
+  "content_changed_at": "2026-12-22T10:36:41.351997+00:00"
 }

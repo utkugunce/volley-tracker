@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:19:35.999404+03:00",
+  "updated_at": "2026-12-22T13:36:44.639709+03:00",
   "city": "Isparta",
   "slug": "isparta",
   "title": "TVF Isparta Genç & Yıldız Kızlar Süper Lig",
@@ -29,6 +29,50 @@
     "Yıldız Kızlar Süper Lig - 1. Grup": [
       {
         "rank": 1,
+        "team": "Atlantis32 Spor Kulübü U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Eğirdir Belediye Spor Kulübü U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 2,
+        "sets_won": 3,
+        "sets_lost": 2,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Isparta Yıldız Spor U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 1,
+        "sets_won": 2,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Eğirdir 1923 Spor U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "32 Akademi Spor U16",
         "played": 0,
         "won": 0,
@@ -39,40 +83,7 @@
         "form": []
       },
       {
-        "rank": 2,
-        "team": "Atlantis32 Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Eğirdir 1923 Spor U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "Eğirdir Belediye Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 5,
+        "rank": 6,
         "team": "Isparta Gençlik ve Spor Kulübü U16",
         "played": 0,
         "won": 0,
@@ -83,7 +94,7 @@
         "form": []
       },
       {
-        "rank": 6,
+        "rank": 7,
         "team": "Gülkent Akademi Spor Kulübü U16",
         "played": 0,
         "won": 0,
@@ -94,7 +105,7 @@
         "form": []
       },
       {
-        "rank": 7,
+        "rank": 8,
         "team": "Kadirzade 7K Spor Kulübü U16",
         "played": 0,
         "won": 0,
@@ -105,7 +116,7 @@
         "form": []
       },
       {
-        "rank": 8,
+        "rank": 9,
         "team": "Isparta Ülkü Spor Kulübü U16",
         "played": 0,
         "won": 0,
@@ -116,19 +127,8 @@
         "form": []
       },
       {
-        "rank": 9,
-        "team": "Yemba Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 10,
-        "team": "Isparta Yıldız Spor U16",
+        "team": "Yemba Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -337,36 +337,23 @@
       "match_no": "1",
       "home_team": "Isparta Yıldız Spor U16",
       "away_team": "Eğirdir Belediye Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming"
-    },
-    {
-      "id": "isparta-20261221-002",
-      "city": "Isparta",
-      "date": "2026-12-21",
-      "time": "20:00",
-      "hall": "Işıkkent Spor Salonu",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
-      "gender": "Kız",
-      "group": "1. Grup",
-      "match_no": "2",
-      "home_team": "Atlantis32 Spor Kulübü U16",
-      "away_team": "Eğirdir 1923 Spor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "2 - 3",
+      "home_score": 2,
+      "away_score": 3,
+      "set_scores": [
+        "20-25",
+        "16-25",
+        "25-21",
+        "28-26",
+        "7-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
-        "match_id": "443964",
-        "url": "https://women.volleybox.net/tr/atlantis32-spor-kulubu-u16-egirdir-1923-spor-u16-c443964",
-        "host_name": "Atlantis32 Spor Kulübü U16",
-        "guest_name": "Eğirdir 1923 Spor U16",
+        "match_id": "445658",
+        "url": "https://women.volleybox.net/tr/isparta-yldz-spor-u16-egirdir-belediye-spor-kulubu-u16-c445658",
+        "host_name": "Isparta Yıldız Spor U16",
+        "guest_name": "Eğirdir Belediye Spor Kulübü U16",
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-21",
@@ -381,6 +368,51 @@
           "vb_time": "18:00",
           "vb_hall": "Işıkkent Spor Salonu",
           "details": null
+        }
+      }
+    },
+    {
+      "id": "isparta-20261221-002",
+      "city": "Isparta",
+      "date": "2026-12-21",
+      "time": "20:00",
+      "hall": "Işıkkent Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "2",
+      "home_team": "Atlantis32 Spor Kulübü U16",
+      "away_team": "Eğirdir 1923 Spor U16",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-13",
+        "25-21",
+        "26-24"
+      ],
+      "status": "finished",
+      "volleybox": {
+        "synced": true,
+        "match_id": "443964",
+        "url": "https://women.volleybox.net/tr/atlantis32-spor-kulubu-u16-egirdir-1923-spor-u16-c443964",
+        "host_name": "Atlantis32 Spor Kulübü U16",
+        "guest_name": "Eğirdir 1923 Spor U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-21",
+        "vb_time": "18:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": false,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2026-12-21",
+          "vb_time": "18:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": "Saat Değişti (TVF: 20:00 / VB: 18:00)"
         }
       }
     },
@@ -401,7 +433,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445657",
+        "url": "https://women.volleybox.net/tr/gulkent-akademi-spor-kulubu-u16-32-akademi-spor-u16-c445657",
+        "host_name": "Gülkent Akademi Spor Kulübü U16",
+        "guest_name": "32 Akademi Spor U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-23",
+        "vb_time": "18:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-23",
+          "vb_time": "18:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20261223-004",
@@ -420,7 +474,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445656",
+        "url": "https://women.volleybox.net/tr/isparta-genclik-ve-spor-kulubu-u16-kadirzade-7k-spor-kulubu-u16-c445656",
+        "host_name": "Isparta Gençlik ve Spor Kulübü U16",
+        "guest_name": "Kadirzade 7K Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-23",
+        "vb_time": "20:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-23",
+          "vb_time": "20:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20261225-005",
@@ -439,7 +515,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445655",
+        "url": "https://women.volleybox.net/tr/egirdir-belediye-spor-kulubu-u16-atlantis32-spor-kulubu-u16-c445655",
+        "host_name": "Eğirdir Belediye Spor Kulübü U16",
+        "guest_name": "Atlantis32 Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-25",
+        "vb_time": "18:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-25",
+          "vb_time": "18:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20261225-006",
@@ -458,7 +556,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445654",
+        "url": "https://women.volleybox.net/tr/yemba-spor-kulubu-u16-isparta-ulku-spor-kulubu-u16-c445654",
+        "host_name": "Yemba Spor Kulübü U16",
+        "guest_name": "Isparta Ülkü Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-25",
+        "vb_time": "20:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-25",
+          "vb_time": "20:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20261226-007",
@@ -477,7 +597,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445653",
+        "url": "https://women.volleybox.net/tr/egirdir-1923-spor-u16-gulkent-akademi-spor-kulubu-u16-c445653",
+        "host_name": "Eğirdir 1923 Spor U16",
+        "guest_name": "Gülkent Akademi Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-26",
+        "vb_time": "18:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "18:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20261226-008",
@@ -496,7 +638,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445652",
+        "url": "https://women.volleybox.net/tr/kadirzade-7k-spor-kulubu-u16-isparta-yldz-spor-u16-c445652",
+        "host_name": "Kadirzade 7K Spor Kulübü U16",
+        "guest_name": "Isparta Yıldız Spor U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-26",
+        "vb_time": "20:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "20:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20261227-009",
@@ -515,7 +679,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445651",
+        "url": "https://women.volleybox.net/tr/32-akademi-spor-u16-yemba-spor-kulubu-u16-c445651",
+        "host_name": "32 Akademi Spor U16",
+        "guest_name": "Yemba Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-27",
+        "vb_time": "09:30",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-27",
+          "vb_time": "09:30",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20261227-010",
@@ -534,7 +720,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445650",
+        "url": "https://women.volleybox.net/tr/isparta-ulku-spor-kulubu-u16-isparta-genclik-ve-spor-kulubu-u16-c445650",
+        "host_name": "Isparta Ülkü Spor Kulübü U16",
+        "guest_name": "Isparta Gençlik ve Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-27",
+        "vb_time": "11:30",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-27",
+          "vb_time": "11:30",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20261227-011",
@@ -553,7 +761,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445649",
+        "url": "https://women.volleybox.net/tr/egirdir-belediye-spor-kulubu-u16-kadirzade-7k-spor-kulubu-u16-c445649",
+        "host_name": "Eğirdir Belediye Spor Kulübü U16",
+        "guest_name": "Kadirzade 7K Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-27",
+        "vb_time": "13:30",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-27",
+          "vb_time": "13:30",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20261227-012",
@@ -572,7 +802,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445648",
+        "url": "https://women.volleybox.net/tr/atlantis32-spor-kulubu-u16-gulkent-akademi-spor-kulubu-u16-c445648",
+        "host_name": "Atlantis32 Spor Kulübü U16",
+        "guest_name": "Gülkent Akademi Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-27",
+        "vb_time": "15:30",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-27",
+          "vb_time": "15:30",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20261228-013",
@@ -591,7 +843,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445647",
+        "url": "https://women.volleybox.net/tr/yemba-spor-kulubu-u16-egirdir-1923-spor-u16-c445647",
+        "host_name": "Yemba Spor Kulübü U16",
+        "guest_name": "Eğirdir 1923 Spor U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-28",
+        "vb_time": "18:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-28",
+          "vb_time": "18:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20261228-014",
@@ -610,7 +884,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445646",
+        "url": "https://women.volleybox.net/tr/isparta-yldz-spor-u16-isparta-ulku-spor-kulubu-u16-c445646",
+        "host_name": "Isparta Yıldız Spor U16",
+        "guest_name": "Isparta Ülkü Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-28",
+        "vb_time": "20:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-28",
+          "vb_time": "20:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20261230-015",
@@ -629,7 +925,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445645",
+        "url": "https://women.volleybox.net/tr/isparta-genclik-ve-spor-kulubu-u16-32-akademi-spor-u16-c445645",
+        "host_name": "Isparta Gençlik ve Spor Kulübü U16",
+        "guest_name": "32 Akademi Spor U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-30",
+        "vb_time": "18:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-30",
+          "vb_time": "18:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20261230-016",
@@ -648,7 +966,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445644",
+        "url": "https://women.volleybox.net/tr/kadirzade-7k-spor-kulubu-u16-atlantis32-spor-kulubu-u16-c445644",
+        "host_name": "Kadirzade 7K Spor Kulübü U16",
+        "guest_name": "Atlantis32 Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-30",
+        "vb_time": "20:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-30",
+          "vb_time": "20:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270103-017",
@@ -667,7 +1007,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445643",
+        "url": "https://women.volleybox.net/tr/gulkent-akademi-spor-kulubu-u16-yemba-spor-kulubu-u16-c445643",
+        "host_name": "Gülkent Akademi Spor Kulübü U16",
+        "guest_name": "Yemba Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-03",
+        "vb_time": "09:30",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-03",
+          "vb_time": "09:30",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270103-018",
@@ -686,7 +1048,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445642",
+        "url": "https://women.volleybox.net/tr/isparta-ulku-spor-kulubu-u16-egirdir-belediye-spor-kulubu-u16-c445642",
+        "host_name": "Isparta Ülkü Spor Kulübü U16",
+        "guest_name": "Eğirdir Belediye Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-03",
+        "vb_time": "11:30",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-03",
+          "vb_time": "11:30",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270103-019",
@@ -705,7 +1089,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445641",
+        "url": "https://women.volleybox.net/tr/egirdir-1923-spor-u16-isparta-genclik-ve-spor-kulubu-u16-c445641",
+        "host_name": "Eğirdir 1923 Spor U16",
+        "guest_name": "Isparta Gençlik ve Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-03",
+        "vb_time": "13:30",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-03",
+          "vb_time": "13:30",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270103-020",
@@ -724,7 +1130,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445640",
+        "url": "https://women.volleybox.net/tr/32-akademi-spor-u16-isparta-yldz-spor-u16-c445640",
+        "host_name": "32 Akademi Spor U16",
+        "guest_name": "Isparta Yıldız Spor U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-03",
+        "vb_time": "15:30",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-03",
+          "vb_time": "15:30",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270104-021",
@@ -743,7 +1171,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445639",
+        "url": "https://women.volleybox.net/tr/atlantis32-spor-kulubu-u16-yemba-spor-kulubu-u16-c445639",
+        "host_name": "Atlantis32 Spor Kulübü U16",
+        "guest_name": "Yemba Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-04",
+        "vb_time": "18:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-04",
+          "vb_time": "18:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270104-022",
@@ -762,7 +1212,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445638",
+        "url": "https://women.volleybox.net/tr/kadirzade-7k-spor-kulubu-u16-isparta-ulku-spor-kulubu-u16-c445638",
+        "host_name": "Kadirzade 7K Spor Kulübü U16",
+        "guest_name": "Isparta Ülkü Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-04",
+        "vb_time": "20:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-04",
+          "vb_time": "20:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270106-023",
@@ -781,7 +1253,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445637",
+        "url": "https://women.volleybox.net/tr/egirdir-belediye-spor-kulubu-u16-32-akademi-spor-u16-c445637",
+        "host_name": "Eğirdir Belediye Spor Kulübü U16",
+        "guest_name": "32 Akademi Spor U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-06",
+        "vb_time": "18:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-06",
+          "vb_time": "18:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270106-024",
@@ -800,7 +1294,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445636",
+        "url": "https://women.volleybox.net/tr/isparta-genclik-ve-spor-kulubu-u16-gulkent-akademi-spor-kulubu-u16-c445636",
+        "host_name": "Isparta Gençlik ve Spor Kulübü U16",
+        "guest_name": "Gülkent Akademi Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-06",
+        "vb_time": "20:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-06",
+          "vb_time": "20:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270108-025",
@@ -819,7 +1335,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445635",
+        "url": "https://women.volleybox.net/tr/isparta-yldz-spor-u16-egirdir-1923-spor-u16-c445635",
+        "host_name": "Isparta Yıldız Spor U16",
+        "guest_name": "Eğirdir 1923 Spor U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-08",
+        "vb_time": "18:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-08",
+          "vb_time": "18:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270108-026",
@@ -838,7 +1376,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445634",
+        "url": "https://women.volleybox.net/tr/isparta-ulku-spor-kulubu-u16-atlantis32-spor-kulubu-u16-c445634",
+        "host_name": "Isparta Ülkü Spor Kulübü U16",
+        "guest_name": "Atlantis32 Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-08",
+        "vb_time": "20:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-08",
+          "vb_time": "20:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270110-027",
@@ -857,7 +1417,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445633",
+        "url": "https://women.volleybox.net/tr/yemba-spor-kulubu-u16-isparta-genclik-ve-spor-kulubu-u16-c445633",
+        "host_name": "Yemba Spor Kulübü U16",
+        "guest_name": "Isparta Gençlik ve Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-10",
+        "vb_time": "09:30",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-10",
+          "vb_time": "09:30",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270110-028",
@@ -876,7 +1458,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445632",
+        "url": "https://women.volleybox.net/tr/egirdir-1923-spor-u16-egirdir-belediye-spor-kulubu-u16-c445632",
+        "host_name": "Eğirdir 1923 Spor U16",
+        "guest_name": "Eğirdir Belediye Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-10",
+        "vb_time": "11:30",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-10",
+          "vb_time": "11:30",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270110-029",
@@ -895,7 +1499,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445631",
+        "url": "https://women.volleybox.net/tr/32-akademi-spor-u16-kadirzade-7k-spor-kulubu-u16-c445631",
+        "host_name": "32 Akademi Spor U16",
+        "guest_name": "Kadirzade 7K Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-10",
+        "vb_time": "13:30",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-10",
+          "vb_time": "13:30",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270110-030",
@@ -914,7 +1540,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445630",
+        "url": "https://women.volleybox.net/tr/gulkent-akademi-spor-kulubu-u16-isparta-yldz-spor-u16-c445630",
+        "host_name": "Gülkent Akademi Spor Kulübü U16",
+        "guest_name": "Isparta Yıldız Spor U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-10",
+        "vb_time": "15:30",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-10",
+          "vb_time": "15:30",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270111-031",
@@ -933,7 +1581,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445629",
+        "url": "https://women.volleybox.net/tr/atlantis32-spor-kulubu-u16-isparta-genclik-ve-spor-kulubu-u16-c445629",
+        "host_name": "Atlantis32 Spor Kulübü U16",
+        "guest_name": "Isparta Gençlik ve Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-11",
+        "vb_time": "18:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-11",
+          "vb_time": "18:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270111-032",
@@ -952,7 +1622,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445628",
+        "url": "https://women.volleybox.net/tr/isparta-ulku-spor-kulubu-u16-32-akademi-spor-u16-c445628",
+        "host_name": "Isparta Ülkü Spor Kulübü U16",
+        "guest_name": "32 Akademi Spor U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-11",
+        "vb_time": "20:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-11",
+          "vb_time": "20:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270113-033",
@@ -971,7 +1663,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445627",
+        "url": "https://women.volleybox.net/tr/isparta-yldz-spor-u16-yemba-spor-kulubu-u16-c445627",
+        "host_name": "Isparta Yıldız Spor U16",
+        "guest_name": "Yemba Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-13",
+        "vb_time": "18:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-13",
+          "vb_time": "18:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270113-034",
@@ -990,7 +1704,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445626",
+        "url": "https://women.volleybox.net/tr/kadirzade-7k-spor-kulubu-u16-egirdir-1923-spor-u16-c445626",
+        "host_name": "Kadirzade 7K Spor Kulübü U16",
+        "guest_name": "Eğirdir 1923 Spor U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-13",
+        "vb_time": "20:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-13",
+          "vb_time": "20:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270115-035",
@@ -1009,7 +1745,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445625",
+        "url": "https://women.volleybox.net/tr/egirdir-belediye-spor-kulubu-u16-gulkent-akademi-spor-kulubu-u16-c445625",
+        "host_name": "Eğirdir Belediye Spor Kulübü U16",
+        "guest_name": "Gülkent Akademi Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-15",
+        "vb_time": "18:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-15",
+          "vb_time": "18:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270115-036",
@@ -1028,7 +1786,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445624",
+        "url": "https://women.volleybox.net/tr/32-akademi-spor-u16-atlantis32-spor-kulubu-u16-c445624",
+        "host_name": "32 Akademi Spor U16",
+        "guest_name": "Atlantis32 Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-15",
+        "vb_time": "20:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-15",
+          "vb_time": "20:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270117-037",
@@ -1047,7 +1827,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445623",
+        "url": "https://women.volleybox.net/tr/isparta-genclik-ve-spor-kulubu-u16-isparta-yldz-spor-u16-c445623",
+        "host_name": "Isparta Gençlik ve Spor Kulübü U16",
+        "guest_name": "Isparta Yıldız Spor U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-17",
+        "vb_time": "09:30",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "09:30",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270117-038",
@@ -1066,7 +1868,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445622",
+        "url": "https://women.volleybox.net/tr/yemba-spor-kulubu-u16-egirdir-belediye-spor-kulubu-u16-c445622",
+        "host_name": "Yemba Spor Kulübü U16",
+        "guest_name": "Eğirdir Belediye Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-17",
+        "vb_time": "11:30",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "11:30",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270117-039",
@@ -1085,7 +1909,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445621",
+        "url": "https://women.volleybox.net/tr/egirdir-1923-spor-u16-isparta-ulku-spor-kulubu-u16-c445621",
+        "host_name": "Eğirdir 1923 Spor U16",
+        "guest_name": "Isparta Ülkü Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-17",
+        "vb_time": "13:30",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "13:30",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270117-040",
@@ -1104,7 +1950,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445620",
+        "url": "https://women.volleybox.net/tr/gulkent-akademi-spor-kulubu-u16-kadirzade-7k-spor-kulubu-u16-c445620",
+        "host_name": "Gülkent Akademi Spor Kulübü U16",
+        "guest_name": "Kadirzade 7K Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-17",
+        "vb_time": "15:30",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-17",
+          "vb_time": "15:30",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270118-041",
@@ -1123,7 +1991,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445619",
+        "url": "https://women.volleybox.net/tr/atlantis32-spor-kulubu-u16-isparta-yldz-spor-u16-c445619",
+        "host_name": "Atlantis32 Spor Kulübü U16",
+        "guest_name": "Isparta Yıldız Spor U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-18",
+        "vb_time": "18:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-18",
+          "vb_time": "18:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270118-042",
@@ -1142,7 +2032,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445618",
+        "url": "https://women.volleybox.net/tr/32-akademi-spor-u16-egirdir-1923-spor-u16-c445618",
+        "host_name": "32 Akademi Spor U16",
+        "guest_name": "Eğirdir 1923 Spor U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-18",
+        "vb_time": "20:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-18",
+          "vb_time": "20:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270120-043",
@@ -1161,7 +2073,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445617",
+        "url": "https://women.volleybox.net/tr/egirdir-belediye-spor-kulubu-u16-isparta-genclik-ve-spor-kulubu-u16-c445617",
+        "host_name": "Eğirdir Belediye Spor Kulübü U16",
+        "guest_name": "Isparta Gençlik ve Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-20",
+        "vb_time": "18:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-20",
+          "vb_time": "18:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270120-044",
@@ -1180,7 +2114,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445616",
+        "url": "https://women.volleybox.net/tr/isparta-ulku-spor-kulubu-u16-gulkent-akademi-spor-kulubu-u16-c445616",
+        "host_name": "Isparta Ülkü Spor Kulübü U16",
+        "guest_name": "Gülkent Akademi Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-20",
+        "vb_time": "20:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-20",
+          "vb_time": "20:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270121-045",
@@ -1199,7 +2155,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445615",
+        "url": "https://women.volleybox.net/tr/kadirzade-7k-spor-kulubu-u16-yemba-spor-kulubu-u16-c445615",
+        "host_name": "Kadirzade 7K Spor Kulübü U16",
+        "guest_name": "Yemba Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-21",
+        "vb_time": "18:00",
+        "vb_hall": "Işıkkent Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-21",
+          "vb_time": "18:00",
+          "vb_hall": "Işıkkent Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "isparta-20270210-046",
@@ -1354,7 +2332,7 @@
       "status": "upcoming"
     }
   ],
-  "last_attempt_at": "2026-12-21T12:19:36.000517+00:00",
-  "last_success_at": "2026-12-21T12:19:36.000517+00:00",
-  "content_changed_at": "2026-12-21T12:19:36.000517+00:00"
+  "last_attempt_at": "2026-12-22T10:36:44.741520+00:00",
+  "last_success_at": "2026-12-22T10:36:44.741520+00:00",
+  "content_changed_at": "2026-12-22T10:36:44.741520+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:19:35.295352+03:00",
+  "updated_at": "2026-12-22T13:36:35.621873+03:00",
   "city": "Gaziantep",
   "slug": "gaziantep",
   "title": "TVF Gaziantep Genç & Yıldız Kızlar Süper Lig",
@@ -1196,14 +1196,14 @@
         "vb_time": "09:30",
         "vb_hall": "Karataş Şahinbey Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-02",
           "vb_time": "09:30",
           "vb_hall": "Karataş Şahinbey Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 12:30 / VB: 09:30)"
         }
       }
     },
@@ -1237,14 +1237,14 @@
         "vb_time": "11:00",
         "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-03",
           "vb_time": "11:00",
           "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 12:30 / VB: 11:00)"
         }
       }
     },
@@ -1265,7 +1265,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445612",
+        "url": "https://women.volleybox.net/tr/merinos-sk-u18-antepia-spor-kulubu-u18-c445612",
+        "host_name": "Merinos SK U18",
+        "guest_name": "Antepia Spor Kulübü U18",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-09",
+        "vb_time": "09:30",
+        "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-09",
+          "vb_time": "09:30",
+          "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "gaziantep-20270117-025",
@@ -2384,8 +2406,8 @@
         "url": "https://women.volleybox.net/tr/antepia-spor-kulubu-u16-anadolugucu-spor-kulubu-u16-c429108",
         "host_name": "Antepia Spor Kulübü U16",
         "guest_name": "Anadolugücü Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-19",
         "vb_time": "09:30",
         "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
@@ -2430,8 +2452,8 @@
         "url": "https://women.volleybox.net/tr/dogus27-spor-kulubu-u16-merinos-sk-b-u16-c429107",
         "host_name": "Doğuş27 Spor Kulübü U16",
         "guest_name": "Merinos SK - B U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-20",
         "vb_time": "09:30",
         "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
@@ -2476,8 +2498,8 @@
         "url": "https://women.volleybox.net/tr/merinos-sk-u16-gaziantep-buyuksehir-belediyespor-u16-c429106",
         "host_name": "Merinos SK U16",
         "guest_name": "Gaziantep Büyükşehir Belediyespor U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-20",
         "vb_time": "11:00",
         "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
@@ -2535,7 +2557,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-21T12:19:35.297398+00:00",
-  "last_success_at": "2026-12-21T12:19:35.297398+00:00",
-  "content_changed_at": "2026-12-20T14:45:04.637855+00:00"
+  "last_attempt_at": "2026-12-22T10:36:35.650113+00:00",
+  "last_success_at": "2026-12-22T10:36:35.650113+00:00",
+  "content_changed_at": "2026-12-22T10:36:35.650113+00:00"
 }

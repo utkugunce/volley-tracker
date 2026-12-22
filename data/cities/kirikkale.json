@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T12:49:20.771551+03:00",
+  "updated_at": "2026-12-22T13:37:12.030703+03:00",
   "city": "Kırıkkale",
   "slug": "kirikkale",
   "title": "TVF Kırıkkale Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 22,
+  "total_matches": 24,
   "source": "https://kirikkale.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -274,6 +274,52 @@
       {
         "rank": 4,
         "team": "Kırıkkale Güzel Sanatlar Lisesi Spor Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      }
+    ],
+    "Yıldız Kızlar Süper Lig - Yarı Final Grubu": [
+      {
+        "rank": 1,
+        "team": "Kırıkkale GSİM SK U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Kırıkkale GSİM SK - B U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Kırıkkale Akademi Spor Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Kırıkkale Barosu Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -1186,9 +1232,47 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "kirikkale-20261222-023",
+      "city": "Kırıkkale",
+      "date": "2026-12-22",
+      "time": "17:00",
+      "hall": "Yeni Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final Grubu",
+      "match_no": "1",
+      "home_team": "Kırıkkale GSİM SK U16",
+      "away_team": "Kırıkkale Akademi Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
+    },
+    {
+      "id": "kirikkale-20261222-024",
+      "city": "Kırıkkale",
+      "date": "2026-12-22",
+      "time": "19:00",
+      "hall": "Yeni Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Yarı Final Grubu",
+      "match_no": "2",
+      "home_team": "Kırıkkale GSİM SK - B U16",
+      "away_team": "Kırıkkale Barosu Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
     }
   ],
-  "last_attempt_at": "2026-12-21T09:49:20.781022+00:00",
-  "last_success_at": "2026-12-21T09:49:20.781022+00:00",
-  "content_changed_at": "2026-12-20T14:45:34.484923+00:00"
+  "last_attempt_at": "2026-12-22T10:37:12.039593+00:00",
+  "last_success_at": "2026-12-22T10:37:12.039593+00:00",
+  "content_changed_at": "2026-12-22T10:37:12.039593+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:19:47.298946+03:00",
+  "updated_at": "2026-12-22T13:37:06.940592+03:00",
   "city": "Trabzon",
   "slug": "trabzon",
   "title": "TVF Trabzon Genç & Yıldız Kızlar Süper Lig",
@@ -1210,10 +1210,10 @@
         "url": "https://women.volleybox.net/tr/revup-spor-kulubu-u16-arakl-belediyesi-spor-kulubu-u16-c429554",
         "host_name": "REVUP Spor Kulübü U16",
         "guest_name": "Araklı Belediyesi Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-19",
-        "vb_time": null,
+        "vb_time": "12:00",
         "vb_hall": "Mehmet Akif Ersoy Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -1221,7 +1221,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-19",
-          "vb_time": null,
+          "vb_time": "12:00",
           "vb_hall": "Mehmet Akif Ersoy Spor Salonu",
           "details": null
         }
@@ -1255,10 +1255,10 @@
         "url": "https://women.volleybox.net/tr/bordo-mavi-61-gsk-b-u16-skofya-spor-kulubu-u16-c429561",
         "host_name": "Bordo Mavi 61 GSK - B U16",
         "guest_name": "İskofya Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-19",
-        "vb_time": null,
+        "vb_time": "15:00",
         "vb_hall": "Yomra Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -1266,7 +1266,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-19",
-          "vb_time": null,
+          "vb_time": "15:00",
           "vb_hall": "Yomra Spor Salonu",
           "details": null
         }
@@ -1289,7 +1289,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445666",
+        "url": "https://women.volleybox.net/tr/skofya-spor-kulubu-u16-arakl-belediyesi-spor-kulubu-u16-c445666",
+        "host_name": "İskofya Spor Kulübü U16",
+        "guest_name": "Araklı Belediyesi Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-26",
+        "vb_time": "16:00",
+        "vb_hall": "Mehmet Akif Ersoy Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "16:00",
+          "vb_hall": "Mehmet Akif Ersoy Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "trabzon-20261226-022",
@@ -1308,7 +1330,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445667",
+        "url": "https://women.volleybox.net/tr/bordo-mavi-61-gsk-b-u16-revup-spor-kulubu-u16-c445667",
+        "host_name": "Bordo Mavi 61 GSK - B U16",
+        "guest_name": "REVUP Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-26",
+        "vb_time": "16:00",
+        "vb_hall": "Yomra Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "16:00",
+          "vb_hall": "Yomra Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "trabzon-20261212-023",
@@ -1429,10 +1473,10 @@
         "url": "https://women.volleybox.net/tr/besikduzu-spor-u16-akcaabat-belediyesi-sk-u16-c429560",
         "host_name": "Beşikdüzü Spor U16",
         "guest_name": "Akçaabat Belediyesi SK U16",
-        "score": null,
-        "has_score": false,
+        "score": "1 - 3",
+        "has_score": true,
         "vb_date": "2026-12-19",
-        "vb_time": null,
+        "vb_time": "11:00",
         "vb_hall": "Beşikdüzü Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -1440,7 +1484,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-19",
-          "vb_time": null,
+          "vb_time": "11:00",
           "vb_hall": "Beşikdüzü Spor Salonu",
           "details": null
         }
@@ -1473,7 +1517,7 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-19",
-        "vb_time": null,
+        "vb_time": "18:00",
         "vb_hall": "Mehmet Akif Ersoy Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -1481,7 +1525,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-19",
-          "vb_time": null,
+          "vb_time": "18:00",
           "vb_hall": "Mehmet Akif Ersoy Spor Salonu",
           "details": null
         }
@@ -1504,7 +1548,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445672",
+        "url": "https://women.volleybox.net/tr/besikduzu-spor-u16-coskun-karadeniz-sk-u16-c445672",
+        "host_name": "Beşikdüzü Spor U16",
+        "guest_name": "Coşkun Karadeniz SK U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-26",
+        "vb_time": "11:00",
+        "vb_hall": "Beşikdüzü Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "11:00",
+          "vb_hall": "Beşikdüzü Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "trabzon-20261226-028",
@@ -1523,7 +1589,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445668",
+        "url": "https://women.volleybox.net/tr/akcaabat-belediyesi-sk-u16-besikduzu-yelken-ve-doga-sporlar-kulubu-u16-c445668",
+        "host_name": "Akçaabat Belediyesi SK U16",
+        "guest_name": "Beşikdüzü Yelken Ve Doğa Sporları Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-26",
+        "vb_time": "15:00",
+        "vb_hall": "İbrahim Erdemoğlu Spor Lisesi Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "15:00",
+          "vb_hall": "İbrahim Erdemoğlu Spor Lisesi Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "trabzon-20261212-029",
@@ -1643,10 +1731,10 @@
         "url": "https://women.volleybox.net/tr/trabzon-genclik-ve-spor-hizmetleri-kulubu-u16-skofya-spor-kulubu-b-u16-c429557",
         "host_name": "Trabzon Gençlik ve Spor Hizmetleri Kulübü U16",
         "guest_name": "İskofya Spor Kulübü - B U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-19",
-        "vb_time": null,
+        "vb_time": "10:00",
         "vb_hall": "Mehmet Akif Ersoy Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -1654,7 +1742,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-19",
-          "vb_time": null,
+          "vb_time": "10:00",
           "vb_hall": "Mehmet Akif Ersoy Spor Salonu",
           "details": null
         }
@@ -1690,10 +1778,10 @@
         "url": "https://women.volleybox.net/tr/bordo-mavi-61-gsk-u16-trabzon-karadenizspor-u16-c429555",
         "host_name": "Bordo Mavi 61 GSK U16",
         "guest_name": "Trabzon Karadenizspor U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 2",
+        "has_score": true,
         "vb_date": "2026-12-19",
-        "vb_time": null,
+        "vb_time": "17:00",
         "vb_hall": "Yomra Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -1701,7 +1789,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-19",
-          "vb_time": null,
+          "vb_time": "17:00",
           "vb_hall": "Yomra Spor Salonu",
           "details": null
         }
@@ -1724,7 +1812,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445669",
+        "url": "https://women.volleybox.net/tr/bordo-mavi-61-gsk-u16-trabzon-genclik-ve-spor-hizmetleri-kulubu-u16-c445669",
+        "host_name": "Bordo Mavi 61 GSK U16",
+        "guest_name": "Trabzon Gençlik ve Spor Hizmetleri Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-26",
+        "vb_time": "14:00",
+        "vb_hall": "Yomra Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "14:00",
+          "vb_hall": "Yomra Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "trabzon-20261226-034",
@@ -1743,7 +1853,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445665",
+        "url": "https://women.volleybox.net/tr/trabzon-karadenizspor-u16-skofya-spor-kulubu-b-u16-c445665",
+        "host_name": "Trabzon Karadenizspor U16",
+        "guest_name": "İskofya Spor Kulübü - B U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-26",
+        "vb_time": "18:00",
+        "vb_hall": "Mehmet Akif Ersoy Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "18:00",
+          "vb_hall": "Mehmet Akif Ersoy Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "trabzon-20261212-035",
@@ -1865,10 +1997,10 @@
         "url": "https://women.volleybox.net/tr/revup-spor-kulubu-b-u16-coskun-karadeniz-sk-b-u16-c429558",
         "host_name": "REVUP Spor Kulübü - B U16",
         "guest_name": "Coşkun Karadeniz SK - B U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-19",
-        "vb_time": null,
+        "vb_time": "12:00",
         "vb_hall": "Mehmet Akif Ersoy Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -1876,7 +2008,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-19",
-          "vb_time": null,
+          "vb_time": "12:00",
           "vb_hall": "Mehmet Akif Ersoy Spor Salonu",
           "details": null
         }
@@ -1910,10 +2042,10 @@
         "url": "https://women.volleybox.net/tr/skofya-spor-kulubu-c-u16-bordo-mavim-spor-kulubu-u16-c429559",
         "host_name": "İskofya Spor Kulübü - C U16",
         "guest_name": "Bordo Mavim Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-19",
-        "vb_time": null,
+        "vb_time": "16:00",
         "vb_hall": "Mehmet Akif Ersoy Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -1921,7 +2053,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-19",
-          "vb_time": null,
+          "vb_time": "16:00",
           "vb_hall": "Mehmet Akif Ersoy Spor Salonu",
           "details": null
         }
@@ -1944,7 +2076,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445671",
+        "url": "https://women.volleybox.net/tr/ender-karsyaka-spor-kulubu-u16-skofya-spor-kulubu-c-u16-c445671",
+        "host_name": "Ender Karşıyaka Spor Kulübü U16",
+        "guest_name": "İskofya Spor Kulübü - C U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-26",
+        "vb_time": "12:00",
+        "vb_hall": "Mehmet Akif Ersoy Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "12:00",
+          "vb_hall": "Mehmet Akif Ersoy Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "trabzon-20261226-040",
@@ -1963,10 +2117,32 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445670",
+        "url": "https://women.volleybox.net/tr/bordo-mavim-spor-kulubu-u16-revup-spor-kulubu-b-u16-c445670",
+        "host_name": "Bordo Mavim Spor Kulübü U16",
+        "guest_name": "REVUP Spor Kulübü - B U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-26",
+        "vb_time": "14:00",
+        "vb_hall": "Mehmet Akif Ersoy Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "14:00",
+          "vb_hall": "Mehmet Akif Ersoy Spor Salonu",
+          "details": null
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-21T12:19:47.303753+00:00",
-  "last_success_at": "2026-12-21T12:19:47.303753+00:00",
-  "content_changed_at": "2026-12-21T09:49:06.569121+00:00"
+  "last_attempt_at": "2026-12-22T10:37:06.965135+00:00",
+  "last_success_at": "2026-12-22T10:37:06.965135+00:00",
+  "content_changed_at": "2026-12-22T10:37:06.965135+00:00"
 }

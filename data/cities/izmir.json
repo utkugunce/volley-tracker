@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:19:42.969859+03:00",
+  "updated_at": "2026-12-22T13:36:48.669654+03:00",
   "city": "İzmir",
   "slug": "izmir",
   "title": "TVF İzmir Genç & Yıldız Kızlar Süper Lig",
@@ -1282,39 +1282,50 @@
     "Yıldız Kızlar Süper Lig - Final Grubu": [
       {
         "rank": 1,
-        "team": "Alfa Gaziemir Voleybol Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
+        "team": "Rota Koleji SK U16",
+        "played": 1,
+        "won": 1,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
+        "points": 3,
+        "sets_won": 3,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
         "team": "Göztepe SK - A U16",
-        "played": 0,
-        "won": 0,
+        "played": 1,
+        "won": 1,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
+        "points": 3,
+        "sets_won": 3,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 3,
         "team": "Göztepe SK - B U16",
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "lost": 0,
+        "lost": 1,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       },
       {
         "rank": 4,
+        "team": "Alfa Gaziemir Voleybol Spor Kulübü U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Karşıyaka U16",
         "played": 0,
         "won": 0,
@@ -1325,19 +1336,8 @@
         "form": []
       },
       {
-        "rank": 5,
-        "team": "Parla Voleybol Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 6,
-        "team": "Rota Koleji SK U16",
+        "team": "Parla Voleybol Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -5186,7 +5186,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445660",
+        "url": "https://women.volleybox.net/tr/goztepe-sk-u18-altnordu-voleybol-u18-c445660",
+        "host_name": "Göztepe SK U18",
+        "guest_name": "Altınordu Voleybol U18",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-30",
+        "vb_time": "18:30",
+        "vb_hall": "Gaziemir Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-30",
+          "vb_time": "18:30",
+          "vb_hall": "Gaziemir Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "izmir-20261230-086",
@@ -5205,7 +5227,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445661",
+        "url": "https://women.volleybox.net/tr/parla-voleybol-kulubu-u18-karsyaka-sk-u18-c445661",
+        "host_name": "Parla Voleybol Kulübü U18",
+        "guest_name": "Karşıyaka SK U18",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-30",
+        "vb_time": "18:30",
+        "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-30",
+          "vb_time": "18:30",
+          "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "izmir-20261230-087",
@@ -5224,7 +5268,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445659",
+        "url": "https://women.volleybox.net/tr/rota-koleji-sk-u18-gelisim-koleji-sk-u18-c445659",
+        "host_name": "Rota Koleji SK U18",
+        "guest_name": "Gelişim Koleji SK U18",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-30",
+        "vb_time": "20:00",
+        "vb_hall": "Gaziemir Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-30",
+          "vb_time": "20:00",
+          "vb_hall": "Gaziemir Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "izmir-20260922-088",
@@ -6061,10 +6127,10 @@
         "url": "https://women.volleybox.net/tr/bergama-belediyesi-spor-kulubu-u18-uzay-35-voleybol-kulubu-b-u18-c426963",
         "host_name": "Bergama Belediyesi Spor Kulübü U18",
         "guest_name": "Uzay 35 Voleybol Kulübü - B U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-20",
-        "vb_time": null,
+        "vb_time": "11:30",
         "vb_hall": "Menemen Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -6072,7 +6138,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-20",
-          "vb_time": null,
+          "vb_time": "11:30",
           "vb_hall": "Menemen Spor Salonu",
           "details": null
         }
@@ -13297,11 +13363,15 @@
       "match_no": "1",
       "home_team": "Rota Koleji SK U16",
       "away_team": "Alfa Gaziemir Voleybol Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-15",
+        "25-10",
+        "25-8"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426962",
@@ -13311,7 +13381,7 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-21",
-        "vb_time": null,
+        "vb_time": "18:30",
         "vb_hall": "Balçova Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -13319,7 +13389,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-21",
-          "vb_time": null,
+          "vb_time": "18:30",
           "vb_hall": "Balçova Spor Salonu",
           "details": null
         }
@@ -13338,11 +13408,15 @@
       "match_no": "2",
       "home_team": "Göztepe SK - A U16",
       "away_team": "Göztepe SK - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-14",
+        "25-10",
+        "25-21"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426961",
@@ -13352,7 +13426,7 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-21",
-        "vb_time": null,
+        "vb_time": "20:00",
         "vb_hall": "Balçova Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -13360,7 +13434,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-21",
-          "vb_time": null,
+          "vb_time": "20:00",
           "vb_hall": "Balçova Spor Salonu",
           "details": null
         }
@@ -13443,7 +13517,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445662",
+        "url": "https://women.volleybox.net/tr/alfa-gaziemir-voleybol-spor-kulubu-u16-goztepe-sk-u16-c445662",
+        "host_name": "Alfa Gaziemir Voleybol Spor Kulübü U16",
+        "guest_name": "Göztepe SK U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-28",
+        "vb_time": "18:30",
+        "vb_hall": "Karabağlar İzmir Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-28",
+          "vb_time": "18:30",
+          "vb_hall": "Karabağlar İzmir Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "izmir-20261228-275",
@@ -13487,7 +13583,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-21T12:19:43.001220+00:00",
-  "last_success_at": "2026-12-21T12:19:43.001220+00:00",
-  "content_changed_at": "2026-12-21T09:48:50.598892+00:00"
+  "last_attempt_at": "2026-12-22T10:36:48.833174+00:00",
+  "last_success_at": "2026-12-22T10:36:48.833174+00:00",
+  "content_changed_at": "2026-12-22T10:36:48.833174+00:00"
 }

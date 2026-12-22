@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:19:48.943273+03:00",
+  "updated_at": "2026-12-22T13:37:11.910462+03:00",
   "city": "Şırnak",
   "slug": "sirnak",
   "title": "TVF Şırnak Genç & Yıldız Kızlar Süper Lig",
@@ -230,17 +230,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-12",
-        "vb_time": "19:00",
+        "vb_time": "19:30",
         "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-12",
-          "vb_time": "19:00",
+          "vb_time": "19:30",
           "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
-          "details": "Saat Değişti (TVF: 19:30 / VB: 19:00)"
+          "details": null
         }
       }
     },
@@ -270,18 +270,18 @@
         "guest_name": "Silopi Belediye Sportif Faaliyetler Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-19",
+        "vb_date": "2027-01-14",
         "vb_time": "17:00",
         "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-19",
+          "vb_date": "2027-01-14",
           "vb_time": "17:00",
           "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-14 / VB: 2027-01-19)"
+          "details": null
         }
       }
     },
@@ -311,18 +311,18 @@
         "guest_name": "Şırnak Yurdum Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-19",
-        "vb_time": "19:00",
+        "vb_date": "2027-01-14",
+        "vb_time": "19:30",
         "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-19",
-          "vb_time": "19:00",
+          "vb_date": "2027-01-14",
+          "vb_time": "19:30",
           "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-14 / VB: 2027-01-19) | Saat Değişti (TVF: 19:30 / VB: 19:00)"
+          "details": null
         }
       }
     },
@@ -393,18 +393,18 @@
         "guest_name": "Silopi Belediye Sportif Faaliyetler Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-25",
+        "vb_date": "2027-01-23",
         "vb_time": "14:00",
         "vb_hall": "Şırnak Gençlik ve Spor İl Müdürlüğü Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-25",
+          "vb_date": "2027-01-23",
           "vb_time": "14:00",
           "vb_hall": "Şırnak Gençlik ve Spor İl Müdürlüğü Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-23 / VB: 2027-01-25)"
+          "details": null
         }
       }
     },
@@ -435,17 +435,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-23",
-        "vb_time": "14:00",
+        "vb_time": "16:00",
         "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-23",
-          "vb_time": "14:00",
+          "vb_time": "16:00",
           "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
-          "details": "Saat Değişti (TVF: 16:00 / VB: 14:00)"
+          "details": null
         }
       }
     },
@@ -517,17 +517,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-27",
-        "vb_time": "12:30",
+        "vb_time": "16:00",
         "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-27",
-          "vb_time": "12:30",
+          "vb_time": "16:00",
           "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
-          "details": "Saat Değişti (TVF: 16:00 / VB: 12:30)"
+          "details": null
         }
       }
     },
@@ -558,17 +558,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-29",
-        "vb_time": "14:00",
+        "vb_time": "12:00",
         "vb_hall": "Şırnak Gençlik ve Spor İl Müdürlüğü Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-29",
-          "vb_time": "14:00",
+          "vb_time": "12:00",
           "vb_hall": "Şırnak Gençlik ve Spor İl Müdürlüğü Spor Salonu",
-          "details": "Saat Değişti (TVF: 12:00 / VB: 14:00)"
+          "details": null
         }
       }
     },
@@ -599,22 +599,22 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-29",
-        "vb_time": "12:30",
+        "vb_time": "14:00",
         "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-29",
-          "vb_time": "12:30",
+          "vb_time": "14:00",
           "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
-          "details": "Saat Değişti (TVF: 14:00 / VB: 12:30)"
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-21T12:19:48.944298+00:00",
-  "last_success_at": "2026-12-21T12:19:48.944298+00:00",
-  "content_changed_at": "2026-12-20T14:45:34.306231+00:00"
+  "last_attempt_at": "2026-12-22T10:37:11.923278+00:00",
+  "last_success_at": "2026-12-22T10:37:11.923278+00:00",
+  "content_changed_at": "2026-12-22T10:37:11.923278+00:00"
 }
