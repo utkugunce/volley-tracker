@@ -1,6 +1,6 @@
 # 🏐 Altyapı Voleybol - TVF Voleybol Takip Platformu
 
-Türkiye Voleybol Federasyonu (TVF) İstanbul yerel liglerindeki **Genç Kızlar Süper Lig** ve **Yıldız Kızlar Süper Lig** maçlarını ve resmi puan cetvellerini takip edebileceğiniz, doğrudan resmi web sitesinden veri çeken modern, hafif ve hızlı bir web uygulaması.
+Türkiye Voleybol Federasyonu (TVF) **81 il** il temsilciliklerindeki resmi kulüp altyapı liglerini (**Genç Kızlar Süper Lig / 1. Lig**, **Yıldız Kızlar Süper Lig**; Kastamonu, Van ve Yozgat için Gelişim Ligleri) ve resmi puan cetvellerini takip edebileceğiniz, Volleybox senkronizasyonlu modern ve hızlı bir web uygulaması.
 
 ---
 
@@ -51,11 +51,16 @@ pip install httpx beautifulsoup4
 
 ### 3. Fikstür ve Puan Durumunu Çekme (Python)
 ```bash
-# Sadece İstanbul ve Ankara:
-python scripts/run_scraper.py
-
-# 81 İl Verisini Eşzamanlı Çekme (Tüm Türkiye):
+# 81 İl Verisini Eşzamanlı Çekme (bitince Volleybox senkronizasyonu otomatik çalışır):
+npm run scrape
+# veya:
 python scripts/scrape_all_provinces.py
+
+# Sadece yerel JSON güncellemesi (Volleybox ve Supabase atlanır):
+python scripts/scrape_all_provinces.py --local-only
+
+# Sadece Volleybox maç senkronizasyonu:
+npm run sync:volleybox
 ```
 
 > [!NOTE]
@@ -74,13 +79,17 @@ Tarayıcınızda [http://localhost:3000](http://localhost:3000) adresine giderek
 ```text
 volley-tracker/
 ├── data/
-│   ├── raw/                 # İndirilen ham HTML yanıtları
-│   └── fixtures.json        # Canlı çekilmiş ve normalize edilmiş maç ve puan verisi
+│   ├── cities.json          # 81 il özet indeksi
+│   ├── cities/              # İl bazlı maç ve puan durumu JSON dosyaları
+│   ├── scrape-status.json   # Son tarama zamanı ve başarı durumu
+│   └── fixtures.json        # İstanbul canlı bülten verisi
 ├── scripts/
 │   ├── parsers/
 │   │   ├── istanbul.py      # TVF İstanbul resmi ASP.NET AJAX scraper & parser
 │   │   └── ankara.py        # TVF Ankara modülü
-│   └── run_scraper.py       # Terminalden çalıştırılan ana scraper tetikleyici
+│   ├── scrape_all_provinces.py # 81 il ana tarama motoru
+│   ├── sync_volleybox_matches.py # Volleybox maç eşleştirme ve senkronizasyon
+│   └── validate_data_files.py    # Veri ve Volleybox bütünlük doğrulaması
 └── src/
     ├── app/
     │   ├── api/fixtures/    # JSON fikstür ve puan durumunu sunan API rotası (?refresh=1 destekli)
