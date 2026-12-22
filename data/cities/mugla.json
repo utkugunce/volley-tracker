@@ -2678,8 +2678,8 @@
         "url": "https://women.volleybox.net/tr/fethiye-voleybol-spor-kulubu-u16-fethiye-zirve-spor-kulubu-u16-c444686",
         "host_name": "Fethiye Voleybol Spor Kulübü U16",
         "guest_name": "Muğlatürk Fethiye Zirve Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-21",
         "vb_time": "18:30",
         "vb_hall": "Fethiye Beşkaza Spor Salonu",
@@ -3910,5 +3910,7 @@
   ],
   "last_attempt_at": "2026-12-22T12:05:26.759154+00:00",
   "last_success_at": "2026-12-22T12:05:26.759154+00:00",
-  "content_changed_at": "2026-12-22T12:05:26.759154+00:00"
+  "content_changed_at": "2026-12-22T12:05:26.759154+00:00",
+  "volleybox_synced_matches": 76,
+  "volleybox_sync_updated_at": "2026-12-22T15:54:10.275780"
 }

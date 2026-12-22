@@ -2537,7 +2537,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445891",
+        "url": "https://women.volleybox.net/tr/kutahya-demirspor-u16-simav-seref-koleji-spor-kulubu-u16-c445891",
+        "host_name": "Kütahya Demirspor U16",
+        "guest_name": "Simav Şeref Koleji Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-02",
+        "vb_time": "13:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": true,
+          "vb_date": "2027-01-02",
+          "vb_time": "13:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": "Salon Değişti (TVF: Halil Akkaş / VB: Kütahya Yeni Spor Salonu)"
+        }
+      }
     },
     {
       "id": "kutahya-20270102-049",
@@ -2569,14 +2591,14 @@
         "vb_time": "12:00",
         "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
+          "time_diff": true,
+          "hall_diff": true,
           "vb_date": "2027-01-02",
           "vb_time": "12:00",
           "vb_hall": "Kütahya Yeni Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 14:30 / VB: 12:00) | Salon Değişti (TVF: Halil Akkaş / VB: Kütahya Yeni Spor Salonu)"
         }
       }
     },
@@ -2638,7 +2660,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445890",
+        "url": "https://women.volleybox.net/tr/kutahya-genclik-ve-spor-l-mudurlugu-sk-u16-simav-seref-koleji-spor-kulubu-u16-c445890",
+        "host_name": "Kütahya Gençlik ve Spor İl Müdürlüğü SK U16",
+        "guest_name": "Simav Şeref Koleji Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-03",
+        "vb_time": "13:30",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-03",
+          "vb_time": "13:30",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "kutahya-20270109-052",
@@ -2657,7 +2701,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445889",
+        "url": "https://women.volleybox.net/tr/kutahya-genclik-ve-spor-l-mudurlugu-sk-u16-kutahya-demirspor-u16-c445889",
+        "host_name": "Kütahya Gençlik ve Spor İl Müdürlüğü SK U16",
+        "guest_name": "Kütahya Demirspor U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-09",
+        "vb_time": "13:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-09",
+          "vb_time": "13:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "kutahya-20270109-053",
@@ -2689,19 +2755,21 @@
         "vb_time": "12:00",
         "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-09",
           "vb_time": "12:00",
           "vb_hall": "Kütahya Yeni Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 14:30 / VB: 12:00)"
         }
       }
     }
   ],
   "last_attempt_at": "2026-12-22T12:05:03.975944+00:00",
   "last_success_at": "2026-12-22T12:05:03.975944+00:00",
-  "content_changed_at": "2026-12-22T12:05:03.975944+00:00"
+  "content_changed_at": "2026-12-22T12:05:03.975944+00:00",
+  "volleybox_synced_matches": 53,
+  "volleybox_sync_updated_at": "2026-12-22T15:54:04.180784"
 }

@@ -1250,7 +1250,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445840",
+        "url": "https://women.volleybox.net/tr/krkkale-gsm-sk-u16-krkkale-akademi-spor-kulubu-u16-c445840",
+        "host_name": "Kırıkkale GSİM SK U16",
+        "guest_name": "Kırıkkale Akademi Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-22",
+        "vb_time": "17:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-22",
+          "vb_time": "17:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "kirikkale-20261222-024",
@@ -1269,10 +1291,34 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "445839",
+        "url": "https://women.volleybox.net/tr/krkkale-gsm-sk-b-u16-krkkale-barosu-spor-kulubu-u16-c445839",
+        "host_name": "Kırıkkale GSİM SK - B U16",
+        "guest_name": "Kırıkkale Barosu Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-22",
+        "vb_time": "19:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-22",
+          "vb_time": "19:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
+        }
+      }
     }
   ],
   "last_attempt_at": "2026-12-22T12:04:46.886851+00:00",
   "last_success_at": "2026-12-22T12:04:46.886851+00:00",
-  "content_changed_at": "2026-12-22T12:04:46.886851+00:00"
+  "content_changed_at": "2026-12-22T12:04:46.886851+00:00",
+  "volleybox_synced_matches": 24,
+  "volleybox_sync_updated_at": "2026-12-22T15:53:45.347478"
 }

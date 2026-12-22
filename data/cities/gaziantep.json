@@ -1193,17 +1193,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-02",
-        "vb_time": "09:30",
+        "vb_time": "12:30",
         "vb_hall": "Karataş Şahinbey Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-02",
-          "vb_time": "09:30",
+          "vb_time": "12:30",
           "vb_hall": "Karataş Şahinbey Spor Salonu",
-          "details": "Saat Değişti (TVF: 12:30 / VB: 09:30)"
+          "details": null
         }
       }
     },
@@ -1234,17 +1234,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-03",
-        "vb_time": "11:00",
+        "vb_time": "12:30",
         "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-03",
-          "vb_time": "11:00",
+          "vb_time": "12:30",
           "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
-          "details": "Saat Değişti (TVF: 12:30 / VB: 11:00)"
+          "details": null
         }
       }
     },
@@ -2559,5 +2559,7 @@
   ],
   "last_attempt_at": "2026-12-22T12:03:59.426721+00:00",
   "last_success_at": "2026-12-22T12:03:59.426721+00:00",
-  "content_changed_at": "2026-12-22T12:03:59.426721+00:00"
+  "content_changed_at": "2026-12-22T12:03:59.426721+00:00",
+  "volleybox_synced_matches": 52,
+  "volleybox_sync_updated_at": "2026-12-22T15:53:10.308029"
 }

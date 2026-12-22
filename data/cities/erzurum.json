@@ -103,8 +103,8 @@
         "url": "https://women.volleybox.net/tr/erzurum-universiteli-gencler-sk-u18-palandoken-belediye-spor-kulubu-u18-c445610",
         "host_name": "Erzurum Üniversiteli Gençler SK U18",
         "guest_name": "Palandöken Belediye Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "1 - 3",
+        "has_score": true,
         "vb_date": "2026-12-21",
         "vb_time": "17:30",
         "vb_hall": "KYK Spor Salonu",
@@ -328,5 +328,7 @@
   ],
   "last_attempt_at": "2026-12-22T12:03:49.529253+00:00",
   "last_success_at": "2026-12-22T12:03:49.529253+00:00",
-  "content_changed_at": "2026-12-22T12:03:49.529253+00:00"
+  "content_changed_at": "2026-12-22T12:03:49.529253+00:00",
+  "volleybox_synced_matches": 6,
+  "volleybox_sync_updated_at": "2026-12-22T15:53:04.669401"
 }

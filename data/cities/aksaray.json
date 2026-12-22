@@ -3001,8 +3001,8 @@
         "url": "https://women.volleybox.net/tr/23-nisan-akademi-spor-kulubu-u16-kuzeyboru-u16-c439239",
         "host_name": "23 Nisan Akademi Spor Kulübü U16",
         "guest_name": "Kuzeyboru U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-17",
         "vb_time": "18:30",
         "vb_hall": "Dağılgan Spor Salonu",
@@ -3046,8 +3046,8 @@
         "url": "https://women.volleybox.net/tr/eskil-tuzgolu-spor-kulubu-u16-mba-aksaray-anka-spor-kulubu-c-u16-c439238",
         "host_name": "Eskil Tuzgölü Spor Kulübü U16",
         "guest_name": "MBA Aksaray Anka Spor Kulübü - C U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-17",
         "vb_time": "20:00",
         "vb_hall": "Dağılgan Spor Salonu",
@@ -3650,17 +3650,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-26",
-        "vb_time": "16:30",
+        "vb_time": "15:00",
         "vb_hall": "Aksaray Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-26",
-          "vb_time": "16:30",
+          "vb_time": "15:00",
           "vb_hall": "Aksaray Merkez Spor Salonu",
-          "details": "Saat Değişti (TVF: 15:00 / VB: 16:30)"
+          "details": null
         }
       }
     },
@@ -3831,5 +3831,7 @@
   ],
   "last_attempt_at": "2026-12-22T12:02:43.847542+00:00",
   "last_success_at": "2026-12-22T12:02:43.847542+00:00",
-  "content_changed_at": "2026-12-22T12:02:43.847542+00:00"
+  "content_changed_at": "2026-12-22T12:02:43.847542+00:00",
+  "volleybox_synced_matches": 80,
+  "volleybox_sync_updated_at": "2026-12-22T15:52:31.415972"
 }
