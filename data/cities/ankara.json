@@ -6460,7 +6460,29 @@
         "25-9",
         "25-11"
       ],
-      "status": "finished"
+      "status": "finished",
+      "volleybox": {
+        "synced": true,
+        "match_id": "428877",
+        "url": "https://women.volleybox.net/tr/karsyaka-ankara-sk-u18-mamak-gelisim-spor-kulubu-b-u18-c428877",
+        "host_name": "Karşıyaka Ankara SK U18",
+        "guest_name": "Mamak Gelişim Spor Kulübü - B U18",
+        "score": "3 - 0",
+        "has_score": true,
+        "vb_date": "2026-11-13",
+        "vb_time": "19:30",
+        "vb_hall": "Mamak Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-13",
+          "vb_time": "19:30",
+          "vb_hall": "Mamak Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "ankara-20261116-104",
@@ -6575,7 +6597,29 @@
         "22-25",
         "17-25"
       ],
-      "status": "finished"
+      "status": "finished",
+      "volleybox": {
+        "synced": true,
+        "match_id": "428876",
+        "url": "https://women.volleybox.net/tr/baskent-eryamangucu-u18-karsyaka-ankara-sk-u18-c428876",
+        "host_name": "Başkent Eryamangücü U18",
+        "guest_name": "Karşıyaka Ankara SK U18",
+        "score": "0 - 3",
+        "has_score": true,
+        "vb_date": "2026-11-17",
+        "vb_time": "14:00",
+        "vb_hall": "Mamak Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-11-17",
+          "vb_time": "14:00",
+          "vb_hall": "Mamak Spor Salonu",
+          "details": null
+        }
+      }
     },
     {
       "id": "ankara-20270102-107",
@@ -13444,5 +13488,7 @@
   ],
   "last_attempt_at": "2026-12-22T10:36:21.674129+00:00",
   "last_success_at": "2026-12-22T10:36:21.674129+00:00",
-  "content_changed_at": "2026-12-22T10:36:21.674129+00:00"
+  "content_changed_at": "2026-12-22T10:36:21.674129+00:00",
+  "volleybox_synced_matches": 260,
+  "volleybox_sync_updated_at": "2026-12-22T14:14:14.395945"
 }
