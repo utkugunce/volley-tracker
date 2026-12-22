@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:36:57.169311+03:00",
+  "updated_at": "2026-12-22T15:04:28.122947+03:00",
   "city": "Kahramanmaraş",
   "slug": "kahramanmaras",
   "title": "TVF Kahramanmaraş Genç & Yıldız Kızlar Süper Lig",
@@ -686,22 +686,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "kahramanmaras-20261025-012",
@@ -767,22 +752,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "kahramanmaras-20261026-014",
@@ -1057,9 +1027,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-22T10:36:57.180967+00:00",
-  "last_success_at": "2026-12-22T10:36:57.180967+00:00",
-  "content_changed_at": "2026-12-20T14:45:25.431381+00:00",
-  "volleybox_synced_matches": 17,
-  "volleybox_sync_updated_at": "2026-12-22T14:14:59.908389"
+  "last_attempt_at": "2026-12-22T12:04:28.124060+00:00",
+  "last_success_at": "2026-12-22T12:04:28.124060+00:00",
+  "content_changed_at": "2026-12-22T12:04:28.124060+00:00"
 }

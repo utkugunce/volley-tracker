@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:36:59.904119+03:00",
+  "updated_at": "2026-12-22T15:05:44.695670+03:00",
   "city": "Sakarya",
   "slug": "sakarya",
   "title": "TVF Sakarya Genç & Yıldız Kızlar Süper Lig",
@@ -2209,7 +2209,26 @@
       }
     },
     {
-      "id": "sakarya-20270105-043",
+      "id": "sakarya-20270104-043",
+      "city": "Sakarya",
+      "date": "2027-01-04",
+      "time": "18:30",
+      "hall": "Lütfü Yaman1",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "7",
+      "home_team": "Fener Akademi Spor Kulübü U16",
+      "away_team": "Serdivan Belediyesi Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
+    },
+    {
+      "id": "sakarya-20270105-044",
       "city": "Sakarya",
       "date": "2027-01-05",
       "time": "18:30",
@@ -2218,7 +2237,7 @@
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "A Grubu",
-      "match_no": "7",
+      "match_no": "8",
       "home_team": "Sakarya Gelişim Spor Kulübü U16",
       "away_team": "Serdivan Belediyesi Spor Kulübü U16",
       "score": "- : -",
@@ -2250,7 +2269,7 @@
       }
     },
     {
-      "id": "sakarya-20270105-044",
+      "id": "sakarya-20270105-045",
       "city": "Sakarya",
       "date": "2027-01-05",
       "time": "20:30",
@@ -2259,7 +2278,7 @@
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "A Grubu",
-      "match_no": "8",
+      "match_no": "9",
       "home_team": "Sakarya Voleybol SK U16",
       "away_team": "Sakarya Gelişim Spor Kulübü - B U16",
       "score": "- : -",
@@ -2291,7 +2310,7 @@
       }
     },
     {
-      "id": "sakarya-20270106-045",
+      "id": "sakarya-20270106-046",
       "city": "Sakarya",
       "date": "2027-01-06",
       "time": "18:30",
@@ -2300,7 +2319,7 @@
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "A Grubu",
-      "match_no": "9",
+      "match_no": "10",
       "home_team": "Fener Akademi Spor Kulübü U16",
       "away_team": "1954 Hendek Spor Kulübü U16",
       "score": "- : -",
@@ -2332,7 +2351,7 @@
       }
     },
     {
-      "id": "sakarya-20270107-046",
+      "id": "sakarya-20270107-047",
       "city": "Sakarya",
       "date": "2027-01-07",
       "time": "18:30",
@@ -2341,7 +2360,7 @@
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "A Grubu",
-      "match_no": "10",
+      "match_no": "11",
       "home_team": "Serdivan Belediyesi Spor Kulübü U16",
       "away_team": "Sakarya Voleybol SK U16",
       "score": "- : -",
@@ -2373,7 +2392,7 @@
       }
     },
     {
-      "id": "sakarya-20270110-047",
+      "id": "sakarya-20270110-048",
       "city": "Sakarya",
       "date": "2027-01-10",
       "time": "18:30",
@@ -2382,7 +2401,7 @@
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "A Grubu",
-      "match_no": "11",
+      "match_no": "12",
       "home_team": "Sakarya Gelişim Spor Kulübü - B U16",
       "away_team": "1954 Hendek Spor Kulübü U16",
       "score": "- : -",
@@ -2414,7 +2433,7 @@
       }
     },
     {
-      "id": "sakarya-20270111-048",
+      "id": "sakarya-20270111-049",
       "city": "Sakarya",
       "date": "2027-01-11",
       "time": "18:30",
@@ -2423,7 +2442,7 @@
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "A Grubu",
-      "match_no": "12",
+      "match_no": "13",
       "home_team": "Sakarya Gelişim Spor Kulübü U16",
       "away_team": "Fener Akademi Spor Kulübü U16",
       "score": "- : -",
@@ -2448,47 +2467,6 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-11",
-          "vb_time": "18:30",
-          "vb_hall": "Lütfü Yaman Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "sakarya-20270113-049",
-      "city": "Sakarya",
-      "date": "2027-01-13",
-      "time": "18:30",
-      "hall": "Lütfü Yaman1",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
-      "gender": "Kız",
-      "group": "A Grubu",
-      "match_no": "13",
-      "home_team": "Fener Akademi Spor Kulübü U16",
-      "away_team": "Serdivan Belediyesi Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "427027",
-        "url": "https://women.volleybox.net/tr/fener-akademi-spor-kulubu-u16-serdivan-belediyesi-spor-kulubu-u16-c427027",
-        "host_name": "Fener Akademi Spor Kulübü U16",
-        "guest_name": "Serdivan Belediyesi Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2027-01-13",
-        "vb_time": "18:30",
-        "vb_hall": "Lütfü Yaman Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-13",
           "vb_time": "18:30",
           "vb_hall": "Lütfü Yaman Spor Salonu",
           "details": null
@@ -3626,7 +3604,26 @@
       }
     },
     {
-      "id": "sakarya-20270105-077",
+      "id": "sakarya-20270104-077",
+      "city": "Sakarya",
+      "date": "2027-01-04",
+      "time": "20:30",
+      "hall": "Karasu Atatürk Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "11",
+      "home_team": "Kargenç Çevre Ve Spor Kulübü U16",
+      "away_team": "Serdivan Belediyesi Spor Kulübü - B U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming"
+    },
+    {
+      "id": "sakarya-20270105-078",
       "city": "Sakarya",
       "date": "2027-01-05",
       "time": "18:30",
@@ -3635,7 +3632,7 @@
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "B Grubu",
-      "match_no": "11",
+      "match_no": "12",
       "home_team": "Asaş Spor Kulübü U16",
       "away_team": "Sakarya Gelişim Spor Kulübü - C U16",
       "score": "- : -",
@@ -3667,7 +3664,7 @@
       }
     },
     {
-      "id": "sakarya-20270106-078",
+      "id": "sakarya-20270106-079",
       "city": "Sakarya",
       "date": "2027-01-06",
       "time": "20:30",
@@ -3676,7 +3673,7 @@
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "B Grubu",
-      "match_no": "12",
+      "match_no": "13",
       "home_team": "Serdivan Belediyesi Spor Kulübü - B U16",
       "away_team": "Saraçhane 54 Spor Kulübü U16",
       "score": "- : -",
@@ -3708,7 +3705,7 @@
       }
     },
     {
-      "id": "sakarya-20270107-079",
+      "id": "sakarya-20270107-080",
       "city": "Sakarya",
       "date": "2027-01-07",
       "time": "19:00",
@@ -3717,7 +3714,7 @@
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "B Grubu",
-      "match_no": "13",
+      "match_no": "14",
       "home_team": "Alaağaç Spor U16",
       "away_team": "Asaş Spor Kulübü U16",
       "score": "- : -",
@@ -3749,7 +3746,7 @@
       }
     },
     {
-      "id": "sakarya-20270107-080",
+      "id": "sakarya-20270107-081",
       "city": "Sakarya",
       "date": "2027-01-07",
       "time": "20:30",
@@ -3758,7 +3755,7 @@
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "B Grubu",
-      "match_no": "14",
+      "match_no": "15",
       "home_team": "Sakarya Gelişim Spor Kulübü - C U16",
       "away_team": "Saraçhane 54 Spor Kulübü U16",
       "score": "- : -",
@@ -3790,51 +3787,10 @@
       }
     },
     {
-      "id": "sakarya-20270114-081",
+      "id": "sakarya-20270108-082",
       "city": "Sakarya",
-      "date": "2027-01-14",
-      "time": "18:30",
-      "hall": "Karasu Atatürk Spor Salonu",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
-      "gender": "Kız",
-      "group": "B Grubu",
-      "match_no": "15",
-      "home_team": "Kargenç Çevre Ve Spor Kulübü U16",
-      "away_team": "Serdivan Belediyesi Spor Kulübü - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "427034",
-        "url": "https://women.volleybox.net/tr/kargenc-cevre-ve-spor-kulubu-u16-serdivan-belediyesi-spor-kulubu-b-u16-c427034",
-        "host_name": "Kargenç Çevre Ve Spor Kulübü U16",
-        "guest_name": "Serdivan Belediyesi Spor Kulübü - B U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2027-01-14",
-        "vb_time": "18:30",
-        "vb_hall": "Karasu Atatürk Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-14",
-          "vb_time": "18:30",
-          "vb_hall": "Karasu Atatürk Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "sakarya-20270115-082",
-      "city": "Sakarya",
-      "date": "2027-01-15",
-      "time": "18:30",
+      "date": "2027-01-08",
+      "time": "20:30",
       "hall": "Lütfü Yaman1",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -3847,29 +3803,7 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "427024",
-        "url": "https://women.volleybox.net/tr/serdivan-belediyesi-spor-kulubu-b-u16-alaagac-spor-u16-c427024",
-        "host_name": "Serdivan Belediyesi Spor Kulübü - B U16",
-        "guest_name": "Alaağaç Spor U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2027-01-15",
-        "vb_time": "18:30",
-        "vb_hall": "Lütfü Yaman Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-15",
-          "vb_time": "18:30",
-          "vb_hall": "Lütfü Yaman Spor Salonu",
-          "details": null
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "sakarya-20270115-083",
@@ -4005,35 +3939,13 @@
       "gender": "Kız",
       "group": "B Grubu",
       "match_no": "20",
-      "home_team": "Serdivan Belediyesi Spor Kulübü - B U16",
-      "away_team": "Sakarya Gelişim Spor Kulübü - C U16",
+      "home_team": "Sakarya Gelişim Spor Kulübü - C U16",
+      "away_team": "Alaağaç Spor U16",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "427017",
-        "url": "https://women.volleybox.net/tr/serdivan-belediyesi-spor-kulubu-b-u16-sakarya-gelisim-spor-kulubu-c-u16-c427017",
-        "host_name": "Serdivan Belediyesi Spor Kulübü - B U16",
-        "guest_name": "Sakarya Gelişim Spor Kulübü - C U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2027-01-18",
-        "vb_time": "20:30",
-        "vb_hall": "Lütfü Yaman Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-18",
-          "vb_time": "20:30",
-          "vb_hall": "Lütfü Yaman Spor Salonu",
-          "details": null
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "sakarya-20270120-087",
@@ -4046,35 +3958,13 @@
       "gender": "Kız",
       "group": "B Grubu",
       "match_no": "21",
-      "home_team": "Sakarya Gelişim Spor Kulübü - C U16",
-      "away_team": "Alaağaç Spor U16",
+      "home_team": "Serdivan Belediyesi Spor Kulübü - B U16",
+      "away_team": "Sakarya Gelişim Spor Kulübü - C U16",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "427018",
-        "url": "https://women.volleybox.net/tr/sakarya-gelisim-spor-kulubu-c-u16-alaagac-spor-u16-c427018",
-        "host_name": "Sakarya Gelişim Spor Kulübü - C U16",
-        "guest_name": "Alaağaç Spor U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2027-01-20",
-        "vb_time": "18:30",
-        "vb_hall": "Lütfü Yaman Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-20",
-          "vb_time": "18:30",
-          "vb_hall": "Lütfü Yaman Spor Salonu",
-          "details": null
-        }
-      }
+      "status": "upcoming"
     },
     {
       "id": "sakarya-20270120-088",
@@ -4327,7 +4217,7 @@
       "city": "Sakarya",
       "date": "2027-01-29",
       "time": "18:30",
-      "hall": "Lütfü Yaman1",
+      "hall": "Karasu Atatürk Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -4446,9 +4336,7 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-22T10:36:59.959509+00:00",
-  "last_success_at": "2026-12-22T10:36:59.959509+00:00",
-  "content_changed_at": "2026-12-22T10:36:59.959509+00:00",
-  "volleybox_synced_matches": 96,
-  "volleybox_sync_updated_at": "2026-12-22T14:15:21.590682"
+  "last_attempt_at": "2026-12-22T12:05:44.703833+00:00",
+  "last_success_at": "2026-12-22T12:05:44.703833+00:00",
+  "content_changed_at": "2026-12-22T12:05:44.703833+00:00"
 }
