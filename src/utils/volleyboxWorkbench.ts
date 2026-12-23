@@ -197,6 +197,19 @@ export function doHallsMatch(tvfHall: string, vbHall: string): boolean {
   return minLen > 0 && commonCount / minLen >= 0.6;
 }
 
+function lookupHallMapping(cleanHall: string, cityNorm: string): string | null {
+  if (HALL_MAPPINGS[cleanHall]) return HALL_MAPPINGS[cleanHall];
+  if (cityNorm) {
+    const hallKey = asciiFoldTr(cleanHall).replace(/[.,\-_/()']/g, " ").replace(/\s+/g, " ").trim();
+    const hallCompact = hallKey.replace(/\s+/g, "");
+    if (HALL_MAPPINGS[`${cityNorm}::${hallCompact}`]) return HALL_MAPPINGS[`${cityNorm}::${hallCompact}`];
+    if (HALL_MAPPINGS[`${cityNorm}::${hallKey}`]) return HALL_MAPPINGS[`${cityNorm}::${hallKey}`];
+    const hallLower = asciiFoldTr(cleanHall);
+    if (HALL_MAPPINGS[`${cityNorm}::${hallLower}`]) return HALL_MAPPINGS[`${cityNorm}::${hallLower}`];
+  }
+  return null;
+}
+
 /** Resolves a TVF hall string to its official Volleybox arena name when known. */
 export function getResolvedVolleyboxHallName(
   tvfHall?: string | null,
@@ -238,6 +251,9 @@ export function getResolvedVolleyboxHallName(
       return entry.vbName;
     }
   }
+
+  const mapped = lookupHallMapping(cleanHall, cityNorm);
+  if (mapped) return mapped;
 
   return cleanHall;
 }

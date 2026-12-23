@@ -555,4 +555,13 @@ describe("volleyboxWorkbench utility", () => {
     expect(skippedCount).toBe(2);
     expect(rows[0][3]).toBe("İstanbul Süper Ligi U18");
   });
+
+  it("resolves city-scoped hall-mappings.json entries directly", () => {
+    expect(getResolvedVolleyboxHallName("Bbbsk Fethiye Spor Salonu", "Bursa")).toBe(
+      "Bursa Büyükşehir Belediyesi Fethiye Spor Salonu"
+    );
+    expect(getResolvedVolleyboxHallName("75. Yıl S.S.", "Niğde")).toBe(
+      "Niğde 75. Yıl Spor Salonu"
+    );
+  });
 });
