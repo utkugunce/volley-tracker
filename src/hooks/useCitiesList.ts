@@ -5,20 +5,46 @@ import type { CityInfo } from "@/types/fixture";
 export type CityListItem = CityInfo & { finished_count?: number; scored_matches?: number };
 
 interface CitiesApiResponse {
-  cities?: CityListItem[];
+  cities: CityListItem[];
   updated_at?: string;
 }
 
+// Match the /api/cities shared-cache freshness window.
+const CITIES_CACHE_TTL_MS = 300_000;
 let cachedResponse: CitiesApiResponse | null = null;
+let cachedAt = 0;
 let inflightPromise: Promise<CitiesApiResponse | null> | null = null;
 
+function isCitiesApiResponse(value: unknown): value is CitiesApiResponse {
+  if (!value || typeof value !== "object") return false;
+  const data = value as Record<string, unknown>;
+  return Array.isArray(data.cities) &&
+    data.cities.every((city: unknown) => {
+      if (!city || typeof city !== "object") return false;
+      const item = city as Record<string, unknown>;
+      return typeof item.name === "string" &&
+        typeof item.slug === "string" &&
+        typeof item.matches_count === "number" &&
+        Number.isFinite(item.matches_count);
+    }) &&
+    (data.updated_at === undefined || typeof data.updated_at === "string");
+}
+
 function fetchCitiesOnce(): Promise<CitiesApiResponse | null> {
-  if (cachedResponse) return Promise.resolve(cachedResponse);
+  if (cachedResponse && Date.now() - cachedAt < CITIES_CACHE_TTL_MS) {
+    return Promise.resolve(cachedResponse);
+  }
   if (inflightPromise) return inflightPromise;
   inflightPromise = fetch("/api/cities")
-    .then((res) => res.json() as Promise<CitiesApiResponse>)
+    .then(async (res) => {
+      if (!res.ok) throw new Error(`Cities API HTTP ${res.status}`);
+      const json: unknown = await res.json();
+      if (!isCitiesApiResponse(json)) throw new Error("Invalid cities API response");
+      return json;
+    })
     .then((json) => {
       cachedResponse = json;
+      cachedAt = Date.now();
       return json;
     })
     .catch((e) => {
@@ -57,8 +83,8 @@ export function useCitiesSyncTime(): string | null {
   useEffect(() => {
     let active = true;
     fetchCitiesOnce().then((json) => {
-      if (active && json?.updated_at) {
-        setSyncTime(json.updated_at);
+      if (active && json) {
+        setSyncTime(json.updated_at ?? null);
       }
     });
     return () => {
