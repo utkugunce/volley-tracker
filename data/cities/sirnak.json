@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:05:54.636597+03:00",
+  "updated_at": "2026-12-23T17:12:44.007180+03:00",
   "city": "Şırnak",
   "slug": "sirnak",
   "title": "TVF Şırnak Genç & Yıldız Kızlar Süper Lig",
@@ -122,16 +122,57 @@
   },
   "matches": [
     {
-      "id": "sirnak-20260105-001",
+      "id": "sirnak-20270102-001",
       "city": "Şırnak",
-      "date": "2027-01-05",
-      "time": "18:00",
+      "date": "2027-01-02",
+      "time": "14:00",
       "hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "Altyapı Genç Kızlar",
       "match_no": "1",
+      "home_team": "Silopi Belediye Sportif Faaliyetler Spor Kulübü U18",
+      "away_team": "Silopi Gelişim Faaliyetleri Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "444722",
+        "url": "https://women.volleybox.net/tr/silopi-belediye-sportif-faaliyetler-spor-kulubu-u18-silopi-gelisim-faaliyetleri-spor-kulubu-u18-c444722",
+        "host_name": "Silopi Belediye Sportif Faaliyetler Spor Kulübü U18",
+        "guest_name": "Silopi Gelişim Faaliyetleri Spor Kulübü U18",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-06",
+        "vb_time": "18:00",
+        "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2027-01-06",
+          "vb_time": "18:00",
+          "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-01-02 / VB: 2027-01-06) | Saat Değişti (TVF: 14:00 / VB: 18:00)"
+        }
+      }
+    },
+    {
+      "id": "sirnak-20270105-002",
+      "city": "Şırnak",
+      "date": "2027-01-05",
+      "time": "17:00",
+      "hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Altyapı Genç Kızlar",
+      "match_no": "2",
       "home_team": "Cizre Atletik Spor Kulübü U18",
       "away_team": "Şırnak Yurdum Spor Kulübü U18",
       "score": "- : -",
@@ -151,19 +192,19 @@
         "vb_time": "18:00",
         "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-05",
           "vb_time": "18:00",
           "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 17:00 / VB: 18:00)"
         }
       }
     },
     {
-      "id": "sirnak-20260112-002",
+      "id": "sirnak-20270112-003",
       "city": "Şırnak",
       "date": "2027-01-12",
       "time": "17:00",
@@ -172,7 +213,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "Altyapı Genç Kızlar",
-      "match_no": "2",
+      "match_no": "3",
       "home_team": "Silopi Gelişim Faaliyetleri Spor Kulübü U18",
       "away_team": "Cizre Atletik Spor Kulübü U18",
       "score": "- : -",
@@ -204,7 +245,7 @@
       }
     },
     {
-      "id": "sirnak-20260112-003",
+      "id": "sirnak-20270112-004",
       "city": "Şırnak",
       "date": "2027-01-12",
       "time": "19:30",
@@ -213,7 +254,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "Altyapı Genç Kızlar",
-      "match_no": "3",
+      "match_no": "4",
       "home_team": "Şırnak Yurdum Spor Kulübü U18",
       "away_team": "Silopi Belediye Sportif Faaliyetler Spor Kulübü U18",
       "score": "- : -",
@@ -245,7 +286,7 @@
       }
     },
     {
-      "id": "sirnak-20260114-004",
+      "id": "sirnak-20270114-005",
       "city": "Şırnak",
       "date": "2027-01-14",
       "time": "17:00",
@@ -254,7 +295,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "Altyapı Genç Kızlar",
-      "match_no": "4",
+      "match_no": "5",
       "home_team": "Cizre Atletik Spor Kulübü U18",
       "away_team": "Silopi Belediye Sportif Faaliyetler Spor Kulübü U18",
       "score": "- : -",
@@ -286,7 +327,7 @@
       }
     },
     {
-      "id": "sirnak-20260114-005",
+      "id": "sirnak-20270114-006",
       "city": "Şırnak",
       "date": "2027-01-14",
       "time": "19:30",
@@ -295,7 +336,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "Altyapı Genç Kızlar",
-      "match_no": "5",
+      "match_no": "6",
       "home_team": "Silopi Gelişim Faaliyetleri Spor Kulübü U18",
       "away_team": "Şırnak Yurdum Spor Kulübü U18",
       "score": "- : -",
@@ -327,48 +368,7 @@
       }
     },
     {
-      "id": "sirnak-20270106-006",
-      "city": "Şırnak",
-      "date": "2027-01-06",
-      "time": "18:00",
-      "hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "Altyapı Genç Kızlar",
-      "match_no": "6",
-      "home_team": "Silopi Belediye Sportif Faaliyetler Spor Kulübü U18",
-      "away_team": "Silopi Gelişim Faaliyetleri Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "444722",
-        "url": "https://women.volleybox.net/tr/silopi-belediye-sportif-faaliyetler-spor-kulubu-u18-silopi-gelisim-faaliyetleri-spor-kulubu-u18-c444722",
-        "host_name": "Silopi Belediye Sportif Faaliyetler Spor Kulübü U18",
-        "guest_name": "Silopi Gelişim Faaliyetleri Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2027-01-06",
-        "vb_time": "18:00",
-        "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-06",
-          "vb_time": "18:00",
-          "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "sirnak-20260123-007",
+      "id": "sirnak-20270123-007",
       "city": "Şırnak",
       "date": "2027-01-23",
       "time": "14:00",
@@ -409,7 +409,7 @@
       }
     },
     {
-      "id": "sirnak-20260123-008",
+      "id": "sirnak-20270123-008",
       "city": "Şırnak",
       "date": "2027-01-23",
       "time": "16:00",
@@ -450,7 +450,7 @@
       }
     },
     {
-      "id": "sirnak-20260127-009",
+      "id": "sirnak-20270127-009",
       "city": "Şırnak",
       "date": "2027-01-27",
       "time": "14:00",
@@ -491,7 +491,7 @@
       }
     },
     {
-      "id": "sirnak-20260127-010",
+      "id": "sirnak-20270127-010",
       "city": "Şırnak",
       "date": "2027-01-27",
       "time": "16:00",
@@ -532,7 +532,7 @@
       }
     },
     {
-      "id": "sirnak-20260129-011",
+      "id": "sirnak-20270129-011",
       "city": "Şırnak",
       "date": "2027-01-29",
       "time": "12:00",
@@ -573,7 +573,7 @@
       }
     },
     {
-      "id": "sirnak-20260129-012",
+      "id": "sirnak-20270129-012",
       "city": "Şırnak",
       "date": "2027-01-29",
       "time": "14:00",
@@ -614,9 +614,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-22T12:05:54.638222+00:00",
-  "last_success_at": "2026-12-22T12:05:54.638222+00:00",
-  "content_changed_at": "2026-12-22T12:05:54.638222+00:00",
+  "last_attempt_at": "2026-12-23T14:12:44.040007+00:00",
+  "last_success_at": "2026-12-23T14:12:44.040007+00:00",
+  "content_changed_at": "2026-12-23T14:12:44.040007+00:00",
   "volleybox_synced_matches": 12,
-  "volleybox_sync_updated_at": "2026-12-22T15:54:15.189055"
+  "volleybox_sync_updated_at": "2026-12-23T17:27:31.842739"
 }

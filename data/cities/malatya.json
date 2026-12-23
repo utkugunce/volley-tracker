@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:05:13.274636+03:00",
+  "updated_at": "2026-12-23T17:12:32.347512+03:00",
   "city": "Malatya",
   "slug": "malatya",
   "title": "TVF Malatya Genç & Yıldız Kızlar Süper Lig",
@@ -64,45 +64,45 @@
       {
         "rank": 4,
         "team": "Malatya Voleybol Kulübü - B U18",
-        "played": 12,
-        "won": 7,
+        "played": 13,
+        "won": 8,
         "lost": 5,
-        "points": 21,
-        "sets_won": 21,
+        "points": 24,
+        "sets_won": 24,
         "sets_lost": 16,
         "form": []
       },
       {
         "rank": 5,
-        "team": "Malatya Gençlik Ve Spor Kulübü - B U18",
-        "played": 13,
-        "won": 4,
-        "lost": 9,
+        "team": "Malatya Gençlik Ve Spor Kulübü U18",
+        "played": 12,
+        "won": 5,
+        "lost": 7,
         "points": 13,
-        "sets_won": 15,
-        "sets_lost": 28,
+        "sets_won": 17,
+        "sets_lost": 26,
         "form": []
       },
       {
         "rank": 6,
-        "team": "Malatya Gençlik Ve Spor Kulübü U18",
-        "played": 11,
+        "team": "Malatya Gençlik Ve Spor Kulübü - B U18",
+        "played": 14,
         "won": 4,
-        "lost": 7,
-        "points": 11,
-        "sets_won": 14,
-        "sets_lost": 24,
+        "lost": 10,
+        "points": 13,
+        "sets_won": 15,
+        "sets_lost": 31,
         "form": []
       },
       {
         "rank": 7,
         "team": "Maldia Spor Kulübü - B U18",
-        "played": 10,
+        "played": 11,
         "won": 2,
-        "lost": 8,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 25,
+        "lost": 9,
+        "points": 7,
+        "sets_won": 8,
+        "sets_lost": 28,
         "form": []
       },
       {
@@ -2207,11 +2207,15 @@
       "match_no": "49",
       "home_team": "Malatya Gençlik Ve Spor Kulübü - B U18",
       "away_team": "Malatya Voleybol Kulübü - B U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "21-25",
+        "19-25",
+        "24-26"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420419",
@@ -2248,11 +2252,17 @@
       "match_no": "50",
       "home_team": "Maldia Spor Kulübü - B U18",
       "away_team": "Malatya Gençlik Ve Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "2 - 3",
+      "home_score": 2,
+      "away_score": 3,
+      "set_scores": [
+        "25-14",
+        "13-25",
+        "18-25",
+        "25-23",
+        "13-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420420",
@@ -2605,9 +2615,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-22T12:05:13.278680+00:00",
-  "last_success_at": "2026-12-22T12:05:13.278680+00:00",
-  "content_changed_at": "2026-12-22T12:05:13.278680+00:00",
+  "last_attempt_at": "2026-12-23T14:12:32.361582+00:00",
+  "last_success_at": "2026-12-23T14:12:32.361582+00:00",
+  "content_changed_at": "2026-12-23T14:12:32.361582+00:00",
   "volleybox_synced_matches": 56,
-  "volleybox_sync_updated_at": "2026-12-22T15:54:05.718321"
+  "volleybox_sync_updated_at": "2026-12-23T17:27:22.358459"
 }

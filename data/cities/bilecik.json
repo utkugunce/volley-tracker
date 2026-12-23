@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:03:13.324054+03:00",
+  "updated_at": "2026-12-23T17:11:58.842446+03:00",
   "city": "Bilecik",
   "slug": "bilecik",
   "title": "TVF Bilecik Genç & Yıldız Kızlar Süper Lig",
@@ -90,6 +90,28 @@
     "Yıldız Kızlar Süper Lig - 1. Grup": [
       {
         "rank": 1,
+        "team": "Bilecik Voley 11 Spor Kulübü U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Vezirhan SK U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Bayırköy Spor Kulübü U16",
         "played": 0,
         "won": 0,
@@ -100,18 +122,7 @@
         "form": []
       },
       {
-        "rank": 2,
-        "team": "Bilecik Voley 11 Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 3,
+        "rank": 4,
         "team": "Bozüyük 1922 SK U16",
         "played": 0,
         "won": 0,
@@ -122,7 +133,7 @@
         "form": []
       },
       {
-        "rank": 4,
+        "rank": 5,
         "team": "Bozüyük Belediyesi Eğitim Spor Kulübü U16",
         "played": 0,
         "won": 0,
@@ -133,19 +144,8 @@
         "form": []
       },
       {
-        "rank": 5,
-        "team": "Lefke Akademi Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 6,
-        "team": "Vezirhan SK U16",
+        "team": "Lefke Akademi Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -1098,11 +1098,15 @@
       "match_no": "2",
       "home_team": "Bilecik Voley 11 Spor Kulübü U16",
       "away_team": "Vezirhan SK U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-20",
+        "25-20",
+        "25-19"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "443945",
@@ -1130,7 +1134,7 @@
       "id": "bilecik-20261228-023",
       "city": "Bilecik",
       "date": "2026-12-28",
-      "time": "19:00",
+      "time": "19:30",
       "hall": "Osmaneli Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -1156,14 +1160,14 @@
         "vb_time": "19:00",
         "vb_hall": "Osmaneli Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-28",
           "vb_time": "19:00",
           "vb_hall": "Osmaneli Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 19:30 / VB: 19:00)"
         }
       }
     },
@@ -1172,7 +1176,7 @@
       "city": "Bilecik",
       "date": "2026-12-28",
       "time": "20:00",
-      "hall": "İstasyon Spor Salonu",
+      "hall": "Bayırköy S.S",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -1197,14 +1201,14 @@
         "vb_time": "20:00",
         "vb_hall": "Bilecik İstasyon Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": false,
+          "hall_diff": true,
           "vb_date": "2026-12-28",
           "vb_time": "20:00",
           "vb_hall": "Bilecik İstasyon Spor Salonu",
-          "details": null
+          "details": "Salon Değişti (TVF: Bayırköy S.S / VB: Bilecik İstasyon Spor Salonu)"
         }
       }
     },
@@ -1295,53 +1299,12 @@
       "city": "Bilecik",
       "date": "2027-01-06",
       "time": "18:30",
-      "hall": "Bayırköy S.S",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
-      "gender": "Kız",
-      "group": "1. Grup",
-      "match_no": "7",
-      "home_team": "Bayırköy Spor Kulübü U16",
-      "away_team": "Bilecik Voley 11 Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "443940",
-        "url": "https://women.volleybox.net/tr/bayrkoy-spor-kulubu-u16-bilecik-voley-11-spor-kulubu-u16-c443940",
-        "host_name": "Bayırköy Spor Kulübü U16",
-        "guest_name": "Bilecik Voley 11 Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2027-01-06",
-        "vb_time": "18:30",
-        "vb_hall": "Bayırköy Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-06",
-          "vb_time": "18:30",
-          "vb_hall": "Bayırköy Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "bilecik-20270106-028",
-      "city": "Bilecik",
-      "date": "2027-01-06",
-      "time": "18:30",
       "hall": "Bozüyük S.S",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "8",
+      "match_no": "7",
       "home_team": "Bozüyük 1922 SK U16",
       "away_team": "Vezirhan SK U16",
       "score": "- : -",
@@ -1369,6 +1332,47 @@
           "vb_time": "18:30",
           "vb_hall": "Bozüyük Merkez Spor Salonu",
           "details": null
+        }
+      }
+    },
+    {
+      "id": "bilecik-20270106-028",
+      "city": "Bilecik",
+      "date": "2027-01-06",
+      "time": "19:30",
+      "hall": "Bayırköy S.S",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "8",
+      "home_team": "Bayırköy Spor Kulübü U16",
+      "away_team": "Bilecik Voley 11 Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "443940",
+        "url": "https://women.volleybox.net/tr/bayrkoy-spor-kulubu-u16-bilecik-voley-11-spor-kulubu-u16-c443940",
+        "host_name": "Bayırköy Spor Kulübü U16",
+        "guest_name": "Bilecik Voley 11 Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-06",
+        "vb_time": "18:30",
+        "vb_hall": "Bayırköy Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": false,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2027-01-06",
+          "vb_time": "18:30",
+          "vb_hall": "Bayırköy Spor Salonu",
+          "details": "Saat Değişti (TVF: 19:30 / VB: 18:30)"
         }
       }
     },
@@ -2275,9 +2279,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-22T12:03:13.328575+00:00",
-  "last_success_at": "2026-12-22T12:03:13.328575+00:00",
-  "content_changed_at": "2026-12-22T12:03:13.328575+00:00",
+  "last_attempt_at": "2026-12-23T14:11:58.898838+00:00",
+  "last_success_at": "2026-12-23T14:11:58.898838+00:00",
+  "content_changed_at": "2026-12-23T14:11:58.898838+00:00",
   "volleybox_synced_matches": 50,
-  "volleybox_sync_updated_at": "2026-12-22T15:52:55.084359"
+  "volleybox_sync_updated_at": "2026-12-23T17:26:11.309074"
 }

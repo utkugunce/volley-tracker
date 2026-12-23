@@ -1,11 +1,331 @@
 {
-  "last_attempt_at": "2026-12-22T12:06:15.797464+00:00",
-  "last_success_at": "2026-12-22T12:06:20.469837+00:00",
+  "last_attempt_at": "2026-12-23T14:11:44.406789+00:00",
+  "last_success_at": "2026-12-23T14:12:47.225775+00:00",
   "status": "success",
   "cities": [
     {
+      "slug": "adana",
+      "status": "Aktif (28 Maç Mevcut)"
+    },
+    {
+      "slug": "adiyaman",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "afyon",
+      "status": "Aktif (28 Maç Mevcut)"
+    },
+    {
+      "slug": "agri",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "amasya",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "ankara",
+      "status": "Aktif (260 Maç Mevcut)"
+    },
+    {
+      "slug": "antalya",
+      "status": "Aktif (115 Maç Mevcut)"
+    },
+    {
+      "slug": "artvin",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "aydin",
+      "status": "Aktif (24 Maç Mevcut)"
+    },
+    {
+      "slug": "balikesir",
+      "status": "Aktif (83 Maç Mevcut)"
+    },
+    {
+      "slug": "bilecik",
+      "status": "Aktif (50 Maç Mevcut)"
+    },
+    {
+      "slug": "bingol",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "bitlis",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "bolu",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "burdur",
+      "status": "Aktif (40 Maç Mevcut)"
+    },
+    {
+      "slug": "bursa",
+      "status": "Aktif (139 Maç Mevcut)"
+    },
+    {
+      "slug": "canakkale",
+      "status": "Aktif (75 Maç Mevcut)"
+    },
+    {
+      "slug": "cankiri",
+      "status": "Aktif (6 Maç Mevcut)"
+    },
+    {
+      "slug": "corum",
+      "status": "Aktif (30 Maç Mevcut)"
+    },
+    {
+      "slug": "denizli",
+      "status": "Aktif (81 Maç Mevcut)"
+    },
+    {
+      "slug": "diyarbakir",
+      "status": "Aktif (43 Maç Mevcut)"
+    },
+    {
+      "slug": "edirne",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "elazig",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "erzincan",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "erzurum",
+      "status": "Aktif (6 Maç Mevcut)"
+    },
+    {
+      "slug": "eskisehir",
+      "status": "Aktif (110 Maç Mevcut)"
+    },
+    {
+      "slug": "gaziantep",
+      "status": "Aktif (52 Maç Mevcut)"
+    },
+    {
+      "slug": "giresun",
+      "status": "Aktif (46 Maç Mevcut)"
+    },
+    {
+      "slug": "gumushane",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "hakkari",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "hatay",
+      "status": "Aktif (151 Maç Mevcut)"
+    },
+    {
+      "slug": "isparta",
+      "status": "Aktif (53 Maç Mevcut)"
+    },
+    {
+      "slug": "mersin",
+      "status": "Aktif (59 Maç Mevcut)"
+    },
+    {
+      "slug": "istanbul",
+      "status": "Aktif (281 Maç Mevcut)"
+    },
+    {
+      "slug": "izmir",
+      "status": "Aktif (275 Maç Mevcut)"
+    },
+    {
+      "slug": "kars",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "kastamonu",
+      "status": "Aktif (41 Maç Mevcut)"
+    },
+    {
+      "slug": "kayseri",
+      "status": "Aktif (84 Maç Mevcut)"
+    },
+    {
+      "slug": "kirklareli",
+      "status": "Aktif (60 Maç Mevcut)"
+    },
+    {
+      "slug": "kirsehir",
+      "status": "Aktif (36 Maç Mevcut)"
+    },
+    {
+      "slug": "kocaeli",
+      "status": "Aktif (147 Maç Mevcut)"
+    },
+    {
+      "slug": "konya",
+      "status": "Aktif (55 Maç Mevcut)"
+    },
+    {
+      "slug": "kutahya",
+      "status": "Aktif (53 Maç Mevcut)"
+    },
+    {
+      "slug": "malatya",
+      "status": "Aktif (56 Maç Mevcut)"
+    },
+    {
+      "slug": "manisa",
+      "status": "Aktif (53 Maç Mevcut)"
+    },
+    {
+      "slug": "kahramanmaras",
+      "status": "Aktif (19 Maç Mevcut)"
+    },
+    {
+      "slug": "mardin",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "mugla",
+      "status": "Aktif (76 Maç Mevcut)"
+    },
+    {
+      "slug": "mus",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "nevsehir",
+      "status": "Aktif (35 Maç Mevcut)"
+    },
+    {
+      "slug": "nigde",
+      "status": "Aktif (10 Maç Mevcut)"
+    },
+    {
+      "slug": "ordu",
+      "status": "Aktif (32 Maç Mevcut)"
+    },
+    {
+      "slug": "rize",
+      "status": "Aktif (38 Maç Mevcut)"
+    },
+    {
+      "slug": "sakarya",
+      "status": "Aktif (96 Maç Mevcut)"
+    },
+    {
+      "slug": "samsun",
+      "status": "Aktif (72 Maç Mevcut)"
+    },
+    {
+      "slug": "siirt",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "sinop",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "sivas",
+      "status": "Aktif (12 Maç Mevcut)"
+    },
+    {
+      "slug": "tekirdag",
+      "status": "Aktif (120 Maç Mevcut)"
+    },
+    {
+      "slug": "tokat",
+      "status": "Aktif (12 Maç Mevcut)"
+    },
+    {
+      "slug": "trabzon",
+      "status": "Aktif (40 Maç Mevcut)"
+    },
+    {
+      "slug": "tunceli",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "sanliurfa",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "usak",
+      "status": "Aktif (22 Maç Mevcut)"
+    },
+    {
+      "slug": "van",
+      "status": "Aktif (47 Maç Mevcut)"
+    },
+    {
       "slug": "yozgat",
       "status": "Aktif (20 Maç Mevcut)"
+    },
+    {
+      "slug": "zonguldak",
+      "status": "Aktif (9 Maç Mevcut)"
+    },
+    {
+      "slug": "aksaray",
+      "status": "Aktif (90 Maç Mevcut)"
+    },
+    {
+      "slug": "bayburt",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "karaman",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "kirikkale",
+      "status": "Aktif (26 Maç Mevcut)"
+    },
+    {
+      "slug": "batman",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "sirnak",
+      "status": "Aktif (12 Maç Mevcut)"
+    },
+    {
+      "slug": "bartin",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "ardahan",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "igdir",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "yalova",
+      "status": "Aktif (50 Maç Mevcut)"
+    },
+    {
+      "slug": "karabuk",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "kilis",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "osmaniye",
+      "status": "Fikstür Açıklanmadı"
+    },
+    {
+      "slug": "duzce",
+      "status": "Aktif (6 Maç Mevcut)"
     }
   ]
 }

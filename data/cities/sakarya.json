@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:05:44.695670+03:00",
+  "updated_at": "2026-12-23T17:12:35.343945+03:00",
   "city": "Sakarya",
   "slug": "sakarya",
   "title": "TVF Sakarya Genç & Yıldız Kızlar Süper Lig",
@@ -3630,7 +3630,7 @@
       "city": "Sakarya",
       "date": "2027-01-04",
       "time": "20:30",
-      "hall": "Karasu Atatürk Spor Salonu",
+      "hall": "Lütfü Yaman1",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -3655,14 +3655,14 @@
         "vb_time": "20:30",
         "vb_hall": "Karasu Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": false,
+          "hall_diff": true,
           "vb_date": "2027-01-04",
           "vb_time": "20:30",
           "vb_hall": "Karasu Atatürk Spor Salonu",
-          "details": null
+          "details": "Salon Değişti (TVF: Lütfü Yaman1 / VB: Karasu Atatürk Spor Salonu)"
         }
       }
     },
@@ -4446,9 +4446,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-22T12:05:44.703833+00:00",
-  "last_success_at": "2026-12-22T12:05:44.703833+00:00",
-  "content_changed_at": "2026-12-22T12:05:44.703833+00:00",
+  "last_attempt_at": "2026-12-23T14:12:35.360177+00:00",
+  "last_success_at": "2026-12-23T14:12:35.360177+00:00",
+  "content_changed_at": "2026-12-23T14:12:35.360177+00:00",
   "volleybox_synced_matches": 96,
-  "volleybox_sync_updated_at": "2026-12-22T15:54:12.966943"
+  "volleybox_sync_updated_at": "2026-12-23T17:27:29.701185"
 }

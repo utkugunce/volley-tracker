@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:02:58.086777+03:00",
+  "updated_at": "2026-12-23T17:11:51.682628+03:00",
   "city": "Antalya",
   "slug": "antalya",
   "title": "TVF Antalya Genç & Yıldız Kızlar Süper Lig",
@@ -186,6 +186,28 @@
     "Genç Kızlar Süper Lig - Çeyrek Final": [
       {
         "rank": 1,
+        "team": "Elit Akdeniz Spor Kulübü U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Gazipaşa Gençlerbirliği Spor Kulübü U18",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "07 Mega Spor Kulübü U18",
         "played": 0,
         "won": 0,
@@ -196,7 +218,7 @@
         "form": []
       },
       {
-        "rank": 2,
+        "rank": 4,
         "team": "07 Zenit Spor Kulübü U18",
         "played": 0,
         "won": 0,
@@ -207,7 +229,7 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 5,
         "team": "Akdeniz Bilgi Spor Kulübü U18",
         "played": 0,
         "won": 0,
@@ -218,7 +240,7 @@
         "form": []
       },
       {
-        "rank": 4,
+        "rank": 6,
         "team": "Antalya Açı Koleji Spor Kulübü U18",
         "played": 0,
         "won": 0,
@@ -229,30 +251,8 @@
         "form": []
       },
       {
-        "rank": 5,
-        "team": "Antalyaspor U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 6,
-        "team": "Elit Akdeniz Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 7,
-        "team": "Gazipaşa Gençlerbirliği Spor Kulübü U18",
+        "team": "Antalyaspor U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -2265,11 +2265,15 @@
       "match_no": "1",
       "home_team": "Gazipaşa Gençlerbirliği Spor Kulübü U18",
       "away_team": "Elit Akdeniz Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "19-25",
+        "16-25",
+        "17-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "443917",
@@ -5736,7 +5740,7 @@
       "id": "antalya-20261226-114",
       "city": "Antalya",
       "date": "2026-12-26",
-      "time": "11:00",
+      "time": "12:30",
       "hall": "Döşemealtı S.S.",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -5762,14 +5766,14 @@
         "vb_time": "11:00",
         "vb_hall": "Döşemealtı Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-26",
           "vb_time": "11:00",
           "vb_hall": "Döşemealtı Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 12:30 / VB: 11:00)"
         }
       }
     },
@@ -5815,9 +5819,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-22T12:02:58.095331+00:00",
-  "last_success_at": "2026-12-22T12:02:58.095331+00:00",
-  "content_changed_at": "2026-12-22T12:02:58.095331+00:00",
+  "last_attempt_at": "2026-12-23T14:11:51.778896+00:00",
+  "last_success_at": "2026-12-23T14:11:51.778896+00:00",
+  "content_changed_at": "2026-12-23T14:11:51.778896+00:00",
   "volleybox_synced_matches": 115,
-  "volleybox_sync_updated_at": "2026-12-22T15:52:50.168092"
+  "volleybox_sync_updated_at": "2026-12-23T17:26:06.468096"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:06:15.307684+03:00",
+  "updated_at": "2026-12-23T17:12:45.715718+03:00",
   "city": "Yalova",
   "slug": "yalova",
   "title": "TVF Yalova Genç & Yıldız Kızlar Süper Lig",
@@ -1629,10 +1629,10 @@
       }
     },
     {
-      "id": "yalova-20261228-034",
+      "id": "yalova-20270103-034",
       "city": "Yalova",
-      "date": "2026-12-28",
-      "time": "20:30",
+      "date": "2027-01-03",
+      "time": "16:00",
       "hall": "90.Yıl S.S.",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -1658,14 +1658,14 @@
         "vb_time": "20:30",
         "vb_hall": "Yalova 90. Yıl Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-28",
           "vb_time": "20:30",
           "vb_hall": "Yalova 90. Yıl Kapalı Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2027-01-03 / VB: 2026-12-28) | Saat Değişti (TVF: 16:00 / VB: 20:30)"
         }
       }
     },
@@ -2326,9 +2326,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-22T12:06:15.309758+00:00",
-  "last_success_at": "2026-12-22T12:06:15.309758+00:00",
-  "content_changed_at": "2026-12-22T12:06:15.309758+00:00",
+  "last_attempt_at": "2026-12-23T14:12:45.735979+00:00",
+  "last_success_at": "2026-12-23T14:12:45.735979+00:00",
+  "content_changed_at": "2026-12-23T14:12:45.735979+00:00",
   "volleybox_synced_matches": 50,
-  "volleybox_sync_updated_at": "2026-12-22T15:54:22.537109"
+  "volleybox_sync_updated_at": "2026-12-23T17:27:37.046311"
 }

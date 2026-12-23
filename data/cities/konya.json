@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22T13:36:56.153584+03:00",
+  "updated_at": "2026-12-23T17:12:26.599134+03:00",
   "city": "Konya",
   "slug": "konya",
   "title": "TVF Konya Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 53,
+  "total_matches": 55,
   "source": "https://konya.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -2988,11 +2988,79 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "konya-20261227-054",
+      "city": "Konya",
+      "date": "2026-12-27",
+      "time": "13:30",
+      "hall": "Karapınar Atatürk Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "1",
+      "home_team": "Karapınar Anadolu Leoparları Birlik Akademi SK U18",
+      "away_team": "Selçuklu Belediyespor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "konya-20261228-055",
+      "city": "Konya",
+      "date": "2026-12-28",
+      "time": "20:30",
+      "hall": "Kongre Küçük Salon",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "2",
+      "home_team": "Vakıf Akademi Spor Kulübü U18",
+      "away_team": "Diltaş Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-22T10:36:56.205220+00:00",
-  "last_success_at": "2026-12-22T10:36:56.205220+00:00",
-  "content_changed_at": "2026-12-22T10:36:56.205220+00:00",
+  "last_attempt_at": "2026-12-23T14:12:26.613876+00:00",
+  "last_success_at": "2026-12-23T14:12:26.613876+00:00",
+  "content_changed_at": "2026-12-23T14:12:26.613876+00:00",
   "volleybox_synced_matches": 53,
-  "volleybox_sync_updated_at": "2026-12-22T15:54:02.983847"
+  "volleybox_sync_updated_at": "2026-12-23T17:27:19.646993"
 }

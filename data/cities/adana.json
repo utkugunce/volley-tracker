@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:02:40.081001+03:00",
+  "updated_at": "2026-12-23T17:11:47.584892+03:00",
   "city": "Adana",
   "slug": "adana",
   "title": "TVF Adana Genç & Yıldız Kızlar Süper Lig",
@@ -29,11 +29,11 @@
       {
         "rank": 1,
         "team": "Adana Tenis Dağ ve Su Sporları Kulübü U18",
-        "played": 6,
-        "won": 6,
+        "played": 7,
+        "won": 7,
         "lost": 0,
-        "points": 18,
-        "sets_won": 18,
+        "points": 21,
+        "sets_won": 21,
         "sets_lost": 2,
         "form": []
       },
@@ -62,11 +62,11 @@
       {
         "rank": 4,
         "team": "Şehit Ahmet Mehmet Oruç Spor Lisesi SK U18",
-        "played": 6,
-        "won": 3,
+        "played": 7,
+        "won": 4,
         "lost": 3,
-        "points": 9,
-        "sets_won": 9,
+        "points": 12,
+        "sets_won": 12,
         "sets_lost": 9,
         "form": []
       },
@@ -95,23 +95,23 @@
       {
         "rank": 7,
         "team": "Kamp Voleybol Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 1,
-        "lost": 5,
+        "lost": 6,
         "points": 3,
         "sets_won": 5,
-        "sets_lost": 15,
+        "sets_lost": 18,
         "form": []
       },
       {
         "rank": 8,
         "team": "Çukurova Efes Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 0,
-        "lost": 6,
+        "lost": 7,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 18,
+        "sets_lost": 21,
         "form": []
       }
     ]
@@ -1216,11 +1216,15 @@
       "match_no": "25",
       "home_team": "Şehit Ahmet Mehmet Oruç Spor Lisesi SK U18",
       "away_team": "Çukurova Efes Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-20",
+        "25-15",
+        "25-20"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444711",
@@ -1348,11 +1352,15 @@
       "match_no": "28",
       "home_team": "Adana Tenis Dağ ve Su Sporları Kulübü U18",
       "away_team": "Kamp Voleybol Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-12",
+        "25-14",
+        "25-21"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444708",
@@ -1377,9 +1385,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-22T12:02:40.084056+00:00",
-  "last_success_at": "2026-12-22T12:02:40.084056+00:00",
-  "content_changed_at": "2026-12-22T12:02:40.084056+00:00",
+  "last_attempt_at": "2026-12-23T14:11:47.596124+00:00",
+  "last_success_at": "2026-12-23T14:11:47.596124+00:00",
+  "content_changed_at": "2026-12-23T14:11:47.596124+00:00",
   "volleybox_synced_matches": 28,
-  "volleybox_sync_updated_at": "2026-12-22T15:52:28.724732"
+  "volleybox_sync_updated_at": "2026-12-23T17:25:45.446999"
 }

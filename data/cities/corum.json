@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22T15:03:40.156768+03:00",
+  "updated_at": "2026-12-23T17:12:07.006557+03:00",
   "city": "Çorum",
   "slug": "corum",
   "title": "TVF Çorum Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 25,
+  "total_matches": 30,
   "source": "https://corum.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -330,7 +330,97 @@
       },
       {
         "rank": 3,
-        "team": "Mecitözü Doğuş Spor Kulübü U16",
+        "team": "Mecitözü Doğuş SK",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      }
+    ],
+    "Yıldız Kızlar Süper Lig - Çeyrek Final": [
+      {
+        "rank": 1,
+        "team": "Çorum Arena Spor U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Çorum Arena Spor - B U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Çorum Gençlik Spor Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Çorum Gençlik Spor Kulübü - B U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 5,
+        "team": "Çorum Dinamik Spor Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 6,
+        "team": "Mecitözü Doğuş SK",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 7,
+        "team": "Çorum Milli Eğitim Spor Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 8,
+        "team": "Osmancık Belediyespor U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -1330,7 +1420,7 @@
       "group": "D Grubu",
       "match_no": "1",
       "home_team": "Çorum Gençlik Spor Kulübü - B U16",
-      "away_team": "Mecitözü Doğuş Spor Kulübü U16",
+      "away_team": "Mecitözü Doğuş SK",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -1411,7 +1501,7 @@
       "gender": "Kız",
       "group": "D Grubu",
       "match_no": "3",
-      "home_team": "Mecitözü Doğuş Spor Kulübü U16",
+      "home_team": "Mecitözü Doğuş SK",
       "away_team": "Çorum Bahçelievler Spor Kulübü U16",
       "score": "- : -",
       "home_score": null,
@@ -1440,11 +1530,181 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "corum-20261223-026",
+      "city": "Çorum",
+      "date": "2026-12-23",
+      "time": "18:00",
+      "hall": "Atatürk S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Çeyrek Final",
+      "match_no": "1",
+      "home_team": "Osmancık Belediyespor U16",
+      "away_team": "Çorum Arena Spor U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "corum-20261223-027",
+      "city": "Çorum",
+      "date": "2026-12-23",
+      "time": "19:30",
+      "hall": "Atatürk S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Çeyrek Final",
+      "match_no": "2",
+      "home_team": "Çorum Gençlik Spor Kulübü U16",
+      "away_team": "Çorum Milli Eğitim Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "corum-20261224-028",
+      "city": "Çorum",
+      "date": "2026-12-24",
+      "time": "18:00",
+      "hall": "Atatürk S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Çeyrek Final",
+      "match_no": "3",
+      "home_team": "Mecitözü Doğuş SK",
+      "away_team": "Çorum Arena Spor - B U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "corum-20261224-029",
+      "city": "Çorum",
+      "date": "2026-12-24",
+      "time": "19:30",
+      "hall": "Atatürk S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Çeyrek Final",
+      "match_no": "4",
+      "home_team": "Çorum Dinamik Spor Kulübü U16",
+      "away_team": "Çorum Gençlik Spor Kulübü - B U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "corum-20261227-030",
+      "city": "Çorum",
+      "date": "2026-12-27",
+      "time": "14:00",
+      "hall": "Atatürk S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Çeyrek Final",
+      "match_no": "5",
+      "home_team": "Çorum Dinamik Spor Kulübü U16",
+      "away_team": "Çorum Gençlik Spor Kulübü - B U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-22T12:03:40.159131+00:00",
-  "last_success_at": "2026-12-22T12:03:40.159131+00:00",
-  "content_changed_at": "2026-12-22T12:03:40.159131+00:00",
+  "last_attempt_at": "2026-12-23T14:12:07.021888+00:00",
+  "last_success_at": "2026-12-23T14:12:07.021888+00:00",
+  "content_changed_at": "2026-12-23T14:12:07.021888+00:00",
   "volleybox_synced_matches": 25,
-  "volleybox_sync_updated_at": "2026-12-22T15:53:02.882863"
+  "volleybox_sync_updated_at": "2026-12-23T17:26:19.324880"
 }
