@@ -24,9 +24,17 @@ import {
 } from "@/utils/calendar";
 import { isMatchScored } from "@/utils/matchScoring";
 import { getVolleyboxMapping } from "@/utils/volleybox";
-import { VolleyboxWorkbenchPanel } from "@/components/dashboard/VolleyboxWorkbenchPanel";
+import dynamic from "next/dynamic";
 import { ScrollReveal } from "@/components/common/ScrollReveal";
 import { VolleyMatchRow } from "@/components/match/VolleyMatchRow";
+
+const VolleyboxWorkbenchPanel = dynamic(
+  () =>
+    import("@/components/dashboard/VolleyboxWorkbenchPanel").then(
+      (mod) => mod.VolleyboxWorkbenchPanel
+    ),
+  { ssr: false }
+);
 
 interface HomePortalViewProps {
   matches: Match[];
@@ -68,6 +76,7 @@ export const HomePortalView: React.FC<HomePortalViewProps> = ({
   onEnsureFullData,
 }) => {
   const [feedFilter, setFeedFilter] = useState<"all" | "today" | "upcoming" | "finished">("all");
+  const favoritesSet = useMemo(() => new Set(favorites), [favorites]);
 
   const stats = useMemo(() => {
     const totalMatches = totalMatchesCount ?? matches.length;
@@ -415,7 +424,7 @@ export const HomePortalView: React.FC<HomePortalViewProps> = ({
                   <VolleyMatchRow
                     key={match.id}
                     match={match}
-                    isFavorite={favorites.includes(match.id)}
+                    isFavorite={favoritesSet.has(match.id)}
                     onToggleFavorite={onToggleFavorite}
                     onSelectMatch={onSelectMatch}
                     todayStr={todayStr}
@@ -515,7 +524,7 @@ export const HomePortalView: React.FC<HomePortalViewProps> = ({
                     <VolleyMatchRow
                       key={match.id}
                       match={match}
-                      isFavorite={favorites.includes(match.id)}
+                      isFavorite={favoritesSet.has(match.id)}
                       onToggleFavorite={onToggleFavorite}
                       onSelectMatch={onSelectMatch}
                       todayStr={todayStr}
@@ -577,7 +586,7 @@ export const HomePortalView: React.FC<HomePortalViewProps> = ({
                     <VolleyMatchRow
                       key={match.id}
                       match={match}
-                      isFavorite={favorites.includes(match.id)}
+                      isFavorite={favoritesSet.has(match.id)}
                       onToggleFavorite={onToggleFavorite}
                       onSelectMatch={onSelectMatch}
                       todayStr={todayStr}
@@ -612,7 +621,7 @@ export const HomePortalView: React.FC<HomePortalViewProps> = ({
                     <VolleyMatchRow
                       key={match.id}
                       match={match}
-                      isFavorite={favorites.includes(match.id)}
+                      isFavorite={favoritesSet.has(match.id)}
                       onToggleFavorite={onToggleFavorite}
                       onSelectMatch={onSelectMatch}
                       todayStr={todayStr}

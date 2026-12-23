@@ -29,8 +29,10 @@ draw.rounded_rectangle([(0, 0), (sw, sh)], radius=150, fill=255)
 squircle_alpha = Image.new("RGBA", (sw, sh), (0, 0, 0, 0))
 squircle_alpha.paste(squircle_crop, (0, 0), mask=mask)
 
-# Save icon-512.png
-icon_512 = squircle_alpha.resize((512, 512), Image.Resampling.LANCZOS)
+# Save icon-512.png (256-color palette preserves full 512x512 alpha clarity at ~1/6 the size)
+icon_512 = squircle_alpha.resize((512, 512), Image.Resampling.LANCZOS).quantize(
+    colors=256, method=Image.Quantize.FASTOCTREE
+)
 icon_512_path = os.path.join(ICONS_DIR, "icon-512.png")
 icon_512.save(icon_512_path, "PNG", optimize=True)
 print(f"Saved: {icon_512_path}")
@@ -123,11 +125,8 @@ for y in range(h2):
 
 bbox_dark = im_dark.getbbox()
 logo_dark = im_dark.crop(bbox_dark)
-logo_dark_path = os.path.join(PUBLIC_DIR, "logo-dark.png")
-logo_dark.save(logo_dark_path, "PNG", optimize=True)
-print(f"Saved: {logo_dark_path}")
 
-# Standard logo.png points to the dark-mode one (matches site canvas)
+# Standard logo.png uses the dark-mode variant (matches site canvas)
 logo_main_path = os.path.join(PUBLIC_DIR, "logo.png")
 logo_dark.save(logo_main_path, "PNG", optimize=True)
 print(f"Saved: {logo_main_path}")

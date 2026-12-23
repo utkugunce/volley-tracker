@@ -9,6 +9,7 @@ import {
   groupSectionsByCity,
 } from "@/utils/dashboardFilters";
 import type { DashboardFilters } from "@/hooks/useDashboardFilters";
+import type { AppMainTab } from "@/utils/dashboardRoutes";
 
 interface UseDashboardListsOptions {
   data: FixturesData;
@@ -17,7 +18,11 @@ interface UseDashboardListsOptions {
   todayStr: string;
   yesterdayStr: string;
   isAllCities: boolean;
+  activeMainTab?: AppMainTab;
 }
+
+const EMPTY_LIST: never[] = [];
+const EMPTY_STANDINGS: Record<string, never[]> = {};
 
 /** Fikstür / Sonuçlar / Puan Durumu sekmeleri için filtrelenmiş ve gruplanmış listeler. */
 export function useDashboardLists({
@@ -27,7 +32,11 @@ export function useDashboardLists({
   todayStr,
   yesterdayStr,
   isAllCities,
+  activeMainTab,
 }: UseDashboardListsOptions) {
+  const needsFixtures = !activeMainTab || activeMainTab === "fixtures";
+  const needsResults = !activeMainTab || activeMainTab === "results";
+  const needsStandings = !activeMainTab || activeMainTab === "standings";
   const {
     showOnlyFavorites,
     selectedCategory,
@@ -42,6 +51,7 @@ export function useDashboardLists({
 
   // Filtrelenmiş Maç Listesi
   const filteredMatches = useMemo(() => {
+    if (!needsFixtures) return EMPTY_LIST;
     return filterFixtureMatches(data?.matches || [], {
       showOnlyFavorites,
       favorites,
@@ -53,23 +63,24 @@ export function useDashboardLists({
       volleyboxFilter,
       todayStr,
     });
-  }, [data, showOnlyFavorites, favorites, selectedCategory, selectedDate, statusFilter, selectedHall, searchQuery, volleyboxFilter, todayStr]);
+  }, [needsFixtures, data, showOnlyFavorites, favorites, selectedCategory, selectedDate, statusFilter, selectedHall, searchQuery, volleyboxFilter, todayStr]);
 
   // Lig & Gruba göre grupla (Genç Kızlar Süper Lig - A Grubu, B Grubu vb.)
   // Tüm İller seçildiğinde görseldeki yere il adı yazılır ve iller ayrılır
   const groupedSections = useMemo(
-    () => groupMatchesIntoSections(filteredMatches, isAllCities, data?.city),
-    [filteredMatches, isAllCities, data?.city]
+    () => (needsFixtures ? groupMatchesIntoSections(filteredMatches, isAllCities, data?.city) : EMPTY_LIST),
+    [needsFixtures, filteredMatches, isAllCities, data?.city]
   );
 
   // Fikstür maçlarını illere göre grupla (Her ilin altında lig ve grup tabloları)
   const fixturesByCity = useMemo(
-    () => groupSectionsByCity(groupedSections, data?.city),
-    [groupedSections, data?.city]
+    () => (needsFixtures ? groupSectionsByCity(groupedSections, data?.city) : EMPTY_LIST),
+    [needsFixtures, groupedSections, data?.city]
   );
 
   // Sadece skoru/sonucu olan maçlar için filtrelenmiş liste
   const filteredResultMatches = useMemo(() => {
+    if (!needsResults) return EMPTY_LIST;
     return filterResultMatches(data?.matches || [], {
       selectedResultDate,
       resultsSubTab,
@@ -82,19 +93,21 @@ export function useDashboardLists({
       searchQuery,
       volleyboxFilter,
     });
-  }, [data, selectedResultDate, resultsSubTab, yesterdayStr, todayStr, showOnlyFavorites, favorites, selectedCategory, selectedHall, searchQuery, volleyboxFilter]);
+  }, [needsResults, data, selectedResultDate, resultsSubTab, yesterdayStr, todayStr, showOnlyFavorites, favorites, selectedCategory, selectedHall, searchQuery, volleyboxFilter]);
 
   // Sonuçlar için Şehir ve Lig bazlı hiyerarşik gruplama (İzmir başlığı altında U18 / U16 ve A Grubu / B Grubu)
   const resultsByCityAndLeague = useMemo<CityResultGroup[]>(() => {
+    if (!needsResults) return EMPTY_LIST;
     return groupResultsByCityAndLeague(filteredResultMatches, data?.city);
-  }, [filteredResultMatches, data?.city]);
+  }, [needsResults, filteredResultMatches, data?.city]);
 
   // Sonuçlar sekmesi il / lig anahtarları
   const resultCityKeys = useMemo(
-    () => resultsByCityAndLeague.map((c) => c.city),
-    [resultsByCityAndLeague]
+    () => (needsResults ? resultsByCityAndLeague.map((c) => c.city) : EMPTY_LIST),
+    [needsResults, resultsByCityAndLeague]
   );
   const allResultLeagueKeys = useMemo(() => {
+    if (!needsResults) return EMPTY_LIST;
     const keys: string[] = [];
     resultsByCityAndLeague.forEach((c) => {
       c.leagues.forEach((l) => {
@@ -102,14 +115,15 @@ export function useDashboardLists({
       });
     });
     return keys;
-  }, [resultsByCityAndLeague]);
+  }, [needsResults, resultsByCityAndLeague]);
 
   // Fikstür sekmesi il / lig anahtarları
   const fixtureCityKeys = useMemo(
-    () => fixturesByCity.map((c) => c.city),
-    [fixturesByCity]
+    () => (needsFixtures ? fixturesByCity.map((c) => c.city) : EMPTY_LIST),
+    [needsFixtures, fixturesByCity]
   );
   const allFixtureLeagueKeys = useMemo(() => {
+    if (!needsFixtures) return EMPTY_LIST;
     const keys: string[] = [];
     fixturesByCity.forEach((c) => {
       c.sections.forEach((sec) => {
@@ -117,11 +131,11 @@ export function useDashboardLists({
       });
     });
     return keys;
-  }, [fixturesByCity]);
+  }, [needsFixtures, fixturesByCity]);
 
   const activeStandings = useMemo(
-    () => filterStandingsByCategory(data?.standings, selectedCategory),
-    [data?.standings, selectedCategory]
+    () => (needsStandings ? filterStandingsByCategory(data?.standings, selectedCategory) : EMPTY_STANDINGS),
+    [needsStandings, data?.standings, selectedCategory]
   );
 
   return {

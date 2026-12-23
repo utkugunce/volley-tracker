@@ -61,27 +61,43 @@ export function isPastUnscoredMatch(match: Match, todayStr?: string): boolean {
   return match.date < todayStr && !isMatchScored(match);
 }
 
-/** Volleybox senkronizasyon ve skor istatistikleri. */
+/** Volleybox senkronizasyon ve skor istatistikleri (tek geçiş). */
 export function computeVolleyboxStats(matches: Match[], todayStr: string): VolleyboxStats {
-  const validMatches = matches.filter((m) => m.date && m.date !== "TBD");
-  const total = validMatches.length;
-  const syncedMatches = validMatches.filter((m) => m.volleybox?.synced);
-  const synced = syncedMatches.length;
-  const scored = syncedMatches.filter((m) => m.volleybox?.has_score).length;
-  // Skorsuz: SADECE maç günü geçmiş (dün veya daha eski) ve Volleybox'a skoru henüz girilmemiş olanlar!
-  // Kullanıcı skorları genelde maçtan bir gün sonra girdiği için maç günü (o gün) olan maçlar skorsuz sayılmaz.
-  const unscored = syncedMatches.filter(
-    (m) => !m.volleybox?.has_score && isMatchOverdueForScore(m.volleybox?.vb_date || m.date, todayStr)
-  ).length;
-  // Skoru Girilmedi: TVF'de skoru var (bitmiş) ancak Volleybox'ta skoru henüz girilmemiş olanlar
-  const missingScore = syncedMatches.filter((m) => isMatchScored(m) && !m.volleybox?.has_score).length;
-  // Değişenler: İl bülteninde tarihi, saati veya salonu değişen maçlar (oynanmış/sonucu olan maçlar hariç)
-  const discrepancy = syncedMatches.filter(
-    (m) => m.volleybox?.discrepancy?.has_diff && !isMatchScored(m) && m.status !== "finished"
-  ).length;
-  const unsynced = validMatches.filter(
-    (m) => !m.volleybox?.synced && !isUnannouncedHall(m.hall) && !isPastUnscoredMatch(m, todayStr)
-  ).length;
+  let total = 0;
+  let synced = 0;
+  let scored = 0;
+  let unscored = 0;
+  let missingScore = 0;
+  let discrepancy = 0;
+  let unsynced = 0;
+
+  for (let i = 0; i < matches.length; i++) {
+    const m = matches[i];
+    if (!m.date || m.date === "TBD") continue;
+    total++;
+
+    const vb = m.volleybox;
+    if (vb?.synced) {
+      synced++;
+      if (vb.has_score) {
+        scored++;
+      } else {
+        if (isMatchOverdueForScore(vb.vb_date || m.date, todayStr)) {
+          unscored++;
+        }
+        if (isMatchScored(m)) {
+          missingScore++;
+        }
+      }
+      // Değişenler: İl bülteninde tarihi, saati veya salonu değişen maçlar (oynanmış/sonucu olan maçlar hariç)
+      if (vb.discrepancy?.has_diff && !isMatchScored(m) && m.status !== "finished") {
+        discrepancy++;
+      }
+    } else if (!isUnannouncedHall(m.hall) && !isPastUnscoredMatch(m, todayStr)) {
+      unsynced++;
+    }
+  }
+
   const percent = total > 0 ? Math.round((synced / total) * 100) : 0;
   return { total, synced, scored, unscored, missingScore, unsynced, discrepancy, percent };
 }
@@ -112,9 +128,12 @@ export function filterFixtureMatches(matches: Match[], opts: FixtureFilterOption
     todayStr,
   } = opts;
 
+  const favoritesSet = showOnlyFavorites ? new Set(favorites) : null;
+  const normalizedQuery = trLower(searchQuery).trim();
+
   return matches.filter((m) => {
     // 1. Favoriler
-    if (showOnlyFavorites && !favorites.includes(m.id)) {
+    if (favoritesSet && !favoritesSet.has(m.id)) {
       return false;
     }
 
@@ -136,10 +155,9 @@ export function filterFixtureMatches(matches: Match[], opts: FixtureFilterOption
     }
 
     // 6. Arama
-    if (searchQuery.trim()) {
-      const q = trLower(searchQuery).trim();
+    if (normalizedQuery) {
       const matchText = `${m.home_team} ${m.away_team} ${m.hall} ${m.category} ${m.match_no} ${m.city || ""}`;
-      if (!trIncludes(matchText, q)) {
+      if (!trIncludes(matchText, normalizedQuery)) {
         return false;
       }
     }
@@ -211,6 +229,9 @@ export function filterResultMatches(matches: Match[], opts: ResultFilterOptions)
     volleyboxFilter,
   } = opts;
 
+  const favoritesSet = showOnlyFavorites ? new Set(favorites) : null;
+  const normalizedQuery = trLower(searchQuery).trim();
+
   return matches.filter((m) => {
     // Sonuçlar sekmesinde belirli bir tarih seçildiyse ("yesterday" alt sekmesi veya tarih şeridinden herhangi bir tarih):
     // O tarihte oynanmış maçlar henüz skoru girilmemiş olsa bile skorsuz ("Skor Bekleniyor") olarak gösterilir.
@@ -223,7 +244,7 @@ export function filterResultMatches(matches: Match[], opts: ResultFilterOptions)
       if (!isMatchPlayedOrScored(m, todayStr)) return false;
     }
 
-    if (showOnlyFavorites && !favorites.includes(m.id)) {
+    if (favoritesSet && !favoritesSet.has(m.id)) {
       return false;
     }
 
@@ -233,10 +254,9 @@ export function filterResultMatches(matches: Match[], opts: ResultFilterOptions)
       return false;
     }
 
-    if (searchQuery.trim()) {
-      const q = trLower(searchQuery).trim();
+    if (normalizedQuery) {
       const matchText = `${m.home_team} ${m.away_team} ${m.hall} ${m.category} ${m.match_no} ${m.city || ""}`;
-      if (!trIncludes(matchText, q)) {
+      if (!trIncludes(matchText, normalizedQuery)) {
         return false;
       }
     }

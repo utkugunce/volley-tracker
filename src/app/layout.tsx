@@ -14,17 +14,17 @@ import {
 const manrope = localFont({
   src: [
     {
-      path: "../fonts/Manrope-Regular.ttf",
+      path: "../fonts/Manrope-Regular.woff2",
       weight: "400",
       style: "normal",
     },
     {
-      path: "../fonts/Manrope-SemiBold.ttf",
+      path: "../fonts/Manrope-SemiBold.woff2",
       weight: "600",
       style: "normal",
     },
     {
-      path: "../fonts/Manrope-Bold.ttf",
+      path: "../fonts/Manrope-Bold.woff2",
       weight: "700",
       style: "normal",
     },
@@ -36,12 +36,12 @@ const manrope = localFont({
 const spaceGrotesk = localFont({
   src: [
     {
-      path: "../fonts/SpaceGrotesk-Medium.ttf",
+      path: "../fonts/SpaceGrotesk-Medium.woff2",
       weight: "500",
       style: "normal",
     },
     {
-      path: "../fonts/SpaceGrotesk-Bold.ttf",
+      path: "../fonts/SpaceGrotesk-Bold.woff2",
       weight: "700",
       style: "normal",
     },

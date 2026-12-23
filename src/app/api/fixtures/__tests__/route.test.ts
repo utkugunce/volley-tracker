@@ -52,10 +52,26 @@ describe("Fixtures API Route", () => {
     expect(cacheControl).toContain("stale-while-revalidate");
   });
 
-  it("refresh=1 veya hata durumlarında no-store Cache-Control döner", async () => {
-    const req = new Request("http://localhost:3000/api/fixtures?city=istanbul&refresh=1");
+  it("yetkisiz refresh=1 veya _t parametresi önbelleği delmez", async () => {
+    const req = new Request("http://localhost:3000/api/fixtures?city=istanbul&refresh=1&_t=123");
     const res = await GET(req);
     const cacheControl = res.headers.get("Cache-Control") || "";
-    expect(cacheControl).toContain("no-store");
+    expect(cacheControl).toContain("public");
+    expect(cacheControl).toContain("s-maxage=270");
+  });
+
+  it("yetkili ADMIN_TOKEN ile refresh=1 no-store Cache-Control döner", async () => {
+    const originalAdmin = process.env.ADMIN_TOKEN;
+    try {
+      process.env.ADMIN_TOKEN = "super-secret-token";
+      const req = new Request("http://localhost:3000/api/fixtures?city=istanbul&refresh=1", {
+        headers: { Authorization: "Bearer super-secret-token" },
+      });
+      const res = await GET(req);
+      const cacheControl = res.headers.get("Cache-Control") || "";
+      expect(cacheControl).toContain("no-store");
+    } finally {
+      process.env.ADMIN_TOKEN = originalAdmin;
+    }
   });
 });

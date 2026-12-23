@@ -21,21 +21,71 @@ export function useDashboardStats({
   todayStr,
   yesterdayStr,
 }: UseDashboardStatsOptions) {
-  // Tüm benzersiz takım isimleri (Spotlight Arama ve Kulübüm widget'ı için)
-  const allTeamNames = useMemo(() => {
-    const set = new Set<string>(Array.isArray(data?.all_teams) ? data.all_teams : []);
-    (data?.matches || []).forEach((m) => {
-      if (m.home_team) set.add(m.home_team);
-      if (m.away_team) set.add(m.away_team);
-    });
-    return Array.from(set).sort((a, b) => a.localeCompare(b, "tr"));
-  }, [data?.all_teams, data?.matches]);
+  // Tek geçişte tüm maç sayaçları, benzersiz tarihler, takım adları ve Volleybox istatistikleri
+  const derived = useMemo(() => {
+    const matches = data?.matches || [];
+    const teamSet = new Set<string>(Array.isArray(data?.all_teams) ? data.all_teams : []);
+    const resultDatesSet = new Set<string>();
 
-  // Bugün oynanacak veya dünden skoru henüz girilmemiş maç sayısı (Header rozeti için)
-  const todayMatchesCount = useMemo(() => {
-    return (data?.matches || []).filter(
-      (m) => m.date === todayStr || (m.date === yesterdayStr && !isMatchScored(m))
-    ).length;
+    let todayMatchesCount = 0;
+    let validAll = 0;
+    let validUpcoming = 0;
+    let validFinished = 0;
+    let loadedPlayedOrScored = 0;
+    let loadedScored = 0;
+    let liveMatchesCount = 0;
+    let yesterdayResultsCount = 0;
+
+    for (let i = 0; i < matches.length; i++) {
+      const m = matches[i];
+      if (m.home_team) teamSet.add(m.home_team);
+      if (m.away_team) teamSet.add(m.away_team);
+
+      const scored = isMatchScored(m);
+      if (scored) loadedScored++;
+
+      if (m.date === todayStr || (m.date === yesterdayStr && !scored)) {
+        todayMatchesCount++;
+      }
+      if (m.date === yesterdayStr) {
+        yesterdayResultsCount++;
+      }
+      if (m.status === "live") {
+        liveMatchesCount++;
+      }
+
+      if (m.date && m.date !== "TBD") {
+        validAll++;
+        if (m.status === "upcoming") validUpcoming++;
+        else if (m.status === "finished") validFinished++;
+      }
+
+      if (isMatchPlayedOrScored(m, todayStr)) {
+        loadedPlayedOrScored++;
+        if (m.date && m.date !== "TBD") {
+          resultDatesSet.add(m.date);
+        }
+      }
+    }
+
+    const resultsCount =
+      typeof data?.results_count === "number" && data.total_matches > matches.length
+        ? Math.max(data.results_count, loadedPlayedOrScored)
+        : loadedPlayedOrScored;
+
+    const scoredMatchesCount = data?.scored_matches ?? loadedScored;
+
+    return {
+      allTeamNames: Array.from(teamSet).sort((a, b) => a.localeCompare(b, "tr")),
+      todayMatchesCount,
+      uniqueResultDates: Array.from(resultDatesSet).sort().reverse(),
+      counts: { all: validAll, upcoming: validUpcoming, finished: validFinished },
+      resultsCount,
+      liveMatchesCount,
+      yesterdayResultsCount,
+      scoredMatchesCount,
+      volleyboxStats: computeVolleyboxStats(matches, todayStr),
+    };
   }, [data, todayStr, yesterdayStr]);
 
   // Türkiye genelindeki toplam maç sayısı
@@ -43,72 +93,26 @@ export function useDashboardStats({
     return citiesList.reduce((acc, c) => acc + (c.matches_count || 0), 0);
   }, [citiesList]);
 
-  // Sonuçlanan veya oynanan maçların benzersiz tarihleri (En yeni tarihten geriye doğru sıralı)
-  const uniqueResultDates = useMemo(() => {
-    if (!data?.matches) return [];
-    const set = new Set(
-      data.matches
-        .filter((m) => isMatchPlayedOrScored(m, todayStr))
-        .map((m) => m.date)
-        .filter((d) => d && d !== "TBD")
-    );
-    return Array.from(set).sort().reverse();
-  }, [data, todayStr]);
-
-  // Durum bazlı toplamlar (Sadece tarihi açıklanan maçlar)
-  const counts = useMemo(() => {
-    const validMatches = (data?.matches || []).filter((m) => m.date && m.date !== "TBD");
-    const all = validMatches.length;
-    const upcoming = validMatches.filter((m) => m.status === "upcoming").length;
-    const finished = validMatches.filter((m) => m.status === "finished").length;
-    return { all, upcoming, finished };
-  }, [data]);
-
-  // Sonuçlanan toplam maç sayısı (Header rozeti ve Sonuçlar sekmesi için)
-  const resultsCount = useMemo(() => {
-    const loadedMatches = data?.matches || [];
-    const loadedScored = loadedMatches.filter((m) => isMatchPlayedOrScored(m, todayStr)).length;
-    if (
-      typeof data?.results_count === "number" &&
-      data.total_matches > loadedMatches.length
-    ) {
-      return Math.max(data.results_count!, loadedScored);
-    }
-    return loadedScored;
-  }, [data, todayStr]);
-
-  // Canlı maç sayısı
-  const liveMatchesCount = useMemo(() => {
-    return (data?.matches || []).filter((m) => m.status === "live").length;
-  }, [data]);
-
-  // Dünün sonuçlar sekmesinde gösterilecek maç sayısı (skorlu + skorsuz)
-  const yesterdayResultsCount = useMemo(() => {
-    return (data?.matches || []).filter((m) => m.date === yesterdayStr).length;
-  }, [data, yesterdayStr]);
-
-  // Türkiye genelindeki toplam biten / sonuçlanan maç sayısı
+  // Türkiye genelindeki toplam biten / sonuçlanan maç sayısı (seçili il çift sayılmaz)
   const totalResultsAcrossAll = useMemo(() => {
-    if (currentCitySlug === "all") return resultsCount;
-    return citiesList.reduce((acc, c) => acc + (c.finished_count || c.scored_matches || 0), resultsCount);
-  }, [citiesList, currentCitySlug, resultsCount]);
-
-  // Volleybox senkronizasyon ve skor istatistikleri
-  const volleyboxStats = useMemo(
-    () => computeVolleyboxStats(data?.matches || [], todayStr),
-    [data, todayStr]
-  );
+    if (currentCitySlug === "all") return derived.resultsCount;
+    return citiesList.reduce((acc, c) => {
+      if (c.slug === currentCitySlug) return acc;
+      return acc + (c.finished_count || c.scored_matches || 0);
+    }, derived.resultsCount);
+  }, [citiesList, currentCitySlug, derived.resultsCount]);
 
   return {
-    allTeamNames,
-    todayMatchesCount,
+    allTeamNames: derived.allTeamNames,
+    todayMatchesCount: derived.todayMatchesCount,
     totalMatchesAcrossAll,
-    uniqueResultDates,
-    counts,
-    resultsCount,
-    liveMatchesCount,
-    yesterdayResultsCount,
+    uniqueResultDates: derived.uniqueResultDates,
+    counts: derived.counts,
+    resultsCount: derived.resultsCount,
+    liveMatchesCount: derived.liveMatchesCount,
+    yesterdayResultsCount: derived.yesterdayResultsCount,
     totalResultsAcrossAll,
-    volleyboxStats,
+    scoredMatchesCount: derived.scoredMatchesCount,
+    volleyboxStats: derived.volleyboxStats,
   };
 }

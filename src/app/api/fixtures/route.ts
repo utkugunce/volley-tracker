@@ -4,6 +4,7 @@ import { dispatchScrapeWorkflow, isLocalScrapeAllowed, runLocalScraper } from "@
 import { requireConfiguredSecret } from "@/utils/apiSecurity";
 import { trLower, trIncludes } from "@/utils/turkishLocale";
 import { isCityHidden } from "@/utils/cityHelper";
+import { slugify } from "@/utils/slugify";
 import { loadFixtures } from "@/utils/loadFixtures";
 import { getAuthenticatedUser } from "@/utils/supabaseAuth";
 
@@ -14,48 +15,29 @@ const refreshLimiter = new RateLimiter({
   maxRequests: 2,
 });
 
-function normalizeCitySlug(str: string): string {
-  return str
-    .replace(/İ/g, "i")
-    .replace(/I/g, "i")
-    .replace(/ı/g, "i")
-    .replace(/Ş/g, "s")
-    .replace(/ş/g, "s")
-    .replace(/Ğ/g, "g")
-    .replace(/ğ/g, "g")
-    .replace(/Ü/g, "u")
-    .replace(/ü/g, "u")
-    .replace(/Ö/g, "o")
-    .replace(/ö/g, "o")
-    .replace(/Ç/g, "c")
-    .replace(/ç/g, "c")
-    .toLowerCase()
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .trim();
-}
-
 export async function GET(request: Request) {
   try {
     const { searchParams } = new URL(request.url);
     const rawCity = searchParams.get("city") || "istanbul";
-    const citySlug = normalizeCitySlug(rawCity);
+    const citySlug = slugify(rawCity);
     const refresh = searchParams.get("refresh");
     const category = searchParams.get("category");
     const ageGroup = searchParams.get("age_group");
     const gender = searchParams.get("gender");
     const hall = searchParams.get("hall");
-    const search = searchParams.get("q")?.toLowerCase();
+    const rawSearch = searchParams.get("q");
+    const searchQuery = rawSearch ? trLower(rawSearch).trim() : "";
     const status = searchParams.get("status");
     const date = searchParams.get("date");
 
+    let isAdminAuthorized = false;
     let syncMeta:
       | { attempted: boolean; success: boolean; mode: string; message: string }
       | undefined;
 
     if (refresh === "1") {
       const secretAuthError = requireConfiguredSecret(request, "ADMIN_TOKEN");
-      let isAdminAuthorized = secretAuthError === null;
+      isAdminAuthorized = secretAuthError === null;
       if (!isAdminAuthorized) {
         const authUser = await getAuthenticatedUser(request);
         isAdminAuthorized = Boolean(authUser && (authUser.role === "admin" || authUser.role === "editor"));
@@ -133,56 +115,44 @@ export async function GET(request: Request) {
     }
 
     if (isCityHidden(citySlug)) return NextResponse.json({ error: "Bu il için fikstür bulunamadı." }, { status: 404 });
-    const isBypassCache = refresh === "1" || searchParams.has("_t") || searchParams.has("t") || request.headers.get("cache-control")?.includes("no-cache");
-    if (isBypassCache) {
+    // Paylaşılan sunucu önbelleğini yalnızca yetkili yenileme (admin/editor refresh=1) temizler.
+    // Anonim _t / no-cache sorgularının önbelleği silmesi DoS ve CPU tüketimine yol açar.
+    if (refresh === "1" && isAdminAuthorized) {
       const { clearSupabaseFixturesCache } = await import("@/utils/supabaseFixtures");
       clearSupabaseFixturesCache();
     }
     const data = await loadFixtures(citySlug);
-    let matches = data.matches;
+    const filterCategory = category && category !== "Tümü" ? category : null;
+    const filterAgeGroup = ageGroup && ageGroup !== "Tümü" ? ageGroup : null;
+    const filterGender = gender && gender !== "Tümü" ? gender : null;
+    const filterHall = hall && hall !== "Tümü" ? hall : null;
+    const filterStatus = status && status !== "Tümü" ? status : null;
+    const hasFilters = Boolean(
+      filterCategory || filterAgeGroup || filterGender || filterHall || filterStatus || date || searchQuery
+    );
 
-    if (category && category !== "Tümü") {
-      matches = matches.filter((m) => m.category === category);
-    }
-
-    if (ageGroup && ageGroup !== "Tümü") {
-      matches = matches.filter((m) => m.age_group === ageGroup);
-    }
-
-    if (gender && gender !== "Tümü") {
-      matches = matches.filter((m) => m.gender === gender);
-    }
-
-    if (hall && hall !== "Tümü") {
-      matches = matches.filter((m) => m.hall === hall);
-    }
-
-    if (status && status !== "Tümü") {
-      matches = matches.filter((m) => m.status === status);
-    }
-
-    if (date) {
-      matches = matches.filter((m) => m.date === date);
-    }
-
-    if (search) {
-      const q = trLower(search).trim();
-      matches = matches.filter((m) => {
-        const home = m.home_team || "";
-        const away = m.away_team || "";
-        const hallName = m.hall || "";
-        const cat = m.category || "";
-        return (
-          trIncludes(home, q) ||
-          trIncludes(away, q) ||
-          trIncludes(hallName, q) ||
-          trIncludes(cat, q)
-        );
-      });
-    }
+    const matches = hasFilters
+      ? data.matches.filter((m) => {
+          if (filterCategory && m.category !== filterCategory) return false;
+          if (filterAgeGroup && m.age_group !== filterAgeGroup) return false;
+          if (filterGender && m.gender !== filterGender) return false;
+          if (filterHall && m.hall !== filterHall) return false;
+          if (filterStatus && m.status !== filterStatus) return false;
+          if (date && m.date !== date) return false;
+          if (searchQuery) {
+            return (
+              trIncludes(m.home_team || "", searchQuery) ||
+              trIncludes(m.away_team || "", searchQuery) ||
+              trIncludes(m.hall || "", searchQuery) ||
+              trIncludes(m.category || "", searchQuery)
+            );
+          }
+          return true;
+        })
+      : data.matches;
 
     const headers: Record<string, string> = {};
-    if (refresh === "1" || searchParams.has("_t") || searchParams.has("t") || request.headers.get("cache-control")?.includes("no-cache")) {
+    if (refresh === "1" && isAdminAuthorized) {
       headers["Cache-Control"] = "no-store, no-cache, must-revalidate";
     } else {
       // Bu rota maçları ve puan durumunu deploy beklemeden Supabase'den (ve admin override'larından) okur,

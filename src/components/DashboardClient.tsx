@@ -2,11 +2,9 @@
 
 import React, { useState, useMemo } from "react";
 import { Header } from "@/components/Header";
-import { CityTabBar } from "@/components/CityTabBar";
 import { MobileBottomNav } from "@/components/MobileBottomNav";
 import { AppShell } from "@/components/layout/AppShell";
 import { SidebarNavigation } from "@/components/layout/SidebarNavigation";
-import { MatchInspectorPanel } from "@/components/match/MatchInspectorPanel";
 import { MatchSelectionProvider } from "@/context/MatchSelectionContext";
 import dynamic from "next/dynamic";
 import { FixturesData } from "@/types/fixture";
@@ -43,6 +41,10 @@ const MobileMatchDrawer = dynamic(
   { loading: TabViewLoading }
 );
 
+const MatchInspectorPanel = dynamic(
+  () => import("@/components/match/MatchInspectorPanel").then((mod) => mod.MatchInspectorPanel),
+  { ssr: false }
+);
 const SpotlightSearchModal = dynamic(
   () => import("@/components/SpotlightSearchModal").then((mod) => mod.SpotlightSearchModal),
   { ssr: false }
@@ -142,6 +144,7 @@ export const DashboardClient: React.FC<DashboardClientProps> = ({
     liveMatchesCount,
     yesterdayResultsCount,
     totalResultsAcrossAll,
+    scoredMatchesCount,
     volleyboxStats,
   } = useDashboardStats({ data, citiesList, currentCitySlug, todayStr, yesterdayStr });
 
@@ -155,7 +158,7 @@ export const DashboardClient: React.FC<DashboardClientProps> = ({
     fixtureCityKeys,
     allFixtureLeagueKeys,
     activeStandings,
-  } = useDashboardLists({ data, filters, favorites, todayStr, yesterdayStr, isAllCities });
+  } = useDashboardLists({ data, filters, favorites, todayStr, yesterdayStr, isAllCities, activeMainTab });
 
   // Tüm geçerli maç tarihleri (Günün Maçları tarih şeridinde geçmiş ve gelecek tüm günlerin listelenmesi için)
   const allAvailableDates = useMemo(() => {
@@ -204,16 +207,6 @@ export const DashboardClient: React.FC<DashboardClientProps> = ({
               onRefresh={fetchData}
               onOpenSearch={() => setIsSearchOpen(true)}
             />
-
-            {/* 2. Üst İl Sekmeleri (Fikstür, Sonuçlar ve Puan Durumu sayfalarında gösterilir) */}
-            {false && activeMainTab !== "home" && (
-              <CityTabBar
-                currentCitySlug={currentCitySlug}
-                onSelectCity={handleSelectCity}
-                cities={citiesList}
-                totalMatchesAcrossAll={totalMatchesAcrossAll}
-              />
-            )}
           </>
         }
         leftSidebar={
@@ -304,7 +297,7 @@ export const DashboardClient: React.FC<DashboardClientProps> = ({
             todayStr={todayStr}
             yesterdayStr={yesterdayStr}
             totalMatchesCount={data?.total_matches}
-            scoredMatchesCount={data.scored_matches ?? data.matches.filter(isMatchScored).length}
+            scoredMatchesCount={scoredMatchesCount}
             onSelectDate={filters.setSelectedDate}
             isPartialData={isPartialData}
             onEnsureFullData={ensureFullData}

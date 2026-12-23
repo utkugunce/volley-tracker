@@ -12,9 +12,7 @@ interface StandingRow {
 }
 
 function toMatch(row: Record<string, unknown>): Match {
-  const raw = row.raw && typeof row.raw === "object" ? row.raw : {};
   return {
-    ...(raw as Partial<Match>),
     id: String(row.id),
     city: String(row.city_name || row.city_slug || ""),
     date: String(row.match_date || ""),
@@ -144,18 +142,15 @@ export async function getSupabaseFixtures(
 
   const categories = Array.from(new Set(matches.map((match) => match.category).filter(Boolean)));
   const halls = Array.from(new Set(matches.map((match) => match.hall).filter(Boolean)));
-  const updatedAt =
-    visibleRows
-      .map(
-        (r) =>
-          (r as { source_updated_at?: string; updated_at?: string; raw?: { source_updated_at?: string } })
-            .source_updated_at ||
-          (r as { raw?: { source_updated_at?: string } }).raw?.source_updated_at ||
-          (r as { updated_at?: string }).updated_at
-      )
-      .filter((v): v is string => Boolean(v))
-      .sort()
-      .pop() || new Date(0).toISOString();
+  let updatedAt = "";
+  for (let i = 0; i < visibleRows.length; i++) {
+    const r = visibleRows[i] as { source_updated_at?: string; updated_at?: string };
+    const candidate = r.source_updated_at || r.updated_at;
+    if (candidate && candidate > updatedAt) {
+      updatedAt = candidate;
+    }
+  }
+  if (!updatedAt) updatedAt = new Date(0).toISOString();
 
   return {
     city: citySlug === "all" || citySlug === "tumu" || citySlug === "turkiye"

@@ -145,7 +145,7 @@ describe("HomePortalView Component", () => {
     expect(onNavigateTab).toHaveBeenCalledWith("today");
   });
 
-  it("renders Volleybox Operatör İş Kuyruğu tabs, copies set scores, and triggers full data load", () => {
+  it("renders Volleybox Operatör İş Kuyruğu tabs, copies set scores, and triggers full data load", async () => {
     const onEnsureFullData = vi.fn();
     const writeText = vi.fn().mockResolvedValue(undefined);
     vi.stubGlobal("navigator", { clipboard: { writeText } });
@@ -198,7 +198,7 @@ describe("HomePortalView Component", () => {
       />
     );
 
-    expect(screen.getByText(/Volleybox Operatör İş Kuyruğu/i)).toBeInTheDocument();
+    expect(await screen.findByText(/Volleybox Operatör İş Kuyruğu/i, {}, { timeout: 5000 })).toBeInTheDocument();
     const copySetsBtn = screen.getByRole("button", { name: /Setleri Kopyala/i });
     fireEvent.click(copySetsBtn);
     expect(writeText).toHaveBeenCalledWith("25-18, 25-19, 25-14");
