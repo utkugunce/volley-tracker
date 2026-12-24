@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:12:07.006557+03:00",
+  "updated_at": "2026-12-24T14:13:54.006711+03:00",
   "city": "Çorum",
   "slug": "corum",
   "title": "TVF Çorum Genç & Yıldız Kızlar Süper Lig",
@@ -330,7 +330,7 @@
       },
       {
         "rank": 3,
-        "team": "Mecitözü Doğuş SK",
+        "team": "Mecitözü Doğuş Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -398,7 +398,7 @@
       },
       {
         "rank": 6,
-        "team": "Mecitözü Doğuş SK",
+        "team": "Mecitözü Doğuş Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -1420,7 +1420,7 @@
       "group": "D Grubu",
       "match_no": "1",
       "home_team": "Çorum Gençlik Spor Kulübü - B U16",
-      "away_team": "Mecitözü Doğuş SK",
+      "away_team": "Mecitözü Doğuş Spor Kulübü U16",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -1501,7 +1501,7 @@
       "gender": "Kız",
       "group": "D Grubu",
       "match_no": "3",
-      "home_team": "Mecitözü Doğuş SK",
+      "home_team": "Mecitözü Doğuş Spor Kulübü U16",
       "away_team": "Çorum Bahçelievler Spor Kulübü U16",
       "score": "- : -",
       "home_score": null,
@@ -1550,18 +1550,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446206",
+        "url": "https://women.volleybox.net/tr/osmanck-belediyespor-u16-corum-arena-spor-u16-c446206",
+        "host_name": "Osmancık Belediyespor U16",
+        "guest_name": "Çorum Arena Spor U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-23",
+        "vb_time": "18:00",
+        "vb_hall": "Çorum Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-23",
+          "vb_time": "18:00",
+          "vb_hall": "Çorum Atatürk Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1584,18 +1591,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446205",
+        "url": "https://women.volleybox.net/tr/corum-genclik-spor-kulubu-u16-corum-milli-egitim-spor-kulubu-u16-c446205",
+        "host_name": "Çorum Gençlik Spor Kulübü U16",
+        "guest_name": "Çorum Milli Eğitim Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-23",
+        "vb_time": "19:30",
+        "vb_hall": "Çorum Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-23",
+          "vb_time": "19:30",
+          "vb_hall": "Çorum Atatürk Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1610,7 +1624,7 @@
       "gender": "Kız",
       "group": "Çeyrek Final",
       "match_no": "3",
-      "home_team": "Mecitözü Doğuş SK",
+      "home_team": "Mecitözü Doğuş Spor Kulübü U16",
       "away_team": "Çorum Arena Spor - B U16",
       "score": "- : -",
       "home_score": null,
@@ -1618,18 +1632,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446204",
+        "url": "https://women.volleybox.net/tr/mecitozu-dogus-spor-kulubu-u16-corum-arena-spor-b-u16-c446204",
+        "host_name": "Mecitözü Doğuş Spor Kulübü U16",
+        "guest_name": "Çorum Arena Spor - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-24",
+        "vb_time": "18:00",
+        "vb_hall": "Çorum Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-24",
+          "vb_time": "18:00",
+          "vb_hall": "Çorum Atatürk Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1652,18 +1673,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446203",
+        "url": "https://women.volleybox.net/tr/corum-dinamik-spor-kulubu-u16-corum-genclik-spor-kulubu-b-u16-c446203",
+        "host_name": "Çorum Dinamik Spor Kulübü U16",
+        "guest_name": "Çorum Gençlik Spor Kulübü - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-24",
+        "vb_time": "19:30",
+        "vb_hall": "Çorum Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-24",
+          "vb_time": "19:30",
+          "vb_hall": "Çorum Atatürk Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1686,25 +1714,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446202",
+        "url": "https://women.volleybox.net/tr/corum-dinamik-spor-kulubu-u16-corum-genclik-spor-kulubu-b-u16-c446202",
+        "host_name": "Çorum Dinamik Spor Kulübü U16",
+        "guest_name": "Çorum Gençlik Spor Kulübü - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-27",
+        "vb_time": "14:00",
+        "vb_hall": "Çorum Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-27",
+          "vb_time": "14:00",
+          "vb_hall": "Çorum Atatürk Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-23T14:12:07.021888+00:00",
-  "last_success_at": "2026-12-23T14:12:07.021888+00:00",
-  "content_changed_at": "2026-12-23T14:12:07.021888+00:00",
-  "volleybox_synced_matches": 25,
-  "volleybox_sync_updated_at": "2026-12-23T17:26:19.324880"
+  "last_attempt_at": "2026-12-24T11:13:54.022360+00:00",
+  "last_success_at": "2026-12-24T11:13:54.022360+00:00",
+  "content_changed_at": "2026-12-24T11:13:54.022360+00:00",
+  "volleybox_synced_matches": 30,
+  "volleybox_sync_updated_at": "2026-12-24T14:28:41.234722"
 }

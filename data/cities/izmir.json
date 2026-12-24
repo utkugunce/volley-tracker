@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:12:21.410504+03:00",
+  "updated_at": "2026-12-24T14:14:13.362650+03:00",
   "city": "İzmir",
   "slug": "izmir",
   "title": "TVF İzmir Genç & Yıldız Kızlar Süper Lig",
@@ -422,17 +422,28 @@
     "Genç Kızlar Süper Lig - Final Grubu": [
       {
         "rank": 1,
-        "team": "Altınordu Voleybol U18",
-        "played": 0,
-        "won": 0,
+        "team": "Rota Koleji SK U18",
+        "played": 1,
+        "won": 1,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
+        "points": 3,
+        "sets_won": 3,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
+        "team": "Altınordu Voleybol U18",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Gelişim Koleji SK U18",
         "played": 0,
         "won": 0,
@@ -443,7 +454,7 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 4,
         "team": "Göztepe SK U18",
         "played": 0,
         "won": 0,
@@ -454,7 +465,7 @@
         "form": []
       },
       {
-        "rank": 4,
+        "rank": 5,
         "team": "Karşıyaka SK U18",
         "played": 0,
         "won": 0,
@@ -465,19 +476,8 @@
         "form": []
       },
       {
-        "rank": 5,
-        "team": "Parla Voleybol Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 6,
-        "team": "Rota Koleji SK U18",
+        "team": "Parla Voleybol Kulübü U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -5100,11 +5100,15 @@
       "match_no": "1",
       "home_team": "Altınordu Voleybol U18",
       "away_team": "Rota Koleji SK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "22-25",
+        "15-25",
+        "17-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444875",
@@ -13711,8 +13715,8 @@
         "url": "https://women.volleybox.net/tr/karsyaka-sk-u16-parla-voleybol-kulubu-u16-c426960",
         "host_name": "Karşıyaka SK U16",
         "guest_name": "Parla Voleybol Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-22",
         "vb_time": "18:30",
         "vb_hall": "Menemen Spor Salonu",
@@ -13845,9 +13849,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-23T14:12:21.449044+00:00",
-  "last_success_at": "2026-12-23T14:12:21.449044+00:00",
-  "content_changed_at": "2026-12-23T14:12:21.449044+00:00",
+  "last_attempt_at": "2026-12-24T11:14:13.480148+00:00",
+  "last_success_at": "2026-12-24T11:14:13.480148+00:00",
+  "content_changed_at": "2026-12-24T11:14:13.480148+00:00",
   "volleybox_synced_matches": 274,
-  "volleybox_sync_updated_at": "2026-12-23T17:26:58.172866"
+  "volleybox_sync_updated_at": "2026-12-24T14:29:14.347244"
 }

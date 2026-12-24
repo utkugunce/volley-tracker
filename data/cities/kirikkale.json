@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:12:44.695500+03:00",
+  "updated_at": "2026-12-24T14:14:42.508421+03:00",
   "city": "Kırıkkale",
   "slug": "kirikkale",
   "title": "TVF Kırıkkale Genç & Yıldız Kızlar Süper Lig",
@@ -1382,18 +1382,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446209",
+        "url": "https://women.volleybox.net/tr/krkkale-akademi-spor-kulubu-u16-krkkale-gsm-sk-b-u16-c446209",
+        "host_name": "Kırıkkale Akademi Spor Kulübü U16",
+        "guest_name": "Kırıkkale GSİM SK - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-26",
+        "vb_time": "14:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "14:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1416,25 +1423,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446208",
+        "url": "https://women.volleybox.net/tr/krkkale-gsm-sk-u16-krkkale-barosu-spor-kulubu-u16-c446208",
+        "host_name": "Kırıkkale GSİM SK U16",
+        "guest_name": "Kırıkkale Barosu Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-26",
+        "vb_time": "16:00",
+        "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "16:00",
+          "vb_hall": "Kütahya Yeni Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-23T14:12:44.709246+00:00",
-  "last_success_at": "2026-12-23T14:12:44.709246+00:00",
-  "content_changed_at": "2026-12-23T14:12:44.709246+00:00",
-  "volleybox_synced_matches": 24,
-  "volleybox_sync_updated_at": "2026-12-23T17:27:01.864372"
+  "last_attempt_at": "2026-12-24T11:14:42.519668+00:00",
+  "last_success_at": "2026-12-24T11:14:42.519668+00:00",
+  "content_changed_at": "2026-12-24T11:14:42.519668+00:00",
+  "volleybox_synced_matches": 26,
+  "volleybox_sync_updated_at": "2026-12-24T14:29:17.209129"
 }

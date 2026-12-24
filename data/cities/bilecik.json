@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:11:58.842446+03:00",
+  "updated_at": "2026-12-24T14:13:50.042824+03:00",
   "city": "Bilecik",
   "slug": "bilecik",
   "title": "TVF Bilecik Genç & Yıldız Kızlar Süper Lig",
@@ -34,45 +34,45 @@
       {
         "rank": 1,
         "team": "Bozüyük Belediyesi Eğitim Spor Kulübü U18",
-        "played": 6,
-        "won": 6,
+        "played": 7,
+        "won": 7,
         "lost": 0,
-        "points": 18,
-        "sets_won": 18,
+        "points": 21,
+        "sets_won": 21,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
         "team": "Söğüt Spor U18",
-        "played": 7,
-        "won": 5,
+        "played": 8,
+        "won": 6,
         "lost": 2,
-        "points": 15,
-        "sets_won": 15,
+        "points": 18,
+        "sets_won": 18,
         "sets_lost": 6,
         "form": []
       },
       {
         "rank": 3,
         "team": "Bilecik Voley 11 Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 4,
-        "lost": 2,
+        "lost": 3,
         "points": 12,
         "sets_won": 12,
-        "sets_lost": 8,
+        "sets_lost": 11,
         "form": []
       },
       {
         "rank": 4,
         "team": "Lefke Akademi Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 1,
-        "lost": 5,
+        "lost": 6,
         "points": 3,
         "sets_won": 4,
-        "sets_lost": 16,
+        "sets_lost": 19,
         "form": []
       },
       {
@@ -893,11 +893,15 @@
       "match_no": "17",
       "home_team": "Lefke Akademi Spor Kulübü U18",
       "away_team": "Bozüyük Belediyesi Eğitim Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "13-25",
+        "5-25",
+        "9-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444671",
@@ -934,11 +938,15 @@
       "match_no": "18",
       "home_team": "Söğüt Spor U18",
       "away_team": "Bilecik Voley 11 Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-21",
+        "25-22",
+        "25-11"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444672",
@@ -1113,8 +1121,8 @@
         "url": "https://women.volleybox.net/tr/bilecik-voley-11-spor-kulubu-u16-vezirhan-sk-u16-c443945",
         "host_name": "Bilecik Voley 11 Spor Kulübü U16",
         "guest_name": "Vezirhan SK U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-22",
         "vb_time": "20:00",
         "vb_hall": "Bilecik İstasyon Spor Salonu",
@@ -2279,9 +2287,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-23T14:11:58.898838+00:00",
-  "last_success_at": "2026-12-23T14:11:58.898838+00:00",
-  "content_changed_at": "2026-12-23T14:11:58.898838+00:00",
+  "last_attempt_at": "2026-12-24T11:13:50.058723+00:00",
+  "last_success_at": "2026-12-24T11:13:50.058723+00:00",
+  "content_changed_at": "2026-12-24T11:13:50.058723+00:00",
   "volleybox_synced_matches": 50,
-  "volleybox_sync_updated_at": "2026-12-23T17:26:11.309074"
+  "volleybox_sync_updated_at": "2026-12-24T14:28:32.240931"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:12:19.786728+03:00",
+  "updated_at": "2026-12-24T14:14:05.133518+03:00",
   "city": "Isparta",
   "slug": "isparta",
   "title": "TVF Isparta Genç & Yıldız Kızlar Süper Lig",
@@ -40,6 +40,17 @@
       },
       {
         "rank": 2,
+        "team": "Gülkent Akademi Spor Kulübü U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 1,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Eğirdir Belediye Spor Kulübü U16",
         "played": 1,
         "won": 1,
@@ -50,7 +61,7 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 4,
         "team": "Isparta Yıldız Spor U16",
         "played": 1,
         "won": 0,
@@ -61,7 +72,18 @@
         "form": []
       },
       {
-        "rank": 4,
+        "rank": 5,
+        "team": "32 Akademi Spor U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 1,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 6,
         "team": "Eğirdir 1923 Spor U16",
         "played": 1,
         "won": 0,
@@ -72,30 +94,8 @@
         "form": []
       },
       {
-        "rank": 5,
-        "team": "32 Akademi Spor U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 6,
-        "team": "Isparta Gençlik ve Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 7,
-        "team": "Gülkent Akademi Spor Kulübü U16",
+        "team": "Isparta Gençlik ve Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -429,11 +429,16 @@
       "match_no": "3",
       "home_team": "Gülkent Akademi Spor Kulübü U16",
       "away_team": "32 Akademi Spor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-21",
+        "25-15",
+        "18-25",
+        "25-17"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "445657",
@@ -2452,9 +2457,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-23T14:12:19.799946+00:00",
-  "last_success_at": "2026-12-23T14:12:19.799946+00:00",
-  "content_changed_at": "2026-12-23T14:12:19.799946+00:00",
+  "last_attempt_at": "2026-12-24T11:14:05.215300+00:00",
+  "last_success_at": "2026-12-24T11:14:05.215300+00:00",
+  "content_changed_at": "2026-12-24T11:14:05.215300+00:00",
   "volleybox_synced_matches": 45,
-  "volleybox_sync_updated_at": "2026-12-23T17:26:33.721315"
+  "volleybox_sync_updated_at": "2026-12-24T14:28:55.258571"
 }

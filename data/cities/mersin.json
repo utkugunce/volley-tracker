@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:12:16.475874+03:00",
+  "updated_at": "2026-12-24T14:14:06.016491+03:00",
   "city": "Mersin",
   "slug": "mersin",
   "title": "TVF Mersin Genç & Yıldız Kızlar Süper Lig",
@@ -178,11 +178,11 @@
       {
         "rank": 2,
         "team": "MEV Toros Spor Kulübü U16",
-        "played": 3,
-        "won": 3,
+        "played": 5,
+        "won": 5,
         "lost": 0,
-        "points": 9,
-        "sets_won": 9,
+        "points": 15,
+        "sets_won": 15,
         "sets_lost": 0,
         "form": []
       },
@@ -211,23 +211,23 @@
       {
         "rank": 5,
         "team": "Tarsus Akkaya Spor Kulübü U16",
-        "played": 4,
+        "played": 5,
         "won": 2,
-        "lost": 2,
+        "lost": 3,
         "points": 7,
         "sets_won": 8,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       },
       {
         "rank": 6,
         "team": "Mersin İhtisas Spor Kulübü U16",
-        "played": 2,
+        "played": 3,
         "won": 2,
-        "lost": 0,
+        "lost": 1,
         "points": 6,
         "sets_won": 6,
-        "sets_lost": 0,
+        "sets_lost": 3,
         "form": []
       },
       {
@@ -2723,8 +2723,8 @@
         "url": "https://women.volleybox.net/tr/tarsus-gelecek-spor-kulubu-u16-mezitli-belediyesi-genclik-ve-spor-kulubu-u16-c443972",
         "host_name": "Tarsus Gelecek Spor Kulübü U16",
         "guest_name": "Mezitli Belediyesi Gençlik ve Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-22",
         "vb_time": "17:00",
         "vb_hall": "Mersinli Ahmet Spor Salonu",
@@ -2769,8 +2769,8 @@
         "url": "https://women.volleybox.net/tr/alsancak-spor-kulubu-u16-toroslar-belediye-spor-kulubu-u16-c443971",
         "host_name": "Alsancak Spor Kulübü U16",
         "guest_name": "Toroslar Belediye Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-22",
         "vb_time": "19:00",
         "vb_hall": "Mersinli Ahmet Spor Salonu",
@@ -2799,11 +2799,15 @@
       "match_no": "24",
       "home_team": "Mersin İhtisas Spor Kulübü U16",
       "away_team": "MEV Toros Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "23-25",
+        "13-25",
+        "22-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "443970",
@@ -2840,11 +2844,15 @@
       "match_no": "25",
       "home_team": "Tarsus Akkaya Spor Kulübü U16",
       "away_team": "MEV Toros Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "22-25",
+        "25-27",
+        "16-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "443969",
@@ -2887,25 +2895,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446214",
+        "url": "https://women.volleybox.net/tr/mersin-htisas-spor-kulubu-u16-alsancak-spor-kulubu-u16-c446214",
+        "host_name": "Mersin İhtisas Spor Kulübü U16",
+        "guest_name": "Alsancak Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-27",
+        "vb_time": "11:00",
+        "vb_hall": "Mersinli Ahmet Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-27",
+          "vb_time": "11:00",
+          "vb_hall": "Mersinli Ahmet Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-23T14:12:16.605576+00:00",
-  "last_success_at": "2026-12-23T14:12:16.605576+00:00",
-  "content_changed_at": "2026-12-23T14:12:16.605576+00:00",
-  "volleybox_synced_matches": 58,
-  "volleybox_sync_updated_at": "2026-12-23T17:27:24.818912"
+  "last_attempt_at": "2026-12-24T11:14:06.066157+00:00",
+  "last_success_at": "2026-12-24T11:14:06.066157+00:00",
+  "content_changed_at": "2026-12-24T11:14:06.066157+00:00",
+  "volleybox_synced_matches": 59,
+  "volleybox_sync_updated_at": "2026-12-24T14:29:29.652317"
 }

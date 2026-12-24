@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:12:38.505640+03:00",
+  "updated_at": "2026-12-24T14:14:28.858243+03:00",
   "city": "Tekirdağ",
   "slug": "tekirdag",
   "title": "TVF Tekirdağ Genç & Yıldız Kızlar Süper Lig",
@@ -410,16 +410,27 @@
       {
         "rank": 1,
         "team": "Çerkezköy Voleybol Akademi Spor Kulübü U16",
-        "played": 4,
+        "played": 5,
         "won": 4,
-        "lost": 0,
-        "points": 11,
-        "sets_won": 12,
-        "sets_lost": 2,
+        "lost": 1,
+        "points": 12,
+        "sets_won": 14,
+        "sets_lost": 5,
         "form": []
       },
       {
         "rank": 2,
+        "team": "Tekirdağ Voleybol Akademi Spor Kulübü U16",
+        "played": 5,
+        "won": 4,
+        "lost": 1,
+        "points": 11,
+        "sets_won": 12,
+        "sets_lost": 6,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Çağdaş Spor Kulübü U16",
         "played": 4,
         "won": 3,
@@ -427,17 +438,6 @@
         "points": 10,
         "sets_won": 11,
         "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Tekirdağ Voleybol Akademi Spor Kulübü U16",
-        "played": 4,
-        "won": 3,
-        "lost": 1,
-        "points": 9,
-        "sets_won": 9,
-        "sets_lost": 4,
         "form": []
       },
       {
@@ -5072,8 +5072,8 @@
         "url": "https://women.volleybox.net/tr/tekirdag-basket-spor-kulubu-u16-corlu-belediyesi-spor-kulubu-u16-c427067",
         "host_name": "Tekirdağ Basket Spor Kulübü U16",
         "guest_name": "Çorlu Belediyesi Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-22",
         "vb_time": "19:30",
         "vb_hall": "Tekirdağ Atatürk Spor Salonu",
@@ -5771,11 +5771,17 @@
       "match_no": "13",
       "home_team": "Tekirdağ Voleybol Akademi Spor Kulübü U16",
       "away_team": "Çerkezköy Voleybol Akademi Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "23-25",
+        "25-23",
+        "16-25",
+        "25-21",
+        "15-10"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "427066",
@@ -5882,9 +5888,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-23T14:12:38.521958+00:00",
-  "last_success_at": "2026-12-23T14:12:38.521958+00:00",
-  "content_changed_at": "2026-12-23T14:12:38.521958+00:00",
+  "last_attempt_at": "2026-12-24T11:14:28.874009+00:00",
+  "last_success_at": "2026-12-24T11:14:28.874009+00:00",
+  "content_changed_at": "2026-12-24T11:14:28.874009+00:00",
   "volleybox_synced_matches": 120,
-  "volleybox_sync_updated_at": "2026-12-23T17:27:35.978807"
+  "volleybox_sync_updated_at": "2026-12-24T14:29:36.422477"
 }

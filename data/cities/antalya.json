@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:11:51.682628+03:00",
+  "updated_at": "2026-12-24T14:13:44.670900+03:00",
   "city": "Antalya",
   "slug": "antalya",
   "title": "TVF Antalya Genç & Yıldız Kızlar Süper Lig",
@@ -186,7 +186,7 @@
     "Genç Kızlar Süper Lig - Çeyrek Final": [
       {
         "rank": 1,
-        "team": "Elit Akdeniz Spor Kulübü U18",
+        "team": "07 Mega Spor Kulübü U18",
         "played": 1,
         "won": 1,
         "lost": 0,
@@ -197,6 +197,39 @@
       },
       {
         "rank": 2,
+        "team": "Elit Akdeniz Spor Kulübü U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
+        "team": "Antalya Açı Koleji Spor Kulübü U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Akdeniz Bilgi Spor Kulübü U18",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Gazipaşa Gençlerbirliği Spor Kulübü U18",
         "played": 1,
         "won": 0,
@@ -207,51 +240,7 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "07 Mega Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "07 Zenit Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "Akdeniz Bilgi Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 6,
-        "team": "Antalya Açı Koleji Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 7,
         "team": "Antalyaspor U18",
         "played": 0,
         "won": 0,
@@ -262,7 +251,7 @@
         "form": []
       },
       {
-        "rank": 8,
+        "rank": 7,
         "team": "Alanya MASK Spor Kulübü U18",
         "played": 0,
         "won": 0,
@@ -270,6 +259,17 @@
         "points": 0,
         "sets_won": 0,
         "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 8,
+        "team": "07 Zenit Spor Kulübü U18",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": -3,
+        "sets_won": 0,
+        "sets_lost": 3,
         "form": []
       }
     ],
@@ -2280,8 +2280,8 @@
         "url": "https://women.volleybox.net/tr/gazipasa-genclerbirligi-spor-kulubu-u18-elit-akdeniz-spor-kulubu-u18-c443917",
         "host_name": "Gazipaşa Gençlerbirliği Spor Kulübü U18",
         "guest_name": "Elit Akdeniz Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-22",
         "vb_time": "19:30",
         "vb_hall": "Kepez Çok Amaçlı Spor Salonu",
@@ -2310,11 +2310,15 @@
       "match_no": "2",
       "home_team": "Akdeniz Bilgi Spor Kulübü U18",
       "away_team": "Antalya Açı Koleji Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "18-25",
+        "12-25",
+        "24-26"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "443916",
@@ -2351,11 +2355,16 @@
       "match_no": "3",
       "home_team": "07 Zenit Spor Kulübü U18",
       "away_team": "07 Mega Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "0-25",
+        "0-25",
+        "0-25"
+      ],
+      "status": "finished",
+      "forfeit": true,
       "volleybox": {
         "synced": true,
         "match_id": "443915",
@@ -5819,9 +5828,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-23T14:11:51.778896+00:00",
-  "last_success_at": "2026-12-23T14:11:51.778896+00:00",
-  "content_changed_at": "2026-12-23T14:11:51.778896+00:00",
+  "last_attempt_at": "2026-12-24T11:13:44.691305+00:00",
+  "last_success_at": "2026-12-24T11:13:44.691305+00:00",
+  "content_changed_at": "2026-12-24T11:13:44.691305+00:00",
   "volleybox_synced_matches": 115,
-  "volleybox_sync_updated_at": "2026-12-23T17:26:06.468096"
+  "volleybox_sync_updated_at": "2026-12-24T14:28:27.114303"
 }

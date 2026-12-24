@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:12:12.079361+03:00",
+  "updated_at": "2026-12-24T14:14:05.581689+03:00",
   "city": "Giresun",
   "slug": "giresun",
   "title": "TVF Giresun Genç & Yıldız Kızlar Süper Lig",
@@ -2254,25 +2254,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446207",
+        "url": "https://women.volleybox.net/tr/espiye-voleybol-kulubu-u16-giresun-genclik-ve-spor-kulubu-u16-c446207",
+        "host_name": "Espiye Voleybol Kulübü U16",
+        "guest_name": "Giresun Gençlik Ve Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-23",
+        "vb_time": "18:30",
+        "vb_hall": "Muhsin Yazıcıoğlu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-23",
+          "vb_time": "18:30",
+          "vb_hall": "Muhsin Yazıcıoğlu Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-23T14:12:12.091725+00:00",
-  "last_success_at": "2026-12-23T14:12:12.091725+00:00",
-  "content_changed_at": "2026-12-23T14:12:12.091725+00:00",
-  "volleybox_synced_matches": 45,
-  "volleybox_sync_updated_at": "2026-12-23T17:26:27.418885"
+  "last_attempt_at": "2026-12-24T11:14:05.748559+00:00",
+  "last_success_at": "2026-12-24T11:14:05.748559+00:00",
+  "content_changed_at": "2026-12-24T11:14:05.748559+00:00",
+  "volleybox_synced_matches": 46,
+  "volleybox_sync_updated_at": "2026-12-24T14:28:49.970837"
 }

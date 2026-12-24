@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:12:35.343945+03:00",
+  "updated_at": "2026-12-24T14:14:24.841308+03:00",
   "city": "Sakarya",
   "slug": "sakarya",
   "title": "TVF Sakarya Genç & Yıldız Kızlar Süper Lig",
@@ -185,6 +185,17 @@
     "Yıldız Kızlar Süper Lig - A Grubu": [
       {
         "rank": 1,
+        "team": "Sakarya Voleybol SK U16",
+        "played": 2,
+        "won": 2,
+        "lost": 0,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "Sakarya Gelişim Spor Kulübü U16",
         "played": 3,
         "won": 2,
@@ -195,8 +206,8 @@
         "form": []
       },
       {
-        "rank": 2,
-        "team": "Sakarya Voleybol SK U16",
+        "rank": 3,
+        "team": "Serdivan Belediyesi Spor Kulübü U16",
         "played": 1,
         "won": 1,
         "lost": 0,
@@ -206,29 +217,29 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 4,
         "team": "Sakarya Gelişim Spor Kulübü - B U16",
-        "played": 2,
+        "played": 3,
         "won": 1,
-        "lost": 1,
+        "lost": 2,
         "points": 3,
         "sets_won": 3,
-        "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "Fener Akademi Spor Kulübü U16",
-        "played": 1,
-        "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "form": []
       },
       {
         "rank": 5,
+        "team": "Fener Akademi Spor Kulübü U16",
+        "played": 2,
+        "won": 0,
+        "lost": 2,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 6,
+        "form": []
+      },
+      {
+        "rank": 6,
         "team": "1954 Hendek Spor Kulübü U16",
         "played": 1,
         "won": 0,
@@ -236,17 +247,6 @@
         "points": 0,
         "sets_won": 0,
         "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 6,
-        "team": "Serdivan Belediyesi Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
         "form": []
       }
     ],
@@ -2139,11 +2139,15 @@
       "match_no": "5",
       "home_team": "Serdivan Belediyesi Spor Kulübü U16",
       "away_team": "Sakarya Gelişim Spor Kulübü - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-9",
+        "25-12",
+        "25-17"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "427045",
@@ -2180,11 +2184,15 @@
       "match_no": "6",
       "home_team": "Fener Akademi Spor Kulübü U16",
       "away_team": "Sakarya Voleybol SK U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "10-25",
+        "13-25",
+        "15-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "427044",
@@ -4446,9 +4454,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-23T14:12:35.360177+00:00",
-  "last_success_at": "2026-12-23T14:12:35.360177+00:00",
-  "content_changed_at": "2026-12-23T14:12:35.360177+00:00",
+  "last_attempt_at": "2026-12-24T11:14:24.906230+00:00",
+  "last_success_at": "2026-12-24T11:14:24.906230+00:00",
+  "content_changed_at": "2026-12-24T11:14:24.906230+00:00",
   "volleybox_synced_matches": 96,
-  "volleybox_sync_updated_at": "2026-12-23T17:27:29.701185"
+  "volleybox_sync_updated_at": "2026-12-24T14:29:32.457250"
 }
