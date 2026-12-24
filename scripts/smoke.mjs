@@ -7,6 +7,7 @@
  * Doğrulanan gruplar:
  *   A) Gerçek HTTP 404 (12 adres): status === 404 ve "Top Çizgi Dışında" gövde metni
  *   B) HTTP 200 regresyon bekçisi (ana sayfalar, sekmeler, statik varlıklar ve API'ler)
+ *   B2) Ana sayfa, rehber ve şampiyonlar sayfalarındaki iç bağlantılar 200 dönmeli
  *   C) <title> içinde "Altyapı Voleybol" marka eki en fazla 1 kez geçmeli
  *   D) /api/health sözleşmesi (status: ok, data.cityFiles >= 30, data.cityMatches > 0)
  *   E) Bundle bütçesi ve kritik yolda vakifbank-izmir-u18 olmaması
@@ -50,14 +51,12 @@ async function runGroupA() {
     assert(response.status === 200, `/${city} HTTP 200 dönmeli`);
   }
   const notFoundPaths = [
-    "/bayburt",
     "/definitely-not-a-page-xyz",
     "/foobar-invalid-city",
     "/takim",
     "/lig",
     "/sonuclar/xyz-gecersiz",
     "/fikstur/foobar",
-    "/puan-durumu/bayburt",
     "/kulupler/olmayan-sehir-xyz",
     "/kulupler/olmayan-sehir/kadikoy",
   ];
@@ -94,13 +93,14 @@ async function runGroupB() {
     "/puan-durumu/ankara",
     "/gunun-maclari/bursa",
     "/grup-durumu/istanbul",
-    "/kulupler",
-    "/kulupler/istanbul",
-    "/kulupler/istanbul/kadikoy",
+    // Fikstürü henüz açıklanmamış il de geçerli adrestir
+    "/bayburt",
+    "/puan-durumu/bayburt",
+    "/sampiyonlar",
+    "/rehber",
     "/takim/vakifbank-u18-t19499",
     "/lig/istanbul/genc-kizlar",
     "/istatistikler",
-    "/hangi-ligde-oynar",
     "/karsilastir",
     "/takvim",
     "/admin",
@@ -136,6 +136,28 @@ async function runGroupB() {
   }
 }
 
+async function runInternalLinks() {
+  console.log("\n--- GRUP B2: Sayfa İçi Bağlantılar ---");
+  const links = new Set();
+  for (const p of ["/", "/rehber", "/sampiyonlar"]) {
+    const html = await (await fetch(`${BASE_URL}${p}`)).text();
+    for (const [, href] of html.matchAll(/<a[^>]+href="(\/[^"#?]*)/g)) links.add(href);
+  }
+  assert(links.size > 0, `Sayfalarda iç bağlantı bulunmalı (bulunan: ${links.size})`);
+
+  const queue = [...links];
+  const broken = [];
+  const worker = async () => {
+    for (let href = queue.pop(); href; href = queue.pop()) {
+      const res = await fetch(`${BASE_URL}${href}`);
+      await res.arrayBuffer();
+      if (res.status !== 200) broken.push(`${href} (${res.status})`);
+    }
+  };
+  await Promise.all(Array.from({ length: 4 }, worker));
+  assert(broken.length === 0, `${links.size} iç bağlantının tümü 200 dönmeli (kırık: ${broken.join(", ") || "yok"})`);
+}
+
 async function runGroupC() {
   console.log("\n--- GRUP C: <title> Marka Eki Tekrarsızlık Denetimi ---");
   const titlePages = [
@@ -143,7 +165,7 @@ async function runGroupC() {
     "/fikstur/istanbul",
     "/puan-durumu/izmir",
     "/sonuclar/ankara",
-    "/kulupler/istanbul",
+    "/rehber",
     "/takvim",
     "/karsilastir",
   ];
@@ -248,6 +270,7 @@ async function runGroupEAndF() {
 async function main() {
   await runGroupA();
   await runGroupB();
+  await runInternalLinks();
   await runGroupC();
   await runGroupD();
   await runGroupEAndF();

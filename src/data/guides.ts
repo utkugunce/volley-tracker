@@ -492,20 +492,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
       },
     ],
     relatedSlugs: ["puan-durumu-ve-averaj-hesaplama", "voleybol-lisansi-nasil-cikarilir", "turkiye-sampiyonasi-statu-ve-finaller"],
-    internalLinks: [
-      {
-        title: "Çocuğum Hangi Ligde Oynar? (Hesaplayıcı)",
-        url: "/hangi-ligde-oynar",
-        description: "Doğum yılı ve cinsiyet seçerek saniyeler içinde resmi lig kategorisini ve kurallarını öğrenin.",
-        badge: "İnteraktif Araç",
-      },
-      {
-        title: "81 İl Kulüpler Dizini",
-        url: "/kulupler",
-        description: "İl ve ilçenizdeki resmi TVF tescilli altyapı kulüplerini inceleyin.",
-        badge: "Kulüpler",
-      },
-    ],
+    internalLinks: [],
   },
   {
     slug: "turkiye-sampiyonasi-statu-ve-finaller",
@@ -682,20 +669,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
       },
     ],
     relatedSlugs: ["tvf-altyapi-yas-kategorileri-ve-kurallari", "puan-durumu-ve-averaj-hesaplama", "istanbul-voleybol-altyapi-ligleri-rehberi"],
-    internalLinks: [
-      {
-        title: "Yakınınızdaki Voleybol Kulüpleri",
-        url: "/kulupler",
-        description: "Şehriniz ve ilçenizdeki tescilli voleybol altyapı kulüplerini harita ve listeyle bulun.",
-        badge: "Kulüp Arama",
-      },
-      {
-        title: "Yaş Kategorisi Sorgulama",
-        url: "/hangi-ligde-oynar",
-        description: "Hangi yaş kategorisinde lisans çıkarılacağını anında tespit edin.",
-        badge: "Hesaplayıcı",
-      },
-    ],
+    internalLinks: [],
   },
   {
     slug: "istanbul-voleybol-altyapi-ligleri-rehberi",
@@ -793,12 +767,6 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
         description: "Genç, Yıldız, Küçük ve Midi İstanbul liglerinin güncel puan cetvelleri.",
         badge: "İstanbul Puan",
       },
-      {
-        title: "İstanbul Voleybol Kulüpleri",
-        url: "/kulupler/istanbul",
-        description: "İlçe ilçe İstanbul'un tescilli voleybol kulüpleri rehberi.",
-        badge: "Kulüpler",
-      },
     ],
   },
   {
@@ -875,12 +843,6 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
         description: "Ankara altyapı liglerinin resmi puan cetvelleri.",
         badge: "Ankara Puan",
       },
-      {
-        title: "Ankara Voleybol Kulüpleri",
-        url: "/kulupler/ankara",
-        description: "Çankaya, Yenimahalle, Keçiören ve diğer ilçelerdeki voleybol kulüpleri.",
-        badge: "Kulüpler",
-      },
     ],
   },
   {
@@ -950,12 +912,6 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
         description: "İzmir lig gruplarının canlı puan durumu tablosu.",
         badge: "İzmir Puan",
       },
-      {
-        title: "İzmir Voleybol Kulüpleri",
-        url: "/kulupler/izmir",
-        description: "Konak, Karşıyaka, Bornova ve Gaziemir voleybol kulüpleri.",
-        badge: "Kulüpler",
-      },
     ],
   },
   {
@@ -1024,12 +980,6 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
         url: "/puan-durumu/bursa",
         description: "Bursa yerel liglerindeki güncel puan durumları.",
         badge: "Bursa Puan",
-      },
-      {
-        title: "Bursa Voleybol Kulüpleri",
-        url: "/kulupler/bursa",
-        description: "Nilüfer, Osmangazi, Yıldırım ilçelerindeki voleybol kulüpleri.",
-        badge: "Kulüpler",
       },
     ],
   },

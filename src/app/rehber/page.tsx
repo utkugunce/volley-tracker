@@ -1,13 +1,13 @@
 import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BookOpen, Sparkles, Trophy, ArrowRight, ArrowLeft, HelpCircle, Compass, Users } from "lucide-react";
+import { BookOpen, Sparkles, Trophy, ArrowRight, ArrowLeft, HelpCircle } from "lucide-react";
 import { getAllGuides, getFeaturedGuides } from "@/data/guides";
 import { GuideSearchFilter } from "@/components/guide/GuideSearchFilter";
 import { BreadcrumbJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Altyapı Voleybol Rehberi — Kurallar, Statüler ve Kılavuzlar",
+  title: "Voleybol Rehberi — Kurallar, Statüler ve Kılavuzlar",
   description:
     "TVF voleybol altyapı ligleri rehberi: Puan durumu ve averaj hesaplama, yaş kategorileri, file yükseklikleri, lisans çıkarma, Türkiye Şampiyonası statüsü ve şehir rehberleri.",
   keywords: [
@@ -53,24 +53,6 @@ export default function RehberPage() {
             <ArrowLeft className="w-4 h-4" />
             <span>Ana Sayfaya Dön</span>
           </Link>
-          <div className="flex items-center gap-3">
-            <Link
-              href="/hangi-ligde-oynar"
-              prefetch={false}
-              className="inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:underline"
-            >
-              <span>Yaş Hesaplayıcı</span>
-              <ArrowRight className="w-3.5 h-3.5" />
-            </Link>
-            <Link
-              href="/kulupler"
-              prefetch={false}
-              className="inline-flex items-center gap-1.5 text-xs font-bold text-ink-2 hover:text-ink transition-colors"
-            >
-              <span>Kulüpler</span>
-              <ArrowRight className="w-3.5 h-3.5" />
-            </Link>
-          </div>
         </div>
 
         {/* Hero Başlık Alanı */}
@@ -179,35 +161,7 @@ export default function RehberPage() {
         </div>
 
         {/* Alt Bilgi & Araçlar Köprüsü */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-line">
-          <Link
-            href="/hangi-ligde-oynar"
-            prefetch={false}
-            className="p-4 rounded-2xl bg-surface border border-line hover:border-primary/50 transition-colors flex items-center gap-3"
-          >
-            <div className="p-2.5 rounded-xl bg-primary/10 text-primary">
-              <Compass className="w-5 h-5" />
-            </div>
-            <div>
-              <div className="text-xs font-bold text-ink">Yaş Kategorisi Hesaplayıcı</div>
-              <div className="text-[11px] text-ink-2">Doğum yılına göre resmi ligini bul</div>
-            </div>
-          </Link>
-
-          <Link
-            href="/kulupler"
-            prefetch={false}
-            className="p-4 rounded-2xl bg-surface border border-line hover:border-primary/50 transition-colors flex items-center gap-3"
-          >
-            <div className="p-2.5 rounded-xl bg-primary/10 text-primary">
-              <Users className="w-5 h-5" />
-            </div>
-            <div>
-              <div className="text-xs font-bold text-ink">81 İl Kulüpler Rehberi</div>
-              <div className="text-[11px] text-ink-2">Tüm tescilli altyapı kulüpleri</div>
-            </div>
-          </Link>
-
+        <div className="pt-6 border-t border-line">
           <Link
             href="/puan-durumu"
             prefetch={false}
