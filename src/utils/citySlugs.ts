@@ -139,5 +139,4 @@ export const STATIC_ROOT_SEGMENTS: ReadonlySet<string> = new Set([
   "sampiyonlar",
   "sonuclar",
   "takvim",
-  "yapilacaklar",
 ]);

@@ -24,14 +24,14 @@ def test_pages_and_match_keyboard(browser, width, height, theme):
     page.on("pageerror", lambda error: failures.append(str(error)))
     ARTIFACTS.mkdir(parents=True, exist_ok=True)
     try:
-        for path in ["/", "/fikstur/afyon", "/puan-durumu/afyon"]:
+        for path in ["/", "/all", "/fikstur/afyon", "/puan-durumu/afyon"]:
             response = page.goto(BASE + path, wait_until="networkidle")
             assert response.status == 200
             page.locator("main").wait_for()
             page.wait_for_timeout(1200)  # hydration and view transitions
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), path
             page.screenshot(path=str(ARTIFACTS / f"{width}-{theme}-{path.replace('/', '_') or 'home'}.png"), full_page=True)
-            if path == "/":
+            if path == "/all":
                 assert page.get_by_role("heading", name=re.compile("Günün Maç Programı & Skorlar", re.I)).count() == 1
                 row = page.locator('[role="button"][aria-label*=" – "]').first
                 if row.count():
