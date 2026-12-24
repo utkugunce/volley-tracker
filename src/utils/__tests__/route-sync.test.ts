@@ -10,7 +10,7 @@ describe("Route Sync & City URL Mapping", () => {
       expect(getAppRoute("fixtures", "all")).toBe("/fikstur");
       expect(getAppRoute("results", "all")).toBe("/sonuclar");
       expect(getAppRoute("today", "all")).toBe("/gunun-maclari");
-      expect(getAppRoute("home", "all")).toBe("/");
+      expect(getAppRoute("home", "all")).toBe("/all");
       expect(getAppRoute("standings", "Tüm İller")).toBe("/puan-durumu");
       expect(getAppRoute("standings", undefined)).toBe("/puan-durumu");
     });

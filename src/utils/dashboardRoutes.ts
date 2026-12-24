@@ -22,7 +22,8 @@ export const getAppRoute = (
       return slug ? `/gunun-maclari/${slug}` : "/gunun-maclari";
     case "home":
     default:
-      return slug ? `/${slug}` : "/";
+      // "/" yapılacaklar listesidir; panonun ana sekmesi /all adresinde yaşar.
+      return slug ? `/${slug}` : "/all";
   }
 };
 

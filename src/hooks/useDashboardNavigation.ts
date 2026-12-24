@@ -37,10 +37,7 @@ export function useDashboardNavigation({
       if (typeof window === "undefined") return;
       const targetPath = getAppRoute(tab, currentCitySlug);
       const currentPath = window.location.pathname;
-      if (
-        currentPath !== targetPath &&
-        !(tab === "home" && currentCitySlug === "all" && currentPath === "/")
-      ) {
+      if (currentPath !== targetPath) {
         window.history.pushState({ tab, city: currentCitySlug }, "", targetPath);
       }
     };
