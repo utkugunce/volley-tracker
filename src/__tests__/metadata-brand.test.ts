@@ -101,6 +101,8 @@ describe("metadata — <title> içinde marka eki çift geçmemeli", () => {
 
   it("hiçbir doküman başlığı marka ekini içermez", () => {
     const violations: string[] = [];
+    // Ayraçsız marka adı: "Altyapı Voleybol Maç Takvimi | Altyapı Voleybol" da çift markadır.
+    const brand = suffix.replace(/^[|—–-]\s*/, "");
 
     for (const rel of pageFiles) {
       const raw = fs.readFileSync(path.join(ROOT, rel), "utf-8");
@@ -113,7 +115,7 @@ describe("metadata — <title> içinde marka eki çift geçmemeli", () => {
       const scan = stripSocialBlocks(raw, ["openGraph", "twitter"]);
       for (const assignment of findTitleAssignments(scan)) {
         const hitsBrand =
-          (suffix && assignment.text.includes(suffix)) ||
+          (brand && assignment.text.includes(brand)) ||
           (prefix && assignment.text.includes(prefix));
         if (hitsBrand) violations.push(`${rel}:${assignment.line} -> ${assignment.text.slice(0, 96)}`);
       }

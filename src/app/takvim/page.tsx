@@ -7,7 +7,7 @@ import type { CalendarMatch } from "@/utils/takvim";
 export const revalidate = 1800;
 
 export function generateMetadata(): Metadata {
-  const title = "Altyapı Voleybol Maç Takvimi";
+  const title = "Voleybol Maç Takvimi";
   const description =
     "TVF 81 İl Altyapı Voleybol (Genç, Yıldız, Küçük, Midi Kızlar) karşılaşmalarını ay takvimi üzerinde gün gün saatleri, salonları ve sonuçlarıyla takip edin.";
   const url = "https://altyapivoleybol.com.tr/takvim";

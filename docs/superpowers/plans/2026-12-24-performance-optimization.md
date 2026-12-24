@@ -62,6 +62,6 @@ Data functions were hashed against the original commit: 526 outputs, no differen
 
 ## Known, not changed
 
-- `scripts/smoke.mjs` fails 7 checks: it expects routes that do not exist (`/kulupler…`, `/hangi-ligde-oynar`), expects Bayburt to be hidden, and reads the `/takvim` title as a repeated brand.
+- `scripts/smoke.mjs`: the 7 failing checks were fixed in a follow-up commit (stale route expectations, dead links to removed pages, repeated brand in the `/takvim` title).
 - `/fikstur` and `/sonuclar` still embed every match in the HTML.
 - `getClientIp` trusts `cf-connecting-ip` first; without Cloudflare in front, a client can spoof it to evade rate limits.
