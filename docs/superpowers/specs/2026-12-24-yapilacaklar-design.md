@@ -19,3 +19,6 @@
 1. `src/utils/todoList.ts` + test (`src/utils/__tests__/todoList.test.ts`).
 2. Liste ana sayfadır (`src/app/page.tsx`, `src/components/todo/TodoList.tsx`); eski ana sayfa `/all` adresinde.
 3. Kontroller, derleme, tarayıcıda deneme, `main`'e push.
+
+## Sonradan değişiklik
+Sahibi ayrı liste yerine mevcut `VolleyboxWorkbenchPanel`'i ana sayfa olarak seçti (`src/components/dashboard/WorkbenchHome.tsx`). Yukarıdaki liste kaldırıldı.
