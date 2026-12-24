@@ -4,7 +4,7 @@ import path from "path";
 import { Match } from "@/types/fixture";
 import { applyOverridesToMatches, getOverridesDataSync, type MatchOverride } from "../overrides";
 import { TeamRostersDatabase } from "@/types/roster";
-import { isCityHidden } from "../cityHelper";
+import { CITY_DATA_TTL_MS, readAllCityFiles } from "../cityFiles";
 import type { StandingsCityEntry } from "./types";
 
 let cachedAllData: {
@@ -21,9 +21,6 @@ let rawAllData: {
   timestamp: number;
 } | null = null;
 
-// data/*.json derleme paketinden okunur ve yalnızca yeni deploy ile değişir.
-const CACHE_TTL_MS = process.env.NODE_ENV === "production" ? Number.POSITIVE_INFINITY : 60 * 1000;
-
 /** Override kümesinin ucuz imzası: yalnızca bir override eklenir/değişirse yeniden uygulanır. */
 function getOverridesKey(overrides: Record<string, MatchOverride>): string {
   return Object.values(overrides)
@@ -37,7 +34,7 @@ let rostersTimestamp = 0;
 
 export function loadTeamRosters(): TeamRostersDatabase {
   const now = Date.now();
-  if (cachedRosters && now - rostersTimestamp < CACHE_TTL_MS) {
+  if (cachedRosters && now - rostersTimestamp < CITY_DATA_TTL_MS) {
     return cachedRosters;
   }
   const rostersPath = path.join(process.cwd(), "data", "team-rosters.json");
@@ -79,14 +76,14 @@ export function loadAllCityData(): {
 
   if (
     cachedAllData &&
-    now - cachedAllData.timestamp < CACHE_TTL_MS &&
+    now - cachedAllData.timestamp < CITY_DATA_TTL_MS &&
     cachedAllData.overridesKey === currentOverridesKey
   ) {
     return cachedAllData;
   }
 
   // Ham veri önbellekte varsa disk I/O yapmadan doğrudan override'ı uygula
-  if (rawAllData && now - rawAllData.timestamp < CACHE_TTL_MS) {
+  if (rawAllData && now - rawAllData.timestamp < CITY_DATA_TTL_MS) {
     const patchedMatches = applyOverridesToMatches(rawAllData.matches, overrides);
     cachedAllData = {
       matches: patchedMatches,
@@ -122,39 +119,13 @@ function readRawDataFromDisk(now: number): {
   const allMatches: Match[] = [];
   const standingsByCity: Record<string, StandingsCityEntry> = {};
 
-  const citiesDir = path.join(process.cwd(), "data", "cities");
-  if (fs.existsSync(citiesDir)) {
-    const files = fs.readdirSync(citiesDir);
-    for (const file of files) {
-      if (!file.endsWith(".json")) continue;
-      const fileSlug = file.replace(/\.json$/, "");
-      if (isCityHidden(fileSlug)) continue;
-
-      const fullPath = path.join(citiesDir, file);
-      try {
-        const content = fs.readFileSync(fullPath, "utf-8");
-        const parsed = JSON.parse(content);
-        const cityName = parsed.city || fileSlug;
-        if (isCityHidden(cityName) || isCityHidden(parsed.slug)) continue;
-
-        if (Array.isArray(parsed.matches)) {
-          for (const m of parsed.matches) {
-            allMatches.push({
-              ...m,
-              city: m.city || cityName,
-            });
-          }
-        }
-
-        if (parsed.standings && typeof parsed.standings === "object") {
-          standingsByCity[cityName] = {
-            city: cityName,
-            standings: parsed.standings,
-          };
-        }
-      } catch (err) {
-        console.error(`Error loading city data for ${file}:`, err);
-      }
+  for (const { slug, data } of readAllCityFiles()) {
+    const cityName = data.city || slug;
+    for (const m of Array.isArray(data.matches) ? data.matches : []) {
+      allMatches.push(m.city ? m : { ...m, city: cityName });
+    }
+    if (data.standings && typeof data.standings === "object") {
+      standingsByCity[cityName] = { city: cityName, standings: data.standings };
     }
   }
 

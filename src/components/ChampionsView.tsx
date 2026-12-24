@@ -161,7 +161,7 @@ function PodiumCard({
         <div className="flex shrink-0 items-center gap-1">
           {isCurrentSeason && (
             <Link
-              href={`/${entry.citySlug}/${entry.leagueSlug}`}
+              href={`/lig/${entry.citySlug}/${entry.leagueSlug}`}
               className="rounded-lg border border-line/80 px-2 py-1 text-[11px] font-medium text-slate-300 transition-colors hover:border-white/20 hover:text-white"
             >
               Lig

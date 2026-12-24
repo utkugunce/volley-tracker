@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useCallback, useState, useEffect } from "react";
 import type { Match } from "@/types/fixture";
 import { checkAndTriggerMatchReminders } from "@/utils/notifications";
 
@@ -10,8 +10,9 @@ export function useFavorites(matches: Match[] | undefined) {
   useEffect(() => {
     try {
       const saved = localStorage.getItem("tvf_favorites");
-      if (saved) {
-        setFavorites(JSON.parse(saved));
+      const parsed: unknown = saved ? JSON.parse(saved) : null;
+      if (Array.isArray(parsed)) {
+        setFavorites(parsed.filter((id): id is string => typeof id === "string"));
       }
     } catch {
       // ignore
@@ -33,7 +34,7 @@ export function useFavorites(matches: Match[] | undefined) {
     return () => clearInterval(timer);
   }, [favorites, matches]);
 
-  const toggleFavorite = (matchId: string) => {
+  const toggleFavorite = useCallback((matchId: string) => {
     setFavorites((prev) => {
       const next = prev.includes(matchId)
         ? prev.filter((id) => id !== matchId)
@@ -45,7 +46,7 @@ export function useFavorites(matches: Match[] | undefined) {
       }
       return next;
     });
-  };
+  }, []);
 
   return { favorites, toggleFavorite };
 }

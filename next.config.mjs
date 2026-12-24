@@ -1,3 +1,5 @@
+import { fileURLToPath } from "node:url";
+
 const securityHeaders = [
   {
     key: "X-DNS-Prefetch-Control",
@@ -77,6 +79,17 @@ const nextConfig = {
   typescript: {
     // CI ve yerel ortamda 'npm run typecheck' calistirildigi icin Vercel build suresini 35+ saniye kisaltmak amaciyla derleme sirasinda tsc atlanir
     ignoreBuildErrors: true,
+  },
+  turbopack: {
+    rules: {
+      // Tarayıcı paketine ham ~1 MB JSON yerine yalnızca istemcinin okuduğu alanlar girer.
+      // Sunucu ve testler özgün dosyayı kullanır; ayrıntı yükleyicinin içinde.
+      "volleybox-mappings.json": {
+        condition: "browser",
+        loaders: [fileURLToPath(new URL("./config/volleybox-mappings-loader.cjs", import.meta.url))],
+        as: "*.js",
+      },
+    },
   },
   experimental: {
     // Lucide ikonlarının tüm paketi yerine yalnızca kullanılan ikonların import edilmesini sağlayarak derleme süresini ve bundle boyutunu düşürür

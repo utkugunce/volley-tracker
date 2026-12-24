@@ -2,7 +2,8 @@ import { describe, it, expect, vi } from "vitest";
 import React from "react";
 import { render, screen } from "@testing-library/react";
 import { MainLayout } from "../MainLayout";
-import { MatchSelectionProvider, findDefaultSelectedMatch, isMatchScored } from "@/context/MatchSelectionContext";
+import { MatchSelectionProvider, findDefaultSelectedMatch } from "@/context/MatchSelectionContext";
+import { isMatchScored } from "@/utils/matchScoring";
 import { Match } from "@/types/fixture";
 
 const mockMatches: Match[] = [

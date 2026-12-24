@@ -1,19 +1,9 @@
-import fs from "fs";
-import path from "path";
 import { Match, StandingItem, VolleyboxLeagueMapping } from "@/types/fixture";
 import { slugify } from "./slugify";
 import { getVolleyboxLeagueMapping, extractAgeGroup } from "./volleybox";
 import { compareMatchDateTime } from "./calendar";
 import { isCityHidden } from "./cityHelper";
-
-/** data/cities/<il>.json dosyasından bu modülün okuduğu alanlar. */
-interface CityFileData {
-  city?: string;
-  source?: string;
-  updated_at?: string;
-  matches?: Match[];
-  standings?: Record<string, StandingItem[]>;
-}
+import { readAllCityFiles, readCityFile } from "./cityFiles";
 
 export interface LeagueGroupStanding {
   groupName: string;
@@ -87,35 +77,10 @@ export function getLeagueData(citySlug: string, leagueSlug: string): LeagueData 
     return null;
   }
 
-  const citiesDir = path.join(process.cwd(), "data", "cities");
-
-  // Altyapı ligleri: İlgili il dosyasını oku
-  let cityFile = path.join(citiesDir, `${citySlug}.json`);
-  let parsedCity: CityFileData | null = null;
-
-  if (fs.existsSync(cityFile)) {
-    try {
-      parsedCity = JSON.parse(fs.readFileSync(cityFile, "utf-8"));
-    } catch (e) {
-      console.error(`Error reading ${cityFile}:`, e);
-    }
-  }
-
-  // Eğer doğrudan şehir dosyası bulunamazsa tüm şehir dosyalarını tara
-  if (!parsedCity && fs.existsSync(citiesDir)) {
-    const files = fs.readdirSync(citiesDir).filter((f) => f.endsWith(".json"));
-    for (const f of files) {
-      if (isCityHidden(f.replace(".json", ""))) continue;
-      try {
-        const d = JSON.parse(fs.readFileSync(path.join(citiesDir, f), "utf-8"));
-        if (isCityHidden(d.city)) continue;
-        if (slugify(d.city || "") === citySlug) {
-          parsedCity = d;
-          break;
-        }
-      } catch {}
-    }
-  }
+  // İlgili ilin dosyası; slug dosya adıyla örtüşmüyorsa (afyon / afyonkarahisar) il adından bulunur.
+  const parsedCity =
+    readCityFile(citySlug) ??
+    readAllCityFiles().find(({ data }) => slugify(data.city || "") === citySlug)?.data;
 
   if (!parsedCity) {
     return null;

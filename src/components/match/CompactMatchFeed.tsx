@@ -6,7 +6,7 @@ import { DateNavigationRibbon, StatusFilterType } from "./DateNavigationRibbon";
 import { LeagueSection } from "./LeagueSection";
 import { MatchRowMode } from "./CompactMatchRow";
 import { formatLeagueCategoryTitle } from "@/utils/grouping";
-import { isMatchScored } from "@/context/MatchSelectionContext";
+import { isMatchScored } from "@/utils/matchScoring";
 import { SearchX } from "lucide-react";
 
 interface CompactMatchFeedProps {

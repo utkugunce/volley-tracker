@@ -1,11 +1,9 @@
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
-import fs from "fs";
-import path from "path";
 import { getLeagueData } from "@/utils/leagueData";
 import { LeagueHubClient } from "@/components/league/LeagueHubClient";
 import { slugify } from "@/utils/slugify";
-import { isCityHidden } from "@/utils/cityHelper";
+import { readAllCityFiles } from "@/utils/cityFiles";
 
 export const revalidate = 300;
 
@@ -55,33 +53,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 }
 
 export function generateStaticParams() {
-  const params: { slug: string[] }[] = [];
-
-  try {
-    const citiesDir = path.join(process.cwd(), "data", "cities");
-    if (fs.existsSync(citiesDir)) {
-      const files = fs.readdirSync(citiesDir).filter((f) => f.endsWith(".json"));
-      for (const file of files) {
-        const fileSlug = file.replace(".json", "");
-        if (isCityHidden(fileSlug)) continue;
-        try {
-          const content = fs.readFileSync(path.join(citiesDir, file), "utf-8");
-          const parsed = JSON.parse(content);
-          const citySlug = slugify(parsed.city || fileSlug);
-          if (isCityHidden(citySlug)) continue;
-          const categories: string[] = parsed.filters?.categories || [];
-
-          for (const cat of categories) {
-            if (cat !== "Tümü") {
-              params.push({ slug: [citySlug, slugify(cat)] });
-            }
-          }
-        } catch {}
-      }
-    }
-  } catch {}
-
-  return params;
+  return readAllCityFiles().flatMap(({ slug, data }) => {
+    const citySlug = slugify(data.city || slug);
+    return (data.filters?.categories || [])
+      .filter((category) => category !== "Tümü")
+      .map((category) => ({ slug: [citySlug, slugify(category)] }));
+  });
 }
 
 export default async function LeagueSlugPage({ params }: PageProps) {

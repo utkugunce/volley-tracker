@@ -10,6 +10,7 @@ import {
 import { applyOverridesToMatchesAsync } from "@/utils/overrides";
 import { parseMatchDateTime } from "@/utils/notifications";
 import { Match } from "@/types/fixture";
+import { readAllCityFiles } from "@/utils/cityFiles";
 import { getRateLimitResponse, requireConfiguredSecret } from "@/utils/apiSecurity";
 import { RateLimiter } from "@/utils/rateLimit";
 
@@ -23,24 +24,12 @@ function loadAllMatches(): Match[] {
   const allMatches: Match[] = [];
   const seenIds = new Set<string>();
 
-  // 1. data/cities dizinindeki tüm illeri topla
-  const citiesDir = path.join(process.cwd(), "data", "cities");
-  if (fs.existsSync(citiesDir)) {
-    const files = fs.readdirSync(citiesDir).filter((f) => f.endsWith(".json"));
-    for (const file of files) {
-      try {
-        const content = fs.readFileSync(path.join(citiesDir, file), "utf-8");
-        const parsed = JSON.parse(content);
-        if (Array.isArray(parsed.matches)) {
-          for (const m of parsed.matches) {
-            if (m.id && !seenIds.has(m.id)) {
-              seenIds.add(m.id);
-              allMatches.push(m);
-            }
-          }
-        }
-      } catch {
-        // Hatalı dosyayı atla
+  // 1. Tüm illerin maçları
+  for (const { data } of readAllCityFiles()) {
+    for (const m of data.matches || []) {
+      if (m.id && !seenIds.has(m.id)) {
+        seenIds.add(m.id);
+        allMatches.push(m);
       }
     }
   }

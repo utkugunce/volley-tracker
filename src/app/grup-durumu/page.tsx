@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import { DashboardClient } from "@/components/DashboardClient";
-import { getInitialFixturesResolved as getInitialFixtures } from "@/utils/loadFixtures";
+import { getInitialHomeFixtures } from "@/utils/loadFixtures";
 
 export const revalidate = 900;
 
@@ -32,6 +32,7 @@ export function generateMetadata(): Metadata {
 }
 
 export default async function GroupStatusPage() {
-  const initialData = await getInitialFixtures();
-  return <DashboardClient initialData={initialData} initialTab="group-status" />;
+  // Bu sekme maç listesi çizmez: hafif veriyle açılır, tam veri ilk boyamadan sonra tamamlanır.
+  const initialData = await getInitialHomeFixtures();
+  return <DashboardClient initialData={initialData} initialTab="group-status" initialDataPartial />;
 }

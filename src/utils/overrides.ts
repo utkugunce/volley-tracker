@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import { Match } from "@/types/fixture";
 import { put, list } from "@vercel/blob";
+import type { SupabaseClient } from "@supabase/supabase-js";
 import { getSupabaseAdmin } from "@/utils/supabaseAdmin";
 import { toErrorLike } from "@/utils/errors";
 
@@ -30,6 +31,57 @@ export interface AuditLogEntry {
 export interface OverridesData {
   overrides: Record<string, MatchOverride>;
   audit_log: AuditLogEntry[];
+}
+
+/** override_audit_log.id sütunu uuid'dir; eski biçimli kimlikler Supabase'e yazılamaz. */
+const UUID_REGEX = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
+/** manual_overrides satırı: set_scores ve status veritabanında her zaman dolu/null'dır. */
+type OverrideRow = Omit<MatchOverride, "set_scores" | "status"> & { set_scores: unknown; status: Match["status"] | null };
+
+function toOverrideRow(o: MatchOverride): OverrideRow {
+  return {
+    match_id: o.match_id,
+    home_score: o.home_score,
+    away_score: o.away_score,
+    set_scores: o.set_scores || [],
+    status: o.status || null,
+    updated_at: o.updated_at,
+    updated_by: o.updated_by,
+    reason: o.reason,
+  };
+}
+
+function fromOverrideRow(row: OverrideRow): MatchOverride {
+  return {
+    match_id: row.match_id,
+    home_score: row.home_score,
+    away_score: row.away_score,
+    set_scores: Array.isArray(row.set_scores) ? row.set_scores : [],
+    status: row.status || undefined,
+    updated_at: row.updated_at,
+    updated_by: row.updated_by,
+    reason: row.reason,
+  };
+}
+
+function toAuditRow(entry: AuditLogEntry) {
+  return {
+    id: entry.id,
+    match_id: entry.match_id,
+    action: entry.action,
+    timestamp: entry.timestamp,
+    updated_by: entry.updated_by,
+    reason: entry.reason,
+    old_value: entry.old_value || null,
+    new_value: entry.new_value || null,
+  };
+}
+
+async function insertAuditEntry(supabase: SupabaseClient, entry: AuditLogEntry): Promise<void> {
+  if (!UUID_REGEX.test(entry.id)) return;
+  const { error } = await supabase.from("override_audit_log").insert(toAuditRow(entry));
+  if (error) throw new Error(`Supabase audit log yazılamadı: ${error.message}`);
 }
 
 /**
@@ -90,16 +142,7 @@ export async function getOverridesData(): Promise<OverridesData> {
 
     if (!overridesError && !auditError) {
       const data: OverridesData = {
-        overrides: Object.fromEntries((overrideRows || []).map((row) => [row.match_id, {
-          match_id: row.match_id,
-          home_score: row.home_score,
-          away_score: row.away_score,
-          set_scores: Array.isArray(row.set_scores) ? row.set_scores : [],
-          status: row.status || undefined,
-          updated_at: row.updated_at,
-          updated_by: row.updated_by,
-          reason: row.reason,
-        }])),
+        overrides: Object.fromEntries((overrideRows || []).map((row) => [row.match_id, fromOverrideRow(row)])),
         audit_log: (auditRows || []).map((row) => ({
           id: row.id,
           match_id: row.match_id,
@@ -155,16 +198,7 @@ export async function saveOverridesData(data: OverridesData): Promise<void> {
 
   const supabase = getSupabaseAdmin();
   if (supabase) {
-    const overrideRows = Object.values(data.overrides).map((override) => ({
-      match_id: override.match_id,
-      home_score: override.home_score,
-      away_score: override.away_score,
-      set_scores: override.set_scores || [],
-      status: override.status || null,
-      updated_at: override.updated_at,
-      updated_by: override.updated_by,
-      reason: override.reason,
-    }));
+    const overrideRows = Object.values(data.overrides).map(toOverrideRow);
     const { data: existingRows, error: existingError } = await supabase
       .from("manual_overrides")
       .select("match_id");
@@ -183,19 +217,9 @@ export async function saveOverridesData(data: OverridesData): Promise<void> {
       if (error) throw new Error(`Supabase override yazılamadı: ${error.message}`);
     }
     if (data.audit_log.length) {
-      const uuidRegex = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
       const auditRows = data.audit_log
-        .filter((entry) => uuidRegex.test(entry.id))
-        .map((entry) => ({
-          id: entry.id,
-          match_id: entry.match_id,
-          action: entry.action,
-          timestamp: entry.timestamp,
-          updated_by: entry.updated_by,
-          reason: entry.reason,
-          old_value: entry.old_value || null,
-          new_value: entry.new_value || null,
-        }));
+        .filter((entry) => UUID_REGEX.test(entry.id))
+        .map(toAuditRow);
       if (auditRows.length) {
         const { error } = await supabase
           .from("override_audit_log")
@@ -260,35 +284,10 @@ export async function upsertSingleOverride(
 
   const supabase = getSupabaseAdmin();
   if (supabase) {
-    const { error: upsertErr } = await supabase.from("manual_overrides").upsert(
-      {
-        match_id: override.match_id,
-        home_score: override.home_score,
-        away_score: override.away_score,
-        set_scores: override.set_scores || [],
-        status: override.status || null,
-        updated_at: override.updated_at,
-        updated_by: override.updated_by,
-        reason: override.reason,
-      },
-      { onConflict: "match_id" }
-    );
+    const { error: upsertErr } = await supabase.from("manual_overrides").upsert(toOverrideRow(override), { onConflict: "match_id" });
     if (upsertErr) throw new Error(`Supabase override yazılamadı: ${upsertErr.message}`);
 
-    const uuidRegex = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-    if (uuidRegex.test(auditEntry.id)) {
-      const { error: auditErr } = await supabase.from("override_audit_log").insert({
-        id: auditEntry.id,
-        match_id: auditEntry.match_id,
-        action: auditEntry.action,
-        timestamp: auditEntry.timestamp,
-        updated_by: auditEntry.updated_by,
-        reason: auditEntry.reason,
-        old_value: auditEntry.old_value || null,
-        new_value: auditEntry.new_value || null,
-      });
-      if (auditErr) throw new Error(`Supabase audit log yazılamadı: ${auditErr.message}`);
-    }
+    await insertAuditEntry(supabase, auditEntry);
     return;
   }
 
@@ -314,20 +313,7 @@ export async function deleteSingleOverride(
       .eq("match_id", matchId);
     if (delErr) throw new Error(`Supabase override silinemedi: ${delErr.message}`);
 
-    const uuidRegex = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-    if (uuidRegex.test(auditEntry.id)) {
-      const { error: auditErr } = await supabase.from("override_audit_log").insert({
-        id: auditEntry.id,
-        match_id: auditEntry.match_id,
-        action: auditEntry.action,
-        timestamp: auditEntry.timestamp,
-        updated_by: auditEntry.updated_by,
-        reason: auditEntry.reason,
-        old_value: auditEntry.old_value || null,
-        new_value: auditEntry.new_value || null,
-      });
-      if (auditErr) throw new Error(`Supabase audit log yazılamadı: ${auditErr.message}`);
-    }
+    await insertAuditEntry(supabase, auditEntry);
     return;
   }
 
@@ -399,19 +385,7 @@ async function fetchActiveOverrides(): Promise<Record<string, MatchOverride>> {
       .select("match_id, home_score, away_score, set_scores, status, updated_at, updated_by, reason");
     if (!error) {
       const overrides: Record<string, MatchOverride> = Object.fromEntries(
-        (rows || []).map((row) => [
-          row.match_id,
-          {
-            match_id: row.match_id,
-            home_score: row.home_score,
-            away_score: row.away_score,
-            set_scores: Array.isArray(row.set_scores) ? row.set_scores : [],
-            status: row.status || undefined,
-            updated_at: row.updated_at,
-            updated_by: row.updated_by,
-            reason: row.reason,
-          },
-        ])
+        (rows || []).map((row) => [row.match_id, fromOverrideRow(row)])
       );
       memoryOverridesCache = { overrides, audit_log: memoryOverridesCache?.audit_log ?? [] };
       return overrides;

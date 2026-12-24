@@ -2,21 +2,10 @@ import { useState, useEffect, useCallback, useRef } from "react";
 import type { FixturesData, Match } from "@/types/fixture";
 import { TimedCache } from "@/utils/timedCache";
 import { toErrorLike } from "@/utils/errors";
+import { hasFinalScore, isSameFixtureMatch, matchIdentityKey } from "@/utils/matchIdentity";
 
 // İstemci tarafı şehir verisi önbelleği (Tekrar tıklanan iller 0ms anında açılır)
 const clientCityCache = new TimedCache<FixturesData>();
-
-function matchIdentityKey(m: Match): string {
-  return `${m.date || ""}|${(m.home_team || "").trim()}|${(m.away_team || "").trim()}`;
-}
-
-function isSameFixtureMatch(a: Match, b: Match): boolean {
-  return (
-    (a.home_team || "").trim() === (b.home_team || "").trim() &&
-    (a.away_team || "").trim() === (b.away_team || "").trim() &&
-    (a.date || "") === (b.date || "")
-  );
-}
 
 /**
  * SSR (initialData) veya mevcut ekranda skoru zaten gelmiş ("finished") bir maçın,
@@ -38,10 +27,7 @@ export function preserveScoredMatches(
   const scoredByKey = new Map<string, Match>();
   for (const cm of current.matches) {
     if (!cm) continue;
-    const hasScore =
-      cm.status === "finished" ||
-      (cm.home_score !== null && cm.home_score !== undefined && cm.away_score !== null && cm.away_score !== undefined);
-    if (hasScore) {
+    if (hasFinalScore(cm)) {
       if (cm.id) scoredById.set(cm.id, cm);
       if (cm.home_team && cm.away_team) scoredByKey.set(matchIdentityKey(cm), cm);
     }
@@ -59,11 +45,7 @@ export function preserveScoredMatches(
         : scoredByKey.get(matchIdentityKey(im));
     if (!prev) return im;
 
-    const incomingHasScore =
-      im.status === "finished" ||
-      (im.home_score !== null && im.home_score !== undefined && im.away_score !== null && im.away_score !== undefined);
-
-    if (!incomingHasScore) {
+    if (!hasFinalScore(im)) {
       changed = true;
       return {
         ...im,
@@ -143,10 +125,9 @@ export function useFixturesData({
           return true;
         }
 
-        const res = await fetch(`/api/fixtures?city=${currentCitySlug}&_t=${Date.now()}`, {
-          cache: "no-store",
-          headers: { "Cache-Control": "no-cache" },
-        });
+        // Sabit adres: her ziyarette benzersiz `_t` parametresi CDN önbelleğini atlayıp ~3 MB'lık
+        // yanıtı fonksiyona yeniden ürettiriyordu. Bayat skorları preserveScoredMatches zaten engeller.
+        const res = await fetch(`/api/fixtures?city=${currentCitySlug}`);
         if (!res.ok) {
           console.warn("Tam il verisi arka planda alınamadı, mevcut veri korunuyor.");
           return false;

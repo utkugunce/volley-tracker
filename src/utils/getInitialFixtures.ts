@@ -1,15 +1,56 @@
 import fs from "fs";
 import path from "path";
 import { FixturesData, Match, StandingItem } from "@/types/fixture";
-import { isCityHidden } from "./cityHelper";
+import { CITY_DATA_TTL_MS, readAllCityFiles, readCityFile } from "./cityFiles";
 import { isMatchScored } from "./matchScoring";
 import { getIstanbulDateString, isMatchPlayedOrScored } from "./calendar";
 
-// data/*.json derleme paketinden okunur ve yalnızca yeni deploy ile değişir; üretimde instance
-// ömrü boyunca önbellekte tutmak her dakika 1+ MB JSON'u yeniden ayrıştırmayı (Fluid Active CPU) önler.
-const CACHE_TTL_MS = process.env.NODE_ENV === "production" ? Number.POSITIVE_INFINITY : 60 * 1000;
 let cachedAllData: { data: FixturesData; timestamp: number } | null = null;
-const cachedCityData = new Map<string, { data: FixturesData; timestamp: number }>();
+
+const SEASON_START = "2026-08-01";
+
+/** Tüm illerin güncel sezon verisini tek veri kümesinde birleştirir; hiç maç yoksa null. */
+function mergeAllCities(): FixturesData | null {
+  const matches: Match[] = [];
+  const standings: Record<string, StandingItem[]> = {};
+  const categories = new Set<string>(["Tümü"]);
+  const halls = new Set<string>(["Tümü"]);
+  let updatedAt = new Date(0).toISOString();
+
+  for (const { slug, data } of readAllCityFiles()) {
+    const cityName = data.city || slug;
+    const cityMatches = Array.isArray(data.matches) ? data.matches : [];
+
+    // Yalnızca eski sezon maçı olan il tamamen atlanır
+    if (cityMatches.length > 0 && !cityMatches.some((m) => m.date && m.date >= SEASON_START)) continue;
+
+    if (data.updated_at && data.updated_at > updatedAt) updatedAt = data.updated_at;
+    for (const m of cityMatches) {
+      if (m.date && m.date < SEASON_START) continue;
+      matches.push(m.city ? m : { ...m, city: cityName });
+      if (m.category) categories.add(m.category);
+      if (m.hall) halls.add(m.hall);
+    }
+    for (const [key, table] of Object.entries(data.standings || {})) standings[`${cityName} - ${key}`] = table;
+  }
+
+  if (matches.length === 0) return null;
+  return {
+    city: "Tüm İller",
+    title: "TVF Türkiye Geneli Genç & Yıldız Kızlar Süper Lig",
+    updated_at: updatedAt,
+    total_matches: matches.length,
+    source: "TVF İl Temsilcilikleri",
+    filters: {
+      categories: Array.from(categories),
+      age_groups: ["Tümü", "Genç", "Yıldız"],
+      genders: ["Kız"],
+      halls: Array.from(halls),
+    },
+    matches,
+    standings,
+  };
+}
 
 /**
  * Sunucu tarafında (SSR/SSG) fikstür ve puan durumu verilerini yükler.
@@ -19,31 +60,11 @@ const cachedCityData = new Map<string, { data: FixturesData; timestamp: number }
 export function getInitialFixtures(citySlug?: string): FixturesData {
   const now = Date.now();
   try {
-    const citiesDir = path.join(process.cwd(), "data", "cities");
-
     // 1. Belirli bir il istendiyse doğrudan o ilin verisini döndür (gizli iller atlanır)
     if (citySlug && citySlug !== "all" && citySlug !== "Tüm İller") {
       const sanitizedSlug = citySlug.toLowerCase().replace(/[^a-z0-9_-]/g, "");
-      if (!isCityHidden(sanitizedSlug)) {
-        const cached = cachedCityData.get(sanitizedSlug);
-        if (cached && now - cached.timestamp < CACHE_TTL_MS) {
-          return cached.data;
-        }
-
-        const specificFile = path.join(citiesDir, `${sanitizedSlug}.json`);
-        if (fs.existsSync(specificFile)) {
-          try {
-            const content = fs.readFileSync(specificFile, "utf-8");
-            const parsed = JSON.parse(content);
-            if (parsed && typeof parsed === "object") {
-              cachedCityData.set(sanitizedSlug, { data: parsed, timestamp: now });
-              return parsed;
-            }
-          } catch (e) {
-            console.warn(`Error reading specific city file for ${citySlug}:`, e);
-          }
-        }
-      }
+      const cityFile = readCityFile(sanitizedSlug);
+      if (cityFile) return cityFile as FixturesData;
       // A missing city must never receive another city's fallback matches.
       return {
         city: citySlug, updated_at: new Date(0).toISOString(), total_matches: 0,
@@ -54,84 +75,19 @@ export function getInitialFixtures(citySlug?: string): FixturesData {
 
     // 2. Tüm İller için önbellek kontrolü
     if (!citySlug || citySlug === "all" || citySlug === "Tüm İller") {
-      if (cachedAllData && now - cachedAllData.timestamp < CACHE_TTL_MS) {
+      if (cachedAllData && now - cachedAllData.timestamp < CITY_DATA_TTL_MS) {
         return cachedAllData.data;
       }
     }
 
-    // 3. Tüm İller: data/cities klasöründeki tüm JSON dosyalarını tara ve birleştir
-    if (fs.existsSync(citiesDir)) {
-      const files = fs.readdirSync(citiesDir).filter((f) => f.endsWith(".json"));
-      const allMatches: Match[] = [];
-      const allStandings: Record<string, StandingItem[]> = {};
-      const categoriesSet = new Set<string>(["Tümü"]);
-      const hallsSet = new Set<string>(["Tümü"]);
-      let latestUpdated = new Date(0).toISOString();
-
-      for (const file of files) {
-        const fileSlug = file.replace(".json", "");
-        if (isCityHidden(fileSlug)) continue;
-        try {
-          const content = fs.readFileSync(path.join(citiesDir, file), "utf-8");
-          const parsed = JSON.parse(content);
-          const cityName = parsed.city || file.replace(".json", "");
-          if (isCityHidden(cityName)) continue;
-
-          // 2026-2027 sezonu öncesine ait (eski sezon) verileri filtrele
-          const hasCurrentMatches =
-            Array.isArray(parsed.matches) &&
-            parsed.matches.some((m: Match) => m.date && m.date >= "2026-08-01");
-          if (Array.isArray(parsed.matches) && parsed.matches.length > 0 && !hasCurrentMatches) {
-            continue;
-          }
-
-          if (parsed.updated_at && parsed.updated_at > latestUpdated) {
-            latestUpdated = parsed.updated_at;
-          }
-          if (Array.isArray(parsed.matches)) {
-            for (const m of parsed.matches) {
-              if (m.date && m.date < "2026-08-01") continue;
-              allMatches.push({
-                ...m,
-                city: m.city || cityName,
-              });
-              if (m.category) categoriesSet.add(m.category);
-              if (m.hall) hallsSet.add(m.hall);
-            }
-          }
-          if (parsed.standings && typeof parsed.standings === "object") {
-            for (const [k, v] of Object.entries(parsed.standings)) {
-              allStandings[`${cityName} - ${k}`] = v as StandingItem[];
-            }
-          }
-        } catch (e) {
-          console.warn(`Error reading city file ${file}:`, e);
-        }
-      }
-
-      if (allMatches.length > 0) {
-        const finalUpdatedAt = latestUpdated;
-        const result: FixturesData = {
-          city: "Tüm İller",
-          title: "TVF Türkiye Geneli Genç & Yıldız Kızlar Süper Lig",
-          updated_at: finalUpdatedAt,
-          total_matches: allMatches.length,
-          source: "TVF İl Temsilcilikleri",
-          filters: {
-            categories: Array.from(categoriesSet),
-            age_groups: ["Tümü", "Genç", "Yıldız"],
-            genders: ["Kız"],
-            halls: Array.from(hallsSet),
-          },
-          matches: allMatches,
-          standings: allStandings,
-        };
-        cachedAllData = { data: result, timestamp: now };
-        return result;
-      }
+    // 3. Tüm İller: il dosyalarını birleştir
+    const merged = mergeAllCities();
+    if (merged) {
+      cachedAllData = { data: merged, timestamp: now };
+      return merged;
     }
 
-    // 3. Klasörde maç yoksa veya okunamazsa data/fixtures.json yedeğini oku (geçici fallback)
+    // 4. Klasörde maç yoksa veya okunamazsa data/fixtures.json yedeğini oku (geçici fallback)
     const filePath = path.join(process.cwd(), "data", "fixtures.json");
     if (fs.existsSync(filePath)) {
       const content = fs.readFileSync(filePath, "utf-8");
@@ -143,7 +99,7 @@ export function getInitialFixtures(citySlug?: string): FixturesData {
     console.error("Fikstür verisi yüklenemedi:", e);
   }
 
-  // 4. Nihai güvenli fallback
+  // 5. Nihai güvenli fallback
   return {
     city: "Tüm İller",
     title: "TVF Türkiye Geneli Genç & Yıldız Kızlar Süper Lig",

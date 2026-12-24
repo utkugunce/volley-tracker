@@ -4,6 +4,7 @@ import { getSupabaseFixturesCached } from "./supabaseFixtures";
 import { reconcileWithLocalFixtures } from "./fixtureReconciliation";
 import { applyOverridesToMatchesAsync } from "./overrides";
 import { isCityHidden } from "./cityHelper";
+import { compactMatch } from "./compactMatch";
 import type { FixturesData } from "@/types/fixture";
 
 /** Shared SSR/API policy: Supabase, score-preserving local reconciliation, then manual overrides. */
@@ -15,7 +16,7 @@ export async function loadFixtures(city = "all"): Promise<FixturesData> {
   catch { reportDataEvent("fallback", slug); }
   const useRemote = Boolean(remote && (remote.matches.length || Object.keys(remote.standings || {}).length));
   const base = useRemote ? reconcileWithLocalFixtures(remote!, slug) : getInitialFixtures(slug);
-  const matches = await applyOverridesToMatchesAsync(base.matches || []);
+  const matches = (await applyOverridesToMatchesAsync(base.matches || [])).map(compactMatch);
   return { ...base, matches, total_matches: matches.length, data_source: useRemote ? "supabase" : "json-fallback" };
 }
 export const getInitialFixturesResolved = loadFixtures;

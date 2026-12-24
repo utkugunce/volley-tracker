@@ -2,7 +2,6 @@ import { NextResponse } from "next/server";
 import fs from "fs";
 import path from "path";
 import { isCityHidden } from "@/utils/cityHelper";
-import { loadCitiesWithFallback } from "@/utils/supabaseData";
 
 /** data/cities.json içindeki il kaydından bu rotanın okuduğu alanlar. */
 interface CityListEntry {
@@ -13,15 +12,14 @@ interface CityListEntry {
 
 export async function GET() {
   try {
-    const fallbackCities = await loadCitiesWithFallback();
     const filePath = path.join(process.cwd(), "data", "cities.json");
-    let data: { cities?: CityListEntry[]; updated_at?: string } = { cities: fallbackCities };
+    let data: { cities?: CityListEntry[]; updated_at?: string } = {};
     if (fs.existsSync(filePath)) {
       try {
         const fileContent = fs.readFileSync(filePath, "utf-8");
         data = JSON.parse(fileContent);
       } catch {
-        // fallbackCities kullanılır
+        // Bozuk dosyada boş liste döner
       }
     }
 

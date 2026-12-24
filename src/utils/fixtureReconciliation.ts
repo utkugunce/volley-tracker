@@ -1,18 +1,7 @@
 import type { FixturesData, Match } from "@/types/fixture";
 import { getInitialFixtures } from "./getInitialFixtures";
 import { isCityHidden } from "./cityHelper";
-
-function matchIdentityKey(m: Match): string {
-  return `${m.date || ""}|${(m.home_team || "").trim()}|${(m.away_team || "").trim()}`;
-}
-
-function isSameFixtureMatch(a: Match, b: Match): boolean {
-  return (
-    (a.home_team || "").trim() === (b.home_team || "").trim() &&
-    (a.away_team || "").trim() === (b.away_team || "").trim() &&
-    (a.date || "") === (b.date || "")
-  );
-}
+import { hasFinalScore, isSameFixtureMatch, matchIdentityKey } from "./matchIdentity";
 
 export function reconcileWithLocalFixtures(supabaseData: FixturesData, citySlug: string): FixturesData {
   try {
@@ -42,12 +31,8 @@ export function reconcileWithLocalFixtures(supabaseData: FixturesData, citySlug:
           : localByKey.get(sKey);
       if (!lm) return sm;
 
-      const supaHasScore =
-        sm.status === "finished" ||
-        (sm.home_score !== null && sm.home_score !== undefined && sm.away_score !== null && sm.away_score !== undefined);
-      const localHasScore =
-        lm.status === "finished" ||
-        (lm.home_score !== null && lm.home_score !== undefined && lm.away_score !== null && lm.away_score !== undefined);
+      const supaHasScore = hasFinalScore(sm);
+      const localHasScore = hasFinalScore(lm);
 
       const shouldUseLocalVolleybox = Boolean(
         lm.volleybox?.synced &&

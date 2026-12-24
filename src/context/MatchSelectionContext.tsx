@@ -2,13 +2,7 @@
 
 import React, { createContext, useContext, useState, useEffect, useMemo, useCallback } from "react";
 import { Match } from "@/types/fixture";
-
-export const isMatchScored = (m: Match): boolean => {
-  if (m.home_score !== null && m.home_score !== undefined && m.away_score !== null && m.away_score !== undefined) return true;
-  if (m.score && m.score.trim() !== "" && m.score.trim() !== "- : -" && m.score.toLowerCase() !== "vs") return true;
-  if (m.volleybox?.has_score && m.volleybox?.score) return true;
-  return false;
-};
+import { isMatchScored } from "@/utils/matchScoring";
 
 /**
  * Sayfa ilk açıldığında varsayılan maçı seçme kuralı:
