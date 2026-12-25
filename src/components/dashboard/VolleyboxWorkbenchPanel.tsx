@@ -7,6 +7,7 @@ import {
   CheckCircle2,
   ChevronDown,
   ClipboardCopy,
+  Clock,
   Database,
   Download,
   ExternalLink,
@@ -69,6 +70,7 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
   const [activeTab, setActiveTab] = useState<VolleyboxQueueTab>(() => {
     if (workbench.counts.missingScores > 0) return "missing_scores";
     if (workbench.counts.discrepancies > 0) return "discrepancies";
+    if (workbench.counts.timeAnnounced > 0) return "time_announced";
     if (workbench.counts.unsynced > 0) return "unsynced";
     if (workbench.counts.unmappedTeams > 0) return "unmapped_teams";
     return "missing_scores";
@@ -84,7 +86,10 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
   const copyTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const isMatchTab =
-    activeTab === "missing_scores" || activeTab === "discrepancies" || activeTab === "unsynced";
+    activeTab === "missing_scores" ||
+    activeTab === "discrepancies" ||
+    activeTab === "time_announced" ||
+    activeTab === "unsynced";
 
   const resetMatchFilters = () => {
     setCityFilter("all");
@@ -144,6 +149,13 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
       accentClass: "border-amber-500/40 text-amber-300 bg-amber-500/15",
     },
     {
+      id: "time_announced",
+      label: "Saati Belli Olanlar",
+      count: workbench.counts.timeAnnounced,
+      icon: <Clock size={13} className="text-teal-400" />,
+      accentClass: "border-teal-500/40 text-teal-300 bg-teal-500/15",
+    },
+    {
       id: "unsynced",
       label: "VB'ye Girilmeyenler",
       count: workbench.counts.unsynced,
@@ -177,6 +189,8 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
       workbench.missingScores.forEach((m) => addCity(m.city || city));
     } else if (activeTab === "discrepancies") {
       workbench.discrepancies.forEach((m) => addCity(m.city || city));
+    } else if (activeTab === "time_announced") {
+      workbench.timeAnnounced.forEach((m) => addCity(m.city || city));
     } else if (activeTab === "unsynced") {
       workbench.unsynced.forEach((m) => addCity(m.city || city));
     } else if (activeTab === "unmapped_teams") {
@@ -209,6 +223,7 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
   const baseMatchItems = useMemo(() => {
     if (activeTab === "missing_scores") return workbench.missingScores;
     if (activeTab === "discrepancies") return workbench.discrepancies;
+    if (activeTab === "time_announced") return workbench.timeAnnounced;
     if (activeTab === "unsynced") return workbench.unsynced;
     return [] as Match[];
   }, [activeTab, workbench]);
@@ -891,6 +906,74 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
                           rel="noopener noreferrer"
                           title="Volleybox lig maçlar sekmesinde düzenle"
                           className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 text-amber-200 border border-amber-500/40 text-[11px] font-bold transition-colors"
+                        >
+                          <span>VB&apos;de Düzenle (Maçlar)</span>
+                          <ExternalLink size={11} />
+                        </a>
+                      )}
+                    </div>
+                  </div>
+                );
+              })}
+
+            {activeTab === "time_announced" &&
+              renderCityGroupedMatches((m) => {
+                const effCity = m.city || city || "";
+                const vbHome = getResolvedVolleyboxTeamName(m.home_team, m.category, effCity);
+                const vbAway = getResolvedVolleyboxTeamName(m.away_team, m.category, effCity);
+                const vbHall = getResolvedVolleyboxHallName(m.hall, effCity, matches, m.volleybox?.vb_hall);
+                const vbUrl =
+                  m.volleybox?.url ||
+                  (m.volleybox?.match_id ? `https://women.volleybox.net/m${m.volleybox.match_id}` : null);
+                const vbMatchesUrl = getVolleyboxTournamentMatchesUrl(m.category, effCity);
+                const editUrl = vbMatchesUrl || vbUrl;
+
+                return (
+                  <div
+                    key={m.id}
+                    onClick={() => onSelectMatch?.(m)}
+                    className="p-2.5 sm:p-3 bg-teal-950/15 hover:bg-teal-950/30 flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 transition-colors cursor-pointer"
+                  >
+                    <div className="min-w-0 space-y-1">
+                      <div className="flex items-center gap-1.5 flex-wrap text-[11px]">
+                        <span className="px-1.5 py-0.5 rounded bg-sky-500/15 text-sky-300 border border-sky-500/30 font-bold uppercase text-[10px]">
+                          {effCity || "Genel"}
+                        </span>
+                        <span className="text-ink-2 truncate">
+                          {m.category}
+                          {m.group ? ` · ${m.group}` : ""}
+                        </span>
+                      </div>
+                      <div className="text-xs sm:text-[13px] font-bold text-white">
+                        {vbHome} — {vbAway}
+                      </div>
+                      <div className="flex items-center gap-2 flex-wrap text-[11px] font-scoreboard tabular-nums">
+                        <span className="px-2 py-0.5 rounded bg-surface border border-teal-500/40 text-teal-200">
+                          Saat: Belirtilmedi → <strong>{m.time}</strong>
+                        </span>
+                        {m.date && m.date !== "TBD" && (
+                          <span className="text-ink-2">{m.date}</span>
+                        )}
+                        {vbHall && (
+                          <span className="text-ink-2 font-sans truncate">· {vbHall}</span>
+                        )}
+                      </div>
+                    </div>
+
+                    <div
+                      className="flex items-center gap-1.5 flex-wrap shrink-0"
+                      onClick={(e) => e.stopPropagation()}
+                    >
+                      {m.time && m.time !== "--:--" && renderCopyButton(`ta-time-${m.id}`, m.time, `Saat (${m.time})`)}
+                      {m.date && m.date !== "TBD" && renderCopyButton(`ta-date-${m.id}`, m.date, `Tarih (${m.date})`)}
+                      {vbHall && renderCopyButton(`ta-hall-${m.id}`, vbHall, "Salonu Kopyala")}
+                      {editUrl && (
+                        <a
+                          href={editUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          title="Volleybox lig maçlar sekmesinde saati gir"
+                          className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-teal-500/20 hover:bg-teal-500/30 text-teal-200 border border-teal-500/40 text-[11px] font-bold transition-colors"
                         >
                           <span>VB&apos;de Düzenle (Maçlar)</span>
                           <ExternalLink size={11} />

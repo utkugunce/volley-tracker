@@ -16,6 +16,7 @@ const BRACKET_SEED_RE = /^super\s*lig\s+\d+\s*\.\s*si$/;
 export type VolleyboxQueueTab =
   | "missing_scores"
   | "discrepancies"
+  | "time_announced"
   | "unsynced"
   | "unmapped_teams"
   | "standings_anomalies";
@@ -51,6 +52,7 @@ export interface StandingsAnomalyItem {
 export interface VolleyboxWorkbenchCounts {
   missingScores: number;
   discrepancies: number;
+  timeAnnounced: number;
   unsynced: number;
   unmappedTeams: number;
   standingsAnomalies: number;
@@ -63,6 +65,7 @@ export interface VolleyboxWorkbenchCounts {
 export interface VolleyboxWorkbenchData {
   missingScores: Match[];
   discrepancies: Match[];
+  timeAnnounced: Match[];
   unsynced: Match[];
   unmappedTeams: UnmappedTeamItem[];
   standingsAnomalies: StandingsAnomalyItem[];
@@ -488,8 +491,14 @@ export function buildVolleyboxWorkbenchData(
 ): VolleyboxWorkbenchData {
   const missingScores: Match[] = [];
   const discrepancies: Match[] = [];
+  const timeAnnounced: Match[] = [];
   const unsynced: Match[] = [];
   const unmappedMap = new Map<string, UnmappedTeamItem>();
+
+  const hasValidTvfTime = (raw?: string | null): boolean => {
+    const t = raw?.trim().toLowerCase() || "";
+    return Boolean(t && t !== "--:--" && t !== "00:00" && t !== "tbd" && t !== "-" && t !== "belirsiz");
+  };
 
   let validMatchesCount = 0;
   let syncedMatchesCount = 0;
@@ -567,6 +576,18 @@ export function buildVolleyboxWorkbenchData(
       }
     }
 
+    // Queue 2b: Entered on Volleybox without a time, and TVF now has a real time announced
+    const vbTimeRaw = m.volleybox?.vb_time?.trim() || "";
+    const missingVbTime = !vbTimeRaw || vbTimeRaw === "00:00";
+    if (
+      m.volleybox?.synced &&
+      missingVbTime &&
+      hasValidTvfTime(m.time) &&
+      !(isPastUnscoredMatch(m, todayStr) && !m.volleybox?.has_score)
+    ) {
+      timeAnnounced.push(m);
+    }
+
     // Queue 3: Dated TVF matches not yet entered on Volleybox
     // (excluding unannounced halls, past-dated unscored matches, and bracket placeholders)
     if (
@@ -627,6 +648,7 @@ export function buildVolleyboxWorkbenchData(
 
   missingScores.sort(compareByCityAgeEarliestFirst);
   discrepancies.sort(compareByCityAgeThenNewest);
+  timeAnnounced.sort(compareByCityAgeEarliestFirst);
   unsynced.sort(compareByCityThenNewest);
 
   const unmappedTeams = Array.from(unmappedMap.values()).sort(
@@ -638,11 +660,17 @@ export function buildVolleyboxWorkbenchData(
   const counts: VolleyboxWorkbenchCounts = {
     missingScores: missingScores.length,
     discrepancies: discrepancies.length,
+    timeAnnounced: timeAnnounced.length,
     unsynced: unsynced.length,
     unmappedTeams: unmappedTeams.length,
     standingsAnomalies: standingsAnomalies.length,
     totalActionable:
-      missingScores.length + discrepancies.length + unsynced.length + unmappedTeams.length + standingsAnomalies.length,
+      missingScores.length +
+      discrepancies.length +
+      timeAnnounced.length +
+      unsynced.length +
+      unmappedTeams.length +
+      standingsAnomalies.length,
     totalValidMatches: validMatchesCount,
     syncedMatches: syncedMatchesCount,
     syncPercent: validMatchesCount > 0 ? Math.round((syncedMatchesCount / validMatchesCount) * 100) : 0,
@@ -651,6 +679,7 @@ export function buildVolleyboxWorkbenchData(
   return {
     missingScores,
     discrepancies,
+    timeAnnounced,
     unsynced,
     unmappedTeams,
     standingsAnomalies,
