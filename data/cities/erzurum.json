@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:14:01.200668+03:00",
+  "updated_at": "2026-12-25T12:28:48.729959+03:00",
   "city": "Erzurum",
   "slug": "erzurum",
   "title": "TVF Erzurum Genç & Yıldız Kızlar Süper Lig",
@@ -30,12 +30,12 @@
       {
         "rank": 1,
         "team": "Palandöken Belediye Spor Kulübü U18",
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 1,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 2,
         "form": []
       },
       {
@@ -63,12 +63,12 @@
       {
         "rank": 4,
         "team": "Erzurum Gençlik Spor U18",
-        "played": 1,
+        "played": 2,
         "won": 0,
-        "lost": 1,
+        "lost": 2,
         "points": 0,
-        "sets_won": 1,
-        "sets_lost": 3,
+        "sets_won": 2,
+        "sets_lost": 6,
         "form": []
       }
     ]
@@ -225,11 +225,16 @@
       "match_no": "4",
       "home_team": "Palandöken Belediye Spor Kulübü U18",
       "away_team": "Erzurum Gençlik Spor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-13",
+        "25-14",
+        "19-25",
+        "26-24"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "445607",
@@ -336,9 +341,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-24T11:14:01.311536+00:00",
-  "last_success_at": "2026-12-24T11:14:01.311536+00:00",
-  "content_changed_at": "2026-12-24T11:14:01.311536+00:00",
+  "last_attempt_at": "2026-12-25T09:28:48.745248+00:00",
+  "last_success_at": "2026-12-25T09:28:48.745248+00:00",
+  "content_changed_at": "2026-12-25T09:28:48.745248+00:00",
   "volleybox_synced_matches": 6,
-  "volleybox_sync_updated_at": "2026-12-24T14:28:43.178795"
+  "volleybox_sync_updated_at": "2026-12-25T12:42:57.772730"
 }

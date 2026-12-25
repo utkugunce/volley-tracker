@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24T14:13:54.006711+03:00",
+  "updated_at": "2026-12-25T12:28:45.832983+03:00",
   "city": "Çorum",
   "slug": "corum",
   "title": "TVF Çorum Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 30,
+  "total_matches": 29,
   "source": "https://corum.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -1694,52 +1694,11 @@
           "details": null
         }
       }
-    },
-    {
-      "id": "corum-20261227-030",
-      "city": "Çorum",
-      "date": "2026-12-27",
-      "time": "14:00",
-      "hall": "Atatürk S.S.",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
-      "gender": "Kız",
-      "group": "Çeyrek Final",
-      "match_no": "5",
-      "home_team": "Çorum Dinamik Spor Kulübü U16",
-      "away_team": "Çorum Gençlik Spor Kulübü - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "446202",
-        "url": "https://women.volleybox.net/tr/corum-dinamik-spor-kulubu-u16-corum-genclik-spor-kulubu-b-u16-c446202",
-        "host_name": "Çorum Dinamik Spor Kulübü U16",
-        "guest_name": "Çorum Gençlik Spor Kulübü - B U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-27",
-        "vb_time": "14:00",
-        "vb_hall": "Çorum Atatürk Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-27",
-          "vb_time": "14:00",
-          "vb_hall": "Çorum Atatürk Spor Salonu",
-          "details": null
-        }
-      }
     }
   ],
-  "last_attempt_at": "2026-12-24T11:13:54.022360+00:00",
-  "last_success_at": "2026-12-24T11:13:54.022360+00:00",
-  "content_changed_at": "2026-12-24T11:13:54.022360+00:00",
-  "volleybox_synced_matches": 30,
-  "volleybox_sync_updated_at": "2026-12-24T14:28:41.234722"
+  "last_attempt_at": "2026-12-25T09:28:45.844813+00:00",
+  "last_success_at": "2026-12-25T09:28:45.844813+00:00",
+  "content_changed_at": "2026-12-25T09:28:45.844813+00:00",
+  "volleybox_synced_matches": 29,
+  "volleybox_sync_updated_at": "2026-12-25T12:42:55.809179"
 }

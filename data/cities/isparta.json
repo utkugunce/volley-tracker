@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:14:05.133518+03:00",
+  "updated_at": "2026-12-25T12:28:56.210096+03:00",
   "city": "Isparta",
   "slug": "isparta",
   "title": "TVF Isparta Genç & Yıldız Kızlar Süper Lig",
@@ -589,7 +589,7 @@
       "id": "isparta-20261226-007",
       "city": "Isparta",
       "date": "2026-12-26",
-      "time": "18:00",
+      "time": "14:00",
       "hall": "Işıkkent Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -615,14 +615,14 @@
         "vb_time": "18:00",
         "vb_hall": "Işıkkent Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-26",
           "vb_time": "18:00",
           "vb_hall": "Işıkkent Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 14:00 / VB: 18:00)"
         }
       }
     },
@@ -630,7 +630,7 @@
       "id": "isparta-20261226-008",
       "city": "Isparta",
       "date": "2026-12-26",
-      "time": "20:00",
+      "time": "16:00",
       "hall": "Işıkkent Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -656,14 +656,14 @@
         "vb_time": "20:00",
         "vb_hall": "Işıkkent Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2026-12-26",
           "vb_time": "20:00",
           "vb_hall": "Işıkkent Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 16:00 / VB: 20:00)"
         }
       }
     },
@@ -2457,9 +2457,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-24T11:14:05.215300+00:00",
-  "last_success_at": "2026-12-24T11:14:05.215300+00:00",
-  "content_changed_at": "2026-12-24T11:14:05.215300+00:00",
+  "last_attempt_at": "2026-12-25T09:28:56.324540+00:00",
+  "last_success_at": "2026-12-25T09:28:56.324540+00:00",
+  "content_changed_at": "2026-12-25T09:28:56.324540+00:00",
   "volleybox_synced_matches": 45,
-  "volleybox_sync_updated_at": "2026-12-24T14:28:55.258571"
+  "volleybox_sync_updated_at": "2026-12-25T12:43:11.323217"
 }

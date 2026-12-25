@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:14:38.596433+03:00",
+  "updated_at": "2026-12-25T12:29:15.846533+03:00",
   "city": "Aksaray",
   "slug": "aksaray",
   "title": "TVF Aksaray Genç & Yıldız Kızlar Süper Lig",
@@ -177,12 +177,12 @@
       {
         "rank": 6,
         "team": "Kuzeyboru U16",
-        "played": 2,
+        "played": 3,
         "won": 1,
-        "lost": 1,
-        "points": 3,
-        "sets_won": 4,
-        "sets_lost": 3,
+        "lost": 2,
+        "points": 4,
+        "sets_won": 6,
+        "sets_lost": 6,
         "form": []
       },
       {
@@ -210,12 +210,12 @@
       {
         "rank": 9,
         "team": "Aksaray Eğitim Futbol Spor Kulübü U16",
-        "played": 2,
-        "won": 0,
+        "played": 3,
+        "won": 1,
         "lost": 2,
-        "points": 0,
-        "sets_won": 1,
-        "sets_lost": 6,
+        "points": 2,
+        "sets_won": 4,
+        "sets_lost": 8,
         "form": []
       },
       {
@@ -3439,11 +3439,17 @@
       "match_no": "15",
       "home_team": "Aksaray Eğitim Futbol Spor Kulübü U16",
       "away_team": "Kuzeyboru U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "25-22",
+        "19-25",
+        "25-18",
+        "23-25",
+        "15-12"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444867",
@@ -4247,9 +4253,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-24T11:14:38.609448+00:00",
-  "last_success_at": "2026-12-24T11:14:38.609448+00:00",
-  "content_changed_at": "2026-12-24T11:14:38.609448+00:00",
+  "last_attempt_at": "2026-12-25T09:29:15.859809+00:00",
+  "last_success_at": "2026-12-25T09:29:15.859809+00:00",
+  "content_changed_at": "2026-12-25T09:29:15.859809+00:00",
   "volleybox_synced_matches": 90,
-  "volleybox_sync_updated_at": "2026-12-24T14:28:07.334942"
+  "volleybox_sync_updated_at": "2026-12-25T12:42:21.054775"
 }

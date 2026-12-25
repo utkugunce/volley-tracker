@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:14:28.102791+03:00",
+  "updated_at": "2026-12-25T12:29:13.389465+03:00",
   "city": "Samsun",
   "slug": "samsun",
   "title": "TVF Samsun Genç & Yıldız Kızlar Süper Lig",
@@ -328,23 +328,23 @@
       {
         "rank": 3,
         "team": "Atakum Atılım Spor Kulübü U18",
-        "played": 3,
-        "won": 0,
+        "played": 4,
+        "won": 1,
         "lost": 3,
-        "points": 0,
-        "sets_won": 1,
+        "points": 3,
+        "sets_won": 4,
         "sets_lost": 9,
         "form": []
       },
       {
         "rank": 4,
         "team": "Nova Spor Kulübü U18",
-        "played": 4,
+        "played": 5,
         "won": 0,
-        "lost": 4,
+        "lost": 5,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 12,
+        "sets_lost": 15,
         "form": []
       }
     ]
@@ -3447,11 +3447,15 @@
       "match_no": "9",
       "home_team": "Atakum Atılım Spor Kulübü U18",
       "away_team": "Nova Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-6",
+        "25-20",
+        "26-24"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428582",
@@ -3599,9 +3603,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-24T11:14:28.115117+00:00",
-  "last_success_at": "2026-12-24T11:14:28.115117+00:00",
-  "content_changed_at": "2026-12-24T11:14:28.115117+00:00",
+  "last_attempt_at": "2026-12-25T09:29:13.403635+00:00",
+  "last_success_at": "2026-12-25T09:29:13.403635+00:00",
+  "content_changed_at": "2026-12-25T09:29:13.403635+00:00",
   "volleybox_synced_matches": 72,
-  "volleybox_sync_updated_at": "2026-12-24T14:29:33.584476"
+  "volleybox_sync_updated_at": "2026-12-25T12:43:52.202017"
 }

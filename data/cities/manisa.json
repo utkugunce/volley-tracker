@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24T14:14:14.354056+03:00",
+  "updated_at": "2026-12-25T12:29:04.288597+03:00",
   "city": "Manisa",
   "slug": "manisa",
   "title": "TVF Manisa Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 53,
+  "total_matches": 55,
   "source": "https://manisa.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -2612,11 +2612,79 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "manisa-20261229-054",
+      "city": "Manisa",
+      "date": "2026-12-29",
+      "time": "18:30",
+      "hall": "Muradiye S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Etabı",
+      "match_no": "5",
+      "home_team": "Turgutlu Belediyespor U18",
+      "away_team": "Salihli Değerli Zamanlar Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "manisa-20261229-055",
+      "city": "Manisa",
+      "date": "2026-12-29",
+      "time": "20:30",
+      "hall": "Muradiye S.S.",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Etabı",
+      "match_no": "6",
+      "home_team": "Akhisargücü Spor Kulübü U18",
+      "away_team": "Manisa Büyükşehir Belediyespor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-24T11:14:14.367173+00:00",
-  "last_success_at": "2026-12-24T11:14:14.367173+00:00",
-  "content_changed_at": "2026-12-24T11:14:14.367173+00:00",
+  "last_attempt_at": "2026-12-25T09:29:04.303230+00:00",
+  "last_success_at": "2026-12-25T09:29:04.303230+00:00",
+  "content_changed_at": "2026-12-25T09:29:04.303230+00:00",
   "volleybox_synced_matches": 53,
-  "volleybox_sync_updated_at": "2026-12-24T14:29:29.060065"
+  "volleybox_sync_updated_at": "2026-12-25T12:43:43.330582"
 }

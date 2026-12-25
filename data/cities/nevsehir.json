@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:14:25.338330+03:00",
+  "updated_at": "2026-12-25T12:29:06.476727+03:00",
   "city": "Nevşehir",
   "slug": "nevsehir",
   "title": "TVF Nevşehir Genç & Yıldız Kızlar Süper Lig",
@@ -33,6 +33,28 @@
     "Genç Kızlar Süper Lig - 1. Grup": [
       {
         "rank": 1,
+        "team": "Nevşehir Yurdum Spor Kulübü U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Kayaşehir Voleybol Kulübü - C U18",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Avanos Anadolu Spor Kulübü U18",
         "played": 0,
         "won": 0,
@@ -43,7 +65,7 @@
         "form": []
       },
       {
-        "rank": 2,
+        "rank": 4,
         "team": "Kayaşehir Voleybol Kulübü U18",
         "played": 0,
         "won": 0,
@@ -54,30 +76,8 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "Kayaşehir Voleybol Kulübü - B U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "Kayaşehir Voleybol Kulübü - C U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 5,
-        "team": "Nevşehir Yurdum Spor Kulübü U18",
+        "team": "Kayaşehir Voleybol Kulübü - B U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -227,11 +227,15 @@
       "match_no": "1",
       "home_team": "Nevşehir Yurdum Spor Kulübü U18",
       "away_team": "Kayaşehir Voleybol Kulübü - C U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-16",
+        "25-6",
+        "25-16"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444007",
@@ -1510,9 +1514,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-24T11:14:25.348276+00:00",
-  "last_success_at": "2026-12-24T11:14:25.348276+00:00",
-  "content_changed_at": "2026-12-24T11:14:25.348276+00:00",
+  "last_attempt_at": "2026-12-25T09:29:06.612264+00:00",
+  "last_success_at": "2026-12-25T09:29:06.612264+00:00",
+  "content_changed_at": "2026-12-25T09:29:06.612264+00:00",
   "volleybox_synced_matches": 15,
-  "volleybox_sync_updated_at": "2026-12-24T14:29:31.106208"
+  "volleybox_sync_updated_at": "2026-12-25T12:43:47.311543"
 }
