@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:28:56.210096+03:00",
+  "updated_at": "2026-12-25T13:37:26.955277+03:00",
   "city": "Isparta",
   "slug": "isparta",
   "title": "TVF Isparta Genç & Yıldız Kızlar Süper Lig",
@@ -445,8 +445,8 @@
         "url": "https://women.volleybox.net/tr/gulkent-akademi-spor-kulubu-u16-32-akademi-spor-u16-c445657",
         "host_name": "Gülkent Akademi Spor Kulübü U16",
         "guest_name": "32 Akademi Spor U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-23",
         "vb_time": "18:00",
         "vb_hall": "Işıkkent Spor Salonu",
@@ -612,17 +612,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-26",
-        "vb_time": "18:00",
+        "vb_time": "14:00",
         "vb_hall": "Işıkkent Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-26",
-          "vb_time": "18:00",
+          "vb_time": "14:00",
           "vb_hall": "Işıkkent Spor Salonu",
-          "details": "Saat Değişti (TVF: 14:00 / VB: 18:00)"
+          "details": null
         }
       }
     },
@@ -653,17 +653,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-26",
-        "vb_time": "20:00",
+        "vb_time": "16:00",
         "vb_hall": "Işıkkent Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-26",
-          "vb_time": "20:00",
+          "vb_time": "16:00",
           "vb_hall": "Işıkkent Spor Salonu",
-          "details": "Saat Değişti (TVF: 16:00 / VB: 20:00)"
+          "details": null
         }
       }
     },
@@ -2457,9 +2457,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T09:28:56.324540+00:00",
-  "last_success_at": "2026-12-25T09:28:56.324540+00:00",
-  "content_changed_at": "2026-12-25T09:28:56.324540+00:00",
+  "last_attempt_at": "2026-12-25T10:37:26.957281+00:00",
+  "last_success_at": "2026-12-25T10:37:26.957281+00:00",
+  "content_changed_at": "2026-12-25T10:37:26.957281+00:00",
   "volleybox_synced_matches": 45,
-  "volleybox_sync_updated_at": "2026-12-25T12:43:11.323217"
+  "volleybox_sync_updated_at": "2026-12-25T13:51:58.644736"
 }

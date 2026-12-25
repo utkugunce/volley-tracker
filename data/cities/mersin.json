@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:28:50.928974+03:00",
+  "updated_at": "2026-12-25T13:37:26.366780+03:00",
   "city": "Mersin",
   "slug": "mersin",
   "title": "TVF Mersin Genç & Yıldız Kızlar Süper Lig",
@@ -2814,8 +2814,8 @@
         "url": "https://women.volleybox.net/tr/mersin-htisas-spor-kulubu-u16-mev-toros-spor-kulubu-u16-c443970",
         "host_name": "Mersin İhtisas Spor Kulübü U16",
         "guest_name": "MEV Toros Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-23",
         "vb_time": "17:00",
         "vb_hall": "Mersinli Ahmet Spor Salonu",
@@ -2859,8 +2859,8 @@
         "url": "https://women.volleybox.net/tr/tarsus-akkaya-spor-kulubu-u16-mev-toros-spor-kulubu-u16-c443969",
         "host_name": "Tarsus Akkaya Spor Kulübü U16",
         "guest_name": "MEV Toros Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-23",
         "vb_time": "19:00",
         "vb_hall": "Mersinli Ahmet Spor Salonu",
@@ -2877,9 +2877,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T09:28:51.093046+00:00",
-  "last_success_at": "2026-12-25T09:28:51.093046+00:00",
-  "content_changed_at": "2026-12-25T09:28:51.093046+00:00",
+  "last_attempt_at": "2026-12-25T10:37:26.392844+00:00",
+  "last_success_at": "2026-12-25T10:37:26.392844+00:00",
+  "content_changed_at": "2026-12-25T10:37:26.392844+00:00",
   "volleybox_synced_matches": 58,
-  "volleybox_sync_updated_at": "2026-12-25T12:43:44.483755"
+  "volleybox_sync_updated_at": "2026-12-25T13:52:55.525809"
 }

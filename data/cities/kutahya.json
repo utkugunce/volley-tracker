@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:29:07.599272+03:00",
+  "updated_at": "2026-12-25T13:37:38.138466+03:00",
   "city": "Kütahya",
   "slug": "kutahya",
   "title": "TVF Kütahya Genç & Yıldız Kızlar Süper Lig",
@@ -23,7 +23,7 @@
     "halls": [
       "Tümü",
       "Dumlupınar Spor Salonu",
-      "Halil Akkaş",
+      "Halil Akkaş Spor Salonu",
       "Simav",
       "Toki 1000 Kişilik",
       "Yeni Spor Salonu"
@@ -2525,7 +2525,7 @@
       "city": "Kütahya",
       "date": "2027-01-02",
       "time": "13:00",
-      "hall": "Halil Akkaş",
+      "hall": "Halil Akkaş Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -2548,16 +2548,16 @@
         "has_score": false,
         "vb_date": "2027-01-02",
         "vb_time": "13:00",
-        "vb_hall": "Kütahya Yeni Spor Salonu",
+        "vb_hall": "Halil Akkaş Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
+          "hall_diff": false,
           "vb_date": "2027-01-02",
           "vb_time": "13:00",
-          "vb_hall": "Kütahya Yeni Spor Salonu",
-          "details": "Salon Değişti (TVF: Halil Akkaş / VB: Kütahya Yeni Spor Salonu)"
+          "vb_hall": "Halil Akkaş Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2566,7 +2566,7 @@
       "city": "Kütahya",
       "date": "2027-01-02",
       "time": "14:30",
-      "hall": "Halil Akkaş",
+      "hall": "Halil Akkaş Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -2588,17 +2588,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-02",
-        "vb_time": "12:00",
-        "vb_hall": "Kütahya Yeni Spor Salonu",
+        "vb_time": "14:30",
+        "vb_hall": "Halil Akkaş Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
-          "hall_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
           "vb_date": "2027-01-02",
-          "vb_time": "12:00",
-          "vb_hall": "Kütahya Yeni Spor Salonu",
-          "details": "Saat Değişti (TVF: 14:30 / VB: 12:00) | Salon Değişti (TVF: Halil Akkaş / VB: Kütahya Yeni Spor Salonu)"
+          "vb_time": "14:30",
+          "vb_hall": "Halil Akkaş Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2752,24 +2752,24 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-09",
-        "vb_time": "12:00",
+        "vb_time": "14:30",
         "vb_hall": "Kütahya Yeni Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-09",
-          "vb_time": "12:00",
+          "vb_time": "14:30",
           "vb_hall": "Kütahya Yeni Spor Salonu",
-          "details": "Saat Değişti (TVF: 14:30 / VB: 12:00)"
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T09:29:07.705986+00:00",
-  "last_success_at": "2026-12-25T09:29:07.705986+00:00",
-  "content_changed_at": "2026-12-25T09:29:07.705986+00:00",
+  "last_attempt_at": "2026-12-25T10:37:38.141770+00:00",
+  "last_success_at": "2026-12-25T10:37:38.141770+00:00",
+  "content_changed_at": "2026-12-25T10:37:38.141770+00:00",
   "volleybox_synced_matches": 53,
-  "volleybox_sync_updated_at": "2026-12-25T12:43:41.752567"
+  "volleybox_sync_updated_at": "2026-12-25T13:52:51.167768"
 }

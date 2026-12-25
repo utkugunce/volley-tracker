@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:29:09.535643+03:00",
+  "updated_at": "2026-12-25T13:37:43.283614+03:00",
   "city": "Sakarya",
   "slug": "sakarya",
   "title": "TVF Sakarya Genç & Yıldız Kızlar Süper Lig",
@@ -2199,8 +2199,8 @@
         "url": "https://women.volleybox.net/tr/fener-akademi-spor-kulubu-u16-sakarya-voleybol-sk-u16-c427044",
         "host_name": "Fener Akademi Spor Kulübü U16",
         "guest_name": "Sakarya Voleybol SK U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-23",
         "vb_time": "20:30",
         "vb_hall": "Lütfü Yaman Spor Salonu",
@@ -3456,8 +3456,8 @@
         "url": "https://women.volleybox.net/tr/sarachane-54-spor-kulubu-u16-kargenc-cevre-ve-spor-kulubu-u16-c427041",
         "host_name": "Saraçhane 54 Spor Kulübü U16",
         "guest_name": "Kargenç Çevre Ve Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-24",
         "vb_time": "20:30",
         "vb_hall": "Lütfü Yaman Spor Salonu",
@@ -3665,16 +3665,16 @@
         "has_score": false,
         "vb_date": "2027-01-04",
         "vb_time": "20:30",
-        "vb_hall": "Karasu Atatürk Spor Salonu",
+        "vb_hall": "Lütfü Yaman Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
+          "hall_diff": false,
           "vb_date": "2027-01-04",
           "vb_time": "20:30",
-          "vb_hall": "Karasu Atatürk Spor Salonu",
-          "details": "Salon Değişti (TVF: Lütfü Yaman1 / VB: Karasu Atatürk Spor Salonu)"
+          "vb_hall": "Lütfü Yaman Spor Salonu",
+          "details": null
         }
       }
     },
@@ -4362,16 +4362,16 @@
         "has_score": false,
         "vb_date": "2027-01-29",
         "vb_time": "18:30",
-        "vb_hall": "Lütfü Yaman Spor Salonu",
+        "vb_hall": "Karasu Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
+          "hall_diff": false,
           "vb_date": "2027-01-29",
           "vb_time": "18:30",
-          "vb_hall": "Lütfü Yaman Spor Salonu",
-          "details": "Salon Değişti (TVF: Karasu Atatürk Spor Salonu / VB: Lütfü Yaman Spor Salonu)"
+          "vb_hall": "Karasu Atatürk Spor Salonu",
+          "details": null
         }
       }
     },
@@ -4458,9 +4458,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T09:29:09.565672+00:00",
-  "last_success_at": "2026-12-25T09:29:09.565672+00:00",
-  "content_changed_at": "2026-12-25T09:29:09.565672+00:00",
+  "last_attempt_at": "2026-12-25T10:37:43.313527+00:00",
+  "last_success_at": "2026-12-25T10:37:43.313527+00:00",
+  "content_changed_at": "2026-12-25T10:37:43.313527+00:00",
   "volleybox_synced_matches": 96,
-  "volleybox_sync_updated_at": "2026-12-25T12:43:49.976359"
+  "volleybox_sync_updated_at": "2026-12-25T13:53:01.302321"
 }

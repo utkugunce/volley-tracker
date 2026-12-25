@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:28:31.899204+03:00",
+  "updated_at": "2026-12-25T13:37:16.931941+03:00",
   "city": "Bilecik",
   "slug": "bilecik",
   "title": "TVF Bilecik Genç & Yıldız Kızlar Süper Lig",
@@ -908,8 +908,8 @@
         "url": "https://women.volleybox.net/tr/lefke-akademi-spor-kulubu-u18-bozuyuk-belediyesi-egitim-spor-kulubu-u18-c444671",
         "host_name": "Lefke Akademi Spor Kulübü U18",
         "guest_name": "Bozüyük Belediyesi Eğitim Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-23",
         "vb_time": "19:00",
         "vb_hall": "Osmaneli Spor Salonu",
@@ -953,8 +953,8 @@
         "url": "https://women.volleybox.net/tr/sogut-spor-u18-bilecik-voley-11-spor-kulubu-u18-c444672",
         "host_name": "Söğüt Spor U18",
         "guest_name": "Bilecik Voley 11 Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-23",
         "vb_time": "19:00",
         "vb_hall": "Söğüt Spor Salonu",
@@ -1165,17 +1165,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-28",
-        "vb_time": "19:00",
+        "vb_time": "19:30",
         "vb_hall": "Osmaneli Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-28",
-          "vb_time": "19:00",
+          "vb_time": "19:30",
           "vb_hall": "Osmaneli Spor Salonu",
-          "details": "Saat Değişti (TVF: 19:30 / VB: 19:00)"
+          "details": null
         }
       }
     },
@@ -1207,16 +1207,16 @@
         "has_score": false,
         "vb_date": "2026-12-28",
         "vb_time": "20:00",
-        "vb_hall": "Bilecik İstasyon Spor Salonu",
+        "vb_hall": "Bayırköy Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
+          "hall_diff": false,
           "vb_date": "2026-12-28",
           "vb_time": "20:00",
-          "vb_hall": "Bilecik İstasyon Spor Salonu",
-          "details": "Salon Değişti (TVF: Bayırköy S.S / VB: Bilecik İstasyon Spor Salonu)"
+          "vb_hall": "Bayırköy Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2287,9 +2287,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T09:28:31.954779+00:00",
-  "last_success_at": "2026-12-25T09:28:31.954779+00:00",
-  "content_changed_at": "2026-12-25T09:28:31.954779+00:00",
+  "last_attempt_at": "2026-12-25T10:37:16.934818+00:00",
+  "last_success_at": "2026-12-25T10:37:16.934818+00:00",
+  "content_changed_at": "2026-12-25T10:37:16.934818+00:00",
   "volleybox_synced_matches": 50,
-  "volleybox_sync_updated_at": "2026-12-25T12:42:46.385224"
+  "volleybox_sync_updated_at": "2026-12-25T13:51:32.847821"
 }

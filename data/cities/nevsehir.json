@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:29:06.476727+03:00",
+  "updated_at": "2026-12-25T13:37:43.831723+03:00",
   "city": "Nevşehir",
   "slug": "nevsehir",
   "title": "TVF Nevşehir Genç & Yıldız Kızlar Süper Lig",
@@ -242,8 +242,8 @@
         "url": "https://women.volleybox.net/tr/nevsehir-yurdum-spor-kulubu-u18-kayasehir-voleybol-kulubu-c-u18-c444007",
         "host_name": "Nevşehir Yurdum Spor Kulübü U18",
         "guest_name": "Kayaşehir Voleybol Kulübü - C U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-24",
         "vb_time": "18:30",
         "vb_hall": "Damat İbrahim Paşa Spor Salonu",
@@ -737,17 +737,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-03",
-        "vb_time": "14:00",
-        "vb_hall": "Damat İbrahim Paşa Spor Salonu",
+        "vb_time": "15:00",
+        "vb_hall": "Avanos Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
-          "hall_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
           "vb_date": "2027-01-03",
-          "vb_time": "14:00",
-          "vb_hall": "Damat İbrahim Paşa Spor Salonu",
-          "details": "Saat Değişti (TVF: 15:00 / VB: 14:00) | Salon Değişti (TVF: Avanos Atatürk Spor Salonu / VB: Damat İbrahim Paşa Spor Salonu)"
+          "vb_time": "15:00",
+          "vb_hall": "Avanos Atatürk Spor Salonu",
+          "details": null
         }
       }
     },
@@ -1514,9 +1514,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T09:29:06.612264+00:00",
-  "last_success_at": "2026-12-25T09:29:06.612264+00:00",
-  "content_changed_at": "2026-12-25T09:29:06.612264+00:00",
+  "last_attempt_at": "2026-12-25T10:37:43.832973+00:00",
+  "last_success_at": "2026-12-25T10:37:43.832973+00:00",
+  "content_changed_at": "2026-12-25T10:37:43.832973+00:00",
   "volleybox_synced_matches": 15,
-  "volleybox_sync_updated_at": "2026-12-25T12:43:47.311543"
+  "volleybox_sync_updated_at": "2026-12-25T13:52:58.534608"
 }

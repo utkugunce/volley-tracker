@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:29:17.998101+03:00",
+  "updated_at": "2026-12-25T13:38:04.637042+03:00",
   "city": "Şırnak",
   "slug": "sirnak",
   "title": "TVF Şırnak Genç & Yıldız Kızlar Süper Lig",
@@ -147,18 +147,18 @@
         "guest_name": "Silopi Gelişim Faaliyetleri Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-06",
-        "vb_time": "18:00",
+        "vb_date": "2027-01-02",
+        "vb_time": "14:00",
         "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-06",
-          "vb_time": "18:00",
+          "vb_date": "2027-01-02",
+          "vb_time": "14:00",
           "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-02 / VB: 2027-01-06) | Saat Değişti (TVF: 14:00 / VB: 18:00)"
+          "details": null
         }
       }
     },
@@ -189,17 +189,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-05",
-        "vb_time": "18:00",
+        "vb_time": "17:00",
         "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-05",
-          "vb_time": "18:00",
+          "vb_time": "17:00",
           "vb_hall": "Silopi Gençlik ve Spor İl Müdürlüğü Spor Salonu",
-          "details": "Saat Değişti (TVF: 17:00 / VB: 18:00)"
+          "details": null
         }
       }
     },
@@ -614,9 +614,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T09:29:18.006463+00:00",
-  "last_success_at": "2026-12-25T09:29:18.006463+00:00",
-  "content_changed_at": "2026-12-25T09:29:18.006463+00:00",
+  "last_attempt_at": "2026-12-25T10:38:04.638029+00:00",
+  "last_success_at": "2026-12-25T10:38:04.638029+00:00",
+  "content_changed_at": "2026-12-25T10:38:04.638029+00:00",
   "volleybox_synced_matches": 12,
-  "volleybox_sync_updated_at": "2026-12-25T12:43:52.256485"
+  "volleybox_sync_updated_at": "2026-12-25T13:53:03.632883"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:28:28.492651+03:00",
+  "updated_at": "2026-12-25T13:37:13.227690+03:00",
   "city": "Antalya",
   "slug": "antalya",
   "title": "TVF Antalya Genç & Yıldız Kızlar Süper Lig",
@@ -2325,8 +2325,8 @@
         "url": "https://women.volleybox.net/tr/akdeniz-bilgi-spor-kulubu-u18-antalya-ac-koleji-spor-kulubu-u18-c443916",
         "host_name": "Akdeniz Bilgi Spor Kulübü U18",
         "guest_name": "Antalya Açı Koleji Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-23",
         "vb_time": "18:30",
         "vb_hall": "Kepez Çok Amaçlı Spor Salonu",
@@ -2371,8 +2371,8 @@
         "url": "https://women.volleybox.net/tr/07-zenit-spor-kulubu-u18-07-mega-spor-kulubu-u18-c443915",
         "host_name": "07 Zenit Spor Kulübü U18",
         "guest_name": "07 Mega Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-23",
         "vb_time": "19:00",
         "vb_hall": "Döşemealtı Spor Salonu",
@@ -5691,8 +5691,8 @@
         "url": "https://women.volleybox.net/tr/07-mega-spor-kulubu-u16-07-anka-spor-kulubu-u16-c443913",
         "host_name": "07 Mega Spor Kulübü U16",
         "guest_name": "07 Anka Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-24",
         "vb_time": "18:30",
         "vb_hall": "Antalya Spor Salonu",
@@ -5736,8 +5736,8 @@
         "url": "https://women.volleybox.net/tr/akdeniz-bilgi-spor-kulubu-u16-vera-spor-kulubu-u16-c443914",
         "host_name": "Akdeniz Bilgi Spor Kulübü U16",
         "guest_name": "Vera Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-24",
         "vb_time": "18:30",
         "vb_hall": "Kepez Çok Amaçlı Spor Salonu",
@@ -5780,17 +5780,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-26",
-        "vb_time": "11:00",
+        "vb_time": "12:30",
         "vb_hall": "Döşemealtı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-26",
-          "vb_time": "11:00",
+          "vb_time": "12:30",
           "vb_hall": "Döşemealtı Spor Salonu",
-          "details": "Saat Değişti (TVF: 12:30 / VB: 11:00)"
+          "details": null
         }
       }
     },
@@ -5836,9 +5836,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T09:28:28.516033+00:00",
-  "last_success_at": "2026-12-25T09:28:28.516033+00:00",
-  "content_changed_at": "2026-12-25T09:28:28.516033+00:00",
+  "last_attempt_at": "2026-12-25T10:37:13.232790+00:00",
+  "last_success_at": "2026-12-25T10:37:13.232790+00:00",
+  "content_changed_at": "2026-12-25T10:37:13.232790+00:00",
   "volleybox_synced_matches": 115,
-  "volleybox_sync_updated_at": "2026-12-25T12:42:41.076006"
+  "volleybox_sync_updated_at": "2026-12-25T13:51:27.454103"
 }

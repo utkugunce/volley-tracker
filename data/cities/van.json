@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:29:16.821590+03:00",
+  "updated_at": "2026-12-25T13:37:56.724582+03:00",
   "city": "Van",
   "slug": "van",
   "title": "TVF Van Genç & Yıldız Kızlar Süper Lig",
@@ -1236,18 +1236,18 @@
         "guest_name": "Van Edremit Belediyesi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-27",
-        "vb_time": "13:30",
+        "vb_date": "2027-01-09",
+        "vb_time": "09:30",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-27",
-          "vb_time": "13:30",
+          "vb_date": "2027-01-09",
+          "vb_time": "09:30",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-09 / VB: 2026-12-27) | Saat Değişti (TVF: 09:30 / VB: 13:30)"
+          "details": null
         }
       }
     },
@@ -2236,9 +2236,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T09:29:16.859967+00:00",
-  "last_success_at": "2026-12-25T09:29:16.859967+00:00",
-  "content_changed_at": "2026-12-25T09:29:16.859967+00:00",
+  "last_attempt_at": "2026-12-25T10:37:56.726708+00:00",
+  "last_success_at": "2026-12-25T10:37:56.726708+00:00",
+  "content_changed_at": "2026-12-25T10:37:56.726708+00:00",
   "volleybox_synced_matches": 47,
-  "volleybox_sync_updated_at": "2026-12-25T12:43:57.176687"
+  "volleybox_sync_updated_at": "2026-12-25T13:53:10.387706"
 }

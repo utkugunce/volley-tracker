@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:28:58.333331+03:00",
+  "updated_at": "2026-12-25T13:37:30.921992+03:00",
   "city": "İzmir",
   "slug": "izmir",
   "title": "TVF İzmir Genç & Yıldız Kızlar Süper Lig",
@@ -3384,7 +3384,7 @@
         "score": "3 - 2",
         "has_score": true,
         "vb_date": "2026-11-02",
-        "vb_time": null,
+        "vb_time": "20:00",
         "vb_hall": "Balçova Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -3392,7 +3392,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-11-02",
-          "vb_time": null,
+          "vb_time": "20:00",
           "vb_hall": "Balçova Spor Salonu",
           "details": null
         }
@@ -5115,8 +5115,8 @@
         "url": "https://women.volleybox.net/tr/altnordu-voleybol-u18-rota-koleji-sk-u18-c444875",
         "host_name": "Altınordu Voleybol U18",
         "guest_name": "Rota Koleji SK U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-23",
         "vb_time": "18:30",
         "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
@@ -5161,8 +5161,8 @@
         "url": "https://women.volleybox.net/tr/karsyaka-sk-u18-gelisim-koleji-sk-u18-c444873",
         "host_name": "Karşıyaka SK U18",
         "guest_name": "Gelişim Koleji SK U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-24",
         "vb_time": "18:30",
         "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
@@ -5429,18 +5429,18 @@
         "guest_name": "Parla Voleybol Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-23",
+        "vb_date": "2027-01-12",
         "vb_time": "18:30",
         "vb_hall": "Gaziemir Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-23",
+          "vb_date": "2027-01-12",
           "vb_time": "18:30",
           "vb_hall": "Gaziemir Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-12 / VB: 2026-12-23)"
+          "details": null
         }
       }
     },
@@ -12769,7 +12769,7 @@
         "score": "3 - 2",
         "has_score": true,
         "vb_date": "2026-11-02",
-        "vb_time": null,
+        "vb_time": "20:00",
         "vb_hall": "Menemen Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -12777,7 +12777,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-11-02",
-          "vb_time": null,
+          "vb_time": "20:00",
           "vb_hall": "Menemen Spor Salonu",
           "details": null
         }
@@ -13975,14 +13975,14 @@
       "status": "upcoming",
       "volleybox": {
         "synced": true,
-        "match_id": "429897",
-        "url": "https://women.volleybox.net/tr/parla-voleybol-kulubu-u16-goztepe-sk-b-u16-c429897",
+        "match_id": "429914",
+        "url": "https://women.volleybox.net/tr/parla-voleybol-kulubu-u16-goztepe-sk-b-u16-c429914",
         "host_name": "Parla Voleybol Kulübü U16",
         "guest_name": "Göztepe SK - B U16",
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-28",
-        "vb_time": null,
+        "vb_time": "18:30",
         "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
         "discrepancy": {
           "has_diff": false,
@@ -13990,7 +13990,7 @@
           "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-28",
-          "vb_time": null,
+          "vb_time": "18:30",
           "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
           "details": null
         }
@@ -14099,9 +14099,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T09:28:58.426975+00:00",
-  "last_success_at": "2026-12-25T09:28:58.426975+00:00",
-  "content_changed_at": "2026-12-25T09:28:58.426975+00:00",
+  "last_attempt_at": "2026-12-25T10:37:30.933518+00:00",
+  "last_success_at": "2026-12-25T10:37:30.933518+00:00",
+  "content_changed_at": "2026-12-25T10:37:30.933518+00:00",
   "volleybox_synced_matches": 275,
-  "volleybox_sync_updated_at": "2026-12-25T12:43:27.697833"
+  "volleybox_sync_updated_at": "2026-12-25T13:52:26.148398"
 }

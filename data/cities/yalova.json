@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:29:19.482076+03:00",
+  "updated_at": "2026-12-25T13:38:07.137377+03:00",
   "city": "Yalova",
   "slug": "yalova",
   "title": "TVF Yalova Genç & Yıldız Kızlar Süper Lig",
@@ -1654,18 +1654,18 @@
         "guest_name": "Altın Manşet Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-28",
-        "vb_time": "20:30",
+        "vb_date": "2027-01-03",
+        "vb_time": "16:00",
         "vb_hall": "Yalova 90. Yıl Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-28",
-          "vb_time": "20:30",
+          "vb_date": "2027-01-03",
+          "vb_time": "16:00",
           "vb_hall": "Yalova 90. Yıl Kapalı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-03 / VB: 2026-12-28) | Saat Değişti (TVF: 16:00 / VB: 20:30)"
+          "details": null
         }
       }
     },
@@ -2326,9 +2326,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T09:29:19.494988+00:00",
-  "last_success_at": "2026-12-25T09:29:19.494988+00:00",
-  "content_changed_at": "2026-12-25T09:29:19.494988+00:00",
+  "last_attempt_at": "2026-12-25T10:38:07.139405+00:00",
+  "last_success_at": "2026-12-25T10:38:07.139405+00:00",
+  "content_changed_at": "2026-12-25T10:38:07.139405+00:00",
   "volleybox_synced_matches": 50,
-  "volleybox_sync_updated_at": "2026-12-25T12:43:57.744262"
+  "volleybox_sync_updated_at": "2026-12-25T13:53:11.559666"
 }

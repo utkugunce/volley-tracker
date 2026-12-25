@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:28:32.329913+03:00",
+  "updated_at": "2026-12-25T13:37:17.041477+03:00",
   "city": "Ankara",
   "slug": "ankara",
   "title": "TVF Ankara Genç & Yıldız Kızlar Süper Lig",
@@ -7524,18 +7524,18 @@
         "guest_name": "Genç Oyuncular Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-02",
+        "vb_date": "2027-01-03",
         "vb_time": "14:00",
         "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-02",
+          "vb_date": "2027-01-03",
           "vb_time": "14:00",
           "vb_hall": "Batıkent Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-03 / VB: 2027-01-02)"
+          "details": null
         }
       }
     },
@@ -8630,18 +8630,18 @@
         "guest_name": "Eser Akademi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-03",
+        "vb_date": "2027-01-02",
         "vb_time": "14:00",
         "vb_hall": "Batıkent Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-03",
+          "vb_date": "2027-01-02",
           "vb_time": "14:00",
           "vb_hall": "Batıkent Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-02 / VB: 2027-01-03)"
+          "details": null
         }
       }
     },
@@ -9108,17 +9108,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-03",
-        "vb_time": "10:00",
+        "vb_time": "18:00",
         "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-03",
-          "vb_time": "10:00",
+          "vb_time": "18:00",
           "vb_hall": "Mamak Spor Salonu",
-          "details": "Saat Değişti (TVF: 18:00 / VB: 10:00)"
+          "details": null
         }
       }
     },
@@ -9773,17 +9773,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-03",
-        "vb_time": "18:00",
+        "vb_time": "10:00",
         "vb_hall": "Mamak Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-03",
-          "vb_time": "18:00",
+          "vb_time": "10:00",
           "vb_hall": "Mamak Spor Salonu",
-          "details": "Saat Değişti (TVF: 10:00 / VB: 18:00)"
+          "details": null
         }
       }
     },
@@ -12632,8 +12632,8 @@
         "url": "https://women.volleybox.net/tr/ankara-buyuksehir-belediyesi-spor-kulubu-u16-tvf-spor-lisesi-b-u16-c426822",
         "host_name": "Ankara Büyükşehir Belediyesi Spor Kulübü U16",
         "guest_name": "TVF Spor Lisesi - B U16",
-        "score": null,
-        "has_score": false,
+        "score": "1 - 3",
+        "has_score": true,
         "vb_date": "2026-12-23",
         "vb_time": "18:00",
         "vb_hall": "Batıkent Spor Salonu",
@@ -12677,8 +12677,8 @@
         "url": "https://women.volleybox.net/tr/lbank-u16-zeren-spor-kulubu-u16-c426820",
         "host_name": "İlbank U16",
         "guest_name": "Zeren Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-23",
         "vb_time": "19:30",
         "vb_hall": "Mamak Spor Salonu",
@@ -13042,8 +13042,8 @@
         "url": "https://women.volleybox.net/tr/ptt-spor-u16-karayollar-spor-kulubu-u16-c426823",
         "host_name": "PTT Spor U16",
         "guest_name": "Karayolları Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-23",
         "vb_time": "18:00",
         "vb_hall": "Mamak Spor Salonu",
@@ -13089,8 +13089,8 @@
         "url": "https://women.volleybox.net/tr/ted-ankara-kolejliler-u16-tvf-spor-lisesi-u16-c426821",
         "host_name": "TED Ankara Kolejliler U16",
         "guest_name": "TVF Spor Lisesi U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 2",
+        "has_score": true,
         "vb_date": "2026-12-23",
         "vb_time": "19:30",
         "vb_hall": "Batıkent Spor Salonu",
@@ -13520,9 +13520,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T09:28:32.356474+00:00",
-  "last_success_at": "2026-12-25T09:28:32.356474+00:00",
-  "content_changed_at": "2026-12-25T09:28:32.356474+00:00",
+  "last_attempt_at": "2026-12-25T10:37:17.053128+00:00",
+  "last_success_at": "2026-12-25T10:37:17.053128+00:00",
+  "content_changed_at": "2026-12-25T10:37:17.053128+00:00",
   "volleybox_synced_matches": 260,
-  "volleybox_sync_updated_at": "2026-12-25T12:42:36.943122"
+  "volleybox_sync_updated_at": "2026-12-25T13:51:23.338113"
 }

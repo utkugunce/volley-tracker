@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:28:33.247641+03:00",
+  "updated_at": "2026-12-25T13:37:17.579636+03:00",
   "city": "Balıkesir",
   "slug": "balikesir",
   "title": "TVF Balıkesir Genç & Yıldız Kızlar Süper Lig",
@@ -138,7 +138,7 @@
       },
       {
         "rank": 4,
-        "team": "Balıkesir Büyükşehir Belediyespor Edremit - B U18",
+        "team": "Balıkesir Büyükşehir Belediyespor - B U18",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -821,7 +821,7 @@
       "group": "B Grubu",
       "match_no": "2",
       "home_team": "Ayvalık Gelişim Spor Kulübü U18",
-      "away_team": "Balıkesir Büyükşehir Belediyespor Edremit - B U18",
+      "away_team": "Balıkesir Büyükşehir Belediyespor - B U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -4459,8 +4459,8 @@
         "url": "https://women.volleybox.net/tr/burhaniye-oren-pegasus-spor-kulubu-u16-gonen-karsyakaspor-u16-c444669",
         "host_name": "Burhaniye Ören Pegasus Spor Kulübü U16",
         "guest_name": "Gönen Karşıyakaspor U16",
-        "score": null,
-        "has_score": false,
+        "score": "2 - 3",
+        "has_score": true,
         "vb_date": "2026-12-23",
         "vb_time": "19:00",
         "vb_hall": "Burhaniye Atatürk Spor Salonu",
@@ -4504,8 +4504,8 @@
         "url": "https://women.volleybox.net/tr/ayvalkspor-u16-ayvalkgucu-belediye-sk-u16-c444668",
         "host_name": "Ayvalıkspor U16",
         "guest_name": "Ayvalıkgücü Belediye SK U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-24",
         "vb_time": "20:30",
         "vb_hall": "Ayvalık Spor Salonu",
@@ -4604,9 +4604,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T09:28:33.269288+00:00",
-  "last_success_at": "2026-12-25T09:28:33.269288+00:00",
-  "content_changed_at": "2026-12-25T09:28:33.269288+00:00",
+  "last_attempt_at": "2026-12-25T10:37:17.583013+00:00",
+  "last_success_at": "2026-12-25T10:37:17.583013+00:00",
+  "content_changed_at": "2026-12-25T10:37:17.583013+00:00",
   "volleybox_synced_matches": 83,
-  "volleybox_sync_updated_at": "2026-12-25T12:42:45.756815"
+  "volleybox_sync_updated_at": "2026-12-25T13:51:32.268830"
 }

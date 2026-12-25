@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:29:15.846533+03:00",
+  "updated_at": "2026-12-25T13:38:00.002047+03:00",
   "city": "Aksaray",
   "slug": "aksaray",
   "title": "TVF Aksaray Genç & Yıldız Kızlar Süper Lig",
@@ -3364,8 +3364,8 @@
         "url": "https://women.volleybox.net/tr/kuzeyboru-maxipipe-spor-kulubu-u16-eskil-tuzgolu-spor-kulubu-u16-c444869",
         "host_name": "Kuzeyboru Maxipipe Spor Kulübü U16",
         "guest_name": "Eskil Tuzgölü Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-22",
         "vb_time": "20:00",
         "vb_hall": "Dağılgan Spor Salonu",
@@ -3409,8 +3409,8 @@
         "url": "https://women.volleybox.net/tr/hg-spor-kulubu-u16-aksaray-yldz-spor-kulubu-u16-c444868",
         "host_name": "HG Spor Kulübü U16",
         "guest_name": "Aksaray Yıldız Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-23",
         "vb_time": "18:30",
         "vb_hall": "Aksaray Merkez Spor Salonu",
@@ -3456,8 +3456,8 @@
         "url": "https://women.volleybox.net/tr/aksaray-egitim-futbol-spor-kulubu-u16-kuzeyboru-u16-c444867",
         "host_name": "Aksaray Eğitim Futbol Spor Kulübü U16",
         "guest_name": "Kuzeyboru U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 2",
+        "has_score": true,
         "vb_date": "2026-12-23",
         "vb_time": "20:00",
         "vb_hall": "Aksaray Merkez Spor Salonu",
@@ -3827,18 +3827,18 @@
         "guest_name": "MBA Aksaray Anka Spor Kulübü - D U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-24",
-        "vb_time": "18:30",
-        "vb_hall": "Dağılgan Spor Salonu",
+        "vb_date": "2026-12-28",
+        "vb_time": "20:00",
+        "vb_hall": "Aksaray Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
-          "hall_diff": true,
-          "vb_date": "2026-12-24",
-          "vb_time": "18:30",
-          "vb_hall": "Dağılgan Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-28 / VB: 2026-12-24) | Saat Değişti (TVF: 20:00 / VB: 18:30) | Salon Değişti (TVF: Merkez Spor Salonu / VB: Dağılgan Spor Salonu)"
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-28",
+          "vb_time": "20:00",
+          "vb_hall": "Aksaray Merkez Spor Salonu",
+          "details": null
         }
       }
     },
@@ -4253,9 +4253,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T09:29:15.859809+00:00",
-  "last_success_at": "2026-12-25T09:29:15.859809+00:00",
-  "content_changed_at": "2026-12-25T09:29:15.859809+00:00",
+  "last_attempt_at": "2026-12-25T10:38:00.005446+00:00",
+  "last_success_at": "2026-12-25T10:38:00.005446+00:00",
+  "content_changed_at": "2026-12-25T10:38:00.005446+00:00",
   "volleybox_synced_matches": 90,
-  "volleybox_sync_updated_at": "2026-12-25T12:42:21.054775"
+  "volleybox_sync_updated_at": "2026-12-25T13:51:07.207894"
 }
