@@ -238,13 +238,6 @@ export function getResolvedVolleyboxHallName(
         return candidateVbHall;
       }
     }
-    for (const m of allMatches) {
-      const candidateVbHall = m.volleybox?.vb_hall?.trim();
-      if (!candidateVbHall) continue;
-      if (doHallsMatch(cleanHall, candidateVbHall)) {
-        return candidateVbHall;
-      }
-    }
   }
 
   const hallFolded = asciiFoldTr(cleanHall);
@@ -257,6 +250,16 @@ export function getResolvedVolleyboxHallName(
 
   const mapped = lookupHallMapping(cleanHall, cityNorm);
   if (mapped) return mapped;
+
+  if (allMatches && allMatches.length > 0) {
+    for (const m of allMatches) {
+      const candidateVbHall = m.volleybox?.vb_hall?.trim();
+      if (!candidateVbHall) continue;
+      if (doHallsMatch(cleanHall, candidateVbHall)) {
+        return candidateVbHall;
+      }
+    }
+  }
 
   return cleanHall;
 }
@@ -905,8 +908,10 @@ function buildArenaResolver(allMatches: Match[], defaultCity?: string) {
     if (!clean) return "";
     const hallKey = trLower(clean);
     const cityKey = trLower((city || "").trim());
+    const cityNorm = city && city !== "Tüm İller" ? asciiFoldTr(city.trim()) : "";
     return (
       pickBest(cityCounts.get(`${cityKey}:::${hallKey}`)) ||
+      lookupHallMapping(clean, cityNorm) ||
       pickBest(globalCounts.get(hallKey)) ||
       getResolvedVolleyboxHallName(clean, city)
     );
