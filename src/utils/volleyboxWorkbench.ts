@@ -585,11 +585,19 @@ export function buildVolleyboxWorkbenchData(
     trackUnmappedTeam(m.away_team, effectiveCategory, effectiveCity);
   }
 
+  const compareCategoryAndGroup = (a: Match, b: Match): number => {
+    const catCmp = (a.category || "").trim().localeCompare((b.category || "").trim(), "tr", { numeric: true });
+    if (catCmp !== 0) return catCmp;
+    return (a.group || "").trim().localeCompare((b.group || "").trim(), "tr", { numeric: true });
+  };
+
   const compareByCityThenNewest = (a: Match, b: Match): number => {
     const cityA = (a.city || defaultCity || "").trim();
     const cityB = (b.city || defaultCity || "").trim();
     const cityCmp = cityA.localeCompare(cityB, "tr");
     if (cityCmp !== 0) return cityCmp;
+    const catGroupCmp = compareCategoryAndGroup(a, b);
+    if (catGroupCmp !== 0) return catGroupCmp;
     return (b.date || "").localeCompare(a.date || "") || (b.time || "").localeCompare(a.time || "");
   };
 
@@ -600,6 +608,8 @@ export function buildVolleyboxWorkbenchData(
     if (cityCmp !== 0) return cityCmp;
     const ageRankDiff = getMatchAgeGroupOrder(a) - getMatchAgeGroupOrder(b);
     if (ageRankDiff !== 0) return ageRankDiff;
+    const catGroupCmp = compareCategoryAndGroup(a, b);
+    if (catGroupCmp !== 0) return catGroupCmp;
     return (b.date || "").localeCompare(a.date || "") || (b.time || "").localeCompare(a.time || "");
   };
 
@@ -610,6 +620,8 @@ export function buildVolleyboxWorkbenchData(
     if (cityCmp !== 0) return cityCmp;
     const ageRankDiff = getMatchAgeGroupOrder(a) - getMatchAgeGroupOrder(b);
     if (ageRankDiff !== 0) return ageRankDiff;
+    const catGroupCmp = compareCategoryAndGroup(a, b);
+    if (catGroupCmp !== 0) return catGroupCmp;
     return (a.date || "").localeCompare(b.date || "") || (a.time || "").localeCompare(b.time || "");
   };
 
