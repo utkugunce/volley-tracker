@@ -647,7 +647,7 @@ export function buildVolleyboxWorkbenchData(
   };
 
   missingScores.sort(compareByCityAgeEarliestFirst);
-  discrepancies.sort(compareByCityAgeThenNewest);
+  discrepancies.sort(compareByCityAgeEarliestFirst);
   timeAnnounced.sort(compareByCityAgeEarliestFirst);
   unsynced.sort(compareByCityThenNewest);
 

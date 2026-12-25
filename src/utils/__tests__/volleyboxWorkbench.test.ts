@@ -284,7 +284,7 @@ describe("volleyboxWorkbench utility", () => {
     ]);
   });
 
-  it("sorts discrepancies by city, then Genç before Yıldız, then newest to oldest", () => {
+  it("sorts discrepancies by city, then Genç before Yıldız, earliest date first", () => {
     const matches: Match[] = [
       makeMatch({
         id: "ist-yildiz-new",
@@ -335,8 +335,8 @@ describe("volleyboxWorkbench utility", () => {
     const result = buildVolleyboxWorkbenchData(matches, undefined, undefined, "2026-10-01");
     expect(result.discrepancies.map((m) => m.id)).toEqual([
       "ank-yildiz",
-      "ist-genc-new",
       "ist-genc-old",
+      "ist-genc-new",
       "ist-yildiz-new",
     ]);
   });
@@ -455,8 +455,8 @@ describe("volleyboxWorkbench utility", () => {
 
     const result = buildVolleyboxWorkbenchData(matches, undefined, undefined, "2026-12-17");
     expect(result.discrepancies.map((m) => m.id)).toEqual([
-      "future-unscored-disc",
       "past-scored-disc",
+      "future-unscored-disc",
     ]);
   });
 
