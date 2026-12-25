@@ -1,7 +1,36 @@
 {
-  "updated_at": "2026-12-21T11:51:34.090899+00:00",
-  "total": 21,
+  "updated_at": "2026-12-25T10:24:04.000000+00:00",
+  "total": 22,
   "champions": [
+    {
+      "city": "Kayseri",
+      "city_slug": "kayseri",
+      "category": "Genç Kızlar Süper Lig",
+      "age_category": "U18",
+      "season": "2026/27",
+      "tournament_name": "Kayseri Süper Ligi U18 2026/27",
+      "tournament_url": "https://women.volleybox.net/women-kayseri-super-ligi-u18-2026-27-o51231",
+      "podium": [
+        {
+          "rank": 1,
+          "team": "KVK Voleybol Kulübü U18",
+          "team_url": "https://women.volleybox.net/kayseri-voleybol-kulubu-u18-t41950",
+          "logo_url": null
+        },
+        {
+          "rank": 2,
+          "team": "KVK Voleybol Kulübü - B U18",
+          "team_url": "https://women.volleybox.net/kvk-voleybol-kulubu-u18-t54763",
+          "logo_url": null
+        },
+        {
+          "rank": 3,
+          "team": "Kayseri Atletik Spor Kulübü U18",
+          "team_url": "https://women.volleybox.net/kayseri-atletik-spor-kulubu-u18-t41952",
+          "logo_url": null
+        }
+      ]
+    },
     {
       "city": "Diyarbakır",
       "city_slug": "diyarbakir",
