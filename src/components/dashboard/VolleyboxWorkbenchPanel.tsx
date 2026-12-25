@@ -425,8 +425,13 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
     return workbench.unsynced;
   }, [activeTab, activeItems, workbench.unsynced]);
 
+  const excelExport = useMemo(() => {
+    if (unsyncedExportMatches.length === 0) return { rows: [], skippedCount: 0 };
+    return buildVolleyboxExcelRows(unsyncedExportMatches, matches, city);
+  }, [unsyncedExportMatches, matches, city]);
+
   const handleExportExcel = () => {
-    const { rows } = buildVolleyboxExcelRows(unsyncedExportMatches, matches, city);
+    const { rows } = excelExport;
     if (rows.length === 0) return;
 
     const today = new Date().toISOString().slice(0, 10);
@@ -472,18 +477,24 @@ export const VolleyboxWorkbenchPanel: React.FC<VolleyboxWorkbenchPanelProps> = (
         </div>
 
         <div className="flex items-center gap-2 shrink-0 flex-wrap">
-          {unsyncedExportMatches.length > 0 && (
+          {excelExport.rows.length > 0 && (
             <button
               type="button"
               onClick={handleExportExcel}
-              title="Volleybox Excel toplu maç yükleme şablonu (.xlsx) olarak indir (en fazla 200 maç/dosya)"
+              title={
+                excelExport.skippedCount > 0
+                  ? `${excelExport.skippedCount} maç turnuva veya takım eşleşmesi eksik olduğu için Excel dışında bırakılacak (en fazla 200 maç/dosya)`
+                  : "Volleybox Excel toplu maç yükleme şablonu (.xlsx) olarak indir (en fazla 200 maç/dosya)"
+              }
               className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/35 text-[11px] font-bold transition-colors cursor-pointer"
             >
               {copiedKey === "excel-export" ? <Check size={12} /> : <Download size={12} />}
               <span>
                 {copiedKey === "excel-export"
                   ? "Excel İndirildi"
-                  : `Excel (.xlsx) İndir (${unsyncedExportMatches.length})`}
+                  : excelExport.skippedCount > 0
+                    ? `Excel (.xlsx) İndir (${excelExport.rows.length} · ${excelExport.skippedCount} atlandı)`
+                    : `Excel (.xlsx) İndir (${excelExport.rows.length})`}
               </span>
             </button>
           )}
