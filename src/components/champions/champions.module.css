@@ -1,0 +1,87 @@
+/* Madalya renkleri yalnızca Şampiyonlar sayfasında kullanılır. */
+.archive {
+  --gold: 240 195 92;
+  --silver: 188 205 219;
+  --bronze: 224 148 98;
+}
+
+:global(html[data-theme="light"]) .archive {
+  --gold: 133 88 4;
+  --silver: 74 94 114;
+  --bronze: 148 78 32;
+}
+
+.hero {
+  background:
+    radial-gradient(70% 140% at 88% 10%, rgb(var(--gold) / 0.2), transparent 62%),
+    linear-gradient(180deg, rgb(var(--gold) / 0.07), transparent 70%),
+    rgb(var(--c-surface));
+  border: 1px solid rgb(var(--gold) / 0.3);
+}
+
+/* Başlığın altındaki altın-gümüş-bronz şerit */
+.ribbon {
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    rgb(var(--gold)) 0 3.5rem,
+    rgb(var(--silver)) 3.5rem 5.75rem,
+    rgb(var(--bronze)) 5.75rem 7.25rem,
+    transparent 7.25rem
+  );
+}
+
+.gold {
+  color: rgb(var(--gold));
+}
+
+.champion {
+  background: linear-gradient(105deg, rgb(var(--gold) / 0.16), rgb(var(--gold) / 0.04));
+  border: 1px solid rgb(var(--gold) / 0.38);
+}
+
+.medal {
+  border: 1px solid currentColor;
+  box-shadow: inset 0 0 0 2px rgb(var(--c-surface)), inset 0 0 0 3px currentColor;
+}
+
+.rank2 {
+  color: rgb(var(--silver));
+}
+
+.rank3 {
+  color: rgb(var(--bronze));
+}
+
+.runner {
+  border-top: 2px solid rgb(var(--silver) / 0.45);
+}
+
+.third {
+  border-top: 2px solid rgb(var(--bronze) / 0.45);
+}
+
+@media print {
+  /* Karanlık temada da kâğıda açık zemin basılır (global kural metni koyulaştırır). */
+  .archive,
+  .hero,
+  .sheet,
+  .champion {
+    background: #ffffff !important;
+    border-color: #94a3b8 !important;
+  }
+
+  /* Kabuğun yapışkan üst çizgisi (z-40) sayfanın ortasından geçmesin. */
+  .archive {
+    position: relative;
+    z-index: 41;
+  }
+
+  .archive article {
+    break-inside: avoid;
+  }
+
+  .medal {
+    box-shadow: none !important;
+  }
+}
