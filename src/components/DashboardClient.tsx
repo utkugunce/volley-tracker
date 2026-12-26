@@ -9,6 +9,7 @@ import { MatchSelectionProvider } from "@/context/MatchSelectionContext";
 import dynamic from "next/dynamic";
 import { FixturesData } from "@/types/fixture";
 import { isMatchScored } from "@/utils/matchScoring";
+import { refreshNote } from "@/utils/refreshNote";
 
 export { isMatchScored };
 
@@ -126,8 +127,9 @@ export const DashboardClient: React.FC<DashboardClientProps> = ({
   const citiesList = useCitiesList();
   const globalSyncTime = useCitiesSyncTime();
 
+  // Yenileme durumu bilinen veride genel tarama zamanı, korunan ilin eski zamanını örtemez
   const activeUpdatedAt =
-    globalSyncTime && (!data?.updated_at || new Date(globalSyncTime) > new Date(data.updated_at))
+    !data?.refresh_state && globalSyncTime && (!data?.updated_at || new Date(globalSyncTime) > new Date(data.updated_at))
       ? globalSyncTime
       : data?.updated_at;
 
@@ -169,7 +171,7 @@ export const DashboardClient: React.FC<DashboardClientProps> = ({
         set.add(m.date);
       }
     });
-    return Array.from(set).sort().reverse();
+    return Array.from(set).sort();
   }, [data?.matches]);
 
   // Şehir ve lig bazlı gizleme / daraltma durumları (Collapse / Accordion)
@@ -195,6 +197,7 @@ export const DashboardClient: React.FC<DashboardClientProps> = ({
               cities={citiesList}
               title={data?.title}
               updatedAt={activeUpdatedAt}
+              refreshNote={refreshNote(data)}
               totalMatches={data?.total_matches || 0}
               todayMatchesCount={todayMatchesCount}
               resultsCount={resultsCount}

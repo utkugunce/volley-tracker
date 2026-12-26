@@ -128,6 +128,9 @@ export const CompactMatchFeed: React.FC<CompactMatchFeedProps> = ({
     return result;
   }, [filteredMatches, city]);
 
+  // Birden çok il aynı listedeyse grup başlığı hangi il olduğunu söylemeli
+  const spansProvinces = new Set(groupedByLeague.map((g) => g.cityName)).size > 1;
+
   const handleFeedKeyDown = (event: React.KeyboardEvent<HTMLDivElement>) => {
     if (event.key !== "ArrowDown" && event.key !== "ArrowUp") return;
     const target = event.target as HTMLElement;
@@ -185,6 +188,7 @@ export const CompactMatchFeed: React.FC<CompactMatchFeedProps> = ({
               key={`${g.cityName}-${g.leagueTitle}-${idx}`}
               leagueTitle={g.leagueTitle}
               cityName={g.cityName}
+              showCityPrefix={spansProvinces}
               matches={g.matches}
               selectedMatchId={selectedMatchId}
               onSelectMatch={onSelectMatch}

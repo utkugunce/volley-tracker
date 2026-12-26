@@ -50,6 +50,11 @@ export const VolleyMatchRow: React.FC<VolleyMatchRowProps> = ({
       ? formatDateTurkish(match.date)
       : "Program";
 
+  // Dar sütuna uzun tarih sığmaz ("27 Ara…"); diğer maç satırları gibi gg.aa gösterilir, tam tarih etikettedir
+  const columnDate = /^\d{4}-\d{2}-\d{2}$/.test(match.date || "") && match.date !== todayStr && match.date !== yesterday
+    ? `${match.date.slice(8)}.${match.date.slice(5, 7)}`
+    : dateLabel;
+
   const mappingCategory = effectiveLeague;
   const homeMapping = getVolleyboxMapping(match.home_team, mappingCategory, undefined, effectiveCity);
   const awayMapping = getVolleyboxMapping(match.away_team, mappingCategory, undefined, effectiveCity);
@@ -99,8 +104,8 @@ export const VolleyMatchRow: React.FC<VolleyMatchRowProps> = ({
         <span className="font-mono font-scoreboard tabular-nums text-xs font-semibold text-ink">
           {match.time || "--:--"}
         </span>
-        <span className="text-[10px] font-medium text-ink-3 mt-0.5 truncate">
-          {dateLabel}
+        <span className="text-[10px] font-medium text-ink-3 mt-0.5 truncate" title={dateLabel}>
+          {columnDate}
         </span>
         {hasScore ? (
           <span className="text-[10px] font-semibold text-done mt-0.5">

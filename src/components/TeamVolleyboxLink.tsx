@@ -17,6 +17,8 @@ interface TeamVolleyboxLinkProps {
   logoClassName?: string;
   children?: React.ReactNode;
   disableTeamPageLink?: boolean;
+  /** Sığmayan ad geniş ekranda da kesilmeyip alt satıra geçer (dar sütunlu maç satırları). */
+  wrap?: boolean;
   /** @deprecated Favorites UI removed */
   showFavoriteButton?: boolean;
 }
@@ -30,7 +32,11 @@ export const TeamVolleyboxLink: React.FC<TeamVolleyboxLinkProps> = ({
   logoClassName = "",
   children,
   disableTeamPageLink = false,
+  wrap = false,
 }) => {
+  const nameClass = wrap
+    ? "min-w-0 whitespace-normal break-words leading-snug"
+    : "min-w-0 whitespace-normal break-words leading-snug sm:truncate sm:leading-[inherit]";
   const mapping = getVolleyboxMapping(teamName, category, undefined, city);
   
   // Sitede yer alan tüm takım isimleri Volleybox'taki resmi profiliyle (matched_as) aynı gösterilir
@@ -68,9 +74,9 @@ export const TeamVolleyboxLink: React.FC<TeamVolleyboxLinkProps> = ({
 
   if (disableTeamPageLink) {
     return (
-      <span className={`inline-flex items-center max-w-[160px] xs:max-w-[220px] sm:max-w-[320px] md:max-w-[420px] lg:max-w-none ${className}`} title={displayName}>
+      <span className={`inline-flex min-w-0 items-center max-w-full sm:max-w-[320px] md:max-w-[420px] lg:max-w-none ${className}`} title={displayName}>
         {logoElement}
-        <span className="truncate">{content}</span>
+        <span className={nameClass}>{content}</span>
         {externalVbLink}
       </span>
     );
@@ -78,13 +84,13 @@ export const TeamVolleyboxLink: React.FC<TeamVolleyboxLinkProps> = ({
 
   return (
     <span
-      className={`group inline-flex items-center max-w-[160px] xs:max-w-[220px] sm:max-w-[320px] md:max-w-[420px] lg:max-w-none ${className}`}
+      className={`group inline-flex min-w-0 items-center max-w-full sm:max-w-[320px] md:max-w-[420px] lg:max-w-none ${className}`}
       title={displayName}
     >
       {logoElement}
       <Link prefetch={false}
         href={`/takim/${teamSlug}${cityQuery}`}
-        className="truncate hover:underline hover:text-ink transition-colors cursor-pointer"
+        className={`${nameClass} hover:underline hover:text-ink transition-colors cursor-pointer`}
         title={`${displayName} Detay Sayfası`}
         onClick={(e) => e.stopPropagation()}
       >

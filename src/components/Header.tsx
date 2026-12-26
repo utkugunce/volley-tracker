@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { Printer, Search } from "lucide-react";
+import { Settings, Printer, Search } from "lucide-react";
 import { CitySelector } from "@/components/CitySelector";
 import { BrandLogo } from "@/components/BrandLogo";
 import { PwaInstallPrompt } from "@/components/PwaInstallPrompt";
@@ -17,6 +17,8 @@ interface HeaderProps {
   cities?: CityInfo[];
   title?: string;
   updatedAt?: string;
+  /** Eksik/başarısız yenileme uyarısı; her ekran boyutunda görünür. */
+  refreshNote?: string | null;
   /** Verilmezse FİKSTÜR sekmesinde sayı rozeti gösterilmez (ör. /takvim sayfası). */
   totalMatches?: number;
   todayMatchesCount?: number;
@@ -37,6 +39,7 @@ export const Header: React.FC<HeaderProps> = ({
   onSelectCity,
   cities = [],
   updatedAt,
+  refreshNote,
   totalMatches,
   todayMatchesCount = 0,
   resultsCount,
@@ -50,8 +53,8 @@ export const Header: React.FC<HeaderProps> = ({
   return (
     <header className="bg-canvas text-white border-b border-line/70 pt-[env(safe-area-inset-top,0px)]">
       {/* 1. Üst Global Bar: Marka + Bütünleşik Lig Seçici (Altyapı / 2. Lig) + İl Seçici */}
-      <div className="max-w-screen-2xl mx-auto px-3 sm:px-4 py-2 flex flex-wrap min-[1200px]:flex-nowrap items-center justify-between border-b border-line/50 gap-x-2.5 gap-y-1.5">
-        <div className="flex items-center gap-2.5 sm:gap-3 flex-wrap min-[1200px]:flex-nowrap min-[1200px]:min-w-0 min-[1200px]:[&>*:not(.hdr-tagline)]:shrink-0">
+      <div className="max-w-screen-2xl mx-auto px-3 sm:px-4 py-2 flex flex-wrap min-[1200px]:flex-nowrap items-center justify-between border-b border-line/50 gap-x-1.5 sm:gap-x-2.5 gap-y-1.5">
+        <div className="flex items-center gap-1.5 sm:gap-3 flex-wrap min-[1200px]:flex-nowrap min-[1200px]:min-w-0 min-[1200px]:[&>*:not(.hdr-tagline)]:shrink-0">
           <BrandLogo variant="compact" onClick={() => onSelectTab("home")} />
 
           {/* Apple Sports / FotMob Tarzı Bütünleşik Lig Seçici (Segmented League Switcher) */}
@@ -73,7 +76,7 @@ export const Header: React.FC<HeaderProps> = ({
               type="button"
               onClick={onOpenSearch}
               aria-label={t("header.search")}
-              className="flex items-center gap-1.5 text-xs px-2.5 py-1.5 rounded-lg bg-surface hover:bg-surface-raised text-ink-2 hover:text-white border border-line/60 transition-colors active:scale-[0.98] cursor-pointer"
+              className="flex items-center justify-center gap-1.5 max-sm:min-h-11 max-sm:min-w-11 text-xs px-2.5 py-1.5 rounded-lg bg-surface hover:bg-surface-raised text-ink-2 hover:text-white border border-line/60 transition-colors active:scale-[0.98] cursor-pointer"
               title="Hızlı Arama (Ctrl + K)"
             >
               <Search size={13} className="text-ink-3" aria-hidden="true" />
@@ -86,6 +89,11 @@ export const Header: React.FC<HeaderProps> = ({
 
           <div className="hidden sm:contents"><PwaInstallPrompt /></div>
 
+          {refreshNote && (
+            <span role="status" className="text-[10px] font-bold text-amber-400 px-1.5 py-1">
+              {refreshNote}
+            </span>
+          )}
           {syncDateTime && (
             <span
               className="hidden sm:inline-flex items-center gap-1 text-[10px] text-ink-3 whitespace-nowrap px-1.5 py-1"
@@ -101,7 +109,13 @@ export const Header: React.FC<HeaderProps> = ({
 
           <div className="hidden sm:block"><SettingsControls /></div>
           <details className="relative sm:hidden">
-            <summary className="min-h-11 flex items-center px-2 cursor-pointer rounded-lg text-xs text-ink-2">Ayarlar</summary>
+            <summary
+              aria-label="Ayarlar"
+              title="Ayarlar"
+              className="min-h-11 min-w-11 flex list-none items-center justify-center cursor-pointer rounded-lg text-ink-2 [&::-webkit-details-marker]:hidden"
+            >
+              <Settings size={16} aria-hidden="true" />
+            </summary>
             <div className="absolute right-0 top-full z-50 p-3 bg-surface border border-line rounded-xl shadow-xl"><SettingsControls /></div>
           </details>
 

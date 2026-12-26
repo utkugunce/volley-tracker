@@ -77,16 +77,16 @@ export const CitySelector: React.FC<CitySelectorProps> = ({
       {/* Şehir Seçim Butonu */}
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="flex items-center gap-1.5 bg-slate-800/90 hover:bg-slate-700 text-white text-xs font-semibold px-2.5 py-1.5 rounded-lg border border-slate-700 transition-colors shadow-sm"
+        className="flex items-center gap-1.5 max-sm:min-h-11 bg-slate-800/90 hover:bg-slate-700 text-white text-xs font-semibold px-2.5 py-1.5 rounded-lg border border-slate-700 transition-colors shadow-sm"
         title="İl Seçiniz (81 TVF İl Temsilciliği)"
       >
-        <MapPin size={13} className="text-ink-2 flex-shrink-0" />
-        <span className="font-bold">
+        <MapPin size={13} className="text-ink-2 flex-shrink-0 max-sm:hidden" />
+        <span className="font-bold max-sm:truncate max-sm:max-w-[112px]">
           {currentCity.name}
-          <span className="text-slate-400 font-normal ml-1">({currentCity.ilid})</span>
+          <span className="max-sm:hidden text-slate-400 font-normal ml-1">({currentCity.ilid})</span>
         </span>
         {currentCity.matches_count > 0 && (
-          <span className="font-display font-semibold tabular-nums text-ink-2 text-[10px]">
+          <span className="max-sm:hidden font-display font-semibold tabular-nums text-ink-2 text-[10px]">
             {currentCity.matches_count}
           </span>
         )}

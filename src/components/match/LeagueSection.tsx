@@ -77,8 +77,8 @@ export const LeagueSection: React.FC<LeagueSectionProps> = ({
               isCollapsed ? "-rotate-90" : "rotate-0"
             }`}
           />
-          <h3 className="text-xs font-bold text-white uppercase tracking-wide flex items-center gap-1.5 min-w-0 flex-1">
-            {showCityPrefix && cityName && <span className="shrink-0">{cityName.toUpperCase()} -</span>}
+          <h3 className="text-xs font-bold text-white uppercase tracking-wide flex flex-wrap items-center gap-x-1.5 min-w-0 flex-1">
+            {showCityPrefix && cityName && <span className="shrink-0">{cityName.toLocaleUpperCase("tr-TR")} -</span>}
             <LeagueVolleyboxLink
               league={leagueTitle}
               city={cityName}
