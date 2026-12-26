@@ -134,7 +134,7 @@ jobs:
 
       - name: Browser artifacts
         if: failure() && steps.changes.outputs.code_changed == 'true'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: browser-checks
           path: /tmp/volley-e2e
