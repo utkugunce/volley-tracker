@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { VolleyboxWorkbenchPanel } from "@/components/dashboard/VolleyboxWorkbenchPanel";
 import { useFixturesData } from "@/hooks/useFixturesData";
 import { formatSyncDateTime } from "@/utils/formatSyncDate";
+import { refreshNote } from "@/utils/refreshNote";
 import type { FixturesData } from "@/types/fixture";
 
 /** Ana sayfa: yalnızca Volleybox iş kuyruğu. Sunucudan kısmi veri gelir, tamamı ardından yüklenir. */
@@ -21,7 +22,10 @@ export function WorkbenchHome({ initialData }: { initialData: FixturesData }) {
     <main className="min-h-screen bg-canvas text-ink">
       <div className="mx-auto max-w-6xl px-3 py-4 space-y-3">
         <div className="flex items-baseline justify-between gap-3">
-          <p className="text-xs text-ink-3">Veri: {formatSyncDateTime(data.updated_at).full}</p>
+          <p className="text-xs text-ink-3">
+            Veri: {formatSyncDateTime(data.updated_at).full}
+            {refreshNote(data) && <span role="status" className="ml-2 font-bold text-amber-400">{refreshNote(data)}</span>}
+          </p>
           <Link prefetch={false} href="/all" className="text-xs font-bold text-ink-2 hover:text-ink">
             Fikstür ve puan durumu
           </Link>

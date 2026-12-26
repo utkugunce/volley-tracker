@@ -12,6 +12,7 @@ interface DataSnapshot {
   lastAttemptAt?: string | null;
   lastSuccessAt?: string | null;
   contentChangedAt?: string | null;
+  refreshState?: string | null;
 }
 
 function readSnapshot(filePath: string, relativePath: string): DataSnapshot {
@@ -34,6 +35,7 @@ function readSnapshot(filePath: string, relativePath: string): DataSnapshot {
       lastAttemptAt: parsed.last_attempt_at || null,
       lastSuccessAt: parsed.last_success_at || null,
       contentChangedAt: parsed.content_changed_at || null,
+      refreshState: parsed.refresh_state || null,
     };
   } catch {
     return { file: relativePath, exists: false, updatedAt: null, matches: 0 };

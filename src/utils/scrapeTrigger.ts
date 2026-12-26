@@ -19,10 +19,21 @@ export type WorkflowCancelResult =
   | { status: "not_configured" }
   | { status: "failed"; httpStatus?: number; error?: string };
 
+export type ScrapeOutcome = "success" | "partial" | "skipped";
+
+// scripts/scrape_all_provinces.py çıkış kodları; diğer her kod başarısızlıktır.
+const SCRAPE_EXIT_OUTCOMES: Record<number, ScrapeOutcome> = { 0: "success", 3: "partial", 4: "skipped" };
+
+const SCRAPE_JOB_MESSAGES: Record<ScrapeOutcome, string> = {
+  success: "Tüm altyapı verileri (81 İl) başarıyla güncellendi!",
+  partial: "Tarama eksik tamamlandı: bazı illerde eski veri korundu.",
+  skipped: "Tarama atlandı: iki tarama arasında en az 60 dakika olmalı.",
+};
+
 export interface LocalScrapeJobState {
   id: number;
   status: "queued" | "in_progress" | "completed";
-  conclusion: "success" | "failure" | "cancelled" | null;
+  conclusion: ScrapeOutcome | "failure" | "cancelled" | null;
   activeStep: string;
   createdAt: string;
   updatedAt: string;
@@ -146,16 +157,23 @@ function resolvePythonBin(): string {
  * Bir Python scraper betiğini asenkron (event loop'u bloklamadan) çalıştırır.
  * Yalnızca NODE_ENV === "development" iken izin verilir; aksi halde hata fırlatır.
  */
-export async function runLocalScraper(scriptRelativePath: string, timeoutMs: number): Promise<void> {
+export async function runLocalScraper(scriptRelativePath: string, timeoutMs: number): Promise<ScrapeOutcome> {
   if (!isLocalScrapeAllowed()) {
     throw new Error("Yerel scraper yalnızca geliştirme ortamında çalıştırılabilir.");
   }
-  await execFileAsync(resolvePythonBin(), [path.join(/*turbopackIgnore: true*/ process.cwd(), scriptRelativePath)], {
-    cwd: process.cwd(),
-    timeout: timeoutMs,
-    windowsHide: true,
-    maxBuffer: 64 * 1024 * 1024,
-  });
+  try {
+    await execFileAsync(resolvePythonBin(), [path.join(/*turbopackIgnore: true*/ process.cwd(), scriptRelativePath)], {
+      cwd: process.cwd(),
+      timeout: timeoutMs,
+      windowsHide: true,
+      maxBuffer: 64 * 1024 * 1024,
+    });
+    return "success";
+  } catch (err) {
+    const outcome = SCRAPE_EXIT_OUTCOMES[(err as { code?: number }).code ?? -1];
+    if (outcome) return outcome;
+    throw err;
+  }
 }
 
 function killProcessTree(proc: ChildProcess | null): void {
@@ -233,7 +251,8 @@ export function startLocalFullScrapeJob(): LocalScrapeJobState {
       const script1 = path.join(/*turbopackIgnore: true*/ process.cwd(), "scripts/scrape_all_provinces.py");
       const code1 = await spawnScriptStep(job, [script1]);
       if (job.cancelled) return;
-      if (code1 !== 0) {
+      const outcome = SCRAPE_EXIT_OUTCOMES[code1 ?? -1];
+      if (!outcome) {
         job.state.status = "completed";
         job.state.conclusion = "failure";
         job.state.activeStep = "81 İl altyapı taraması sırasında hata oluştu.";
@@ -242,8 +261,8 @@ export function startLocalFullScrapeJob(): LocalScrapeJobState {
       }
 
       job.state.status = "completed";
-      job.state.conclusion = "success";
-      job.state.activeStep = "Tüm altyapı verileri (81 İl) başarıyla güncellendi!";
+      job.state.conclusion = outcome;
+      job.state.activeStep = SCRAPE_JOB_MESSAGES[outcome];
       job.state.updatedAt = new Date().toISOString();
     } catch (err) {
       if (job.cancelled) return;

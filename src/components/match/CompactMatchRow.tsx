@@ -182,6 +182,7 @@ export const CompactMatchRow: React.FC<CompactMatchRowProps> = ({
               category={match.category || match.age_group}
               city={match.city}
               showFavoriteButton={false}
+              wrap
               logoClassName="!w-5 !h-5 !mr-1"
               className={`min-w-0 max-w-full text-[12px] leading-none ${
                 homeWon
@@ -202,6 +203,7 @@ export const CompactMatchRow: React.FC<CompactMatchRowProps> = ({
               category={match.category || match.age_group}
               city={match.city}
               showFavoriteButton={false}
+              wrap
               logoClassName="!w-5 !h-5 !mr-1"
               className={`min-w-0 max-w-full text-[12px] leading-none ${
                 awayWon

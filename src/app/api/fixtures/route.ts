@@ -64,13 +64,17 @@ export async function GET(request: Request) {
           // Yalnızca yerel geliştirmede: Python scraper'ı event loop'u bloklamadan çalıştır.
           try {
             // Kullanıcı tam tarama talep ettiği için her yenilemede 81 ilin tamamı ve Volleybox tam taranır
-            await runLocalScraper("scripts/scrape_all_provinces.py", 120000);
+            const outcome = await runLocalScraper("scripts/scrape_all_provinces.py", 120000);
 
             syncMeta = {
-              attempted: true,
-              success: true,
+              attempted: outcome !== "skipped",
+              success: outcome !== "partial",
               mode: "local_python",
-              message: "81 ilin bülteni ve Volleybox verileri tam tarama ile başarıyla senkronize edildi.",
+              message: {
+                success: "81 ilin bülteni ve Volleybox verileri tam tarama ile başarıyla senkronize edildi.",
+                partial: "Tarama eksik tamamlandı: bazı illerde eski veri korundu.",
+                skipped: "Tarama atlandı: iki tarama arasında en az 60 dakika olmalı.",
+              }[outcome],
             };
           } catch (err) {
             syncMeta = {
@@ -169,6 +173,7 @@ export async function GET(request: Request) {
         last_attempt_at: data.last_attempt_at,
         last_success_at: data.last_success_at,
         content_changed_at: data.content_changed_at,
+        refresh_state: data.refresh_state,
         total_matches: matches.length,
         unfiltered_total: data.total_matches,
         source: data.source,

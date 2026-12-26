@@ -290,11 +290,15 @@ export default function AdminPage() {
                 clearInterval(intervalId);
                 syncPollRef.current = null;
                 setSyncLoading(false);
-                setSyncStatus({
-                  inProgress: false,
-                  message: "Canlı tarama başarıyla tamamlandı! Güncel veriler yüklendi.",
-                  type: "success",
-                });
+                const [message, type] =
+                  st.conclusion === "success"
+                    ? (["Canlı tarama başarıyla tamamlandı! Güncel veriler yüklendi.", "success"] as const)
+                    : st.conclusion === "skipped"
+                      ? (["Tarama atlandı: iki tarama arasında en az 60 dakika olmalı.", "info"] as const)
+                      : st.conclusion === "partial"
+                        ? (["Tarama eksik tamamlandı: bazı illerde eski veri korundu.", "error"] as const)
+                        : (["Tarama başarısız. GitHub Actions kaydını kontrol edin.", "error"] as const);
+                setSyncStatus({ inProgress: false, message, type });
                 verifyAndFetchData(token);
                 return;
               } else if (st.status === "in_progress") {

@@ -65,7 +65,11 @@ export interface StandingItem {
   form: ("W" | "L")[];
 }
 
+export type RefreshState = "success" | "partial" | "failed";
+
 export interface FixturesData {
+  /** data/cities.json'dan: son taramanın eksiksiz olup olmadığı. */
+  refresh_state?: RefreshState;
   last_attempt_at?: string;
   last_success_at?: string;
   content_changed_at?: string;

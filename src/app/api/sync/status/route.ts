@@ -68,8 +68,11 @@ function computeStagesFromGithubSteps(
 }
 
 function computeStagesFromLocalJob(job: { status: string; conclusion?: string | null; activeStep: string }): SyncStage[] {
-  if (job.status === "completed" && job.conclusion === "success") {
+  if (job.status === "completed" && (job.conclusion === "success" || job.conclusion === "partial")) {
     return DEFAULT_STAGES.map((s) => ({ ...s, status: "completed" }));
+  }
+  if (job.conclusion === "skipped") {
+    return DEFAULT_STAGES.map((s) => ({ ...s, status: "pending" }));
   }
 
   const text = (job.activeStep || "").toLowerCase();
@@ -240,7 +243,17 @@ export async function GET(request: Request) {
       }
     }
 
-    const stages = computeStagesFromGithubSteps(rawSteps, latestRun.status, latestRun.conclusion);
+    // Workflow adımları, GitHub'ın success/failure ayrımından atlanan ve kısmi taramayı ayırır
+    const reached = (name: string, result: string) => rawSteps.some((s) => s.name === name && s.conclusion === result);
+    const conclusion = reached("Report partial scrape", "failure")
+      ? "partial"
+      : reached("Report skipped scrape", "success") && latestRun.conclusion === "success"
+        ? "skipped"
+        : latestRun.conclusion;
+    const stages =
+      conclusion === "skipped" || conclusion === "partial"
+        ? computeStagesFromLocalJob({ status: latestRun.status, conclusion, activeStep })
+        : computeStagesFromGithubSteps(rawSteps, latestRun.status, latestRun.conclusion);
 
     const nowMs = Date.now();
     const createdMs = new Date(latestRun.created_at).getTime();
@@ -263,7 +276,7 @@ export async function GET(request: Request) {
       mode: "github_actions",
       runId: latestRun.id,
       status: latestRun.status, // "queued" | "in_progress" | "completed"
-      conclusion: latestRun.conclusion, // "success" | "failure" | "cancelled" | null
+      conclusion, // "success" | "partial" | "skipped" | "failure" | "cancelled" | null
       htmlUrl: latestRun.html_url,
       createdAt: latestRun.created_at,
       updatedAt: latestRun.updated_at,

@@ -42,7 +42,7 @@ export const LeagueVolleyboxLink: React.FC<LeagueVolleyboxLinkProps> = ({
     <span className="inline-flex items-center min-w-0 max-w-full flex-1">
       <Link prefetch={false}
         href={internalRoute}
-        className={`hover:underline hover:text-amber-400 transition-colors cursor-pointer truncate ${className}`}
+        className={`hover:underline hover:text-amber-400 transition-colors cursor-pointer min-w-0 whitespace-normal break-words sm:truncate ${className}`}
         title={`${league} Detaylı Lig Sayfası (Fikstür, Puan Durumu, İstatistikler)`}
         onClick={(e) => e.stopPropagation()}
       >
