@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:37:17.041477+03:00",
+  "updated_at": "2026-12-26T15:14:53.245646+03:00",
   "city": "Ankara",
   "slug": "ankara",
   "title": "TVF Ankara Genç & Yıldız Kızlar Süper Lig",
@@ -442,17 +442,6 @@
       },
       {
         "rank": 3,
-        "team": "Zirve Prime Spor Kulübü U18",
-        "played": 2,
-        "won": 1,
-        "lost": 1,
-        "points": 3,
-        "sets_won": 4,
-        "sets_lost": 4,
-        "form": []
-      },
-      {
-        "rank": 4,
         "team": "Sirius Spor Kulübü U18",
         "played": 2,
         "won": 1,
@@ -463,7 +452,29 @@
         "form": []
       },
       {
+        "rank": 4,
+        "team": "Zirve Prime Spor Kulübü U18",
+        "played": 3,
+        "won": 1,
+        "lost": 2,
+        "points": 3,
+        "sets_won": 4,
+        "sets_lost": 7,
+        "form": []
+      },
+      {
         "rank": 5,
+        "team": "Ankara Basketbol Spor Kulübü U18",
+        "played": 3,
+        "won": 1,
+        "lost": 2,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 6,
+        "form": []
+      },
+      {
+        "rank": 6,
         "team": "Altın Gençler Spor Kulübü U18",
         "played": 1,
         "won": 0,
@@ -471,17 +482,6 @@
         "points": 0,
         "sets_won": 1,
         "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 6,
-        "team": "Ankara Basketbol Spor Kulübü U18",
-        "played": 2,
-        "won": 0,
-        "lost": 2,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 6,
         "form": []
       },
       {
@@ -5447,11 +5447,15 @@
       "match_no": "7",
       "home_team": "Zirve Prime Spor Kulübü U18",
       "away_team": "Ankara Basketbol Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "16-25",
+        "15-25",
+        "12-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428578",
@@ -13502,8 +13506,8 @@
         "url": "https://women.volleybox.net/tr/baskent-arma-spor-u16-ufuk-universitesi-uc-pas-spor-kulubu-u16-c426819",
         "host_name": "Başkent Arma Spor U16",
         "guest_name": "Ufuk Üniversitesi Üç Pas Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-24",
         "vb_time": "18:00",
         "vb_hall": "Batıkent Spor Salonu",
@@ -13520,9 +13524,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T10:37:17.053128+00:00",
-  "last_success_at": "2026-12-25T10:37:17.053128+00:00",
-  "content_changed_at": "2026-12-25T10:37:17.053128+00:00",
+  "last_attempt_at": "2026-12-26T12:14:53.305780+00:00",
+  "last_success_at": "2026-12-26T12:14:53.305780+00:00",
+  "content_changed_at": "2026-12-26T12:14:53.305780+00:00",
   "volleybox_synced_matches": 260,
-  "volleybox_sync_updated_at": "2026-12-25T13:51:23.338113"
+  "volleybox_sync_updated_at": "2026-12-26T15:29:23.277435"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:37:48.028305+03:00",
+  "updated_at": "2026-12-26T15:15:31.625285+03:00",
   "city": "Tekirdağ",
   "slug": "tekirdag",
   "title": "TVF Tekirdağ Genç & Yıldız Kızlar Süper Lig",
@@ -5851,7 +5851,7 @@
       "city": "Tekirdağ",
       "date": "2026-12-28",
       "time": "19:00",
-      "hall": "Ergene S.S.",
+      "hall": "Çorlu 100.Yıl S.S.",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
@@ -5872,25 +5872,25 @@
         "guest_name": "Çağdaş Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-26",
+        "vb_date": "2026-12-28",
         "vb_time": "19:00",
-        "vb_hall": "Çorlu Spor Salonu",
+        "vb_hall": "Ergene Spor Salonu",
         "discrepancy": {
           "has_diff": true,
-          "date_diff": true,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": true,
-          "vb_date": "2026-12-26",
+          "vb_date": "2026-12-28",
           "vb_time": "19:00",
-          "vb_hall": "Çorlu Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-28 / VB: 2026-12-26) | Salon Değişti (TVF: Ergene S.S. / VB: Çorlu Spor Salonu)"
+          "vb_hall": "Ergene Spor Salonu",
+          "details": "Salon Değişti (TVF: Çorlu 100.Yıl S.S. / VB: Ergene Spor Salonu)"
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T10:37:48.032613+00:00",
-  "last_success_at": "2026-12-25T10:37:48.032613+00:00",
-  "content_changed_at": "2026-12-25T10:37:48.032613+00:00",
+  "last_attempt_at": "2026-12-26T12:15:31.642454+00:00",
+  "last_success_at": "2026-12-26T12:15:31.642454+00:00",
+  "content_changed_at": "2026-12-26T12:15:31.642454+00:00",
   "volleybox_synced_matches": 120,
-  "volleybox_sync_updated_at": "2026-12-25T13:53:09.332478"
+  "volleybox_sync_updated_at": "2026-12-26T15:30:59.164615"
 }

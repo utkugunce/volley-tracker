@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:37:13.227690+03:00",
+  "updated_at": "2026-12-26T15:14:47.907320+03:00",
   "city": "Antalya",
   "slug": "antalya",
   "title": "TVF Antalya Genç & Yıldız Kızlar Süper Lig",
@@ -219,6 +219,28 @@
       },
       {
         "rank": 4,
+        "team": "Alanya MASK Spor Kulübü U18",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 1,
+        "form": []
+      },
+      {
+        "rank": 5,
+        "team": "Antalyaspor U18",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 1,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 6,
         "team": "Akdeniz Bilgi Spor Kulübü U18",
         "played": 1,
         "won": 0,
@@ -229,7 +251,7 @@
         "form": []
       },
       {
-        "rank": 5,
+        "rank": 7,
         "team": "Gazipaşa Gençlerbirliği Spor Kulübü U18",
         "played": 1,
         "won": 0,
@@ -237,28 +259,6 @@
         "points": 0,
         "sets_won": 0,
         "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 6,
-        "team": "Antalyaspor U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 7,
-        "team": "Alanya MASK Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
         "form": []
       },
       {
@@ -546,6 +546,50 @@
       },
       {
         "rank": 3,
+        "team": "Alanya MASK Spor Kulübü",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Antalya Açı Koleji Spor Kulübü U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 5,
+        "team": "Gazipaşa Gençlerbirliği Spor Kulübü U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 6,
+        "team": "Antalya 1907 Spor Kulübü U16",
+        "played": 1,
+        "won": 0,
+        "lost": 1,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 7,
         "team": "Vera Spor Kulübü U16",
         "played": 1,
         "won": 0,
@@ -556,7 +600,7 @@
         "form": []
       },
       {
-        "rank": 4,
+        "rank": 8,
         "team": "07 Anka Spor Kulübü U16",
         "played": 1,
         "won": 0,
@@ -564,50 +608,6 @@
         "points": 0,
         "sets_won": 0,
         "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "Antalya 1907 Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 6,
-        "team": "Antalya Açı Koleji Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 7,
-        "team": "Gazipaşa Gençlerbirliği Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 8,
-        "team": "Alanya MASK Spor Kulübü",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
         "form": []
       }
     ]
@@ -2401,11 +2401,16 @@
       "match_no": "4",
       "home_team": "Alanya MASK Spor Kulübü U18",
       "away_team": "Antalyaspor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-14",
+        "21-25",
+        "25-20",
+        "25-18"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "443912",
@@ -5766,11 +5771,15 @@
       "match_no": "3",
       "home_team": "Antalya Açı Koleji Spor Kulübü U16",
       "away_team": "Gazipaşa Gençlerbirliği Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-23",
+        "25-20",
+        "25-22"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444871",
@@ -5807,11 +5816,15 @@
       "match_no": "4",
       "home_team": "Alanya MASK Spor Kulübü",
       "away_team": "Antalya 1907 Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-23",
+        "25-14",
+        "25-16"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444872",
@@ -5836,9 +5849,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T10:37:13.232790+00:00",
-  "last_success_at": "2026-12-25T10:37:13.232790+00:00",
-  "content_changed_at": "2026-12-25T10:37:13.232790+00:00",
+  "last_attempt_at": "2026-12-26T12:14:48.019458+00:00",
+  "last_success_at": "2026-12-26T12:14:48.019458+00:00",
+  "content_changed_at": "2026-12-26T12:14:48.019458+00:00",
   "volleybox_synced_matches": 115,
-  "volleybox_sync_updated_at": "2026-12-25T13:51:27.454103"
+  "volleybox_sync_updated_at": "2026-12-26T15:29:26.229798"
 }

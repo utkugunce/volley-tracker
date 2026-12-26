@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25T13:37:33.954714+03:00",
+  "updated_at": "2026-12-26T15:15:16.271980+03:00",
   "city": "Kastamonu",
   "slug": "kastamonu",
   "title": "TVF Kastamonu Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 41,
+  "total_matches": 45,
   "source": "https://kastamonu.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -144,16 +144,27 @@
       {
         "rank": 3,
         "team": "GMG Kastamonuspor U16",
-        "played": 6,
-        "won": 3,
+        "played": 7,
+        "won": 4,
         "lost": 3,
-        "points": 9,
-        "sets_won": 9,
+        "points": 12,
+        "sets_won": 12,
         "sets_lost": 11,
         "form": []
       },
       {
         "rank": 4,
+        "team": "Kastamonu Hedef Spor Kulübü U16",
+        "played": 6,
+        "won": 3,
+        "lost": 3,
+        "points": 9,
+        "sets_won": 10,
+        "sets_lost": 11,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "1954 Bozkurt Spor Kulübü U16",
         "played": 2,
         "won": 2,
@@ -164,25 +175,14 @@
         "form": []
       },
       {
-        "rank": 5,
-        "team": "Sarıyıldız Spor Kulübü U16",
-        "played": 5,
-        "won": 2,
-        "lost": 3,
-        "points": 6,
-        "sets_won": 8,
-        "sets_lost": 9,
-        "form": []
-      },
-      {
         "rank": 6,
-        "team": "Kastamonu Hedef Spor Kulübü U16",
-        "played": 5,
+        "team": "Sarıyıldız Spor Kulübü U16",
+        "played": 6,
         "won": 2,
-        "lost": 3,
+        "lost": 4,
         "points": 6,
-        "sets_won": 7,
-        "sets_lost": 10,
+        "sets_won": 9,
+        "sets_lost": 12,
         "form": []
       },
       {
@@ -221,12 +221,12 @@
       {
         "rank": 10,
         "team": "Kastamonu Doğa Gençlik Spor - B U16",
-        "played": 8,
+        "played": 9,
         "won": 0,
-        "lost": 8,
+        "lost": 9,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 24,
+        "sets_lost": 27,
         "form": []
       }
     ]
@@ -689,7 +689,41 @@
       }
     },
     {
-      "id": "kastamonu-20261019-011",
+      "id": "kastamonu-20261228-011",
+      "city": "Kastamonu",
+      "date": "2026-12-28",
+      "time": "20:00",
+      "hall": "H.T.S.S",
+      "category": "Genç Kızlar Gelişim Ligi",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Tek Grup",
+      "match_no": "11",
+      "home_team": "Kastamonu Yurdum Gençlik Spor Kulübü U18",
+      "away_team": "Kastamonu Hedef Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "kastamonu-20261019-012",
       "city": "Kastamonu",
       "date": "2026-10-19",
       "time": "20:00",
@@ -734,7 +768,7 @@
       }
     },
     {
-      "id": "kastamonu-20261021-012",
+      "id": "kastamonu-20261021-013",
       "city": "Kastamonu",
       "date": "2026-10-21",
       "time": "20:00",
@@ -779,7 +813,7 @@
       }
     },
     {
-      "id": "kastamonu-20261025-013",
+      "id": "kastamonu-20261025-014",
       "city": "Kastamonu",
       "date": "2026-10-25",
       "time": "11:00",
@@ -825,7 +859,7 @@
       }
     },
     {
-      "id": "kastamonu-20261026-014",
+      "id": "kastamonu-20261026-015",
       "city": "Kastamonu",
       "date": "2026-10-26",
       "time": "20:00",
@@ -870,7 +904,7 @@
       }
     },
     {
-      "id": "kastamonu-20261029-015",
+      "id": "kastamonu-20261029-016",
       "city": "Kastamonu",
       "date": "2026-10-29",
       "time": "12:30",
@@ -915,7 +949,7 @@
       }
     },
     {
-      "id": "kastamonu-20261029-016",
+      "id": "kastamonu-20261029-017",
       "city": "Kastamonu",
       "date": "2026-10-29",
       "time": "15:30",
@@ -961,7 +995,7 @@
       }
     },
     {
-      "id": "kastamonu-20261030-017",
+      "id": "kastamonu-20261030-018",
       "city": "Kastamonu",
       "date": "2026-10-30",
       "time": "18:30",
@@ -1007,7 +1041,7 @@
       }
     },
     {
-      "id": "kastamonu-20261030-018",
+      "id": "kastamonu-20261030-019",
       "city": "Kastamonu",
       "date": "2026-10-30",
       "time": "20:00",
@@ -1053,7 +1087,7 @@
       }
     },
     {
-      "id": "kastamonu-20261031-019",
+      "id": "kastamonu-20261031-020",
       "city": "Kastamonu",
       "date": "2026-10-31",
       "time": "12:00",
@@ -1098,7 +1132,7 @@
       }
     },
     {
-      "id": "kastamonu-20261114-020",
+      "id": "kastamonu-20261114-021",
       "city": "Kastamonu",
       "date": "2026-11-14",
       "time": "15:00",
@@ -1143,7 +1177,7 @@
       }
     },
     {
-      "id": "kastamonu-20261117-021",
+      "id": "kastamonu-20261117-022",
       "city": "Kastamonu",
       "date": "2026-11-17",
       "time": "12:30",
@@ -1188,7 +1222,7 @@
       }
     },
     {
-      "id": "kastamonu-20261117-022",
+      "id": "kastamonu-20261117-023",
       "city": "Kastamonu",
       "date": "2026-11-17",
       "time": "14:00",
@@ -1233,7 +1267,7 @@
       }
     },
     {
-      "id": "kastamonu-20261119-023",
+      "id": "kastamonu-20261119-024",
       "city": "Kastamonu",
       "date": "2026-11-19",
       "time": "12:30",
@@ -1278,7 +1312,7 @@
       }
     },
     {
-      "id": "kastamonu-20261119-024",
+      "id": "kastamonu-20261119-025",
       "city": "Kastamonu",
       "date": "2026-11-19",
       "time": "14:00",
@@ -1323,7 +1357,7 @@
       }
     },
     {
-      "id": "kastamonu-20261121-025",
+      "id": "kastamonu-20261121-026",
       "city": "Kastamonu",
       "date": "2026-11-21",
       "time": "13:30",
@@ -1368,7 +1402,7 @@
       }
     },
     {
-      "id": "kastamonu-20261122-026",
+      "id": "kastamonu-20261122-027",
       "city": "Kastamonu",
       "date": "2026-11-22",
       "time": "13:30",
@@ -1413,7 +1447,7 @@
       }
     },
     {
-      "id": "kastamonu-20261125-027",
+      "id": "kastamonu-20261125-028",
       "city": "Kastamonu",
       "date": "2026-11-25",
       "time": "20:00",
@@ -1458,7 +1492,7 @@
       }
     },
     {
-      "id": "kastamonu-20261126-028",
+      "id": "kastamonu-20261126-029",
       "city": "Kastamonu",
       "date": "2026-11-26",
       "time": "18:30",
@@ -1503,7 +1537,7 @@
       }
     },
     {
-      "id": "kastamonu-20261127-029",
+      "id": "kastamonu-20261127-030",
       "city": "Kastamonu",
       "date": "2026-11-27",
       "time": "20:00",
@@ -1548,7 +1582,7 @@
       }
     },
     {
-      "id": "kastamonu-20261213-030",
+      "id": "kastamonu-20261213-031",
       "city": "Kastamonu",
       "date": "2026-12-13",
       "time": "12:00",
@@ -1593,7 +1627,7 @@
       }
     },
     {
-      "id": "kastamonu-20261216-031",
+      "id": "kastamonu-20261216-032",
       "city": "Kastamonu",
       "date": "2026-12-16",
       "time": "18:30",
@@ -1638,7 +1672,7 @@
       }
     },
     {
-      "id": "kastamonu-20261216-032",
+      "id": "kastamonu-20261216-033",
       "city": "Kastamonu",
       "date": "2026-12-16",
       "time": "20:00",
@@ -1683,7 +1717,7 @@
       }
     },
     {
-      "id": "kastamonu-20261219-033",
+      "id": "kastamonu-20261219-034",
       "city": "Kastamonu",
       "date": "2026-12-19",
       "time": "12:00",
@@ -1728,7 +1762,7 @@
       }
     },
     {
-      "id": "kastamonu-20261219-034",
+      "id": "kastamonu-20261219-035",
       "city": "Kastamonu",
       "date": "2026-12-19",
       "time": "15:00",
@@ -1773,7 +1807,7 @@
       }
     },
     {
-      "id": "kastamonu-20261221-035",
+      "id": "kastamonu-20261221-036",
       "city": "Kastamonu",
       "date": "2026-12-21",
       "time": "18:30",
@@ -1818,7 +1852,7 @@
       }
     },
     {
-      "id": "kastamonu-20261221-036",
+      "id": "kastamonu-20261221-037",
       "city": "Kastamonu",
       "date": "2026-12-21",
       "time": "20:00",
@@ -1863,7 +1897,7 @@
       }
     },
     {
-      "id": "kastamonu-20261223-037",
+      "id": "kastamonu-20261223-038",
       "city": "Kastamonu",
       "date": "2026-12-23",
       "time": "18:30",
@@ -1909,7 +1943,7 @@
       }
     },
     {
-      "id": "kastamonu-20261223-038",
+      "id": "kastamonu-20261223-039",
       "city": "Kastamonu",
       "date": "2026-12-23",
       "time": "20:00",
@@ -1954,7 +1988,7 @@
       }
     },
     {
-      "id": "kastamonu-20261225-039",
+      "id": "kastamonu-20261225-040",
       "city": "Kastamonu",
       "date": "2026-12-25",
       "time": "18:30",
@@ -1966,11 +2000,16 @@
       "match_no": "29",
       "home_team": "Kastamonu Hedef Spor Kulübü U16",
       "away_team": "Sarıyıldız Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-13",
+        "23-25",
+        "25-12",
+        "25-20"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444878",
@@ -1995,7 +2034,7 @@
       }
     },
     {
-      "id": "kastamonu-20261225-040",
+      "id": "kastamonu-20261225-041",
       "city": "Kastamonu",
       "date": "2026-12-25",
       "time": "20:00",
@@ -2007,11 +2046,15 @@
       "match_no": "30",
       "home_team": "GMG Kastamonuspor U16",
       "away_team": "Kastamonu Doğa Gençlik Spor - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-15",
+        "25-14",
+        "25-21"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444877",
@@ -2036,7 +2079,7 @@
       }
     },
     {
-      "id": "kastamonu-20261227-041",
+      "id": "kastamonu-20261227-042",
       "city": "Kastamonu",
       "date": "2026-12-27",
       "time": "15:00",
@@ -2075,11 +2118,113 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "kastamonu-20261229-043",
+      "city": "Kastamonu",
+      "date": "2026-12-29",
+      "time": "20:00",
+      "hall": "H.T.S.S",
+      "category": "Yıldız Kızlar Gelişim Ligi",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Tek Grup",
+      "match_no": "32",
+      "home_team": "Kastamonu Doğa Gençlik Spor U16",
+      "away_team": "Kastamonu Yurdum Gençlik Spor Kulübü - B U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "kastamonu-20261230-044",
+      "city": "Kastamonu",
+      "date": "2026-12-30",
+      "time": "20:00",
+      "hall": "H.T.S.S",
+      "category": "Yıldız Kızlar Gelişim Ligi",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Tek Grup",
+      "match_no": "33",
+      "home_team": "Kastamonu Yurdum Gençlik Spor Kulübü U16",
+      "away_team": "Kastamonu Doğa Gençlik Spor - B U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "kastamonu-20270103-045",
+      "city": "Kastamonu",
+      "date": "2027-01-03",
+      "time": "13:30",
+      "hall": "Bozkurt S. S.",
+      "category": "Yıldız Kızlar Gelişim Ligi",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Tek Grup",
+      "match_no": "34",
+      "home_team": "1954 Bozkurt Spor Kulübü U16",
+      "away_team": "Kastamonu Yurdum Gençlik Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-25T10:37:33.959201+00:00",
-  "last_success_at": "2026-12-25T10:37:33.959201+00:00",
-  "content_changed_at": "2026-12-25T10:37:33.959201+00:00",
+  "last_attempt_at": "2026-12-26T12:15:16.309664+00:00",
+  "last_success_at": "2026-12-26T12:15:16.309664+00:00",
+  "content_changed_at": "2026-12-26T12:15:16.309664+00:00",
   "volleybox_synced_matches": 41,
-  "volleybox_sync_updated_at": "2026-12-25T13:52:26.979104"
+  "volleybox_sync_updated_at": "2026-12-26T15:30:16.723975"
 }

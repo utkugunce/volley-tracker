@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:37:24.448423+03:00",
+  "updated_at": "2026-12-26T15:15:06.913948+03:00",
   "city": "Giresun",
   "slug": "giresun",
   "title": "TVF Giresun Genç & Yıldız Kızlar Süper Lig",
@@ -112,16 +112,38 @@
       {
         "rank": 2,
         "team": "Giresun Gençlik Ve Spor Kulübü U16",
-        "played": 4,
+        "played": 5,
         "won": 3,
-        "lost": 1,
-        "points": 9,
-        "sets_won": 10,
-        "sets_lost": 4,
+        "lost": 2,
+        "points": 10,
+        "sets_won": 12,
+        "sets_lost": 7,
         "form": []
       },
       {
         "rank": 3,
+        "team": "Voleybol Giresun Spor Kulübü - B U16",
+        "played": 6,
+        "won": 3,
+        "lost": 3,
+        "points": 9,
+        "sets_won": 12,
+        "sets_lost": 9,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Voleybol Giresun Spor Kulübü U16",
+        "played": 5,
+        "won": 3,
+        "lost": 2,
+        "points": 8,
+        "sets_won": 10,
+        "sets_lost": 8,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Giresun Gençlik Ve Spor Kulübü - B U16",
         "played": 3,
         "won": 2,
@@ -132,36 +154,14 @@
         "form": []
       },
       {
-        "rank": 4,
-        "team": "Voleybol Giresun Spor Kulübü U16",
-        "played": 4,
-        "won": 2,
-        "lost": 2,
-        "points": 6,
-        "sets_won": 7,
-        "sets_lost": 6,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "Voleybol Giresun Spor Kulübü - B U16",
+        "rank": 6,
+        "team": "Giresun Kuzey Anka Spor Kulübü U16",
         "played": 5,
         "won": 2,
         "lost": 3,
         "points": 6,
-        "sets_won": 9,
-        "sets_lost": 9,
-        "form": []
-      },
-      {
-        "rank": 6,
-        "team": "Giresun Kuzey Anka Spor Kulübü U16",
-        "played": 4,
-        "won": 2,
-        "lost": 2,
-        "points": 6,
         "sets_won": 6,
-        "sets_lost": 7,
+        "sets_lost": 10,
         "form": []
       },
       {
@@ -1579,18 +1579,25 @@
       ],
       "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "synced": true,
+        "match_id": "446396",
+        "url": "https://women.volleybox.net/tr/giresun-kuzey-anka-spor-kulubu-u16-giresun-genclik-ve-spor-kulubu-b-u16-c446396",
+        "host_name": "Giresun Kuzey Anka Spor Kulübü U16",
+        "guest_name": "Giresun Gençlik Ve Spor Kulübü - B U16",
+        "score": "3 - 1",
+        "has_score": true,
+        "vb_date": "2026-12-12",
+        "vb_time": "12:00",
+        "vb_hall": "Batlama Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-12",
+          "vb_time": "12:00",
+          "vb_hall": "Batlama Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2287,24 +2294,37 @@
       "match_no": "17",
       "home_team": "Voleybol Giresun Spor Kulübü U16",
       "away_team": "Giresun Gençlik Ve Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "16-25",
+        "25-15",
+        "25-22",
+        "13-25",
+        "15-9"
+      ],
+      "status": "finished",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446395",
+        "url": "https://women.volleybox.net/tr/voleybol-giresun-spor-kulubu-u16-giresun-genclik-ve-spor-kulubu-u16-c446395",
+        "host_name": "Voleybol Giresun Spor Kulübü U16",
+        "guest_name": "Giresun Gençlik Ve Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-26",
+        "vb_time": "10:30",
+        "vb_hall": "Batlama Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "10:30",
+          "vb_hall": "Batlama Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2321,11 +2341,15 @@
       "match_no": "18",
       "home_team": "Giresun Kuzey Anka Spor Kulübü U16",
       "away_team": "Voleybol Giresun Spor Kulübü - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "21-25",
+        "9-25",
+        "19-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429528",
@@ -2368,18 +2392,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446394",
+        "url": "https://women.volleybox.net/tr/giresun-genclik-ve-spor-kulubu-b-u16-sekban-spor-kulubu-u16-c446394",
+        "host_name": "Giresun Gençlik Ve Spor Kulübü - B U16",
+        "guest_name": "Sekban Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-26",
+        "vb_time": "13:30",
+        "vb_hall": "Batlama Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "13:30",
+          "vb_hall": "Batlama Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2402,18 +2433,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446393",
+        "url": "https://women.volleybox.net/tr/gorele-genclik-merkezi-sk-u16-espiye-voleybol-kulubu-u16-c446393",
+        "host_name": "Görele Gençlik Merkezi SK U16",
+        "guest_name": "Espiye Voleybol Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-26",
+        "vb_time": "14:00",
+        "vb_hall": "Görele Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-26",
+          "vb_time": "14:00",
+          "vb_hall": "Görele Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2436,18 +2474,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446392",
+        "url": "https://women.volleybox.net/tr/voleybol-giresun-spor-kulubu-b-u16-sekban-spor-kulubu-u16-c446392",
+        "host_name": "Voleybol Giresun Spor Kulübü - B U16",
+        "guest_name": "Sekban Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-27",
+        "vb_time": "12:00",
+        "vb_hall": "Keşap Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-27",
+          "vb_time": "12:00",
+          "vb_hall": "Keşap Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2470,18 +2515,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446390",
+        "url": "https://women.volleybox.net/tr/giresun-genclik-ve-spor-kulubu-u16-gorele-genclik-merkezi-sk-u16-c446390",
+        "host_name": "Giresun Gençlik Ve Spor Kulübü U16",
+        "guest_name": "Görele Gençlik Merkezi SK U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-27",
+        "vb_time": "14:00",
+        "vb_hall": "Keşap Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-27",
+          "vb_time": "14:00",
+          "vb_hall": "Keşap Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2504,18 +2556,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446391",
+        "url": "https://women.volleybox.net/tr/espiye-voleybol-kulubu-u16-giresun-genclik-ve-spor-kulubu-b-u16-c446391",
+        "host_name": "Espiye Voleybol Kulübü U16",
+        "guest_name": "Giresun Gençlik Ve Spor Kulübü - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-27",
+        "vb_time": "14:00",
+        "vb_hall": "Muhsin Yazıcıoğlu Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-27",
+          "vb_time": "14:00",
+          "vb_hall": "Muhsin Yazıcıoğlu Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2538,25 +2597,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446389",
+        "url": "https://women.volleybox.net/tr/giresun-kuzey-anka-spor-kulubu-u16-voleybol-giresun-spor-kulubu-u16-c446389",
+        "host_name": "Giresun Kuzey Anka Spor Kulübü U16",
+        "guest_name": "Voleybol Giresun Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-27",
+        "vb_time": "16:00",
+        "vb_hall": "Keşap Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-27",
+          "vb_time": "16:00",
+          "vb_hall": "Keşap Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T10:37:24.450443+00:00",
-  "last_success_at": "2026-12-25T10:37:24.450443+00:00",
-  "content_changed_at": "2026-12-25T10:37:24.450443+00:00",
-  "volleybox_synced_matches": 46,
-  "volleybox_sync_updated_at": "2026-12-25T13:51:51.634538"
+  "last_attempt_at": "2026-12-26T12:15:06.962181+00:00",
+  "last_success_at": "2026-12-26T12:15:06.962181+00:00",
+  "content_changed_at": "2026-12-26T12:15:06.962181+00:00",
+  "volleybox_synced_matches": 54,
+  "volleybox_sync_updated_at": "2026-12-26T15:29:39.951694"
 }

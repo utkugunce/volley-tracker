@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:37:43.283614+03:00",
+  "updated_at": "2026-12-26T15:15:28.529439+03:00",
   "city": "Sakarya",
   "slug": "sakarya",
   "title": "TVF Sakarya Genç & Yıldız Kızlar Süper Lig",
@@ -264,6 +264,17 @@
       },
       {
         "rank": 2,
+        "team": "Asaş Spor Kulübü U16",
+        "played": 2,
+        "won": 2,
+        "lost": 0,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 1,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Saraçhane 54 Spor Kulübü U16",
         "played": 3,
         "won": 2,
@@ -274,47 +285,36 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "Asaş Spor Kulübü U16",
-        "played": 1,
-        "won": 1,
-        "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 1,
-        "form": []
-      },
-      {
         "rank": 4,
-        "team": "Sakarya Gelişim Spor Kulübü - C U16",
-        "played": 2,
+        "team": "Alaağaç Spor U16",
+        "played": 3,
         "won": 1,
-        "lost": 1,
+        "lost": 2,
         "points": 3,
-        "sets_won": 3,
-        "sets_lost": 4,
+        "sets_won": 4,
+        "sets_lost": 7,
         "form": []
       },
       {
         "rank": 5,
-        "team": "Kargenç Çevre Ve Spor Kulübü U16",
-        "played": 2,
-        "won": 0,
+        "team": "Sakarya Gelişim Spor Kulübü - C U16",
+        "played": 3,
+        "won": 1,
         "lost": 2,
-        "points": 0,
-        "sets_won": 1,
-        "sets_lost": 6,
+        "points": 3,
+        "sets_won": 4,
+        "sets_lost": 7,
         "form": []
       },
       {
         "rank": 6,
-        "team": "Alaağaç Spor U16",
-        "played": 2,
+        "team": "Kargenç Çevre Ve Spor Kulübü U16",
+        "played": 3,
         "won": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 0,
         "sets_won": 1,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       }
     ]
@@ -2154,8 +2154,8 @@
         "url": "https://women.volleybox.net/tr/serdivan-belediyesi-spor-kulubu-u16-sakarya-gelisim-spor-kulubu-b-u16-c427045",
         "host_name": "Serdivan Belediyesi Spor Kulübü U16",
         "guest_name": "Sakarya Gelişim Spor Kulübü - B U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-23",
         "vb_time": "18:30",
         "vb_hall": "Lütfü Yaman Spor Salonu",
@@ -3486,11 +3486,15 @@
       "match_no": "7",
       "home_team": "Asaş Spor Kulübü U16",
       "away_team": "Kargenç Çevre Ve Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-19",
+        "25-15",
+        "25-13"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "427043",
@@ -3527,11 +3531,16 @@
       "match_no": "8",
       "home_team": "Alaağaç Spor U16",
       "away_team": "Sakarya Gelişim Spor Kulübü - C U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "23-25",
+        "25-18",
+        "25-23",
+        "25-21"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "427042",
@@ -4458,9 +4467,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T10:37:43.313527+00:00",
-  "last_success_at": "2026-12-25T10:37:43.313527+00:00",
-  "content_changed_at": "2026-12-25T10:37:43.313527+00:00",
+  "last_attempt_at": "2026-12-26T12:15:28.551739+00:00",
+  "last_success_at": "2026-12-26T12:15:28.551739+00:00",
+  "content_changed_at": "2026-12-26T12:15:28.551739+00:00",
   "volleybox_synced_matches": 96,
-  "volleybox_sync_updated_at": "2026-12-25T13:53:01.302321"
+  "volleybox_sync_updated_at": "2026-12-26T15:30:52.071767"
 }

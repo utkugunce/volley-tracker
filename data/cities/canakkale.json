@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:37:20.743935+03:00",
+  "updated_at": "2026-12-26T15:14:54.234192+03:00",
   "city": "Çanakkale",
   "slug": "canakkale",
   "title": "TVF Çanakkale Genç & Yıldız Kızlar Süper Lig",
@@ -135,24 +135,24 @@
       },
       {
         "rank": 2,
-        "team": "Çanakkalespor U18",
+        "team": "Biga Gelişim Voleybol Kulübü U18",
         "played": 1,
-        "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
+        "won": 1,
+        "lost": 0,
+        "points": 2,
+        "sets_won": 3,
+        "sets_lost": 2,
         "form": []
       },
       {
         "rank": 3,
-        "team": "Biga Gelişim Voleybol Kulübü U18",
-        "played": 0,
+        "team": "Çanakkalespor U18",
+        "played": 2,
         "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
+        "lost": 2,
+        "points": 1,
+        "sets_won": 2,
+        "sets_lost": 6,
         "form": []
       }
     ],
@@ -711,11 +711,17 @@
       "match_no": "2",
       "home_team": "Biga Gelişim Voleybol Kulübü U18",
       "away_team": "Çanakkalespor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "15-25",
+        "21-25",
+        "25-10",
+        "25-22",
+        "15-11"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444673",
@@ -3833,9 +3839,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T10:37:20.747482+00:00",
-  "last_success_at": "2026-12-25T10:37:20.747482+00:00",
-  "content_changed_at": "2026-12-25T10:37:20.747482+00:00",
+  "last_attempt_at": "2026-12-26T12:14:54.306977+00:00",
+  "last_success_at": "2026-12-26T12:14:54.306977+00:00",
+  "content_changed_at": "2026-12-26T12:14:54.306977+00:00",
   "volleybox_synced_matches": 75,
-  "volleybox_sync_updated_at": "2026-12-25T13:51:42.012312"
+  "volleybox_sync_updated_at": "2026-12-26T15:29:33.366363"
 }

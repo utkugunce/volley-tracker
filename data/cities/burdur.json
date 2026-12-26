@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:37:20.968921+03:00",
+  "updated_at": "2026-12-26T15:14:53.065569+03:00",
   "city": "Burdur",
   "slug": "burdur",
   "title": "TVF Burdur Genç & Yıldız Kızlar Süper Lig",
@@ -32,23 +32,23 @@
       {
         "rank": 1,
         "team": "Burdur Allstar Spor Kulübü U18",
-        "played": 3,
-        "won": 3,
+        "played": 4,
+        "won": 4,
         "lost": 0,
-        "points": 9,
-        "sets_won": 9,
-        "sets_lost": 1,
+        "points": 12,
+        "sets_won": 12,
+        "sets_lost": 2,
         "form": []
       },
       {
         "rank": 2,
         "team": "Destan Burdur Spor Kulübü U18",
-        "played": 2,
+        "played": 3,
         "won": 1,
-        "lost": 1,
+        "lost": 2,
         "points": 3,
-        "sets_won": 4,
-        "sets_lost": 3,
+        "sets_won": 5,
+        "sets_lost": 6,
         "form": []
       },
       {
@@ -386,11 +386,16 @@
       "match_no": "5",
       "home_team": "Burdur Allstar Spor Kulübü U18",
       "away_team": "Destan Burdur Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-20",
+        "23-25",
+        "25-13",
+        "25-8"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "411647",
@@ -1984,9 +1989,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T10:37:20.971176+00:00",
-  "last_success_at": "2026-12-25T10:37:20.971176+00:00",
-  "content_changed_at": "2026-12-25T10:37:20.971176+00:00",
+  "last_attempt_at": "2026-12-26T12:14:53.275369+00:00",
+  "last_success_at": "2026-12-26T12:14:53.275369+00:00",
+  "content_changed_at": "2026-12-26T12:14:53.275369+00:00",
   "volleybox_synced_matches": 40,
-  "volleybox_sync_updated_at": "2026-12-25T13:51:33.308544"
+  "volleybox_sync_updated_at": "2026-12-26T15:29:29.171482"
 }

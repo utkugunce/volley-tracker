@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:37:17.579636+03:00",
+  "updated_at": "2026-12-26T15:14:49.647254+03:00",
   "city": "Balıkesir",
   "slug": "balikesir",
   "title": "TVF Balıkesir Genç & Yıldız Kızlar Süper Lig",
@@ -630,11 +630,11 @@
       {
         "rank": 1,
         "team": "Ayvalıkspor U16",
-        "played": 2,
-        "won": 2,
+        "played": 3,
+        "won": 3,
         "lost": 0,
-        "points": 6,
-        "sets_won": 6,
+        "points": 9,
+        "sets_won": 9,
         "sets_lost": 0,
         "form": []
       },
@@ -652,12 +652,12 @@
       {
         "rank": 3,
         "team": "Balıkesir Büyükşehir Belediyespor Merkez U16",
-        "played": 2,
+        "played": 3,
         "won": 2,
-        "lost": 0,
+        "lost": 1,
         "points": 6,
         "sets_won": 6,
-        "sets_lost": 1,
+        "sets_lost": 4,
         "form": []
       },
       {
@@ -726,18 +726,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446379",
+        "url": "https://women.volleybox.net/tr/gonen-karsyakaspor-u18-bandrma-celikspor-u18-c446379",
+        "host_name": "Gönen Karşıyakaspor U18",
+        "guest_name": "Bandırma Çelikspor U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-29",
+        "vb_time": "19:00",
+        "vb_hall": "Gönen Fahri Dilmaç Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-29",
+          "vb_time": "19:00",
+          "vb_hall": "Gönen Fahri Dilmaç Spor Salonu",
+          "details": null
         }
       }
     },
@@ -760,18 +767,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446378",
+        "url": "https://women.volleybox.net/tr/gunyaka-spor-u18-balkesir-voleybol-akademi-spor-kulubu-u18-c446378",
+        "host_name": "Günyaka Spor U18",
+        "guest_name": "Balıkesir Voleybol Akademi Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-29",
+        "vb_time": "20:00",
+        "vb_hall": "Kurtdereli Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-29",
+          "vb_time": "20:00",
+          "vb_hall": "Kurtdereli Kapalı Spor Salonu",
+          "details": null
         }
       }
     },
@@ -794,18 +808,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446381",
+        "url": "https://women.volleybox.net/tr/ayvalkspor-u18-kuzey-ege-gelisim-spor-kulubu-u18-c446381",
+        "host_name": "Ayvalıkspor U18",
+        "guest_name": "Kuzey Ege Gelişim Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-30",
+        "vb_time": "19:00",
+        "vb_hall": "Ayvalık Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-30",
+          "vb_time": "19:00",
+          "vb_hall": "Ayvalık Spor Salonu",
+          "details": null
         }
       }
     },
@@ -828,18 +849,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446380",
+        "url": "https://women.volleybox.net/tr/ayvalk-gelisim-spor-kulubu-u18-balkesir-buyuksehir-belediyespor-b-u18-c446380",
+        "host_name": "Ayvalık Gelişim Spor Kulübü U18",
+        "guest_name": "Balıkesir Büyükşehir Belediyespor Edremit U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-30",
+        "vb_time": "20:30",
+        "vb_hall": "Ayvalık Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-30",
+          "vb_time": "20:30",
+          "vb_hall": "Ayvalık Spor Salonu",
+          "details": null
         }
       }
     },
@@ -4575,11 +4603,15 @@
       "match_no": "9",
       "home_team": "Balıkesir Büyükşehir Belediyespor Merkez U16",
       "away_team": "Ayvalıkspor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "21-25",
+        "28-30",
+        "22-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444667",
@@ -4604,9 +4636,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T10:37:17.583013+00:00",
-  "last_success_at": "2026-12-25T10:37:17.583013+00:00",
-  "content_changed_at": "2026-12-25T10:37:17.583013+00:00",
-  "volleybox_synced_matches": 83,
-  "volleybox_sync_updated_at": "2026-12-25T13:51:32.268830"
+  "last_attempt_at": "2026-12-26T12:14:49.695208+00:00",
+  "last_success_at": "2026-12-26T12:14:49.695208+00:00",
+  "content_changed_at": "2026-12-26T12:14:49.695208+00:00",
+  "volleybox_synced_matches": 87,
+  "volleybox_sync_updated_at": "2026-12-26T15:29:28.658130"
 }

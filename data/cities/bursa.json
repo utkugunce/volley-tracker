@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:37:22.528620+03:00",
+  "updated_at": "2026-12-26T15:14:55.241960+03:00",
   "city": "Bursa",
   "slug": "bursa",
   "title": "TVF Bursa Genç & Yıldız Kızlar Süper Lig",
@@ -424,46 +424,46 @@
     "Genç Kızlar Süper Lig - Klasman B Grubu": [
       {
         "rank": 1,
-        "team": "Bursa Ayyıldız Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
+        "team": "Doruk Voleybol Spor Kulübü U18",
+        "played": 1,
+        "won": 1,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
+        "points": 2,
+        "sets_won": 2,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
-        "team": "Doruk Voleybol Spor Kulübü U18",
-        "played": 0,
-        "won": 0,
+        "team": "Kestel Belediye 1952 Spor Kulübü U18",
+        "played": 1,
+        "won": 1,
         "lost": 0,
-        "points": 0,
-        "sets_won": 0,
+        "points": 2,
+        "sets_won": 2,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 3,
-        "team": "Kestel Belediye 1952 Spor Kulübü U18",
-        "played": 0,
+        "team": "Nilüfer Olimpik Spor Kulübü U18",
+        "played": 1,
         "won": 0,
-        "lost": 0,
-        "points": 0,
+        "lost": 1,
+        "points": 1,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 2,
         "form": []
       },
       {
         "rank": 4,
-        "team": "Nilüfer Olimpik Spor Kulübü U18",
-        "played": 0,
+        "team": "Bursa Ayyıldız Spor Kulübü U18",
+        "played": 1,
         "won": 0,
-        "lost": 0,
-        "points": 0,
+        "lost": 1,
+        "points": 1,
         "sets_won": 0,
-        "sets_lost": 0,
+        "sets_lost": 2,
         "form": []
       }
     ],
@@ -3202,11 +3202,14 @@
       "match_no": "1",
       "home_team": "Bursa Ayyıldız Spor Kulübü U18",
       "away_team": "Doruk Voleybol Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 2",
+      "home_score": 0,
+      "away_score": 2,
+      "set_scores": [
+        "12-25",
+        "9-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "443955",
@@ -3243,11 +3246,14 @@
       "match_no": "2",
       "home_team": "Kestel Belediye 1952 Spor Kulübü U18",
       "away_team": "Nilüfer Olimpik Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "2 - 0",
+      "home_score": 2,
+      "away_score": 0,
+      "set_scores": [
+        "25-21",
+        "25-22"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "443954",
@@ -7367,9 +7373,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T10:37:22.533538+00:00",
-  "last_success_at": "2026-12-25T10:37:22.533538+00:00",
-  "content_changed_at": "2026-12-25T10:37:22.533538+00:00",
+  "last_attempt_at": "2026-12-26T12:14:55.265433+00:00",
+  "last_success_at": "2026-12-26T12:14:55.265433+00:00",
+  "content_changed_at": "2026-12-26T12:14:55.265433+00:00",
   "volleybox_synced_matches": 139,
-  "volleybox_sync_updated_at": "2026-12-25T13:51:39.094160"
+  "volleybox_sync_updated_at": "2026-12-26T15:29:31.964134"
 }

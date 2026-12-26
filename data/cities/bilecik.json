@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:37:16.931941+03:00",
+  "updated_at": "2026-12-26T15:14:48.058661+03:00",
   "city": "Bilecik",
   "slug": "bilecik",
   "title": "TVF Bilecik Genç & Yıldız Kızlar Süper Lig",
@@ -1370,17 +1370,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-06",
-        "vb_time": "18:30",
+        "vb_time": "19:30",
         "vb_hall": "Bayırköy Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-06",
-          "vb_time": "18:30",
+          "vb_time": "19:30",
           "vb_hall": "Bayırköy Spor Salonu",
-          "details": "Saat Değişti (TVF: 19:30 / VB: 18:30)"
+          "details": null
         }
       }
     },
@@ -2287,9 +2287,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T10:37:16.934818+00:00",
-  "last_success_at": "2026-12-25T10:37:16.934818+00:00",
-  "content_changed_at": "2026-12-25T10:37:16.934818+00:00",
+  "last_attempt_at": "2026-12-26T12:14:48.143914+00:00",
+  "last_success_at": "2026-12-26T12:14:48.143914+00:00",
+  "content_changed_at": "2026-12-26T12:14:48.143914+00:00",
   "volleybox_synced_matches": 50,
-  "volleybox_sync_updated_at": "2026-12-25T13:51:32.847821"
+  "volleybox_sync_updated_at": "2026-12-26T15:29:28.933603"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:37:24.310271+03:00",
+  "updated_at": "2026-12-26T15:15:01.779867+03:00",
   "city": "Gaziantep",
   "slug": "gaziantep",
   "title": "TVF Gaziantep Genç & Yıldız Kızlar Süper Lig",
@@ -22,7 +22,6 @@
     ],
     "halls": [
       "Tümü",
-      "Açıklanacak",
       "Dumlupınar Spor Salonu",
       "Yurt Ss"
     ]
@@ -32,11 +31,11 @@
       {
         "rank": 1,
         "team": "Antepia Spor Kulübü U18",
-        "played": 4,
-        "won": 4,
+        "played": 5,
+        "won": 5,
         "lost": 0,
-        "points": 12,
-        "sets_won": 12,
+        "points": 15,
+        "sets_won": 15,
         "sets_lost": 1,
         "form": []
       },
@@ -64,6 +63,17 @@
       },
       {
         "rank": 4,
+        "team": "Merinos SK U18",
+        "played": 3,
+        "won": 3,
+        "lost": 0,
+        "points": 9,
+        "sets_won": 9,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Zeugma Spor Kulübü U18",
         "played": 3,
         "won": 3,
@@ -74,36 +84,25 @@
         "form": []
       },
       {
-        "rank": 5,
-        "team": "Merinos SK U18",
-        "played": 2,
-        "won": 2,
-        "lost": 0,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 6,
         "team": "Adrenalin Rekor Spor Kulübü U18",
-        "played": 6,
+        "played": 7,
         "won": 2,
-        "lost": 4,
+        "lost": 5,
         "points": 6,
         "sets_won": 9,
-        "sets_lost": 13,
+        "sets_lost": 16,
         "form": []
       },
       {
         "rank": 7,
         "team": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U18",
-        "played": 5,
+        "played": 6,
         "won": 1,
-        "lost": 4,
+        "lost": 5,
         "points": 3,
         "sets_won": 4,
-        "sets_lost": 12,
+        "sets_lost": 15,
         "form": []
       },
       {
@@ -1097,11 +1096,15 @@
       "match_no": "20",
       "home_team": "Adrenalin Rekor Spor Kulübü U18",
       "away_team": "Merinos SK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "9-25",
+        "16-25",
+        "14-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429104",
@@ -1138,11 +1141,15 @@
       "match_no": "21",
       "home_team": "Antepia Spor Kulübü U18",
       "away_team": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-12",
+        "25-20",
+        "25-19"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "426858",
@@ -1167,57 +1174,16 @@
       }
     },
     {
-      "id": "gaziantep-20270102-022",
+      "id": "gaziantep-20270103-022",
       "city": "Gaziantep",
-      "date": "2027-01-02",
-      "time": "12:30",
-      "hall": "Açıklanacak",
+      "date": "2027-01-03",
+      "time": "11:00",
+      "hall": "Dumlupınar Spor Salonu",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
       "match_no": "22",
-      "home_team": "Merinos SK U18",
-      "away_team": "Av. Mahmut Düşün MTAL U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "429105",
-        "url": "https://women.volleybox.net/tr/merinos-sk-u18-av-mahmut-dusun-mtal-u18-c429105",
-        "host_name": "Merinos SK U18",
-        "guest_name": "Av. Mahmut Düşün MTAL U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2027-01-02",
-        "vb_time": "12:30",
-        "vb_hall": "Karataş Şahinbey Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-02",
-          "vb_time": "12:30",
-          "vb_hall": "Karataş Şahinbey Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "gaziantep-20270103-023",
-      "city": "Gaziantep",
-      "date": "2027-01-03",
-      "time": "12:30",
-      "hall": "Açıklanacak",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "1. Grup",
-      "match_no": "23",
       "home_team": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U18",
       "away_team": "Zeugma Spor Kulübü U18",
       "score": "- : -",
@@ -1237,19 +1203,19 @@
         "vb_time": "12:30",
         "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
+          "time_diff": true,
+          "hall_diff": true,
           "vb_date": "2027-01-03",
           "vb_time": "12:30",
           "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 11:00 / VB: 12:30) | Salon Değişti (TVF: Dumlupınar Spor Salonu / VB: Gaziantep Üniversitesi Yurt Spor Salonu)"
         }
       }
     },
     {
-      "id": "gaziantep-20270109-024",
+      "id": "gaziantep-20270109-023",
       "city": "Gaziantep",
       "date": "2027-01-09",
       "time": "09:30",
@@ -1258,7 +1224,7 @@
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "24",
+      "match_no": "23",
       "home_team": "Merinos SK U18",
       "away_team": "Antepia Spor Kulübü U18",
       "score": "- : -",
@@ -1290,18 +1256,52 @@
       }
     },
     {
-      "id": "gaziantep-20270117-025",
+      "id": "gaziantep-20270110-024",
       "city": "Gaziantep",
-      "date": "2027-01-17",
-      "time": "09:30",
-      "hall": "Açıklanacak",
+      "date": "2027-01-10",
+      "time": "12:30",
+      "hall": "Dumlupınar Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "24",
+      "home_team": "Zeugma Spor Kulübü U18",
+      "away_team": "Gaziantep Büyükşehir Belediyespor U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "gaziantep-20270116-025",
+      "city": "Gaziantep",
+      "date": "2027-01-16",
+      "time": "12:30",
+      "hall": "Dumlupınar Spor Salonu",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
       "match_no": "25",
-      "home_team": "Zeugma Spor Kulübü U18",
-      "away_team": "Antepia Spor Kulübü U18",
+      "home_team": "Merinos SK U18",
+      "away_team": "Av. Mahmut Düşün MTAL U18",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -1309,24 +1309,24 @@
       "status": "upcoming",
       "volleybox": {
         "synced": true,
-        "match_id": "429101",
-        "url": "https://women.volleybox.net/tr/zeugma-spor-kulubu-u18-antepia-spor-kulubu-u18-c429101",
-        "host_name": "Zeugma Spor Kulübü U18",
-        "guest_name": "Antepia Spor Kulübü U18",
+        "match_id": "429105",
+        "url": "https://women.volleybox.net/tr/merinos-sk-u18-av-mahmut-dusun-mtal-u18-c429105",
+        "host_name": "Merinos SK U18",
+        "guest_name": "Av. Mahmut Düşün MTAL U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-17",
-        "vb_time": "09:30",
+        "vb_date": "2027-01-02",
+        "vb_time": "12:30",
         "vb_hall": "Karataş Şahinbey Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
+          "has_diff": true,
+          "date_diff": true,
           "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-17",
-          "vb_time": "09:30",
+          "hall_diff": true,
+          "vb_date": "2027-01-02",
+          "vb_time": "12:30",
           "vb_hall": "Karataş Şahinbey Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2027-01-16 / VB: 2027-01-02) | Salon Değişti (TVF: Dumlupınar Spor Salonu / VB: Karataş Şahinbey Spor Salonu)"
         }
       }
     },
@@ -2557,9 +2557,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T10:37:24.314313+00:00",
-  "last_success_at": "2026-12-25T10:37:24.314313+00:00",
-  "content_changed_at": "2026-12-25T10:37:24.314313+00:00",
-  "volleybox_synced_matches": 52,
-  "volleybox_sync_updated_at": "2026-12-25T13:51:50.885189"
+  "last_attempt_at": "2026-12-26T12:15:01.797183+00:00",
+  "last_success_at": "2026-12-26T12:15:01.797183+00:00",
+  "content_changed_at": "2026-12-26T12:15:01.797183+00:00",
+  "volleybox_synced_matches": 51,
+  "volleybox_sync_updated_at": "2026-12-26T15:29:39.102311"
 }

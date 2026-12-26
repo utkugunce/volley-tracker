@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:37:37.127412+03:00",
+  "updated_at": "2026-12-26T15:15:26.604393+03:00",
   "city": "Manisa",
   "slug": "manisa",
   "title": "TVF Manisa Genç & Yıldız Kızlar Süper Lig",
@@ -2632,18 +2632,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446404",
+        "url": "https://women.volleybox.net/tr/turgutlu-belediyespor-u18-salihli-degerli-zamanlar-spor-kulubu-u18-c446404",
+        "host_name": "Turgutlu Belediyespor U18",
+        "guest_name": "Salihli Değerli Zamanlar Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-29",
+        "vb_time": "18:30",
+        "vb_hall": "Muradiye Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-29",
+          "vb_time": "18:30",
+          "vb_hall": "Muradiye Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2666,25 +2673,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446403",
+        "url": "https://women.volleybox.net/tr/akhisargucu-spor-kulubu-u18-manisa-buyuksehir-belediyespor-kulubu-u18-c446403",
+        "host_name": "Akhisargücü Spor Kulübü U18",
+        "guest_name": "Manisa Büyükşehir Belediyespor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-29",
+        "vb_time": "20:30",
+        "vb_hall": "Muradiye Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-29",
+          "vb_time": "20:30",
+          "vb_hall": "Muradiye Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T10:37:37.149592+00:00",
-  "last_success_at": "2026-12-25T10:37:37.149592+00:00",
-  "content_changed_at": "2026-12-25T10:37:37.149592+00:00",
-  "volleybox_synced_matches": 53,
-  "volleybox_sync_updated_at": "2026-12-25T13:52:54.363135"
+  "last_attempt_at": "2026-12-26T12:15:26.625506+00:00",
+  "last_success_at": "2026-12-26T12:15:26.625506+00:00",
+  "content_changed_at": "2026-12-26T12:15:26.625506+00:00",
+  "volleybox_synced_matches": 55,
+  "volleybox_sync_updated_at": "2026-12-26T15:30:44.455225"
 }

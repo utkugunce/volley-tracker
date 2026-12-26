@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:37:38.172548+03:00",
+  "updated_at": "2026-12-26T15:15:19.696391+03:00",
   "city": "Malatya",
   "slug": "malatya",
   "title": "TVF Malatya Genç & Yıldız Kızlar Süper Lig",
@@ -97,23 +97,23 @@
       {
         "rank": 7,
         "team": "Maldia Spor Kulübü - B U18",
-        "played": 11,
+        "played": 12,
         "won": 2,
-        "lost": 9,
-        "points": 7,
-        "sets_won": 8,
-        "sets_lost": 28,
+        "lost": 10,
+        "points": 8,
+        "sets_won": 10,
+        "sets_lost": 31,
         "form": []
       },
       {
         "rank": 8,
         "team": "Maldia Spor Kulübü U18",
-        "played": 12,
-        "won": 0,
+        "played": 13,
+        "won": 1,
         "lost": 12,
-        "points": 0,
-        "sets_won": 2,
-        "sets_lost": 36,
+        "points": 2,
+        "sets_won": 5,
+        "sets_lost": 38,
         "form": []
       }
     ]
@@ -2389,11 +2389,17 @@
       "match_no": "53",
       "home_team": "Maldia Spor Kulübü U18",
       "away_team": "Maldia Spor Kulübü - B U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 2",
+      "home_score": 3,
+      "away_score": 2,
+      "set_scores": [
+        "25-19",
+        "14-25",
+        "23-25",
+        "25-16",
+        "15-13"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420428",
@@ -2623,9 +2629,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-25T10:37:38.177134+00:00",
-  "last_success_at": "2026-12-25T10:37:38.177134+00:00",
-  "content_changed_at": "2026-12-25T10:37:38.177134+00:00",
+  "last_attempt_at": "2026-12-26T12:15:19.713337+00:00",
+  "last_success_at": "2026-12-26T12:15:19.713337+00:00",
+  "content_changed_at": "2026-12-26T12:15:19.713337+00:00",
   "volleybox_synced_matches": 56,
-  "volleybox_sync_updated_at": "2026-12-25T13:52:52.834472"
+  "volleybox_sync_updated_at": "2026-12-26T15:30:42.844465"
 }
