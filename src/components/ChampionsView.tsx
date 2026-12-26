@@ -2,8 +2,11 @@
 
 import React, { useMemo, useState } from "react";
 import Link from "next/link";
-import { Award, ExternalLink, Medal, Trophy, X } from "lucide-react";
+import { ExternalLink, Medal, Trophy, X } from "lucide-react";
 import { TeamBadge } from "@/components/TeamBadge";
+import { ChampionsEmblem } from "@/components/champions/ChampionsEmblem";
+import styles from "@/components/champions/champions.module.css";
+import { useCitiesList } from "@/hooks/useCitiesList";
 import {
   ChampionEntry,
   getChampionSeasons,
@@ -16,153 +19,125 @@ interface ChampionsViewProps {
   onSelectCity?: (slug: string) => void;
 }
 
-const RANK_STYLES: Record<
-  1 | 2 | 3,
-  {
-    row: string;
-    badge: string;
-    name: string;
-    label: string;
-  }
-> = {
-  1: {
-    row: "border-amber-500/30 bg-amber-500/[0.07]",
-    badge: "border-amber-400/40 bg-amber-500/20 text-amber-300",
-    name: "text-sm font-semibold text-amber-50",
-    label: "1.",
-  },
-  2: {
-    row: "border-slate-400/20 bg-slate-400/[0.04]",
-    badge: "border-slate-400/30 bg-slate-400/15 text-slate-200",
-    name: "text-xs font-medium text-slate-200",
-    label: "2.",
-  },
-  3: {
-    row: "border-orange-500/20 bg-orange-500/[0.04]",
-    badge: "border-orange-500/30 bg-orange-500/15 text-orange-300",
-    name: "text-xs font-medium text-slate-300",
-    label: "3.",
-  },
-};
+type AgeFilter = "all" | "U18" | "U16";
 
-function PodiumRow({
+const EXTERNAL_LINK = { target: "_blank", rel: "noopener noreferrer" } as const;
+
+/** Kayıtlar sezon (yeniden eskiye) ve il sırasıyla gelir; aynı sıra korunarak gruplanır. */
+function groupBySeasonAndCity(entries: ChampionEntry[]) {
+  const seasons: { season: string; cities: ChampionEntry[][] }[] = [];
+  for (const entry of entries) {
+    let group = seasons[seasons.length - 1];
+    if (group?.season !== entry.season) {
+      group = { season: entry.season, cities: [] };
+      seasons.push(group);
+    }
+    const city = group.cities[group.cities.length - 1];
+    if (city?.[0].citySlug === entry.citySlug) city.push(entry);
+    else group.cities.push([entry]);
+  }
+  return seasons;
+}
+
+function TeamName({
   item,
   season,
+  className,
 }: {
   item: PodiumTeam;
   season: string;
+  className: string;
 }) {
-  const style = RANK_STYLES[item.rank];
-  const isCurrentSeason = season === "2026/27";
+  const classes = `min-w-0 [overflow-wrap:anywhere] ${className}`;
+
+  if (season === "2026/27") {
+    return (
+      <Link href={`/takim/${item.teamSlug}`} className={`${classes} hover:underline`}>
+        {item.team}
+      </Link>
+    );
+  }
+  if (item.teamUrl) {
+    return (
+      <a href={item.teamUrl} {...EXTERNAL_LINK} className={`${classes} hover:underline`}>
+        {item.team}
+      </a>
+    );
+  }
+  return <span className={classes}>{item.team}</span>;
+}
+
+function PodiumPlace({ item, season }: { item: PodiumTeam; season: string }) {
+  const first = item.rank === 1;
+  const tone = first
+    ? `${styles.champion} rounded-xl px-4 py-3 md:col-span-2 xl:col-span-1`
+    : item.rank === 2
+      ? `${styles.runner} px-1 pt-3 pb-1 xl:mt-3`
+      : `${styles.third} px-1 pt-3 pb-1 xl:mt-6`;
 
   return (
-    <div
-      className={`flex items-center justify-between gap-2.5 rounded-xl border px-2.5 py-2 transition-colors ${style.row}`}
-    >
-      <div className="flex min-w-0 items-center gap-2.5">
+    <li className={`flex min-w-0 items-center gap-3 ${tone}`}>
+      {first ? (
+        <Trophy aria-hidden className={`h-6 w-6 shrink-0 ${styles.gold}`} />
+      ) : (
         <span
-          className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-lg border text-[11px] font-bold tabular-nums ${style.badge}`}
+          aria-hidden
+          className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full font-display text-xs font-bold tabular-nums ${styles.medal} ${item.rank === 2 ? styles.rank2 : styles.rank3}`}
         >
-          {item.rank === 1 ? (
-            <Trophy className="h-3.5 w-3.5" />
-          ) : (
-            <span className="flex items-center gap-0.5">{style.label}</span>
-          )}
+          {item.rank}
         </span>
-
-        <TeamBadge
-          name={item.team}
-          logoUrl={item.logoUrl}
-          size={item.rank === 1 ? "md" : "sm"}
-        />
-
-        <div className="min-w-0">
-          {isCurrentSeason ? (
-            <Link
-              href={`/takim/${item.teamSlug}`}
-              className={`block truncate hover:underline ${style.name}`}
-              title={item.team}
-            >
-              {item.team}
-            </Link>
-          ) : item.teamUrl ? (
-            <a
-              href={item.teamUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={`block truncate hover:underline ${style.name}`}
-              title={item.team}
-            >
-              {item.team}
-            </a>
-          ) : (
-            <span className={`block truncate ${style.name}`} title={item.team}>
-              {item.team}
-            </span>
-          )}
-        </div>
-      </div>
-
+      )}
+      <span className="sr-only">{first ? "Şampiyon:" : `${item.rank}. sıra:`}</span>
+      <TeamBadge
+        name={item.team}
+        logoUrl={item.logoUrl}
+        size={first ? "lg" : "sm"}
+        className="print:!hidden"
+      />
+      <TeamName
+        item={item}
+        season={season}
+        className={
+          first
+            ? "font-display text-base font-bold leading-snug text-ink xl:text-lg"
+            : "text-sm leading-snug text-ink-2"
+        }
+      />
       {item.teamUrl && (
         <a
           href={item.teamUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="shrink-0 rounded-md p-1 text-slate-500 transition-colors hover:bg-white/5 hover:text-slate-200"
+          {...EXTERNAL_LINK}
+          className="ml-auto shrink-0 rounded-md p-1 text-ink-3 transition-colors hover:text-ink print:hidden"
           title="Volleybox sayfası"
           aria-label={`${item.team} Volleybox`}
         >
-          <ExternalLink className="h-3.5 w-3.5" />
+          <ExternalLink aria-hidden className="h-3.5 w-3.5" />
         </a>
       )}
-    </div>
+    </li>
   );
 }
 
-function PodiumCard({
-  entry,
-  onSelectCity,
-}: {
-  entry: ChampionEntry;
-  onSelectCity?: (slug: string) => void;
-}) {
-  const isCurrentSeason = entry.season === "2026/27";
+function Competition({ entry }: { entry: ChampionEntry }) {
+  const linkClass =
+    "inline-flex items-center gap-1 rounded-md px-2 py-1 text-xs font-semibold text-ink-3 transition-colors hover:bg-surface-raised hover:text-ink";
+  const context = `${entry.city} ${entry.ageCategory} ${entry.season}`;
 
   return (
-    <article className="flex flex-col justify-between gap-3 rounded-2xl border border-line/80 bg-surface p-3.5 shadow-sm transition-colors hover:border-amber-500/30">
-      <div className="flex items-start justify-between gap-2">
-        <div className="min-w-0 space-y-1">
-          <div className="flex flex-wrap items-center gap-1.5">
-            <button
-              type="button"
-              onClick={() => onSelectCity?.(entry.citySlug)}
-              className="rounded-md bg-white/[0.06] px-2 py-0.5 text-xs font-semibold text-white transition-colors hover:bg-white/10"
-            >
-              {entry.city}
-            </button>
-            <span
-              className={`rounded-md px-1.5 py-0.5 text-[11px] font-semibold tabular-nums ${
-                entry.ageCategory === "U18"
-                  ? "bg-sky-500/15 text-sky-300"
-                  : "bg-emerald-500/15 text-emerald-300"
-              }`}
-            >
-              {entry.ageCategory}
-            </span>
-            <span className="rounded-md border border-line/80 bg-black/20 px-1.5 py-0.5 text-[11px] font-medium text-slate-300 tabular-nums">
-              {entry.season}
-            </span>
-          </div>
-          <p className="truncate text-xs text-slate-400" title={entry.category}>
-            {entry.category}
-          </p>
-        </div>
-
-        <div className="flex shrink-0 items-center gap-1">
-          {isCurrentSeason && (
+    <article aria-label={`${context}, ${entry.category}`} className="space-y-2">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <h4 className="flex items-center gap-2 text-sm font-semibold text-ink-2">
+          <span className="rounded border border-line px-1.5 py-0.5 text-[11px] font-bold tabular-nums text-ink">
+            {entry.ageCategory}
+          </span>
+          {entry.category}
+        </h4>
+        <div className="flex items-center gap-1 print:hidden">
+          {entry.season === "2026/27" && (
             <Link
               href={`/lig/${entry.citySlug}/${entry.leagueSlug}`}
-              className="rounded-lg border border-line/80 px-2 py-1 text-[11px] font-medium text-slate-300 transition-colors hover:border-white/20 hover:text-white"
+              className={linkClass}
+              aria-label={`Lig: ${context}`}
             >
               Lig
             </Link>
@@ -170,37 +145,66 @@ function PodiumCard({
           {entry.tournamentUrl && (
             <a
               href={entry.tournamentUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 rounded-lg border border-line/80 px-2 py-1 text-[11px] font-medium text-slate-300 transition-colors hover:border-white/20 hover:text-white"
-              title="Volleybox turnuva sayfası"
+              {...EXTERNAL_LINK}
+              className={linkClass}
+              aria-label={`Volleybox turnuva sayfası: ${context}`}
             >
-              VB
-              <ExternalLink className="h-3 w-3" />
+              Volleybox
+              <ExternalLink aria-hidden className="h-3 w-3" />
             </a>
           )}
         </div>
       </div>
 
-      <div className="space-y-1.5">
+      <ol className="grid grid-cols-1 gap-x-4 gap-y-2 md:grid-cols-2 xl:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)_minmax(0,1fr)]">
         {entry.podium.map((item) => (
-          <PodiumRow
-            key={`${entry.id}-${item.rank}-${item.teamSlug}`}
-            item={item}
-            season={entry.season}
-          />
+          <PodiumPlace key={`${item.rank}-${item.teamSlug}`} item={item} season={entry.season} />
         ))}
-      </div>
+      </ol>
     </article>
   );
 }
 
-export function ChampionsView({
-  selectedCity,
-  onSelectCity,
-}: ChampionsViewProps) {
-  const [ageFilter, setAgeFilter] = useState<"all" | "U18" | "U16">("all");
+function FilterGroup<T extends string>({
+  label,
+  options,
+  value,
+  onChange,
+}: {
+  label: string;
+  options: { value: T; label: string }[];
+  value: T;
+  onChange: (value: T) => void;
+}) {
+  return (
+    <div
+      role="group"
+      aria-label={label}
+      className="flex items-center gap-0.5 rounded-xl border border-line bg-surface-muted p-1"
+    >
+      {options.map((option) => (
+        <button
+          key={option.value}
+          type="button"
+          aria-pressed={value === option.value}
+          onClick={() => onChange(option.value)}
+          className={`rounded-lg px-3 py-1.5 text-sm font-semibold tabular-nums transition-colors ${
+            value === option.value
+              ? "bg-selected-fill"
+              : "text-ink-3 hover:bg-surface-raised hover:text-ink"
+          }`}
+        >
+          {option.label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+export function ChampionsView({ selectedCity, onSelectCity }: ChampionsViewProps) {
+  const [ageFilter, setAgeFilter] = useState<AgeFilter>("all");
   const [seasonFilter, setSeasonFilter] = useState<string>("all");
+  const citiesList = useCitiesList();
 
   const seasons = useMemo(() => getChampionSeasons(), []);
   const allEntries = useMemo(() => getConfirmedChampions(), []);
@@ -212,101 +216,84 @@ export function ChampionsView({
         ageCategory: ageFilter,
         season: seasonFilter,
       }),
-    [selectedCity, ageFilter, seasonFilter]
+    [selectedCity, ageFilter, seasonFilter],
   );
+  const groups = useMemo(() => groupBySeasonAndCity(filteredEntries), [filteredEntries]);
+  const cityCount = new Set(filteredEntries.map((entry) => entry.citySlug)).size;
 
-  const selectedCityName = useMemo(() => {
-    if (!selectedCity || selectedCity === "all") return null;
-    return allEntries.find((e) => e.citySlug === selectedCity)?.city || selectedCity;
-  }, [allEntries, selectedCity]);
+  const citySlug = selectedCity && selectedCity !== "all" ? selectedCity : null;
+  const selectedCityName = citySlug
+    ? allEntries.find((e) => e.citySlug === citySlug)?.city ||
+      citiesList.find((c) => c.slug === citySlug)?.name ||
+      citySlug.charAt(0).toLocaleUpperCase("tr-TR") + citySlug.slice(1)
+    : null;
 
-  const hasActiveFilter =
-    ageFilter !== "all" ||
-    seasonFilter !== "all" ||
-    Boolean(selectedCity && selectedCity !== "all");
+  const hasActiveFilter = ageFilter !== "all" || seasonFilter !== "all" || citySlug !== null;
 
   return (
-    <section className="space-y-4">
-      <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line/80 bg-surface p-3.5">
-        <div className="flex items-center gap-2.5">
-          <span className="flex h-8 w-8 items-center justify-center rounded-xl border border-amber-400/30 bg-amber-500/15 text-amber-300">
-            <Award className="h-4 w-4" />
-          </span>
-          <div className="flex items-center gap-2">
-            <h2 className="text-sm font-bold tracking-wide text-white uppercase">
-              Şampiyonlar & Podyum
-            </h2>
-            <span className="rounded-full bg-white/[0.06] px-2 py-0.5 text-xs font-semibold text-slate-300 tabular-nums">
-              {filteredEntries.length}
+    <div className={`space-y-4 ${styles.archive}`}>
+      <div className={`relative overflow-hidden rounded-2xl px-5 py-6 sm:px-8 sm:py-7 ${styles.hero}`}>
+        <ChampionsEmblem
+          className={`pointer-events-none absolute -bottom-2 right-6 hidden h-44 w-auto md:block xl:right-12 print:!hidden ${styles.gold}`}
+        />
+        <div className="relative space-y-4 md:pr-56">
+          <h1 className="font-display text-3xl font-bold leading-none text-ink sm:text-5xl 2xl:text-6xl">
+            {selectedCityName ? `${selectedCityName} Şampiyonları` : "İl Şampiyonları"}
+          </h1>
+          <div className={styles.ribbon} />
+          <p role="status" className="flex flex-wrap items-baseline gap-x-6 gap-y-1 text-sm text-ink-2">
+            <span>
+              <strong className="mr-1.5 font-display text-2xl font-bold tabular-nums text-ink">
+                {filteredEntries.length}
+              </strong>
+              şampiyonluk
             </span>
-          </div>
-        </div>
-
-        <div className="flex flex-wrap items-center gap-2">
-          {selectedCityName && (
-            <button
-              type="button"
-              onClick={() => onSelectCity?.("all")}
-              className="inline-flex items-center gap-1 rounded-lg border border-amber-500/30 bg-amber-500/10 px-2.5 py-1 text-xs font-medium text-amber-200 transition-colors hover:bg-amber-500/20"
-            >
-              {selectedCityName}
-              <X className="h-3.5 w-3.5" />
-            </button>
-          )}
-
-          <div className="flex items-center rounded-xl border border-line/80 bg-black/20 p-0.5">
-            <button
-              type="button"
-              onClick={() => setSeasonFilter("all")}
-              className={`rounded-lg px-2.5 py-1 text-xs font-medium transition-colors ${
-                seasonFilter === "all"
-                  ? "bg-white/10 text-white"
-                  : "text-slate-400 hover:text-slate-200"
-              }`}
-            >
-              Tüm Sezonlar
-            </button>
-            {seasons.map((s) => (
-              <button
-                key={s}
-                type="button"
-                onClick={() => setSeasonFilter(s)}
-                className={`rounded-lg px-2.5 py-1 text-xs font-medium tabular-nums transition-colors ${
-                  seasonFilter === s
-                    ? "bg-amber-500/20 text-amber-200"
-                    : "text-slate-400 hover:text-slate-200"
-                }`}
-              >
-                {s}
-              </button>
-            ))}
-          </div>
-
-          <div className="flex items-center rounded-xl border border-line/80 bg-black/20 p-0.5">
-            {(["all", "U18", "U16"] as const).map((age) => (
-              <button
-                key={age}
-                type="button"
-                onClick={() => setAgeFilter(age)}
-                className={`rounded-lg px-2.5 py-1 text-xs font-medium transition-colors ${
-                  ageFilter === age
-                    ? "bg-white/10 text-white"
-                    : "text-slate-400 hover:text-slate-200"
-                }`}
-              >
-                {age === "all" ? "Tümü" : age}
-              </button>
-            ))}
-          </div>
+            {!citySlug && (
+              <span>
+                <strong className="mr-1.5 font-display text-2xl font-bold tabular-nums text-ink">
+                  {cityCount}
+                </strong>
+                il
+              </span>
+            )}
+          </p>
         </div>
       </div>
 
+      <div className="z-20 flex flex-wrap items-center gap-3 rounded-2xl border border-line bg-surface p-2 shadow-lg lg:sticky lg:top-[calc(var(--app-header-h,110px)+8px)] print:hidden">
+        <FilterGroup
+          label="Sezon"
+          value={seasonFilter}
+          onChange={setSeasonFilter}
+          options={[{ value: "all", label: "Tüm Sezonlar" }, ...seasons.map((s) => ({ value: s, label: s }))]}
+        />
+        <FilterGroup<AgeFilter>
+          label="Yaş kategorisi"
+          value={ageFilter}
+          onChange={setAgeFilter}
+          options={[
+            { value: "all", label: "Tümü" },
+            { value: "U18", label: "U18" },
+            { value: "U16", label: "U16" },
+          ]}
+        />
+        {selectedCityName && (
+          <button
+            type="button"
+            onClick={() => onSelectCity?.("all")}
+            aria-label={`${selectedCityName} il filtresini kaldır`}
+            className={`ml-auto inline-flex items-center gap-1.5 rounded-xl border border-line px-3 py-2 text-sm font-semibold transition-colors hover:bg-surface-raised ${styles.gold}`}
+          >
+            {selectedCityName}
+            <X aria-hidden className="h-4 w-4" />
+          </button>
+        )}
+      </div>
+
       {filteredEntries.length === 0 ? (
-        <div className="flex flex-col items-center justify-center gap-3 rounded-2xl border border-line/80 bg-surface py-12 text-center">
-          <Medal className="h-8 w-8 text-slate-600" />
-          <p className="text-sm text-slate-400">
-            Seçili filtrelere uygun podyum kaydı bulunamadı.
-          </p>
+        <div className="flex flex-col items-center justify-center gap-3 rounded-2xl border border-dashed border-line bg-surface px-4 py-16 text-center">
+          <Medal aria-hidden className="h-10 w-10 text-ink-3" />
+          <p className="text-sm text-ink-2">Seçili filtrelere uygun podyum kaydı bulunamadı.</p>
           {hasActiveFilter && (
             <button
               type="button"
@@ -315,23 +302,51 @@ export function ChampionsView({
                 setSeasonFilter("all");
                 onSelectCity?.("all");
               }}
-              className="rounded-lg border border-line/80 px-3 py-1.5 text-xs font-medium text-slate-200 transition-colors hover:bg-white/5"
+              className="rounded-lg border border-line px-4 py-2 text-sm font-semibold text-ink transition-colors hover:bg-surface-raised"
             >
               Filtreleri Sıfırla
             </button>
           )}
         </div>
       ) : (
-        <div className="grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-3">
-          {filteredEntries.map((entry) => (
-            <PodiumCard
-              key={entry.id}
-              entry={entry}
-              onSelectCity={onSelectCity}
-            />
-          ))}
-        </div>
+        groups.map(({ season, cities }) => (
+          <section key={season} aria-labelledby={`season-${season.replace("/", "-")}`} className="space-y-3 pt-3">
+            <div className="flex items-center gap-4">
+              <h2
+                id={`season-${season.replace("/", "-")}`}
+                className="font-display text-3xl font-bold tabular-nums text-ink"
+              >
+                {season}
+              </h2>
+              <div aria-hidden className="h-px flex-1 bg-line" />
+            </div>
+
+            <div className={`rounded-2xl border border-line bg-surface ${styles.sheet}`}>
+              {cities.map((entries) => (
+                <div
+                  key={entries[0].citySlug}
+                  className="grid grid-cols-1 gap-3 border-b border-line p-4 last:border-b-0 lg:p-5 2xl:grid-cols-[10rem_minmax(0,1fr)] 2xl:gap-5"
+                >
+                  <h3 className="min-w-0 font-display text-xl font-bold text-ink [overflow-wrap:anywhere]">
+                    <button
+                      type="button"
+                      onClick={() => onSelectCity?.(entries[0].citySlug)}
+                      className="rounded text-left underline-offset-4 hover:underline print:!inline"
+                    >
+                      {entries[0].city}
+                    </button>
+                  </h3>
+                  <div className="min-w-0 space-y-5">
+                    {entries.map((entry) => (
+                      <Competition key={entry.id} entry={entry} />
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+        ))
       )}
-    </section>
+    </div>
   );
 }
