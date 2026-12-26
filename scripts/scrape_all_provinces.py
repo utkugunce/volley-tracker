@@ -23,6 +23,7 @@ if str(BASE_DIR) not in sys.path:
 from scripts.source_snapshot import write_source_snapshot, record_scan_status
 from scripts.atomic_write import atomic_write_json
 from scripts.snapshot_guard import review_snapshot
+from scripts import match_source
 
 # Çıkış kodları (2, argparse kullanım hatasına ayrılmıştır)
 EXIT_SUCCESS = 0
@@ -1100,6 +1101,16 @@ def load_snapshot(path):
 
 
 def scrape_single_city(city_info):
+    """İli tarar; istenirse gördüğü ham satırları özel klasöre de yazar (varsayılan kapalı)."""
+    captures = []
+    try:
+        return _scrape_single_city(city_info, captures)
+    finally:
+        for capture in captures:
+            capture.save()
+
+
+def _scrape_single_city(city_info, captures):
     ilid = str(city_info.get("ilid", "")).strip()
     ilid_int = int(ilid) if ilid.isdigit() else 0
     name = OFFICIAL_CITIES.get(ilid_int, clean_str(city_info.get("name") or "Bilinmeyen"))
@@ -1250,6 +1261,10 @@ def scrape_single_city(city_info):
         follow_redirects=True,
     )
     
+    capture = match_source.start(subdomain, CURRENT_SEASON_CUTOFF)
+    if capture:
+        captures.append(capture)
+
     try:
         r0 = client.get(puan_url)
         if r0.status_code == 200 and "puandurumu" not in str(r0.url).lower():
@@ -1359,7 +1374,11 @@ def scrape_single_city(city_info):
                         if val and val not in ["0", "-1", "Seçiniz", "Seciniz"]:
                             comps.append((val, txt))
 
+        if capture:
+            capture.league(kume_code, comps, r_k_text)
+
         for c_val, c_text in comps:
+            seen = capture.competition(kume_code, c_val, c_text) if capture else None
             # Kurumlar arası / kamu / okul sporları / büyük kadınlar / midi / küçük / özel turnuvaları filtrele
             if not is_club_competition(subdomain, kume_code, c_val, c_text):
                 continue
@@ -1410,6 +1429,8 @@ def scrape_single_city(city_info):
             p_c["ctl00$icerik$ddlsbe"] = "B"
             p_c["ctl00$icerik$ddlskume"] = kume_code
             p_c["ctl00$icerik$ddlSyarismaadi"] = c_val
+            if capture:
+                capture.request(seen, group_name)
             try:
                 r_c = client.post(puan_url, data=p_c, headers=HEADERS)
                 r_c.raise_for_status()
@@ -1418,6 +1439,8 @@ def scrape_single_city(city_info):
             except Exception:
                 return get_fallback_result("Grup okunamadı; kısmi veri kaydedilmedi")
 
+            if capture:
+                capture.page(seen, r_c_text)
             tokens_c = r_c_text.split("|")
             for k in range(len(tokens_c)):
                 if tokens_c[k] == "updatePanel":
@@ -1539,6 +1562,9 @@ def scrape_single_city(city_info):
                                 city_matches.append(match_data)
                                 if kume_code in ("GKSL", "YKSL"):
                                     has_super_lig_by_age[age_group] = True
+
+    if capture:
+        capture.finished = True
 
     used_cache = False
     data_file_rel = None
