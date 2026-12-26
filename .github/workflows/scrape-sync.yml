@@ -70,9 +70,22 @@ jobs:
 
       - name: Run TVF 81 provinces scraper
 
+        id: scrape
+
         run: |
 
+          set +e
           python scripts/scrape_all_provinces.py --local-only
+          code=$?
+          set -e
+          case "$code" in
+            0) ;;
+            3) echo "partial=true" >> "$GITHUB_OUTPUT"
+               echo "::warning::Partial scrape: some cities kept their previous data." ;;
+            4) echo "skipped=true" >> "$GITHUB_OUTPUT"
+               echo "::notice::Scrape skipped by the 60-minute cooldown." ;;
+            *) exit "$code" ;;
+          esac
 
       - name: Sync Volleybox matches & scores
 
@@ -110,9 +123,12 @@ jobs:
 
       - name: Check data freshness
 
+        env:
+          PARTIAL: ${{ steps.scrape.outputs.partial }}
         run: |
 
-          python scripts/check_data_freshness.py
+          # Kısmi taramada son eksiksiz güncelleme ilerlemez; sağlam veri yine de yayınlanır.
+          python scripts/check_data_freshness.py || [ "$PARTIAL" = "true" ]
 
       # Yalnızca zaman damgası (updated_at vb.) değişen dosyaları geri al: içerik aynıysa commit'e girmez.
 
@@ -138,6 +154,16 @@ jobs:
           git remote set-url --push origin "git@github.com:$GITHUB_REPOSITORY.git"
           # SSH pushes trigger the existing path-filtered Supabase workflow.
           python scripts/publish_data.py
+
+      - name: Report skipped scrape
+        if: steps.scrape.outputs.skipped == 'true'
+        run: echo "::notice::No TVF data was fetched in this run."
+
+      - name: Report partial scrape
+        if: steps.scrape.outputs.partial == 'true'
+        run: |
+          echo "::error::Scrape was partial; validated data was published. See the scraper log."
+          exit 1
 
       - name: Create sync failure alert
 

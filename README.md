@@ -50,6 +50,16 @@ npm run scrape
 # veya:
 python scripts/scrape_all_provinces.py
 
+# Supabase'e de yazmak için açıkça isteyin (varsayılan: yazılmaz):
+python scripts/scrape_all_provinces.py --push-supabase
+
+# Bilinen bir maç kaybolursa il eski veriyle kalır; eksik maçlar ve parmak izi
+# çıktıda ve data/cities.json "review" alanında listelenir. Kontrol ettikten sonra:
+python scripts/scrape_all_provinces.py --city ordu --accept-shrink <parmak-izi> --reason "TVF maçı iptal etti"
+# Kabuller ve kuralla elenen maçlar data/scrape-overrides.json dosyasına yazılır.
+
+# Çıkış kodları: 0 başarılı, 1 başarısız, 3 kısmi, 4 atlandı (60 dk kuralı)
+
 # Sadece yerel JSON güncellemesi (Volleybox ve Supabase atlanır):
 python scripts/scrape_all_provinces.py --local-only
 

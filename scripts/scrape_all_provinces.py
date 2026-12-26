@@ -22,6 +22,13 @@ if str(BASE_DIR) not in sys.path:
     sys.path.insert(0, str(BASE_DIR))
 from scripts.source_snapshot import write_source_snapshot, record_scan_status
 from scripts.atomic_write import atomic_write_json
+from scripts.snapshot_guard import review_snapshot
+
+# Çıkış kodları (2, argparse kullanım hatasına ayrılmıştır)
+EXIT_SUCCESS = 0
+EXIT_FAILURE = 1
+EXIT_PARTIAL = 3
+EXIT_SKIPPED = 4
 
 # Eğer mevcut ortamda httpx yoksa ve .venv mevcutsa otomatik .venv python ile çalıştır
 try:
@@ -1046,6 +1053,52 @@ def merge_volleybox_data(new_matches: list, existing_file: Path) -> list:
         print(f"  ✨ {merged_count} macin mevcut Volleybox verisi korundu.")
     return new_matches
 
+MALATYA_EXCLUDED_GROUPS = ("Eleme", "Çeyrek Final", "Final Grubu", "Yarı Final Grubu", "3-4 Lük Maçı")
+
+
+def excluded_by_current_rules(match, slug, city_name, matches, standings):
+    """Bugünkü tarama kuralları bu eski maçı zaten dışarıda bırakıyor mu? Kanıtlanamıyorsa False."""
+    category = match.get("category") or ""
+    group = match.get("group") or ""
+    development = "Gelişim Ligi" in category and slug in DEVELOPMENT_COMPETITIONS
+    if is_excluded_tournament(group) or (not development and is_excluded_tournament(category)):
+        return True
+    if any(is_withdrawn_team(match.get(side), city_name, category, group) for side in ("home_team", "away_team")):
+        return True
+    if (slug == "ordu" and group == "İl Finali") or (slug == "malatya" and group in MALATYA_EXCLUDED_GROUPS):
+        return True
+    if slug == "adana" and category.startswith("Yıldız"):
+        return True
+    if "1. Lig" in category and slug not in ("istanbul", "izmir", "ankara"):
+        if slug in ("manisa", "konya", "tekirdag", "adana"):
+            return True
+        # Aynı yaş grubunda Süper Lig varsa 1. Lig çekilmez
+        super_league = f"{category.split()[0]} Kızlar Süper Lig"
+        return any(m.get("category") == super_league for m in matches) or any(
+            key.startswith(super_league) for key in standings)
+    return False
+
+
+def assess_snapshot(slug, city_name, previous, matches, standings):
+    """Yeni veriyi son sağlam veriyle karşılaştır (ad eşlemeleri önce eski veriye de uygulanır)."""
+    renamed = json.loads(json.dumps(previous or {}))
+    apply_volleybox_names(renamed.get("matches") or [], renamed.get("standings") or {}, city_name)
+    return review_snapshot(
+        slug, previous, matches, standings,
+        explains_match=lambda m: excluded_by_current_rules(m, slug, city_name, matches, standings),
+        explains_table=is_excluded_tournament,
+        season_cutoff=CURRENT_SEASON_CUTOFF,
+        renamed=renamed.get("matches"),
+    )
+
+
+def load_snapshot(path):
+    try:
+        return json.loads(Path(path).read_text(encoding="utf-8"))
+    except (ValueError, OSError):
+        return None
+
+
 def scrape_single_city(city_info):
     ilid = str(city_info.get("ilid", "")).strip()
     ilid_int = int(ilid) if ilid.isdigit() else 0
@@ -1104,6 +1157,8 @@ def scrape_single_city(city_info):
                         "slug": subdomain,
                         "url": puan_url,
                         "status": "Fikstür Açıklanmadı",
+                        "fetch_status": "failed",
+                        "fetch_error": fallback_status,
                         "matches_count": 0,
                         "standings_count": 0,
                         "data_file": None
@@ -1132,10 +1187,29 @@ def scrape_single_city(city_info):
             "slug": subdomain,
             "url": puan_url,
             "status": fallback_status,
+            "fetch_status": "failed",
+            "fetch_error": fallback_status,
             "matches_count": 0,
             "standings_count": 0,
             "data_file": None
         }
+
+    notes = {}
+
+    def hold_previous(city_file, matches, standings):
+        """Açıklanamayan kayıp varsa son sağlam veriyi koru."""
+        review = assess_snapshot(subdomain, name, load_snapshot(city_file), matches, standings)
+        if review["explained"]:
+            notes["excluded_by_rule"] = review["explained"]
+        if not review["held"]:
+            return None
+        # Onay yalnızca bu kayıp kümesi içindir; hiçbir şey okunamayan tarama onaylanamaz
+        if city_info.get("accept_shrink") == review["fingerprint"] and (matches or standings):
+            notes["accepted_shrink"] = {k: review[k] for k in ("fingerprint", "missing", "standings_lost")}
+            return None
+        reason = f"{len(review['missing'])} maç, {len(review['standings_lost'])} puan tablosu eksik"
+        return dict(get_fallback_result(f"Eksik tarama ({reason})"), incomplete=True,
+                    review={k: review[k] for k in ("fingerprint", "missing", "standings_lost")})
 
     # Istanbul ozel durumu: Test edilmis canli motoru calistir
     if subdomain == "istanbul" and fetch_istanbul_live_data:
@@ -1147,6 +1221,9 @@ def scrape_single_city(city_info):
             
             # Mevcut volleybox verilerini koru
             city_file = CITIES_DIR / "istanbul.json"
+            held = hold_previous(city_file, matches, standings)
+            if held:
+                return held
             ist_data["matches"] = merge_volleybox_data(matches, city_file)
             
             write_source_snapshot(city_file, ist_data)
@@ -1160,7 +1237,8 @@ def scrape_single_city(city_info):
                 "status": f"Aktif ({len(matches)} Maç Mevcut)",
                 "matches_count": len(matches),
                 "standings_count": len(standings),
-                "data_file": "data/cities/istanbul.json"
+                "data_file": "data/cities/istanbul.json",
+                **notes,
             }
         except Exception as ex:
             return get_fallback_result(f"Hata: {ex}")
@@ -1291,7 +1369,7 @@ def scrape_single_city(city_info):
 
             development = kume_code in ("GKGL", "YKGL")
             group_name = "Tek Grup" if development else extract_group_name(c_text)
-            if subdomain == "malatya" and group_name in ("Eleme", "Çeyrek Final", "Final Grubu", "Yarı Final Grubu", "3-4 Lük Maçı"):
+            if subdomain == "malatya" and group_name in MALATYA_EXCLUDED_GROUPS:
                 continue
             if subdomain == "ordu" and group_name == "İl Finali":
                 continue
@@ -1476,6 +1554,9 @@ def scrape_single_city(city_info):
                 d_str = m.get("date") or ""
                 if d_str.startswith("2026-01-"):
                     m["date"] = "2027-" + d_str[5:]
+        held = hold_previous(CITIES_DIR / f"{subdomain}.json", city_matches, city_standings)
+        if held:
+            return held
         apply_volleybox_halls(city_matches, halls_set, name)
         city_payload = {
             "updated_at": datetime.now().astimezone().isoformat(),
@@ -1511,6 +1592,9 @@ def scrape_single_city(city_info):
         data_file_rel = f"data/cities/{subdomain}.json"
     else:
         # Eğer bu taramada yeni maç bulunamadıysa ama diskte önceden kaydedilmiş aktif veri varsa koru
+        held = hold_previous(CITIES_DIR / f"{subdomain}.json", [], {})
+        if held:
+            return held
         city_file = CITIES_DIR / f"{subdomain}.json"
         if city_file.exists():
             try:
@@ -1532,15 +1616,7 @@ def scrape_single_city(city_info):
                     apply_volleybox_names(cached_matches, cached_standings, name)
                     city_matches = cached_matches
                     city_standings = cached_standings
-                    cached_data["matches"] = cached_matches
-                    cached_data["standings"] = cached_standings
                     data_file_rel = f"data/cities/{subdomain}.json"
-                    cached_data["last_attempt_at"] = datetime.now().astimezone().isoformat()
-                    try:
-                        with open(city_file, "w", encoding="utf-8") as f:
-                            json.dump(cached_data, f, ensure_ascii=False, indent=2)
-                    except Exception:
-                        pass
             except Exception:
                 pass
 
@@ -1549,7 +1625,7 @@ def scrape_single_city(city_info):
         if city_matches
         else (f"Puan Durumu Var ({len(city_standings)} Tablo)" if city_standings else "Fikstür Açıklanmadı")
     )
-    return {
+    result = {
         "ilid": ilid,
         "name": name,
         "slug": subdomain,
@@ -1559,6 +1635,41 @@ def scrape_single_city(city_info):
         "standings_count": len(city_standings),
         "data_file": data_file_rel
     }
+    if used_cache:
+        result.update(fetch_status="cached", fetch_error="kaynak veri döndürmedi", incomplete=True)
+    result.update(notes)
+    return result
+
+def stamp_refresh(result, previous_entry, now):
+    """İl kaydına son denemeyi ve son eksiksiz başarıyı ayrı ayrı yaz."""
+    if result.get("excluded"):
+        return
+    result["last_attempt_at"] = now
+    if not result.get("fetch_status"):
+        result.update(refresh_state="success", last_success_at=now)
+        return
+    result["refresh_state"] = "partial" if result.get("incomplete") else "failed"
+    snapshot = load_snapshot(CITIES_DIR / f"{result.get('slug')}.json") or {}
+    result["last_success_at"] = previous_entry.get("last_success_at") or snapshot.get("last_success_at")
+
+
+def write_override_log(results, reason, now):
+    """Kabul edilen ve kuralla açıklanan her kaybı denetlenebilir biçimde kaydet."""
+    entries = []
+    for result in results:
+        slug = result.get("slug")
+        accepted = result.pop("accepted_shrink", None)
+        if accepted:
+            entries.append({"at": now, "kind": "operator", "city": slug, "reason": reason, **accepted})
+        removed = result.pop("excluded_by_rule", None)
+        if removed:
+            entries.append({"at": now, "kind": "current-rule", "city": slug, "missing": removed})
+    if not entries:
+        return
+    path = BASE_DIR / "data" / "scrape-overrides.json"
+    log = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+    atomic_write_json(path, log + entries, ensure_ascii=False, indent=2)
+
 
 def main(argv=None):
     import argparse
@@ -1568,7 +1679,14 @@ def main(argv=None):
     parser.add_argument("--local-only", action="store_true", help="Yalnızca yerel TVF JSON verisini güncelle; Volleybox ve Supabase senkronizasyonunu çalıştırma")
     parser.add_argument("--stale-only", action="store_true", help="Yalnızca 24 saatten eski aktif şehir snapshotlarını yenile")
     parser.add_argument("--workers", type=int, choices=range(1, 19), default=6, help="Eşzamanlı şehir sayısı (varsayılan: 6)")
+    parser.add_argument("--push-supabase", action="store_true", help="Tarama sonrası JSON verisini Supabase'e aktar (varsayılan: aktarılmaz)")
+    parser.add_argument("--accept-shrink", metavar="PARMAK_IZI", help="--city ile: cities.json 'review' alanındaki kayıp kümesini kabul et")
+    parser.add_argument("--reason", help="--accept-shrink gerekçesi (denetim kaydına yazılır)")
     args = parser.parse_args(argv)
+    if args.push_supabase and args.local_only:
+        parser.error("--push-supabase ile --local-only birlikte kullanılamaz")
+    if args.accept_shrink and not (args.city and (args.reason or "").strip()):
+        parser.error("--accept-shrink için --city ve --reason zorunludur")
 
     COOLDOWN_MINUTES = 60
 
@@ -1577,7 +1695,7 @@ def main(argv=None):
         try:
             with open(CITIES_INDEX_JSON, "r", encoding="utf-8") as f:
                 last_data = json.load(f)
-                last_updated_str = last_data.get("updated_at")
+                last_updated_str = last_data.get("last_scan_at") or last_data.get("updated_at")
                 if last_updated_str:
                     last_dt = datetime.fromisoformat(last_updated_str)
                     now_dt = datetime.now().astimezone()
@@ -1594,7 +1712,7 @@ def main(argv=None):
                         print(f"   ⚠️ Tarama atlandı. Bu kural yalnızca manuel kullanıcı talebinde bozulabilir.")
                         print(f"   💡 Zorla çalıştırmak için: python scripts/scrape_all_provinces.py --force")
                         print("=" * 80)
-                        return
+                        return EXIT_SKIPPED
         except Exception as e:
             logger.warning(f"Son tarama zamanı kontrol edilirken hata: {e}")
 
@@ -1611,10 +1729,16 @@ def main(argv=None):
     try:
         r = httpx.get("https://voleyboliltemsilciligi.com/api/cities", timeout=12.0)
         cities_raw = r.json()
+        if not isinstance(cities_raw, list) or not cities_raw or not all(isinstance(c, dict) for c in cities_raw):
+            raise ValueError("il listesi boş veya beklenmeyen biçimde")
     except Exception as e:
         record_scan_status(status_path, "failure")
+        index = load_snapshot(CITIES_INDEX_JSON)
+        if index and not args.city:
+            index.update(last_attempt_at=datetime.now().astimezone().isoformat(), refresh_state="failed")
+            atomic_write_json(CITIES_INDEX_JSON, index, ensure_ascii=False, indent=2, min_keys=["cities"])
         print(f"❌ Hata: TVF Merkezi API'sine ulaşılamadı: {e}")
-        return
+        return EXIT_FAILURE
 
     cities = []
     target_city = args.city.lower().strip() if args.city else None
@@ -1641,7 +1765,12 @@ def main(argv=None):
                         continue
                 except (ValueError, OSError):
                     pass
-            cities.append({"name": name, "ilid": ilid, "url": url})
+            cities.append({"name": name, "ilid": ilid, "url": url, "accept_shrink": args.accept_shrink})
+
+    if not cities and not args.stale_only:
+        record_scan_status(status_path, "failure")
+        print(f"❌ Hata: taranacak il bulunamadı ({args.city or 'il listesi'}).")
+        return EXIT_FAILURE
 
     def get_id(x):
         try: return int(x["ilid"])
@@ -1656,6 +1785,7 @@ def main(argv=None):
     active_match_count = 0
     active_city_count = 0
     total_matches_all = 0
+    known_entries = {str(c.get("ilid")): c for c in (load_snapshot(CITIES_INDEX_JSON) or {}).get("cities", [])}
 
     with ThreadPoolExecutor(max_workers=args.workers) as executor:
         future_to_city = {executor.submit(scrape_single_city, c): c for c in cities}
@@ -1681,6 +1811,13 @@ def main(argv=None):
                     extra = res.get("status", "Taranıyor...")
                 render_progress(completed_count, total_cities, plate, city_name, extra)
             except Exception as ex:
+                # Çöken il indeksten düşmesin: önceki kaydı başarısız olarak işaretle
+                entry = known_entries.get(str(plate)) or {
+                    "ilid": plate, "name": city_name, "url": city.get("url", ""),
+                    "slug": city.get("url", "").split("//")[-1].split(".")[0],
+                    "matches_count": 0, "standings_count": 0, "data_file": None,
+                }
+                results.append(dict(entry, status=f"Hata: {ex}", fetch_status="failed", fetch_error=str(ex)))
                 render_progress(completed_count, total_cities, plate, city_name, f"Hata: {ex}")
 
     if sys.stdout.isatty():
@@ -1692,45 +1829,49 @@ def main(argv=None):
     
     results.sort(key=lambda x: int(x["ilid"]) if str(x["ilid"]).isdigit() else 999)
     
-    if (args.city or args.stale_only) and CITIES_INDEX_JSON.exists():
-        try:
-            with open(CITIES_INDEX_JSON, "r", encoding="utf-8") as f:
-                existing_payload = json.load(f)
-            existing_map = {str(c.get("ilid")): c for c in existing_payload.get("cities", [])}
-            for r in results:
-                existing_map[str(r.get("ilid"))] = r
-            all_cities = list(existing_map.values())
-            all_cities.sort(key=lambda x: int(x["ilid"]) if str(x.get("ilid", "")).isdigit() else 999)
-            master_payload = {
-                "updated_at": existing_payload.get("updated_at", datetime.now().astimezone().isoformat()),
-                "total_cities": len(all_cities),
-                "active_cities": sum(1 for c in all_cities if c.get("matches_count", 0) > 0 or c.get("standings_count", 0) > 0),
-                "total_matches": sum(c.get("matches_count", 0) for c in all_cities),
-                "cities": all_cities
-            }
-        except Exception:
-            master_payload = {
-                "updated_at": datetime.now().astimezone().isoformat(),
-                "total_cities": len(results),
-                "active_cities": active_city_count,
-                "total_matches": total_matches_all,
-                "cities": results
-            }
-    else:
-        master_payload = {
-            "updated_at": datetime.now().astimezone().isoformat(),
-            "total_cities": len(results),
-            "active_cities": active_city_count,
-            "total_matches": total_matches_all,
-            "cities": results
-        }
+    full_scan = not (args.city or args.stale_only)
+    previous_index = load_snapshot(CITIES_INDEX_JSON) or {}
+    now = datetime.now().astimezone().isoformat()
+    for result in results:
+        stamp_refresh(result, known_entries.get(str(result.get("ilid"))) or {}, now)
+    write_override_log(results, args.reason, now)
+
+    all_cities = results
+    if not full_scan and previous_index:
+        merged = {str(c.get("ilid")): c for c in previous_index.get("cities", [])}
+        merged.update({str(r.get("ilid")): r for r in results})
+        all_cities = sorted(merged.values(), key=lambda x: int(x["ilid"]) if str(x.get("ilid", "")).isdigit() else 999)
+
+    troubled_entries = [c for c in all_cities if c.get("refresh_state") in ("partial", "failed")]
+    all_failed = full_scan and troubled_entries and all(c.get("refresh_state") == "failed" for c in all_cities if not c.get("excluded"))
+    refresh_state = "failed" if all_failed else "partial" if troubled_entries else "success"
+    # Yalnızca eksiksiz bir tam tarama "güncellendi" zamanını ilerletir
+    last_success = now if full_scan and refresh_state == "success" else (
+        previous_index.get("last_success_at") or previous_index.get("updated_at"))
+    master_payload = {
+        "updated_at": last_success,
+        "last_attempt_at": now,
+        "last_success_at": last_success,
+        "last_scan_at": now if full_scan else (previous_index.get("last_scan_at") or previous_index.get("updated_at")),
+        "refresh_state": refresh_state,
+        "total_cities": len(all_cities),
+        "active_cities": sum(1 for c in all_cities if c.get("matches_count", 0) or c.get("standings_count", 0)),
+        "total_matches": sum(c.get("matches_count", 0) for c in all_cities),
+        "cities": all_cities,
+    }
 
     atomic_write_json(CITIES_INDEX_JSON, master_payload, ensure_ascii=False, indent=2, min_keys=["cities"])
 
     # A scan attempt must not make a failed/cached city's data appear fresh.
-    successful = all(not any(term in str(c.get("status", "")).lower() for term in
-                         ("hata", "http", "önbellek", "zaman aşımı")) for c in results)
-    record_scan_status(status_path, "success" if successful else "partial",
+    attempted = [c for c in results if not c.get("excluded")]
+    troubled = [c for c in attempted if c.get("fetch_status") in ("cached", "failed")]
+    if troubled and len(troubled) == len(attempted) and not any(c.get("incomplete") for c in troubled):
+        outcome = "failure"
+    elif troubled:
+        outcome = "partial"
+    else:
+        outcome = "success"
+    record_scan_status(status_path, outcome,
                        [{"slug": c["slug"], "status": c["status"]} for c in results])
 
     validation_result = validate_city_index(master_payload)
@@ -1750,9 +1891,23 @@ def main(argv=None):
             print(f"  * [{int(ac['ilid']):02d}] {ac['name']:<14} : {ac['matches_count']} Maç | {ac['standings_count']} Puan Tablosu ({ac['status']})")
     print("=" * 80 + "\n")
 
+    if troubled:
+        print(f"⚠️ {len(troubled)} il güncellenemedi (eski veri korunur):")
+        for c in troubled:
+            print(f"  * {c.get('slug')}: {c.get('fetch_error')}")
+            review = c.get("review")
+            if review:
+                for m in review["missing"]:
+                    print(f"      eksik: {m['date']} {m['category']} — {m['home_team']} / {m['away_team']}")
+                print(f"      inceledikten sonra: --city {c.get('slug')} --accept-shrink {review['fingerprint']} --reason \"...\"")
+    if outcome == "failure":
+        print("❌ Tarama başarısız: hiçbir il güncellenemedi. Senkronizasyonlar çalıştırılmadı.")
+        return EXIT_FAILURE
+    exit_code = EXIT_PARTIAL if outcome == "partial" else EXIT_SUCCESS
+
     if args.local_only:
         print("Yerel veri güncellemesi tamamlandı; Volleybox ve Supabase senkronizasyonları çalıştırılmadı.")
-        return
+        return exit_code
 
     # Volleybox maç senkronizasyonunu otomatik çalıştır
     try:
@@ -1763,32 +1918,32 @@ def main(argv=None):
             sync_vb_main()
         finally:
             sys.argv = old_argv
-    except Exception as vb_ex:
-        print(f"Volleybox maç senkronizasyonu atlandı: {vb_ex}")
+    except (Exception, SystemExit) as vb_ex:
+        print(f"⚠️ Volleybox maç senkronizasyonu başarısız: {vb_ex}")
+        exit_code = EXIT_PARTIAL
 
-    # Supabase veritabanı senkronizasyonunu otomatik çalıştır (kimlik bilgileri mevcutsa)
+    if not args.push_supabase:
+        print("Supabase'e yazılmadı (aktarım için --push-supabase).")
+        return exit_code
+
     try:
         import subprocess
-        supabase_script = BASE_DIR / "scripts" / "import_json_to_supabase.mjs"
-        env_local = BASE_DIR / ".env.local"
-        has_supabase_env = bool(os.environ.get("SUPABASE_SERVICE_ROLE_KEY")) or (
-            env_local.exists() and "SUPABASE_SERVICE_ROLE_KEY" in env_local.read_text(encoding="utf-8", errors="ignore")
+        print("🔄 Supabase veritabanı güncel JSON verileriyle senkronize ediliyor...")
+        res_sb = subprocess.run(
+            ["node", str(BASE_DIR / "scripts" / "import_json_to_supabase.mjs")],
+            cwd=str(BASE_DIR),
+            capture_output=True,
+            text=True,
+            timeout=120,
         )
-        if supabase_script.exists() and has_supabase_env:
-            print("🔄 Supabase veritabanı güncel JSON verileriyle senkronize ediliyor...")
-            res_sb = subprocess.run(
-                ["node", str(supabase_script)],
-                cwd=str(BASE_DIR),
-                capture_output=True,
-                text=True,
-                timeout=120,
-            )
-            if res_sb.returncode == 0:
-                print("✅ Supabase senkronizasyonu başarıyla tamamlandı!")
-            else:
-                print(f"⚠️ Supabase senkronizasyonu uyarı ile tamamlandı: {res_sb.stderr.strip()}")
+        if res_sb.returncode != 0:
+            print(f"❌ Supabase senkronizasyonu başarısız: {res_sb.stderr.strip()}")
+            return EXIT_FAILURE
+        print("✅ Supabase senkronizasyonu başarıyla tamamlandı!")
     except Exception as sb_ex:
-        print(f"Supabase senkronizasyonu atlandı: {sb_ex}")
+        print(f"❌ Supabase senkronizasyonu çalıştırılamadı: {sb_ex}")
+        return EXIT_FAILURE
+    return exit_code
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
