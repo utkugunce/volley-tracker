@@ -943,7 +943,6 @@ def apply_volleybox_names(matches: list, standings: dict, city_name: str = ""):
             keys_to_try.append(_norm(grp))
         if cat:
             keys_to_try.append(_norm(cat))
-        keys_to_try.append("")
 
         home_raw = re.sub(r"^\s*[\(\[]\s*h\s*[\)\]]\s*[-–—]?\s*", "", str(m.get("home_team", "")).strip(), flags=re.IGNORECASE).strip()
         away_raw = re.sub(r"^\s*[\(\[]\s*h\s*[\)\]]\s*[-–—]?\s*", "", str(m.get("away_team", "")).strip(), flags=re.IGNORECASE).strip()
@@ -957,6 +956,8 @@ def apply_volleybox_names(matches: list, standings: dict, city_name: str = ""):
                     break
         if not home_resolved:
             home_resolved = RESOLVE_TEAM_NAME(home_raw, cat, m_city)
+            if home_resolved == home_raw and (_norm(home_raw), "") in disambiguated_map:
+                home_resolved = disambiguated_map[(_norm(home_raw), "")]
         m["home_team"] = home_resolved
 
         # Deplasman takımını çöz
@@ -968,6 +969,8 @@ def apply_volleybox_names(matches: list, standings: dict, city_name: str = ""):
                     break
         if not away_resolved:
             away_resolved = RESOLVE_TEAM_NAME(away_raw, cat, m_city)
+            if away_resolved == away_raw and (_norm(away_raw), "") in disambiguated_map:
+                away_resolved = disambiguated_map[(_norm(away_raw), "")]
         m["away_team"] = away_resolved
 
 def are_teams_compatible(tvf_h: str, tvf_a: str, vb_h: str, vb_a: str) -> bool:
