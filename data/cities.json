@@ -1,5 +1,9 @@
 {
   "updated_at": "2026-12-26T15:15:49.922583+03:00",
+  "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+  "last_success_at": "2026-12-26T15:15:49.922583+03:00",
+  "last_scan_at": "2026-12-27T15:47:47.111774+03:00",
+  "refresh_state": "partial",
   "total_cities": 81,
   "active_cities": 53,
   "total_matches": 3539,
@@ -12,7 +16,10 @@
       "status": "Aktif (28 Maç Mevcut)",
       "matches_count": 28,
       "standings_count": 1,
-      "data_file": "data/cities/adana.json"
+      "data_file": "data/cities/adana.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "2",
@@ -22,7 +29,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "3",
@@ -32,7 +42,10 @@
       "status": "Aktif (28 Maç Mevcut)",
       "matches_count": 28,
       "standings_count": 4,
-      "data_file": "data/cities/afyon.json"
+      "data_file": "data/cities/afyon.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "4",
@@ -42,7 +55,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "5",
@@ -52,7 +68,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "6",
@@ -62,7 +81,10 @@
       "status": "Aktif (260 Maç Mevcut)",
       "matches_count": 260,
       "standings_count": 27,
-      "data_file": "data/cities/ankara.json"
+      "data_file": "data/cities/ankara.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "7",
@@ -72,7 +94,10 @@
       "status": "Aktif (115 Maç Mevcut)",
       "matches_count": 115,
       "standings_count": 7,
-      "data_file": "data/cities/antalya.json"
+      "data_file": "data/cities/antalya.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "8",
@@ -82,7 +107,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "9",
@@ -92,17 +120,102 @@
       "status": "Aktif (24 Maç Mevcut)",
       "matches_count": 24,
       "standings_count": 2,
-      "data_file": "data/cities/aydin.json"
+      "data_file": "data/cities/aydin.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "10",
       "name": "Balıkesir",
       "slug": "balikesir",
       "url": "https://balikesir.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Aktif (87 Maç Mevcut)",
+      "status": "Önbellek: Eksik tarama (10 maç, 0 puan tablosu eksik) — Aktif (87 Maç Mevcut)",
+      "fetch_status": "cached",
+      "fetch_error": "Eksik tarama (10 maç, 0 puan tablosu eksik)",
       "matches_count": 87,
       "standings_count": 11,
-      "data_file": "data/cities/balikesir.json"
+      "data_file": "data/cities/balikesir.json",
+      "incomplete": true,
+      "review": {
+        "fingerprint": "29d795f77e16",
+        "missing": [
+          {
+            "date": "2026-10-12",
+            "category": "Yıldız Kızlar Süper Lig",
+            "group": "B Grubu",
+            "home_team": "Günyaka Spor U16",
+            "away_team": "Balıkesir EKA Spor Kulubü - B U16"
+          },
+          {
+            "date": "2026-10-19",
+            "category": "Yıldız Kızlar Süper Lig",
+            "group": "B Grubu",
+            "home_team": "TED Balıkesir Koleji SK U16",
+            "away_team": "Günyaka Spor U16"
+          },
+          {
+            "date": "2026-10-22",
+            "category": "Yıldız Kızlar Süper Lig",
+            "group": "B Grubu",
+            "home_team": "Balıkesir Voleybol Akademi Spor Kulübü U16",
+            "away_team": "Günyaka Spor U16"
+          },
+          {
+            "date": "2026-10-29",
+            "category": "Yıldız Kızlar Süper Lig",
+            "group": "B Grubu",
+            "home_team": "Günyaka Spor U16",
+            "away_team": "Balıkesir Büyükşehir Belediyespor Merkez U16"
+          },
+          {
+            "date": "2026-11-09",
+            "category": "Yıldız Kızlar Süper Lig",
+            "group": "B Grubu",
+            "home_team": "Günyaka Spor U16",
+            "away_team": "EBA Spor U16"
+          },
+          {
+            "date": "2026-10-06",
+            "category": "Yıldız Kızlar Süper Lig",
+            "group": "D Grubu",
+            "home_team": "Ayvalıkgücü Belediye SK U16",
+            "away_team": "Ayvalıkspor - B U16"
+          },
+          {
+            "date": "2026-10-29",
+            "category": "Yıldız Kızlar Süper Lig",
+            "group": "D Grubu",
+            "home_team": "Ayvalıkspor - B U16",
+            "away_team": "Burhaniye Belediye Spor Kulübü U16"
+          },
+          {
+            "date": "2026-11-05",
+            "category": "Yıldız Kızlar Süper Lig",
+            "group": "D Grubu",
+            "home_team": "Ayvalık Gelişim Spor Kulübü U16",
+            "away_team": "Ayvalıkspor - B U16"
+          },
+          {
+            "date": "2026-11-09",
+            "category": "Yıldız Kızlar Süper Lig",
+            "group": "D Grubu",
+            "home_team": "Kuzey Ege Gelişim Spor Kulübü U16",
+            "away_team": "Ayvalıkspor - B U16"
+          },
+          {
+            "date": "2026-11-17",
+            "category": "Yıldız Kızlar Süper Lig",
+            "group": "F Grubu Çapraz Eşleşme",
+            "home_team": "Balıkesir EKA Spor Kulubü U16",
+            "away_team": "Günyaka Spor U16"
+          }
+        ],
+        "standings_lost": []
+      },
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "partial",
+      "last_success_at": "2026-12-26T12:14:49.695208+00:00"
     },
     {
       "ilid": "11",
@@ -112,7 +225,10 @@
       "status": "Aktif (50 Maç Mevcut)",
       "matches_count": 50,
       "standings_count": 2,
-      "data_file": "data/cities/bilecik.json"
+      "data_file": "data/cities/bilecik.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "12",
@@ -122,7 +238,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "13",
@@ -132,7 +251,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "14",
@@ -142,7 +264,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "15",
@@ -152,7 +277,10 @@
       "status": "Aktif (40 Maç Mevcut)",
       "matches_count": 40,
       "standings_count": 4,
-      "data_file": "data/cities/burdur.json"
+      "data_file": "data/cities/burdur.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "16",
@@ -162,7 +290,10 @@
       "status": "Aktif (139 Maç Mevcut)",
       "matches_count": 139,
       "standings_count": 18,
-      "data_file": "data/cities/bursa.json"
+      "data_file": "data/cities/bursa.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "17",
@@ -172,7 +303,10 @@
       "status": "Aktif (75 Maç Mevcut)",
       "matches_count": 75,
       "standings_count": 9,
-      "data_file": "data/cities/canakkale.json"
+      "data_file": "data/cities/canakkale.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "18",
@@ -182,7 +316,10 @@
       "status": "Aktif (6 Maç Mevcut)",
       "matches_count": 6,
       "standings_count": 1,
-      "data_file": "data/cities/cankiri.json"
+      "data_file": "data/cities/cankiri.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "19",
@@ -192,7 +329,10 @@
       "status": "Aktif (29 Maç Mevcut)",
       "matches_count": 29,
       "standings_count": 9,
-      "data_file": "data/cities/corum.json"
+      "data_file": "data/cities/corum.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "20",
@@ -202,7 +342,10 @@
       "status": "Aktif (81 Maç Mevcut)",
       "matches_count": 81,
       "standings_count": 2,
-      "data_file": "data/cities/denizli.json"
+      "data_file": "data/cities/denizli.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "21",
@@ -212,7 +355,10 @@
       "status": "Aktif (43 Maç Mevcut)",
       "matches_count": 43,
       "standings_count": 6,
-      "data_file": "data/cities/diyarbakir.json"
+      "data_file": "data/cities/diyarbakir.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "22",
@@ -222,7 +368,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "23",
@@ -232,7 +381,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "24",
@@ -242,7 +394,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "25",
@@ -252,7 +407,10 @@
       "status": "Aktif (6 Maç Mevcut)",
       "matches_count": 6,
       "standings_count": 1,
-      "data_file": "data/cities/erzurum.json"
+      "data_file": "data/cities/erzurum.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "26",
@@ -262,7 +420,10 @@
       "status": "Aktif (117 Maç Mevcut)",
       "matches_count": 117,
       "standings_count": 16,
-      "data_file": "data/cities/eskisehir.json"
+      "data_file": "data/cities/eskisehir.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "27",
@@ -272,7 +433,10 @@
       "status": "Aktif (52 Maç Mevcut)",
       "matches_count": 52,
       "standings_count": 2,
-      "data_file": "data/cities/gaziantep.json"
+      "data_file": "data/cities/gaziantep.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "28",
@@ -282,7 +446,10 @@
       "status": "Aktif (54 Maç Mevcut)",
       "matches_count": 54,
       "standings_count": 2,
-      "data_file": "data/cities/giresun.json"
+      "data_file": "data/cities/giresun.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "29",
@@ -292,7 +459,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "30",
@@ -302,7 +472,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "31",
@@ -312,7 +485,10 @@
       "status": "Aktif (151 Maç Mevcut)",
       "matches_count": 151,
       "standings_count": 14,
-      "data_file": "data/cities/hatay.json"
+      "data_file": "data/cities/hatay.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "32",
@@ -322,7 +498,10 @@
       "status": "Aktif (53 Maç Mevcut)",
       "matches_count": 53,
       "standings_count": 5,
-      "data_file": "data/cities/isparta.json"
+      "data_file": "data/cities/isparta.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "33",
@@ -332,7 +511,10 @@
       "status": "Aktif (58 Maç Mevcut)",
       "matches_count": 58,
       "standings_count": 3,
-      "data_file": "data/cities/mersin.json"
+      "data_file": "data/cities/mersin.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "34",
@@ -342,7 +524,10 @@
       "status": "Aktif (299 Maç Mevcut)",
       "matches_count": 299,
       "standings_count": 15,
-      "data_file": "data/cities/istanbul.json"
+      "data_file": "data/cities/istanbul.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "35",
@@ -352,7 +537,10 @@
       "status": "Aktif (294 Maç Mevcut)",
       "matches_count": 294,
       "standings_count": 19,
-      "data_file": "data/cities/izmir.json"
+      "data_file": "data/cities/izmir.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "36",
@@ -362,7 +550,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "37",
@@ -372,7 +563,10 @@
       "status": "Aktif (45 Maç Mevcut)",
       "matches_count": 45,
       "standings_count": 2,
-      "data_file": "data/cities/kastamonu.json"
+      "data_file": "data/cities/kastamonu.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "38",
@@ -382,7 +576,10 @@
       "status": "Aktif (84 Maç Mevcut)",
       "matches_count": 84,
       "standings_count": 10,
-      "data_file": "data/cities/kayseri.json"
+      "data_file": "data/cities/kayseri.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "39",
@@ -392,7 +589,10 @@
       "status": "Aktif (60 Maç Mevcut)",
       "matches_count": 60,
       "standings_count": 2,
-      "data_file": "data/cities/kirklareli.json"
+      "data_file": "data/cities/kirklareli.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "40",
@@ -402,7 +602,10 @@
       "status": "Aktif (36 Maç Mevcut)",
       "matches_count": 36,
       "standings_count": 2,
-      "data_file": "data/cities/kirsehir.json"
+      "data_file": "data/cities/kirsehir.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "41",
@@ -412,7 +615,10 @@
       "status": "Aktif (147 Maç Mevcut)",
       "matches_count": 147,
       "standings_count": 5,
-      "data_file": "data/cities/kocaeli.json"
+      "data_file": "data/cities/kocaeli.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "42",
@@ -422,7 +628,10 @@
       "status": "Aktif (55 Maç Mevcut)",
       "matches_count": 55,
       "standings_count": 11,
-      "data_file": "data/cities/konya.json"
+      "data_file": "data/cities/konya.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "43",
@@ -432,7 +641,10 @@
       "status": "Aktif (53 Maç Mevcut)",
       "matches_count": 53,
       "standings_count": 8,
-      "data_file": "data/cities/kutahya.json"
+      "data_file": "data/cities/kutahya.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "44",
@@ -442,7 +654,10 @@
       "status": "Aktif (56 Maç Mevcut)",
       "matches_count": 56,
       "standings_count": 1,
-      "data_file": "data/cities/malatya.json"
+      "data_file": "data/cities/malatya.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "45",
@@ -452,7 +667,10 @@
       "status": "Aktif (55 Maç Mevcut)",
       "matches_count": 55,
       "standings_count": 3,
-      "data_file": "data/cities/manisa.json"
+      "data_file": "data/cities/manisa.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "46",
@@ -462,7 +680,10 @@
       "status": "Aktif (19 Maç Mevcut)",
       "matches_count": 19,
       "standings_count": 4,
-      "data_file": "data/cities/kahramanmaras.json"
+      "data_file": "data/cities/kahramanmaras.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "47",
@@ -472,7 +693,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "48",
@@ -482,7 +706,10 @@
       "status": "Aktif (92 Maç Mevcut)",
       "matches_count": 92,
       "standings_count": 11,
-      "data_file": "data/cities/mugla.json"
+      "data_file": "data/cities/mugla.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "49",
@@ -492,7 +719,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "50",
@@ -502,7 +732,10 @@
       "status": "Aktif (35 Maç Mevcut)",
       "matches_count": 35,
       "standings_count": 3,
-      "data_file": "data/cities/nevsehir.json"
+      "data_file": "data/cities/nevsehir.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "51",
@@ -512,7 +745,10 @@
       "status": "Aktif (10 Maç Mevcut)",
       "matches_count": 10,
       "standings_count": 1,
-      "data_file": "data/cities/nigde.json"
+      "data_file": "data/cities/nigde.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "52",
@@ -522,7 +758,10 @@
       "status": "Aktif (32 Maç Mevcut)",
       "matches_count": 32,
       "standings_count": 2,
-      "data_file": "data/cities/ordu.json"
+      "data_file": "data/cities/ordu.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "53",
@@ -532,7 +771,10 @@
       "status": "Aktif (38 Maç Mevcut)",
       "matches_count": 38,
       "standings_count": 2,
-      "data_file": "data/cities/rize.json"
+      "data_file": "data/cities/rize.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "54",
@@ -542,7 +784,10 @@
       "status": "Aktif (96 Maç Mevcut)",
       "matches_count": 96,
       "standings_count": 5,
-      "data_file": "data/cities/sakarya.json"
+      "data_file": "data/cities/sakarya.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "55",
@@ -552,7 +797,10 @@
       "status": "Aktif (72 Maç Mevcut)",
       "matches_count": 72,
       "standings_count": 4,
-      "data_file": "data/cities/samsun.json"
+      "data_file": "data/cities/samsun.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "56",
@@ -562,7 +810,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "57",
@@ -572,7 +823,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "58",
@@ -582,7 +836,10 @@
       "status": "Aktif (12 Maç Mevcut)",
       "matches_count": 12,
       "standings_count": 2,
-      "data_file": "data/cities/sivas.json"
+      "data_file": "data/cities/sivas.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "59",
@@ -592,7 +849,10 @@
       "status": "Aktif (120 Maç Mevcut)",
       "matches_count": 120,
       "standings_count": 6,
-      "data_file": "data/cities/tekirdag.json"
+      "data_file": "data/cities/tekirdag.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "60",
@@ -602,7 +862,10 @@
       "status": "Aktif (12 Maç Mevcut)",
       "matches_count": 12,
       "standings_count": 1,
-      "data_file": "data/cities/tokat.json"
+      "data_file": "data/cities/tokat.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "61",
@@ -612,7 +875,10 @@
       "status": "Aktif (40 Maç Mevcut)",
       "matches_count": 40,
       "standings_count": 8,
-      "data_file": "data/cities/trabzon.json"
+      "data_file": "data/cities/trabzon.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "62",
@@ -622,7 +888,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "63",
@@ -632,7 +901,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "64",
@@ -642,7 +914,10 @@
       "status": "Aktif (22 Maç Mevcut)",
       "matches_count": 22,
       "standings_count": 2,
-      "data_file": "data/cities/usak.json"
+      "data_file": "data/cities/usak.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "65",
@@ -652,7 +927,10 @@
       "status": "Aktif (47 Maç Mevcut)",
       "matches_count": 47,
       "standings_count": 2,
-      "data_file": "data/cities/van.json"
+      "data_file": "data/cities/van.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "66",
@@ -662,7 +940,10 @@
       "status": "Aktif (20 Maç Mevcut)",
       "matches_count": 20,
       "standings_count": 2,
-      "data_file": "data/cities/yozgat.json"
+      "data_file": "data/cities/yozgat.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "67",
@@ -672,7 +953,10 @@
       "status": "Aktif (9 Maç Mevcut)",
       "matches_count": 9,
       "standings_count": 6,
-      "data_file": "data/cities/zonguldak.json"
+      "data_file": "data/cities/zonguldak.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "68",
@@ -682,7 +966,10 @@
       "status": "Aktif (89 Maç Mevcut)",
       "matches_count": 89,
       "standings_count": 2,
-      "data_file": "data/cities/aksaray.json"
+      "data_file": "data/cities/aksaray.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "69",
@@ -692,7 +979,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "70",
@@ -702,7 +992,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "71",
@@ -712,7 +1005,10 @@
       "status": "Aktif (26 Maç Mevcut)",
       "matches_count": 26,
       "standings_count": 10,
-      "data_file": "data/cities/kirikkale.json"
+      "data_file": "data/cities/kirikkale.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "72",
@@ -722,7 +1018,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "73",
@@ -732,7 +1031,10 @@
       "status": "Aktif (12 Maç Mevcut)",
       "matches_count": 12,
       "standings_count": 2,
-      "data_file": "data/cities/sirnak.json"
+      "data_file": "data/cities/sirnak.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "74",
@@ -742,7 +1044,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "75",
@@ -752,7 +1057,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "76",
@@ -762,7 +1070,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "77",
@@ -772,7 +1083,10 @@
       "status": "Aktif (50 Maç Mevcut)",
       "matches_count": 50,
       "standings_count": 2,
-      "data_file": "data/cities/yalova.json"
+      "data_file": "data/cities/yalova.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "78",
@@ -782,7 +1096,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "79",
@@ -792,7 +1109,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "80",
@@ -802,7 +1122,10 @@
       "status": "Fikstür Açıklanmadı",
       "matches_count": 0,
       "standings_count": 0,
-      "data_file": null
+      "data_file": null,
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     },
     {
       "ilid": "81",
@@ -812,7 +1135,10 @@
       "status": "Aktif (6 Maç Mevcut)",
       "matches_count": 6,
       "standings_count": 3,
-      "data_file": "data/cities/duzce.json"
+      "data_file": "data/cities/duzce.json",
+      "last_attempt_at": "2026-12-27T15:47:47.111774+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-27T15:47:47.111774+03:00"
     }
   ]
 }

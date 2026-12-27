@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:15:39.277023+03:00",
+  "updated_at": "2026-12-27T15:47:37.334639+03:00",
   "city": "Aksaray",
   "slug": "aksaray",
   "title": "TVF Aksaray Genç & Yıldız Kızlar Süper Lig",
@@ -3583,8 +3583,8 @@
         "url": "https://women.volleybox.net/tr/kuzeyboru-u16-hg-spor-kulubu-u16-c444864",
         "host_name": "Kuzeyboru U16",
         "guest_name": "HG Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-25",
         "vb_time": "18:30",
         "vb_hall": "Aksaray Merkez Spor Salonu",
@@ -3668,17 +3668,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-26",
-        "vb_time": "17:30",
+        "vb_time": "16:00",
         "vb_hall": "Dağılgan Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-26",
-          "vb_time": "17:30",
+          "vb_time": "16:00",
           "vb_hall": "Dağılgan Spor Salonu",
-          "details": "Saat Değişti (TVF: 16:00 / VB: 17:30)"
+          "details": null
         }
       }
     },
@@ -4216,9 +4216,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-26T12:15:39.293301+00:00",
-  "last_success_at": "2026-12-26T12:15:39.293301+00:00",
-  "content_changed_at": "2026-12-26T12:15:39.293301+00:00",
+  "last_attempt_at": "2026-12-27T12:47:37.337699+00:00",
+  "last_success_at": "2026-12-27T12:47:37.337699+00:00",
+  "content_changed_at": "2026-12-27T12:47:37.337699+00:00",
   "volleybox_synced_matches": 89,
-  "volleybox_sync_updated_at": "2026-12-26T15:29:06.997761"
+  "volleybox_sync_updated_at": "2026-12-27T16:00:51.654252"
 }

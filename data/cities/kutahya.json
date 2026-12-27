@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:15:17.632590+03:00",
+  "updated_at": "2026-12-27T15:47:25.843429+03:00",
   "city": "Kütahya",
   "slug": "kutahya",
   "title": "TVF Kütahya Genç & Yıldız Kızlar Süper Lig",
@@ -355,6 +355,17 @@
       },
       {
         "rank": 2,
+        "team": "Kütahya Gençlik ve Spor İl Müdürlüğü SK U16",
+        "played": 2,
+        "won": 1,
+        "lost": 1,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Kütahya Belediyespor U16",
         "played": 1,
         "won": 0,
@@ -365,25 +376,14 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "Kütahya Demirspor U16",
-        "played": 1,
-        "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
-        "form": []
-      },
-      {
         "rank": 4,
-        "team": "Kütahya Gençlik ve Spor İl Müdürlüğü SK U16",
-        "played": 1,
+        "team": "Kütahya Demirspor U16",
+        "played": 2,
         "won": 0,
-        "lost": 1,
+        "lost": 2,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "form": []
       }
     ]
@@ -2451,11 +2451,15 @@
       "match_no": "5",
       "home_team": "Kütahya Demirspor U16",
       "away_team": "Kütahya Gençlik ve Spor İl Müdürlüğü SK U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "17-25",
+        "18-25",
+        "21-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429569",
@@ -2767,9 +2771,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-26T12:15:17.644215+00:00",
-  "last_success_at": "2026-12-26T12:15:17.644215+00:00",
-  "content_changed_at": "2026-12-26T12:15:17.644215+00:00",
+  "last_attempt_at": "2026-12-27T12:47:25.846870+00:00",
+  "last_success_at": "2026-12-27T12:47:25.846870+00:00",
+  "content_changed_at": "2026-12-27T12:47:25.846870+00:00",
   "volleybox_synced_matches": 53,
-  "volleybox_sync_updated_at": "2026-12-26T15:30:41.236245"
+  "volleybox_sync_updated_at": "2026-12-27T16:01:54.395522"
 }

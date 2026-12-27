@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:15:16.271980+03:00",
+  "updated_at": "2026-12-27T15:47:25.755795+03:00",
   "city": "Kastamonu",
   "slug": "kastamonu",
   "title": "TVF Kastamonu Genç & Yıldız Kızlar Süper Lig",
@@ -707,18 +707,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446600",
+        "url": "https://women.volleybox.net/tr/kastamonu-yurdum-genclik-spor-kulubu-u18-kastamonu-hedef-spor-kulubu-u18-c446600",
+        "host_name": "Kastamonu Yurdum Gençlik Spor Kulübü U18",
+        "guest_name": "Kastamonu Hedef Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-28",
+        "vb_time": "20:00",
+        "vb_hall": "Hüsnü Tandoğan Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-28",
+          "vb_time": "20:00",
+          "vb_hall": "Hüsnü Tandoğan Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2138,18 +2145,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446603",
+        "url": "https://women.volleybox.net/tr/kastamonu-doga-genclik-spor-u16-kastamonu-yurdum-genclik-spor-kulubu-b-u16-c446603",
+        "host_name": "Kastamonu Doğa Gençlik Spor U16",
+        "guest_name": "Kastamonu Yurdum Gençlik Spor Kulübü - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-29",
+        "vb_time": "20:00",
+        "vb_hall": "Hüsnü Tandoğan Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-29",
+          "vb_time": "20:00",
+          "vb_hall": "Hüsnü Tandoğan Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2172,18 +2186,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446602",
+        "url": "https://women.volleybox.net/tr/kastamonu-yurdum-genclik-spor-kulubu-u16-kastamonu-doga-genclik-spor-b-u16-c446602",
+        "host_name": "Kastamonu Yurdum Gençlik Spor Kulübü U16",
+        "guest_name": "Kastamonu Doğa Gençlik Spor - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-30",
+        "vb_time": "20:00",
+        "vb_hall": "Hüsnü Tandoğan Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-30",
+          "vb_time": "20:00",
+          "vb_hall": "Hüsnü Tandoğan Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2206,25 +2227,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446601",
+        "url": "https://women.volleybox.net/tr/1954-bozkurt-spor-kulubu-u16-kastamonu-yurdum-genclik-spor-kulubu-u16-c446601",
+        "host_name": "1954 Bozkurt Spor Kulübü U16",
+        "guest_name": "Kastamonu Yurdum Gençlik Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-03",
+        "vb_time": "13:30",
+        "vb_hall": "Bozkurt Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-03",
+          "vb_time": "13:30",
+          "vb_hall": "Bozkurt Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-26T12:15:16.309664+00:00",
-  "last_success_at": "2026-12-26T12:15:16.309664+00:00",
-  "content_changed_at": "2026-12-26T12:15:16.309664+00:00",
-  "volleybox_synced_matches": 41,
-  "volleybox_sync_updated_at": "2026-12-26T15:30:16.723975"
+  "last_attempt_at": "2026-12-27T12:47:25.774428+00:00",
+  "last_success_at": "2026-12-27T12:47:25.774428+00:00",
+  "content_changed_at": "2026-12-27T12:47:25.774428+00:00",
+  "volleybox_synced_matches": 45,
+  "volleybox_sync_updated_at": "2026-12-27T16:01:40.012064"
 }

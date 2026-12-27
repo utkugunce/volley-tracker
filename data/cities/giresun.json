@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:15:06.913948+03:00",
+  "updated_at": "2026-12-27T15:47:14.975093+03:00",
   "city": "Giresun",
   "slug": "giresun",
   "title": "TVF Giresun Genç & Yıldız Kızlar Süper Lig",
@@ -100,6 +100,17 @@
     "Yıldız Kızlar Süper Lig - Gelişim Süper Ligi": [
       {
         "rank": 1,
+        "team": "Giresun Gençlik Ve Spor Kulübü U16",
+        "played": 6,
+        "won": 4,
+        "lost": 2,
+        "points": 13,
+        "sets_won": 15,
+        "sets_lost": 7,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "Espiye Voleybol Kulübü U16",
         "played": 4,
         "won": 4,
@@ -110,29 +121,29 @@
         "form": []
       },
       {
-        "rank": 2,
-        "team": "Giresun Gençlik Ve Spor Kulübü U16",
-        "played": 5,
-        "won": 3,
-        "lost": 2,
-        "points": 10,
-        "sets_won": 12,
-        "sets_lost": 7,
-        "form": []
-      },
-      {
         "rank": 3,
         "team": "Voleybol Giresun Spor Kulübü - B U16",
-        "played": 6,
-        "won": 3,
+        "played": 7,
+        "won": 4,
         "lost": 3,
-        "points": 9,
-        "sets_won": 12,
+        "points": 12,
+        "sets_won": 15,
         "sets_lost": 9,
         "form": []
       },
       {
         "rank": 4,
+        "team": "Giresun Gençlik Ve Spor Kulübü - B U16",
+        "played": 4,
+        "won": 3,
+        "lost": 1,
+        "points": 9,
+        "sets_won": 10,
+        "sets_lost": 4,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Voleybol Giresun Spor Kulübü U16",
         "played": 5,
         "won": 3,
@@ -140,17 +151,6 @@
         "points": 8,
         "sets_won": 10,
         "sets_lost": 8,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "Giresun Gençlik Ve Spor Kulübü - B U16",
-        "played": 3,
-        "won": 2,
-        "lost": 1,
-        "points": 6,
-        "sets_won": 7,
-        "sets_lost": 4,
         "form": []
       },
       {
@@ -167,23 +167,23 @@
       {
         "rank": 7,
         "team": "Görele Gençlik Merkezi SK U16",
-        "played": 4,
+        "played": 5,
         "won": 1,
-        "lost": 3,
+        "lost": 4,
         "points": 3,
         "sets_won": 3,
-        "sets_lost": 9,
+        "sets_lost": 12,
         "form": []
       },
       {
         "rank": 8,
         "team": "Sekban Spor Kulübü U16",
-        "played": 4,
+        "played": 6,
         "won": 0,
-        "lost": 4,
+        "lost": 6,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 12,
+        "sets_lost": 18,
         "form": []
       }
     ]
@@ -2386,11 +2386,15 @@
       "match_no": "19",
       "home_team": "Giresun Gençlik Ve Spor Kulübü - B U16",
       "away_team": "Sekban Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-16",
+        "25-15",
+        "25-17"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "446394",
@@ -2468,11 +2472,15 @@
       "match_no": "21",
       "home_team": "Voleybol Giresun Spor Kulübü - B U16",
       "away_team": "Sekban Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-11",
+        "29-27",
+        "25-8"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "446392",
@@ -2509,11 +2517,15 @@
       "match_no": "22",
       "home_team": "Giresun Gençlik Ve Spor Kulübü U16",
       "away_team": "Görele Gençlik Merkezi SK U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-14",
+        "25-22",
+        "25-14"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "446390",
@@ -2620,9 +2632,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-26T12:15:06.962181+00:00",
-  "last_success_at": "2026-12-26T12:15:06.962181+00:00",
-  "content_changed_at": "2026-12-26T12:15:06.962181+00:00",
+  "last_attempt_at": "2026-12-27T12:47:14.980719+00:00",
+  "last_success_at": "2026-12-27T12:47:14.980719+00:00",
+  "content_changed_at": "2026-12-27T12:47:14.980719+00:00",
   "volleybox_synced_matches": 54,
-  "volleybox_sync_updated_at": "2026-12-26T15:29:39.951694"
+  "volleybox_sync_updated_at": "2026-12-27T16:01:17.546737"
 }

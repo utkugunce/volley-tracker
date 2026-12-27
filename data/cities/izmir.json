@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:15:14.112140+03:00",
+  "updated_at": "2026-12-27T15:47:22.700428+03:00",
   "city": "İzmir",
   "slug": "izmir",
   "title": "TVF İzmir Genç & Yıldız Kızlar Süper Lig",
@@ -22,12 +22,12 @@
     ],
     "halls": [
       "Tümü",
-      "Açıklanacak",
       "Balçova Spor Salonu",
       "Gaziemir Spor Salonu",
       "Halkapınar Küçük",
       "Karabağlar İzmir Spor Salonu",
       "Menemen Spor Salonu",
+      "Tvf Atatürk Voleybol S.K",
       "Vali Hüseyin Öğütcen",
       "Vali Hüseyin Öğütcen S"
     ]
@@ -6578,18 +6578,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446591",
+        "url": "https://women.volleybox.net/tr/zege-spor-kulubu-u18-monza-spor-kulubu-u18-c446591",
+        "host_name": "İZEGE Spor Kulübü U18",
+        "guest_name": "Monza Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-04",
+        "vb_time": "20:00",
+        "vb_hall": "Menemen Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-04",
+          "vb_time": "20:00",
+          "vb_hall": "Menemen Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6612,18 +6619,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446590",
+        "url": "https://women.volleybox.net/tr/volkan-guc-spor-kulubu-b-u18-karsyaka-sk-b-u18-c446590",
+        "host_name": "Volkan Güç Spor Kulübü - B U18",
+        "guest_name": "Karşıyaka SK - B U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-08",
+        "vb_time": "20:00",
+        "vb_hall": "Menemen Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-08",
+          "vb_time": "20:00",
+          "vb_hall": "Menemen Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6646,18 +6660,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446589",
+        "url": "https://women.volleybox.net/tr/arkas-spor-kulubu-b-u18-uzay-35-voleybol-kulubu-b-u18-c446589",
+        "host_name": "Arkas Spor Kulübü - B U18",
+        "guest_name": "Uzay 35 Voleybol Kulübü - B U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-09",
+        "vb_time": "11:00",
+        "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-09",
+          "vb_time": "11:00",
+          "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
+          "details": null
         }
       }
     },
@@ -6680,18 +6701,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446588",
+        "url": "https://women.volleybox.net/tr/bergama-belediyesi-spor-kulubu-u18-bal-spor-kulubu-u18-c446588",
+        "host_name": "Bergama Belediyesi Spor Kulübü U18",
+        "guest_name": "Bal Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
+        "vb_date": "2027-01-10",
         "vb_time": null,
-        "vb_hall": null,
+        "vb_hall": "Menemen Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-10",
+          "vb_time": null,
+          "vb_hall": "Menemen Spor Salonu",
+          "details": null
         }
       }
     },
@@ -7807,18 +7835,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446594",
+        "url": "https://women.volleybox.net/tr/altnordu-voleybol-b-u18-ozates-sk-u18-c446594",
+        "host_name": "Altınordu Voleybol - B U18",
+        "guest_name": "Özateş SK U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
+        "vb_date": "2027-01-09",
         "vb_time": null,
-        "vb_hall": null,
+        "vb_hall": "Gaziemir Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-09",
+          "vb_time": null,
+          "vb_hall": "Gaziemir Spor Salonu",
+          "details": null
         }
       }
     },
@@ -7841,18 +7876,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446595",
+        "url": "https://women.volleybox.net/tr/kzy-bornova-spor-kulubu-u18-zmir-altnay-spor-kulubu-b-u18-c446595",
+        "host_name": "KZY Bornova Spor Kulübü U18",
+        "guest_name": "İzmir Altınay Spor Kulübü - B U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
+        "vb_date": "2027-01-09",
         "vb_time": null,
-        "vb_hall": null,
+        "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-09",
+          "vb_time": null,
+          "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
+          "details": null
         }
       }
     },
@@ -7875,18 +7917,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446593",
+        "url": "https://women.volleybox.net/tr/dokuz-eylul-voleybol-u18-dost-spor-c-u18-c446593",
+        "host_name": "Dokuz Eylül Voleybol U18",
+        "guest_name": "Dost Spor - C U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
+        "vb_date": "2027-01-10",
         "vb_time": null,
-        "vb_hall": null,
+        "vb_hall": "Gaziemir Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-10",
+          "vb_time": null,
+          "vb_hall": "Gaziemir Spor Salonu",
+          "details": null
         }
       }
     },
@@ -7909,18 +7958,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446592",
+        "url": "https://women.volleybox.net/tr/smyrna-voleybol-kulubu-b-u18-altekma-sk-u18-c446592",
+        "host_name": "Smyrna Voleybol Kulübü - B U18",
+        "guest_name": "Altekma SK U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
+        "vb_date": "2027-01-13",
         "vb_time": null,
-        "vb_hall": null,
+        "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-13",
+          "vb_time": null,
+          "vb_hall": "Bornova Vali Hüseyin Öğütcen Spor Salonu",
+          "details": null
         }
       }
     },
@@ -9035,18 +9091,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446599",
+        "url": "https://women.volleybox.net/tr/anka-spor-kulubu-u18-efor-genclik-spor-kulubu-u18-c446599",
+        "host_name": "Anka Spor Kulübü U18",
+        "guest_name": "Efor Gençlik Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-06",
+        "vb_time": "18:30",
+        "vb_hall": "Gaziemir Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-06",
+          "vb_time": "18:30",
+          "vb_hall": "Gaziemir Spor Salonu",
+          "details": null
         }
       }
     },
@@ -9069,18 +9132,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446598",
+        "url": "https://women.volleybox.net/tr/smyrna-voleybol-kulubu-u18-zirve-35-spor-kulubu-u18-c446598",
+        "host_name": "Smyrna Voleybol Kulübü U18",
+        "guest_name": "Zirve 35 Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-06",
+        "vb_time": "20:00",
+        "vb_hall": "Gaziemir Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-06",
+          "vb_time": "20:00",
+          "vb_hall": "Gaziemir Spor Salonu",
+          "details": null
         }
       }
     },
@@ -9103,18 +9173,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446596",
+        "url": "https://women.volleybox.net/tr/35-yldz-spor-kulubu-u18-guzelyal-spor-kulubu-u18-c446596",
+        "host_name": "35 Yıldız Spor Kulübü U18",
+        "guest_name": "Güzelyalı Spor Kulübü U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
+        "vb_date": "2027-01-10",
         "vb_time": null,
-        "vb_hall": null,
+        "vb_hall": "Gaziemir Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-10",
+          "vb_time": null,
+          "vb_hall": "Gaziemir Spor Salonu",
+          "details": null
         }
       }
     },
@@ -9137,18 +9214,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "446597",
+        "url": "https://women.volleybox.net/tr/mavisehir-koleji-spor-kulubu-u18-dost-spor-b-u18-c446597",
+        "host_name": "Mavişehir Koleji Spor Kulübü U18",
+        "guest_name": "Dost Spor - B U18",
         "score": null,
         "has_score": false,
-        "vb_date": null,
+        "vb_date": "2027-01-10",
         "vb_time": null,
-        "vb_hall": null,
+        "vb_hall": "Gaziemir Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-10",
+          "vb_time": null,
+          "vb_hall": "Gaziemir Spor Salonu",
+          "details": null
         }
       }
     },
@@ -14314,46 +14398,12 @@
       "city": "İzmir",
       "date": "2026-12-28",
       "time": "18:30",
-      "hall": "Açıklanacak",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
-      "gender": "Kız",
-      "group": "Final Grubu",
-      "match_no": "4",
-      "home_team": "Rota Koleji SK U16",
-      "away_team": "Karşıyaka U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
-        "score": null,
-        "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
-        "discrepancy": {
-          "has_diff": false
-        }
-      }
-    },
-    {
-      "id": "izmir-20261228-290",
-      "city": "İzmir",
-      "date": "2026-12-28",
-      "time": "18:30",
       "hall": "Karabağlar İzmir Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "Final Grubu",
-      "match_no": "5",
+      "match_no": "4",
       "home_team": "Alfa Gaziemir Voleybol Spor Kulübü U16",
       "away_team": "Göztepe SK - A U16",
       "score": "- : -",
@@ -14381,6 +14431,40 @@
           "vb_time": "18:30",
           "vb_hall": "Karabağlar İzmir Spor Salonu",
           "details": null
+        }
+      }
+    },
+    {
+      "id": "izmir-20261228-290",
+      "city": "İzmir",
+      "date": "2026-12-28",
+      "time": "18:30",
+      "hall": "Tvf Atatürk Voleybol S.K",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "5",
+      "home_team": "Rota Koleji SK U16",
+      "away_team": "Karşıyaka U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
         }
       }
     },
@@ -14549,9 +14633,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-26T12:15:14.195352+00:00",
-  "last_success_at": "2026-12-26T12:15:14.195352+00:00",
-  "content_changed_at": "2026-12-26T12:15:14.195352+00:00",
-  "volleybox_synced_matches": 281,
-  "volleybox_sync_updated_at": "2026-12-26T15:30:15.927418"
+  "last_attempt_at": "2026-12-27T12:47:22.710092+00:00",
+  "last_success_at": "2026-12-27T12:47:22.710092+00:00",
+  "content_changed_at": "2026-12-27T12:47:22.710092+00:00",
+  "volleybox_synced_matches": 293,
+  "volleybox_sync_updated_at": "2026-12-27T16:01:39.459832"
 }

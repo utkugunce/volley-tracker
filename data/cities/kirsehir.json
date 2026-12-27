@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:15:18.451462+03:00",
+  "updated_at": "2026-12-27T15:47:26.270297+03:00",
   "city": "Kırşehir",
   "slug": "kirsehir",
   "title": "TVF Kırşehir Genç & Yıldız Kızlar Süper Lig",
@@ -40,6 +40,17 @@
       },
       {
         "rank": 2,
+        "team": "Kırşehir Akademi Spor Kulübü U18",
+        "played": 3,
+        "won": 3,
+        "lost": 0,
+        "points": 8,
+        "sets_won": 9,
+        "sets_lost": 2,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Kırşehir Şehit Ömer Halisdemir Spor Kulübü U18",
         "played": 3,
         "won": 2,
@@ -50,30 +61,19 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "Kırşehir Akademi Spor Kulübü U18",
-        "played": 2,
-        "won": 2,
-        "lost": 0,
-        "points": 5,
-        "sets_won": 6,
-        "sets_lost": 2,
-        "form": []
-      },
-      {
         "rank": 4,
         "team": "Kırşehir Gençlik Spor Kulübü U18",
-        "played": 3,
-        "won": 1,
+        "played": 4,
+        "won": 2,
         "lost": 2,
-        "points": 3,
-        "sets_won": 4,
+        "points": 6,
+        "sets_won": 7,
         "sets_lost": 6,
         "form": []
       },
       {
         "rank": 5,
-        "team": "Kırşehir Asya Spor Kulübü U18",
+        "team": "İlgim Spor Kulübü U18",
         "played": 3,
         "won": 0,
         "lost": 3,
@@ -84,13 +84,13 @@
       },
       {
         "rank": 6,
-        "team": "İlgim Spor Kulübü U18",
-        "played": 2,
+        "team": "Kırşehir Asya Spor Kulübü U18",
+        "played": 4,
         "won": 0,
-        "lost": 2,
-        "points": -3,
+        "lost": 4,
+        "points": -6,
         "sets_won": 0,
-        "sets_lost": 6,
+        "sets_lost": 12,
         "form": []
       }
     ],
@@ -553,11 +553,15 @@
       "match_no": "9",
       "home_team": "İlgim Spor Kulübü U18",
       "away_team": "Kırşehir Akademi Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "9-25",
+        "18-25",
+        "17-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "445156",
@@ -594,11 +598,16 @@
       "match_no": "10",
       "home_team": "Kırşehir Gençlik Spor Kulübü U18",
       "away_team": "Kırşehir Asya Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-0",
+        "25-0",
+        "25-0"
+      ],
+      "status": "finished",
+      "forfeit": true,
       "volleybox": {
         "synced": true,
         "match_id": "445155",
@@ -1789,9 +1798,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-26T12:15:18.466936+00:00",
-  "last_success_at": "2026-12-26T12:15:18.466936+00:00",
-  "content_changed_at": "2026-12-26T12:15:18.466936+00:00",
+  "last_attempt_at": "2026-12-27T12:47:26.272000+00:00",
+  "last_success_at": "2026-12-27T12:47:26.272000+00:00",
+  "content_changed_at": "2026-12-27T12:47:26.272000+00:00",
   "volleybox_synced_matches": 36,
-  "volleybox_sync_updated_at": "2026-12-26T15:30:21.731879"
+  "volleybox_sync_updated_at": "2026-12-27T16:01:43.025878"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:14:53.245646+03:00",
+  "updated_at": "2026-12-27T15:47:00.076279+03:00",
   "city": "Ankara",
   "slug": "ankara",
   "title": "TVF Ankara Genç & Yıldız Kızlar Süper Lig",
@@ -1279,11 +1279,11 @@
       {
         "rank": 1,
         "team": "Ankara Çankayagücü Spor Kulübü U18",
-        "played": 2,
-        "won": 2,
+        "played": 3,
+        "won": 3,
         "lost": 0,
-        "points": 6,
-        "sets_won": 6,
+        "points": 9,
+        "sets_won": 9,
         "sets_lost": 0,
         "form": []
       },
@@ -1334,12 +1334,12 @@
       {
         "rank": 6,
         "team": "Kayra Cansın Batı Kartalları SK - B U18",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
-        "points": -3,
+        "lost": 3,
+        "points": -6,
         "sets_won": 0,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       }
     ],
@@ -5462,8 +5462,8 @@
         "url": "https://women.volleybox.net/tr/zirve-prime-spor-kulubu-u18-ankara-basketbol-spor-kulubu-u18-c428578",
         "host_name": "Zirve Prime Spor Kulübü U18",
         "guest_name": "Ankara Basketbol Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-26",
         "vb_time": "10:00",
         "vb_hall": "Batıkent Spor Salonu",
@@ -9722,11 +9722,16 @@
       "match_no": "7",
       "home_team": "Ankara Çankayagücü Spor Kulübü U18",
       "away_team": "Kayra Cansın Batı Kartalları SK - B U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-0",
+        "25-0",
+        "25-0"
+      ],
+      "status": "finished",
+      "forfeit": true,
       "volleybox": {
         "synced": true,
         "match_id": "428577",
@@ -13524,9 +13529,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-26T12:14:53.305780+00:00",
-  "last_success_at": "2026-12-26T12:14:53.305780+00:00",
-  "content_changed_at": "2026-12-26T12:14:53.305780+00:00",
+  "last_attempt_at": "2026-12-27T12:47:00.084784+00:00",
+  "last_success_at": "2026-12-27T12:47:00.084784+00:00",
+  "content_changed_at": "2026-12-27T12:47:00.084784+00:00",
   "volleybox_synced_matches": 260,
-  "volleybox_sync_updated_at": "2026-12-26T15:29:23.277435"
+  "volleybox_sync_updated_at": "2026-12-27T16:01:00.691385"
 }

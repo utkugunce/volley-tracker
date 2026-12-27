@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:15:45.508032+03:00",
+  "updated_at": "2026-12-27T15:47:40.464883+03:00",
   "city": "Yalova",
   "slug": "yalova",
   "title": "TVF Yalova Genç & Yıldız Kızlar Süper Lig",
@@ -88,67 +88,67 @@
       {
         "rank": 1,
         "team": "Yalova Voleybol Spor Kulübü U16",
-        "played": 3,
-        "won": 3,
+        "played": 4,
+        "won": 4,
         "lost": 0,
-        "points": 9,
-        "sets_won": 9,
+        "points": 12,
+        "sets_won": 12,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
         "team": "Koru Akademi Spor Kulübü U16",
-        "played": 3,
-        "won": 3,
+        "played": 4,
+        "won": 4,
         "lost": 0,
-        "points": 9,
-        "sets_won": 9,
+        "points": 12,
+        "sets_won": 12,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 3,
-        "team": "Altın Manşet Spor Kulübü U16",
-        "played": 3,
+        "team": "Yalova Atakent Spor Kulübü U16",
+        "played": 4,
         "won": 2,
-        "lost": 1,
+        "lost": 2,
         "points": 6,
         "sets_won": 6,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "form": []
       },
       {
         "rank": 4,
-        "team": "Yalova Atakent Spor Kulübü U16",
-        "played": 3,
-        "won": 1,
+        "team": "Altın Manşet Spor Kulübü U16",
+        "played": 4,
+        "won": 2,
         "lost": 2,
-        "points": 3,
-        "sets_won": 3,
+        "points": 6,
+        "sets_won": 6,
         "sets_lost": 6,
         "form": []
       },
       {
         "rank": 5,
         "team": "Yalova Gençlik Ve Spor İl Müdürlüğü SK U16",
-        "played": 3,
+        "played": 4,
         "won": 0,
-        "lost": 3,
+        "lost": 4,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 9,
+        "sets_lost": 12,
         "form": []
       },
       {
         "rank": 6,
         "team": "Yalova Elit Akademi Spor Kulübü U16",
-        "played": 3,
+        "played": 4,
         "won": 0,
-        "lost": 3,
+        "lost": 4,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 9,
+        "sets_lost": 12,
         "form": []
       }
     ]
@@ -1477,11 +1477,15 @@
       "match_no": "10",
       "home_team": "Yalova Atakent Spor Kulübü U16",
       "away_team": "Yalova Gençlik Ve Spor İl Müdürlüğü SK U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-14",
+        "25-16",
+        "25-11"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "399656",
@@ -1518,11 +1522,15 @@
       "match_no": "11",
       "home_team": "Yalova Elit Akademi Spor Kulübü U16",
       "away_team": "Yalova Voleybol Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "15-25",
+        "3-25",
+        "6-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "399650",
@@ -1559,11 +1567,15 @@
       "match_no": "12",
       "home_team": "Altın Manşet Spor Kulübü U16",
       "away_team": "Koru Akademi Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "20-25",
+        "21-25",
+        "11-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "400387",
@@ -2326,9 +2338,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-26T12:15:45.529931+00:00",
-  "last_success_at": "2026-12-26T12:15:45.529931+00:00",
-  "content_changed_at": "2026-12-26T12:15:45.529931+00:00",
+  "last_attempt_at": "2026-12-27T12:47:40.466877+00:00",
+  "last_success_at": "2026-12-27T12:47:40.466877+00:00",
+  "content_changed_at": "2026-12-27T12:47:40.466877+00:00",
   "volleybox_synced_matches": 50,
-  "volleybox_sync_updated_at": "2026-12-26T15:31:01.415153"
+  "volleybox_sync_updated_at": "2026-12-27T16:02:10.673289"
 }

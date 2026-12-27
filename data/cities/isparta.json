@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:15:05.334985+03:00",
+  "updated_at": "2026-12-27T15:47:17.474867+03:00",
   "city": "Isparta",
   "slug": "isparta",
   "title": "TVF Isparta Genç & Yıldız Kızlar Süper Lig",
@@ -40,17 +40,39 @@
       },
       {
         "rank": 2,
-        "team": "Gülkent Akademi Spor Kulübü U16",
-        "played": 1,
-        "won": 1,
+        "team": "Kadirzade 7K Spor Kulübü U16",
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
+        "points": 6,
+        "sets_won": 6,
         "sets_lost": 1,
         "form": []
       },
       {
         "rank": 3,
+        "team": "Gülkent Akademi Spor Kulübü U16",
+        "played": 2,
+        "won": 2,
+        "lost": 0,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 2,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Isparta Ülkü Spor Kulübü U16",
+        "played": 1,
+        "won": 1,
+        "lost": 0,
+        "points": 2,
+        "sets_won": 3,
+        "sets_lost": 2,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Eğirdir Belediye Spor Kulübü U16",
         "played": 2,
         "won": 1,
@@ -61,8 +83,8 @@
         "form": []
       },
       {
-        "rank": 4,
-        "team": "Isparta Yıldız Spor U16",
+        "rank": 6,
+        "team": "Yemba Spor Kulübü U16",
         "played": 1,
         "won": 0,
         "lost": 1,
@@ -72,7 +94,18 @@
         "form": []
       },
       {
-        "rank": 5,
+        "rank": 7,
+        "team": "Isparta Yıldız Spor U16",
+        "played": 2,
+        "won": 0,
+        "lost": 2,
+        "points": 1,
+        "sets_won": 3,
+        "sets_lost": 6,
+        "form": []
+      },
+      {
+        "rank": 8,
         "team": "32 Akademi Spor U16",
         "played": 1,
         "won": 0,
@@ -83,58 +116,25 @@
         "form": []
       },
       {
-        "rank": 6,
+        "rank": 9,
         "team": "Eğirdir 1923 Spor U16",
+        "played": 2,
+        "won": 0,
+        "lost": 2,
+        "points": 0,
+        "sets_won": 1,
+        "sets_lost": 6,
+        "form": []
+      },
+      {
+        "rank": 10,
+        "team": "Isparta Gençlik ve Spor Kulübü U16",
         "played": 1,
         "won": 0,
         "lost": 1,
         "points": 0,
         "sets_won": 0,
         "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 7,
-        "team": "Isparta Gençlik ve Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 8,
-        "team": "Kadirzade 7K Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 9,
-        "team": "Isparta Ülkü Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 10,
-        "team": "Yemba Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
         "form": []
       }
     ],
@@ -475,11 +475,15 @@
       "match_no": "4",
       "home_team": "Isparta Gençlik ve Spor Kulübü U16",
       "away_team": "Kadirzade 7K Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "19-25",
+        "15-25",
+        "22-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "445656",
@@ -561,11 +565,17 @@
       "match_no": "6",
       "home_team": "Yemba Spor Kulübü U16",
       "away_team": "Isparta Ülkü Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "2 - 3",
+      "home_score": 2,
+      "away_score": 3,
+      "set_scores": [
+        "25-18",
+        "23-25",
+        "10-25",
+        "25-22",
+        "10-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "445654",
@@ -602,11 +612,16 @@
       "match_no": "7",
       "home_team": "Eğirdir 1923 Spor U16",
       "away_team": "Gülkent Akademi Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "22-25",
+        "23-25",
+        "25-13",
+        "19-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "445653",
@@ -643,11 +658,16 @@
       "match_no": "8",
       "home_team": "Kadirzade 7K Spor Kulübü U16",
       "away_team": "Isparta Yıldız Spor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-15",
+        "23-25",
+        "25-19",
+        "25-12"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "445652",
@@ -2461,9 +2481,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-26T12:15:05.348922+00:00",
-  "last_success_at": "2026-12-26T12:15:05.348922+00:00",
-  "content_changed_at": "2026-12-26T12:15:05.348922+00:00",
+  "last_attempt_at": "2026-12-27T12:47:17.483593+00:00",
+  "last_success_at": "2026-12-27T12:47:17.483593+00:00",
+  "content_changed_at": "2026-12-27T12:47:17.483593+00:00",
   "volleybox_synced_matches": 45,
-  "volleybox_sync_updated_at": "2026-12-26T15:29:46.814496"
+  "volleybox_sync_updated_at": "2026-12-27T16:01:21.608365"
 }

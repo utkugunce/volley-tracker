@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:15:31.625285+03:00",
+  "updated_at": "2026-12-27T15:47:34.486077+03:00",
   "city": "Tekirdağ",
   "slug": "tekirdag",
   "title": "TVF Tekirdağ Genç & Yıldız Kızlar Süper Lig",
@@ -342,67 +342,67 @@
       {
         "rank": 1,
         "team": "Çorlu Belediyesi Spor Kulübü U16",
-        "played": 4,
-        "won": 4,
+        "played": 5,
+        "won": 5,
         "lost": 0,
-        "points": 12,
-        "sets_won": 12,
+        "points": 15,
+        "sets_won": 15,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
-        "team": "Kapaklı Site Spor U16",
-        "played": 4,
-        "won": 3,
-        "lost": 1,
-        "points": 9,
-        "sets_won": 10,
-        "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 3,
         "team": "Tekirdağ Basket Spor Kulübü U16",
-        "played": 4,
-        "won": 3,
+        "played": 5,
+        "won": 4,
         "lost": 1,
-        "points": 9,
-        "sets_won": 9,
+        "points": 12,
+        "sets_won": 12,
         "sets_lost": 5,
         "form": []
       },
       {
-        "rank": 4,
-        "team": "Süleymanpaşa Spor Kulübü - B U16",
-        "played": 3,
-        "won": 1,
+        "rank": 3,
+        "team": "Kapaklı Site Spor U16",
+        "played": 5,
+        "won": 3,
         "lost": 2,
-        "points": 2,
+        "points": 9,
+        "sets_won": 10,
+        "sets_lost": 6,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Yıldızkent Fatih Korgancı Spor Kulübü U16",
+        "played": 4,
+        "won": 1,
+        "lost": 3,
+        "points": 3,
         "sets_won": 3,
-        "sets_lost": 8,
+        "sets_lost": 10,
         "form": []
       },
       {
         "rank": 5,
-        "team": "Ergene Voleybol Spor Kulübü U16",
+        "team": "Süleymanpaşa Spor Kulübü - B U16",
         "played": 4,
-        "won": 0,
-        "lost": 4,
-        "points": 1,
+        "won": 1,
+        "lost": 3,
+        "points": 2,
         "sets_won": 3,
-        "sets_lost": 12,
+        "sets_lost": 11,
         "form": []
       },
       {
         "rank": 6,
-        "team": "Yıldızkent Fatih Korgancı Spor Kulübü U16",
-        "played": 3,
+        "team": "Ergene Voleybol Spor Kulübü U16",
+        "played": 5,
         "won": 0,
-        "lost": 3,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 9,
+        "lost": 5,
+        "points": 1,
+        "sets_won": 4,
+        "sets_lost": 15,
         "form": []
       }
     ],
@@ -443,11 +443,11 @@
       {
         "rank": 4,
         "team": "Çorlu Yıldırım Spor Kulübü U16",
-        "played": 4,
-        "won": 1,
+        "played": 5,
+        "won": 2,
         "lost": 3,
-        "points": 3,
-        "sets_won": 4,
+        "points": 6,
+        "sets_won": 7,
         "sets_lost": 10,
         "form": []
       },
@@ -465,12 +465,12 @@
       {
         "rank": 6,
         "team": "Süleymanpaşa Spor Kulübü U16",
-        "played": 4,
+        "played": 5,
         "won": 0,
-        "lost": 4,
+        "lost": 5,
         "points": 1,
         "sets_won": 2,
-        "sets_lost": 12,
+        "sets_lost": 15,
         "form": []
       }
     ]
@@ -5102,11 +5102,16 @@
       "match_no": "13",
       "home_team": "Ergene Voleybol Spor Kulübü U16",
       "away_team": "Yıldızkent Fatih Korgancı Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "10-25",
+        "25-16",
+        "14-25",
+        "15-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "427062",
@@ -5143,11 +5148,15 @@
       "match_no": "14",
       "home_team": "Çorlu Belediyesi Spor Kulübü U16",
       "away_team": "Kapaklı Site Spor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "26-24",
+        "25-13",
+        "25-11"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "427061",
@@ -5184,11 +5193,15 @@
       "match_no": "15",
       "home_team": "Tekirdağ Basket Spor Kulübü U16",
       "away_team": "Süleymanpaşa Spor Kulübü - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-16",
+        "25-13",
+        "25-13"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "427063",
@@ -5818,11 +5831,15 @@
       "match_no": "14",
       "home_team": "Çorlu Yıldırım Spor Kulübü U16",
       "away_team": "Süleymanpaşa Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-22",
+        "26-24",
+        "25-21"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "427065",
@@ -5874,23 +5891,23 @@
         "has_score": false,
         "vb_date": "2026-12-28",
         "vb_time": "19:00",
-        "vb_hall": "Ergene Spor Salonu",
+        "vb_hall": "Çorlu Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
+          "hall_diff": false,
           "vb_date": "2026-12-28",
           "vb_time": "19:00",
-          "vb_hall": "Ergene Spor Salonu",
-          "details": "Salon Değişti (TVF: Çorlu 100.Yıl S.S. / VB: Ergene Spor Salonu)"
+          "vb_hall": "Çorlu Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-26T12:15:31.642454+00:00",
-  "last_success_at": "2026-12-26T12:15:31.642454+00:00",
-  "content_changed_at": "2026-12-26T12:15:31.642454+00:00",
+  "last_attempt_at": "2026-12-27T12:47:34.490237+00:00",
+  "last_success_at": "2026-12-27T12:47:34.490237+00:00",
+  "content_changed_at": "2026-12-27T12:47:34.490237+00:00",
   "volleybox_synced_matches": 120,
-  "volleybox_sync_updated_at": "2026-12-26T15:30:59.164615"
+  "volleybox_sync_updated_at": "2026-12-27T16:02:08.208776"
 }

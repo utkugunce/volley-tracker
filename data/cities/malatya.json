@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:15:19.696391+03:00",
+  "updated_at": "2026-12-27T15:47:30.153712+03:00",
   "city": "Malatya",
   "slug": "malatya",
   "title": "TVF Malatya Genç & Yıldız Kızlar Süper Lig",
@@ -42,23 +42,23 @@
       {
         "rank": 2,
         "team": "Nicer Hotel Voleybol Kulübü U18",
-        "played": 13,
+        "played": 14,
         "won": 11,
-        "lost": 2,
+        "lost": 3,
         "points": 33,
-        "sets_won": 34,
-        "sets_lost": 7,
+        "sets_won": 35,
+        "sets_lost": 10,
         "form": []
       },
       {
         "rank": 3,
         "team": "91000 Dev Spor U18",
-        "played": 12,
-        "won": 9,
+        "played": 13,
+        "won": 10,
         "lost": 3,
-        "points": 27,
-        "sets_won": 28,
-        "sets_lost": 10,
+        "points": 30,
+        "sets_won": 31,
+        "sets_lost": 11,
         "form": []
       },
       {
@@ -2436,11 +2436,16 @@
       "match_no": "54",
       "home_team": "Nicer Hotel Voleybol Kulübü U18",
       "away_team": "91000 Dev Spor U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "26-28",
+        "25-22",
+        "21-25",
+        "24-26"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "420423",
@@ -2629,9 +2634,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-26T12:15:19.713337+00:00",
-  "last_success_at": "2026-12-26T12:15:19.713337+00:00",
-  "content_changed_at": "2026-12-26T12:15:19.713337+00:00",
+  "last_attempt_at": "2026-12-27T12:47:30.155748+00:00",
+  "last_success_at": "2026-12-27T12:47:30.155748+00:00",
+  "content_changed_at": "2026-12-27T12:47:30.155748+00:00",
   "volleybox_synced_matches": 56,
-  "volleybox_sync_updated_at": "2026-12-26T15:30:42.844465"
+  "volleybox_sync_updated_at": "2026-12-27T16:01:55.287961"
 }

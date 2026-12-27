@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:14:55.241960+03:00",
+  "updated_at": "2026-12-27T15:47:09.022003+03:00",
   "city": "Bursa",
   "slug": "bursa",
   "title": "TVF Bursa Genç & Yıldız Kızlar Süper Lig",
@@ -992,6 +992,17 @@
     "Yıldız Kızlar Süper Lig - Klasman B Grubu": [
       {
         "rank": 1,
+        "team": "Hekimoğlu GCT Bursa Voleybol Kulübü U16",
+        "played": 2,
+        "won": 1,
+        "lost": 1,
+        "points": 3,
+        "sets_won": 2,
+        "sets_lost": 2,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "Hürriyet Spor Kulübü U16",
         "played": 1,
         "won": 1,
@@ -1002,8 +1013,8 @@
         "form": []
       },
       {
-        "rank": 2,
-        "team": "Hekimoğlu GCT Bursa Voleybol Kulübü U16",
+        "rank": 3,
+        "team": "Nilüfer Olimpik Spor Kulübü U16",
         "played": 1,
         "won": 0,
         "lost": 1,
@@ -1013,19 +1024,8 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "23 Nisan Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 4,
-        "team": "Nilüfer Olimpik Spor Kulübü U16",
+        "team": "23 Nisan Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -3216,8 +3216,8 @@
         "url": "https://women.volleybox.net/tr/bursa-ayyldz-spor-kulubu-u18-doruk-voleybol-spor-kulubu-u18-c443955",
         "host_name": "Bursa Ayyıldız Spor Kulübü U18",
         "guest_name": "Doruk Voleybol Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-25",
         "vb_time": "18:00",
         "vb_hall": "Çekirge Spor Salonu",
@@ -3260,8 +3260,8 @@
         "url": "https://women.volleybox.net/tr/kestel-belediye-1952-spor-kulubu-u18-nilufer-olimpik-spor-kulubu-u18-c443954",
         "host_name": "Kestel Belediye 1952 Spor Kulübü U18",
         "guest_name": "Nilüfer Olimpik Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-25",
         "vb_time": "19:30",
         "vb_hall": "Çekirge Spor Salonu",
@@ -7255,11 +7255,14 @@
       "match_no": "3",
       "home_team": "Nilüfer Olimpik Spor Kulübü U16",
       "away_team": "Hekimoğlu GCT Bursa Voleybol Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 2",
+      "home_score": 0,
+      "away_score": 2,
+      "set_scores": [
+        "18-25",
+        "13-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "446201",
@@ -7373,9 +7376,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-26T12:14:55.265433+00:00",
-  "last_success_at": "2026-12-26T12:14:55.265433+00:00",
-  "content_changed_at": "2026-12-26T12:14:55.265433+00:00",
+  "last_attempt_at": "2026-12-27T12:47:09.026835+00:00",
+  "last_success_at": "2026-12-27T12:47:09.026835+00:00",
+  "content_changed_at": "2026-12-27T12:47:09.026835+00:00",
   "volleybox_synced_matches": 139,
-  "volleybox_sync_updated_at": "2026-12-26T15:29:31.964134"
+  "volleybox_sync_updated_at": "2026-12-27T16:01:09.773038"
 }

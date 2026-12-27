@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:15:37.305593+03:00",
+  "updated_at": "2026-12-27T15:47:37.626840+03:00",
   "city": "Van",
   "slug": "van",
   "title": "TVF Van Genç & Yıldız Kızlar Süper Lig",
@@ -50,6 +50,17 @@
       },
       {
         "rank": 3,
+        "team": "Van Edremit Belediyesi Spor Kulübü U18",
+        "played": 4,
+        "won": 3,
+        "lost": 1,
+        "points": 8,
+        "sets_won": 9,
+        "sets_lost": 6,
+        "form": []
+      },
+      {
+        "rank": 4,
         "team": "Altın Parmak Spor Kulübü U18",
         "played": 4,
         "won": 2,
@@ -60,25 +71,14 @@
         "form": []
       },
       {
-        "rank": 4,
-        "team": "Tuşba Gençlik Merkezi SK U18",
-        "played": 4,
-        "won": 2,
-        "lost": 2,
-        "points": 6,
-        "sets_won": 7,
-        "sets_lost": 6,
-        "form": []
-      },
-      {
         "rank": 5,
-        "team": "Van Edremit Belediyesi Spor Kulübü U18",
-        "played": 3,
+        "team": "Tuşba Gençlik Merkezi SK U18",
+        "played": 5,
         "won": 2,
-        "lost": 1,
-        "points": 5,
-        "sets_won": 6,
-        "sets_lost": 5,
+        "lost": 3,
+        "points": 6,
+        "sets_won": 8,
+        "sets_lost": 9,
         "form": []
       },
       {
@@ -936,11 +936,16 @@
       "match_no": "16",
       "home_team": "Van Edremit Belediyesi Spor Kulübü U18",
       "away_team": "Tuşba Gençlik Merkezi SK U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "26-24",
+        "25-19",
+        "15-25",
+        "25-14"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "445673",
@@ -1375,10 +1380,10 @@
       }
     },
     {
-      "id": "van-20270117-027",
+      "id": "van-20270116-027",
       "city": "Van",
-      "date": "2027-01-17",
-      "time": "15:00",
+      "date": "2027-01-16",
+      "time": "13:00",
       "hall": "İpekyolu Spor Salonu",
       "category": "Yıldız Kızlar Gelişim Ligi",
       "age_group": "Yıldız",
@@ -1404,22 +1409,22 @@
         "vb_time": "15:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-17",
           "vb_time": "15:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2027-01-16 / VB: 2027-01-17) | Saat Değişti (TVF: 13:00 / VB: 15:00)"
         }
       }
     },
     {
-      "id": "van-20270117-028",
+      "id": "van-20270116-028",
       "city": "Van",
-      "date": "2027-01-17",
-      "time": "17:00",
+      "date": "2027-01-16",
+      "time": "15:00",
       "hall": "İpekyolu Spor Salonu",
       "category": "Yıldız Kızlar Gelişim Ligi",
       "age_group": "Yıldız",
@@ -1445,14 +1450,14 @@
         "vb_time": "17:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-17",
           "vb_time": "17:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2027-01-16 / VB: 2027-01-17) | Saat Değişti (TVF: 15:00 / VB: 17:00)"
         }
       }
     },
@@ -2236,9 +2241,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-26T12:15:37.316109+00:00",
-  "last_success_at": "2026-12-26T12:15:37.316109+00:00",
-  "content_changed_at": "2026-12-26T12:15:37.316109+00:00",
+  "last_attempt_at": "2026-12-27T12:47:37.629369+00:00",
+  "last_success_at": "2026-12-27T12:47:37.629369+00:00",
+  "content_changed_at": "2026-12-27T12:47:37.629369+00:00",
   "volleybox_synced_matches": 47,
-  "volleybox_sync_updated_at": "2026-12-26T15:31:00.272219"
+  "volleybox_sync_updated_at": "2026-12-27T16:02:09.429429"
 }
