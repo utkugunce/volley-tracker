@@ -1,7 +1,36 @@
 {
-  "updated_at": "2026-12-25T10:24:04.000000+00:00",
-  "total": 22,
+  "updated_at": "2026-12-27T14:32:57.000000+00:00",
+  "total": 23,
   "champions": [
+    {
+      "city": "Bilecik",
+      "city_slug": "bilecik",
+      "category": "Genç Kızlar Süper Lig",
+      "age_category": "U18",
+      "season": "2026/27",
+      "tournament_name": "Bilecik Süper Ligi U18 2026/27",
+      "tournament_url": "https://women.volleybox.net/women-bilecik-super-ligi-u18-2026-27-o51461",
+      "podium": [
+        {
+          "rank": 1,
+          "team": "Bozüyük Belediyesi Eğitim Spor Kulübü U18",
+          "team_url": "https://women.volleybox.net/bozuyuk-belediyesi-egitim-spor-kulubu-u18-t45677",
+          "logo_url": null
+        },
+        {
+          "rank": 2,
+          "team": "Söğüt Spor U18",
+          "team_url": "https://women.volleybox.net/sogut-spor-u18-t45675",
+          "logo_url": null
+        },
+        {
+          "rank": 3,
+          "team": "Bilecik Voley 11 Spor Kulübü U18",
+          "team_url": "https://women.volleybox.net/bilecik-voley-11-spor-kulubu-u18-t55224",
+          "logo_url": null
+        }
+      ]
+    },
     {
       "city": "Kayseri",
       "city_slug": "kayseri",
