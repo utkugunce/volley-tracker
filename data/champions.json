@@ -1,7 +1,36 @@
 {
-  "updated_at": "2026-12-27T14:32:57.000000+00:00",
-  "total": 23,
+  "updated_at": "2026-12-27T14:53:13.000000+00:00",
+  "total": 24,
   "champions": [
+    {
+      "city": "Erzurum",
+      "city_slug": "erzurum",
+      "category": "Genç Kızlar Süper Lig",
+      "age_category": "U18",
+      "season": "2026/27",
+      "tournament_name": "Erzurum Süper Ligi U18 2026/27",
+      "tournament_url": "https://women.volleybox.net/women-erzurum-super-ligi-u18-2026-27-o52603",
+      "podium": [
+        {
+          "rank": 1,
+          "team": "Palandöken Belediye Spor Kulübü U18",
+          "team_url": "https://women.volleybox.net/palandoken-belediye-spor-kulubu-u18-t57047",
+          "logo_url": null
+        },
+        {
+          "rank": 2,
+          "team": "Erzurum Üniversiteli Gençler SK U18",
+          "team_url": "https://women.volleybox.net/erzurum-universiteli-gencler-sk-u18-t49420",
+          "logo_url": null
+        },
+        {
+          "rank": 3,
+          "team": "Efece Spor Kulübü U18",
+          "team_url": "https://women.volleybox.net/efece-spor-kulubu-u18-t48876",
+          "logo_url": null
+        }
+      ]
+    },
     {
       "city": "Bilecik",
       "city_slug": "bilecik",
