@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:47:28.450208+03:00",
+  "updated_at": "2026-12-28T13:17:23.636883+03:00",
   "city": "Manisa",
   "slug": "manisa",
   "title": "TVF Manisa Genç & Yıldız Kızlar Süper Lig",
@@ -174,11 +174,11 @@
       {
         "rank": 1,
         "team": "Manisa Büyükşehir Belediyespor Kulübü U18",
-        "played": 2,
-        "won": 2,
+        "played": 3,
+        "won": 3,
         "lost": 0,
-        "points": 6,
-        "sets_won": 6,
+        "points": 9,
+        "sets_won": 9,
         "sets_lost": 0,
         "form": []
       },
@@ -207,12 +207,12 @@
       {
         "rank": 4,
         "team": "Akhisargücü Spor Kulübü U18",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
-        "points": 0,
+        "lost": 3,
+        "points": -3,
         "sets_won": 1,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       }
     ]
@@ -2667,11 +2667,16 @@
       "match_no": "6",
       "home_team": "Akhisargücü Spor Kulübü U18",
       "away_team": "Manisa Büyükşehir Belediyespor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "0-25",
+        "0-25",
+        "0-25"
+      ],
+      "status": "finished",
+      "forfeit": true,
       "volleybox": {
         "synced": true,
         "match_id": "446403",
@@ -2696,9 +2701,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-27T12:47:28.455983+00:00",
-  "last_success_at": "2026-12-27T12:47:28.455983+00:00",
-  "content_changed_at": "2026-12-27T12:47:28.455983+00:00",
+  "last_attempt_at": "2026-12-28T10:17:23.641415+00:00",
+  "last_success_at": "2026-12-28T10:17:23.641415+00:00",
+  "content_changed_at": "2026-12-28T10:17:23.641415+00:00",
   "volleybox_synced_matches": 55,
-  "volleybox_sync_updated_at": "2026-12-27T16:01:56.219686"
+  "volleybox_sync_updated_at": "2026-12-28T13:32:54.157763"
 }

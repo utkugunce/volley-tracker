@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:47:00.076279+03:00",
+  "updated_at": "2026-12-28T13:16:50.735475+03:00",
   "city": "Ankara",
   "slug": "ankara",
   "title": "TVF Ankara Genç & Yıldız Kızlar Süper Lig",
@@ -342,23 +342,23 @@
       {
         "rank": 1,
         "team": "Başkent Ada Spor U18",
-        "played": 2,
-        "won": 2,
+        "played": 3,
+        "won": 3,
         "lost": 0,
-        "points": 6,
-        "sets_won": 6,
+        "points": 9,
+        "sets_won": 9,
         "sets_lost": 0,
         "form": []
       },
       {
         "rank": 2,
         "team": "TMS Voleybol Spor Kulübü U18",
-        "played": 2,
+        "played": 3,
         "won": 2,
-        "lost": 0,
+        "lost": 1,
         "points": 6,
         "sets_won": 6,
-        "sets_lost": 1,
+        "sets_lost": 4,
         "form": []
       },
       {
@@ -510,6 +510,17 @@
       },
       {
         "rank": 2,
+        "team": "Hedef Ankara Spor Kulübü U18",
+        "played": 2,
+        "won": 2,
+        "lost": 0,
+        "points": 5,
+        "sets_won": 6,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Eryaman Gelişim SK - B U18",
         "played": 2,
         "won": 1,
@@ -520,7 +531,7 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 4,
         "team": "Epik Ankara Spor Kulübü U18",
         "played": 1,
         "won": 1,
@@ -531,7 +542,7 @@
         "form": []
       },
       {
-        "rank": 4,
+        "rank": 5,
         "team": "Eryaman Yıldızları Spor Kulübü U18",
         "played": 2,
         "won": 1,
@@ -542,25 +553,14 @@
         "form": []
       },
       {
-        "rank": 5,
-        "team": "Hedef Ankara Spor Kulübü U18",
-        "played": 1,
-        "won": 1,
-        "lost": 0,
-        "points": 2,
-        "sets_won": 3,
-        "sets_lost": 2,
-        "form": []
-      },
-      {
         "rank": 6,
         "team": "Altındağ Spor Kulübü U18",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 0,
-        "sets_won": 0,
-        "sets_lost": 6,
+        "sets_won": 1,
+        "sets_lost": 9,
         "form": []
       },
       {
@@ -5051,11 +5051,15 @@
       "match_no": "7",
       "home_team": "Başkent Ada Spor U18",
       "away_team": "TMS Voleybol Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-16",
+        "25-12",
+        "25-9"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "428575",
@@ -5846,11 +5850,16 @@
       "match_no": "7",
       "home_team": "Hedef Ankara Spor Kulübü U18",
       "away_team": "Altındağ Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-16",
+        "25-14",
+        "22-25",
+        "25-13"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429086",
@@ -9738,8 +9747,8 @@
         "url": "https://women.volleybox.net/tr/ankara-cankayagucu-spor-kulubu-u18-kayra-cansn-bat-kartallar-sk-u18-c428577",
         "host_name": "Ankara Çankayagücü Spor Kulübü U18",
         "guest_name": "Kayra Cansın Batı Kartalları SK - B U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-26",
         "vb_time": "18:00",
         "vb_hall": "Batıkent Spor Salonu",
@@ -13529,9 +13538,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-27T12:47:00.084784+00:00",
-  "last_success_at": "2026-12-27T12:47:00.084784+00:00",
-  "content_changed_at": "2026-12-27T12:47:00.084784+00:00",
+  "last_attempt_at": "2026-12-28T10:16:50.799425+00:00",
+  "last_success_at": "2026-12-28T10:16:50.799425+00:00",
+  "content_changed_at": "2026-12-28T10:16:50.799425+00:00",
   "volleybox_synced_matches": 260,
-  "volleybox_sync_updated_at": "2026-12-27T16:01:00.691385"
+  "volleybox_sync_updated_at": "2026-12-28T13:31:25.901229"
 }

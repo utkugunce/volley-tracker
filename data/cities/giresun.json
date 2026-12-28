@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:47:14.975093+03:00",
+  "updated_at": "2026-12-28T13:17:08.266001+03:00",
   "city": "Giresun",
   "slug": "giresun",
   "title": "TVF Giresun Genç & Yıldız Kızlar Süper Lig",
@@ -133,6 +133,17 @@
       },
       {
         "rank": 4,
+        "team": "Voleybol Giresun Spor Kulübü U16",
+        "played": 6,
+        "won": 4,
+        "lost": 2,
+        "points": 11,
+        "sets_won": 13,
+        "sets_lost": 8,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Giresun Gençlik Ve Spor Kulübü - B U16",
         "played": 4,
         "won": 3,
@@ -143,25 +154,14 @@
         "form": []
       },
       {
-        "rank": 5,
-        "team": "Voleybol Giresun Spor Kulübü U16",
-        "played": 5,
-        "won": 3,
-        "lost": 2,
-        "points": 8,
-        "sets_won": 10,
-        "sets_lost": 8,
-        "form": []
-      },
-      {
         "rank": 6,
         "team": "Giresun Kuzey Anka Spor Kulübü U16",
-        "played": 5,
+        "played": 6,
         "won": 2,
-        "lost": 3,
+        "lost": 4,
         "points": 6,
         "sets_won": 6,
-        "sets_lost": 10,
+        "sets_lost": 13,
         "form": []
       },
       {
@@ -2603,11 +2603,15 @@
       "match_no": "24",
       "home_team": "Giresun Kuzey Anka Spor Kulübü U16",
       "away_team": "Voleybol Giresun Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "9-25",
+        "13-25",
+        "16-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "446389",
@@ -2632,9 +2636,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-27T12:47:14.980719+00:00",
-  "last_success_at": "2026-12-27T12:47:14.980719+00:00",
-  "content_changed_at": "2026-12-27T12:47:14.980719+00:00",
+  "last_attempt_at": "2026-12-28T10:17:08.271315+00:00",
+  "last_success_at": "2026-12-28T10:17:08.271315+00:00",
+  "content_changed_at": "2026-12-28T10:17:08.271315+00:00",
   "volleybox_synced_matches": 54,
-  "volleybox_sync_updated_at": "2026-12-27T16:01:17.546737"
+  "volleybox_sync_updated_at": "2026-12-28T13:31:52.740694"
 }

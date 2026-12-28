@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27T15:47:16.297748+03:00",
+  "updated_at": "2026-12-28T13:17:07.031558+03:00",
   "city": "Eskişehir",
   "slug": "eskisehir",
   "title": "TVF Eskişehir Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 117,
+  "total_matches": 118,
   "source": "https://eskisehir.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -821,16 +821,27 @@
       {
         "rank": 3,
         "team": "Eskişehir Türk Telekom Spor Kulübü - B U16",
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 0,
+        "points": 5,
+        "sets_won": 6,
+        "sets_lost": 2,
         "form": []
       },
       {
         "rank": 4,
+        "team": "Eskişehir Ata Spor Kulübü - B U16",
+        "played": 4,
+        "won": 1,
+        "lost": 3,
+        "points": 4,
+        "sets_won": 6,
+        "sets_lost": 10,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Anadolu Üniversitesi Spor Kulübü U16",
         "played": 2,
         "won": 1,
@@ -838,17 +849,6 @@
         "points": 3,
         "sets_won": 4,
         "sets_lost": 3,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "Eskişehir Ata Spor Kulübü - B U16",
-        "played": 3,
-        "won": 1,
-        "lost": 2,
-        "points": 3,
-        "sets_won": 4,
-        "sets_lost": 7,
         "form": []
       },
       {
@@ -871,6 +871,30 @@
         "points": 0,
         "sets_won": 1,
         "sets_lost": 9,
+        "form": []
+      }
+    ],
+    "Yıldız Kızlar Süper Lig - Klasman B Grubu": [
+      {
+        "rank": 1,
+        "team": "Es Voleybol Akademi Spor Kulübü - B U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Eskişehir Ata Spor Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
         "form": []
       }
     ]
@@ -6023,11 +6047,17 @@
       "match_no": "9",
       "home_team": "Eskişehir Ata Spor Kulübü - B U16",
       "away_team": "Eskişehir Türk Telekom Spor Kulübü - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "2 - 3",
+      "home_score": 2,
+      "away_score": 3,
+      "set_scores": [
+        "20-25",
+        "16-25",
+        "25-17",
+        "29-27",
+        "6-15"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "445611",
@@ -6132,11 +6162,45 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "eskisehir-20270109-118",
+      "city": "Eskişehir",
+      "date": "2027-01-09",
+      "time": "19:00",
+      "hall": "Şehit Anıl Gül",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Klasman B Grubu",
+      "match_no": "1",
+      "home_team": "Es Voleybol Akademi Spor Kulübü - B U16",
+      "away_team": "Eskişehir Ata Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-27T12:47:16.302376+00:00",
-  "last_success_at": "2026-12-27T12:47:16.302376+00:00",
-  "content_changed_at": "2026-12-27T12:47:16.302376+00:00",
+  "last_attempt_at": "2026-12-28T10:17:07.038688+00:00",
+  "last_success_at": "2026-12-28T10:17:07.038688+00:00",
+  "content_changed_at": "2026-12-28T10:17:07.038688+00:00",
   "volleybox_synced_matches": 117,
-  "volleybox_sync_updated_at": "2026-12-27T16:01:16.399831"
+  "volleybox_sync_updated_at": "2026-12-28T13:31:50.927967"
 }

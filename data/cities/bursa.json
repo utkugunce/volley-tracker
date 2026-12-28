@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:47:09.022003+03:00",
+  "updated_at": "2026-12-28T13:16:54.754224+03:00",
   "city": "Bursa",
   "slug": "bursa",
   "title": "TVF Bursa Genç & Yıldız Kızlar Süper Lig",
@@ -811,12 +811,12 @@
       {
         "rank": 3,
         "team": "DSİ Nilüfer Spor Kulübü U16",
-        "played": 2,
-        "won": 1,
+        "played": 3,
+        "won": 2,
         "lost": 1,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 4,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 5,
         "form": []
       },
       {
@@ -844,12 +844,12 @@
       {
         "rank": 6,
         "team": "Bursa Büyükşehir Belediyespor U16",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 0,
-        "sets_won": 0,
-        "sets_lost": 6,
+        "sets_won": 1,
+        "sets_lost": 9,
         "form": []
       }
     ],
@@ -6519,11 +6519,16 @@
       "match_no": "7",
       "home_team": "DSİ Nilüfer Spor Kulübü U16",
       "away_team": "Bursa Büyükşehir Belediyespor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "25-17",
+        "20-25",
+        "25-21",
+        "25-18"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "446200",
@@ -7269,8 +7274,8 @@
         "url": "https://women.volleybox.net/tr/nilufer-olimpik-spor-kulubu-u16-hekimoglu-gct-bursa-voleybol-kulubu-u16-c446201",
         "host_name": "Nilüfer Olimpik Spor Kulübü U16",
         "guest_name": "Hk Volleyball Academy Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-26",
         "vb_time": "17:45",
         "vb_hall": "Mudanya Spor Salonu",
@@ -7376,9 +7381,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-27T12:47:09.026835+00:00",
-  "last_success_at": "2026-12-27T12:47:09.026835+00:00",
-  "content_changed_at": "2026-12-27T12:47:09.026835+00:00",
+  "last_attempt_at": "2026-12-28T10:16:54.763892+00:00",
+  "last_success_at": "2026-12-28T10:16:54.763892+00:00",
+  "content_changed_at": "2026-12-28T10:16:54.763892+00:00",
   "volleybox_synced_matches": 139,
-  "volleybox_sync_updated_at": "2026-12-27T16:01:09.773038"
+  "volleybox_sync_updated_at": "2026-12-28T13:31:40.746165"
 }

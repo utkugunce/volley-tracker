@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:47:25.755795+03:00",
+  "updated_at": "2026-12-28T13:17:20.030291+03:00",
   "city": "Kastamonu",
   "slug": "kastamonu",
   "title": "TVF Kastamonu Genç & Yıldız Kızlar Süper Lig",
@@ -176,6 +176,17 @@
       },
       {
         "rank": 6,
+        "team": "Taşköprü Spor U16",
+        "played": 4,
+        "won": 2,
+        "lost": 2,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 6,
+        "form": []
+      },
+      {
+        "rank": 7,
         "team": "Sarıyıldız Spor Kulübü U16",
         "played": 6,
         "won": 2,
@@ -186,7 +197,7 @@
         "form": []
       },
       {
-        "rank": 7,
+        "rank": 8,
         "team": "Kastamonu Yurdum Gençlik Spor Kulübü - B U16",
         "played": 7,
         "won": 2,
@@ -197,25 +208,14 @@
         "form": []
       },
       {
-        "rank": 8,
-        "team": "Taşköprü Spor U16",
-        "played": 3,
-        "won": 1,
-        "lost": 2,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 6,
-        "form": []
-      },
-      {
         "rank": 9,
         "team": "Tosya Spor U16",
-        "played": 4,
+        "played": 5,
         "won": 1,
-        "lost": 3,
+        "lost": 4,
         "points": 3,
         "sets_won": 4,
-        "sets_lost": 9,
+        "sets_lost": 12,
         "form": []
       },
       {
@@ -2098,11 +2098,15 @@
       "match_no": "31",
       "home_team": "Tosya Spor U16",
       "away_team": "Taşköprü Spor U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "12-25",
+        "6-25",
+        "20-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444876",
@@ -2250,9 +2254,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-27T12:47:25.774428+00:00",
-  "last_success_at": "2026-12-27T12:47:25.774428+00:00",
-  "content_changed_at": "2026-12-27T12:47:25.774428+00:00",
+  "last_attempt_at": "2026-12-28T10:17:20.033803+00:00",
+  "last_success_at": "2026-12-28T10:17:20.033803+00:00",
+  "content_changed_at": "2026-12-28T10:17:20.033803+00:00",
   "volleybox_synced_matches": 45,
-  "volleybox_sync_updated_at": "2026-12-27T16:01:40.012064"
+  "volleybox_sync_updated_at": "2026-12-28T13:32:28.942977"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:47:37.334639+03:00",
+  "updated_at": "2026-12-28T13:17:49.375768+03:00",
   "city": "Aksaray",
   "slug": "aksaray",
   "title": "TVF Aksaray Genç & Yıldız Kızlar Süper Lig",
@@ -121,6 +121,17 @@
     "Yıldız Kızlar Süper Lig - Grup": [
       {
         "rank": 1,
+        "team": "MBA Aksaray Anka Spor Kulübü U16",
+        "played": 4,
+        "won": 4,
+        "lost": 0,
+        "points": 12,
+        "sets_won": 12,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "Aksaray Yıldız Spor Kulübü U16",
         "played": 3,
         "won": 3,
@@ -131,7 +142,18 @@
         "form": []
       },
       {
-        "rank": 2,
+        "rank": 3,
+        "team": "MBA Aksaray Anka Spor Kulübü - B U16",
+        "played": 4,
+        "won": 3,
+        "lost": 1,
+        "points": 9,
+        "sets_won": 9,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 4,
         "team": "Kuzeyboru U16",
         "played": 4,
         "won": 2,
@@ -142,40 +164,7 @@
         "form": []
       },
       {
-        "rank": 3,
-        "team": "MBA Aksaray Anka Spor Kulübü - B U16",
-        "played": 2,
-        "won": 2,
-        "lost": 0,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 4,
-        "team": "MBA Aksaray Anka Spor Kulübü U16",
-        "played": 2,
-        "won": 2,
-        "lost": 0,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 5,
-        "team": "MBA Aksaray Anka Spor Kulübü - D U16",
-        "played": 2,
-        "won": 2,
-        "lost": 0,
-        "points": 6,
-        "sets_won": 6,
-        "sets_lost": 2,
-        "form": []
-      },
-      {
-        "rank": 6,
         "team": "Kuzeyboru Maxipipe Spor Kulübü U16",
         "played": 3,
         "won": 2,
@@ -186,18 +175,51 @@
         "form": []
       },
       {
+        "rank": 6,
+        "team": "MBA Aksaray Anka Spor Kulübü - D U16",
+        "played": 3,
+        "won": 2,
+        "lost": 1,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 5,
+        "form": []
+      },
+      {
         "rank": 7,
         "team": "MBA Aksaray Anka Spor Kulübü - C U16",
-        "played": 2,
-        "won": 1,
-        "lost": 1,
-        "points": 3,
-        "sets_won": 4,
-        "sets_lost": 3,
+        "played": 4,
+        "won": 2,
+        "lost": 2,
+        "points": 6,
+        "sets_won": 7,
+        "sets_lost": 6,
         "form": []
       },
       {
         "rank": 8,
+        "team": "Aksaray Eğitim Futbol Spor Kulübü U16",
+        "played": 4,
+        "won": 2,
+        "lost": 2,
+        "points": 5,
+        "sets_won": 7,
+        "sets_lost": 8,
+        "form": []
+      },
+      {
+        "rank": 9,
+        "team": "Eskil Tuzgölü Spor Kulübü U16",
+        "played": 4,
+        "won": 1,
+        "lost": 3,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 10,
+        "form": []
+      },
+      {
+        "rank": 10,
         "team": "HG Spor Kulübü U16",
         "played": 4,
         "won": 1,
@@ -208,47 +230,25 @@
         "form": []
       },
       {
-        "rank": 9,
-        "team": "Aksaray Eğitim Futbol Spor Kulübü U16",
-        "played": 3,
-        "won": 1,
-        "lost": 2,
-        "points": 2,
-        "sets_won": 4,
-        "sets_lost": 8,
-        "form": []
-      },
-      {
-        "rank": 10,
-        "team": "Eskil Tuzgölü Spor Kulübü U16",
+        "rank": 11,
+        "team": "Lotus Voleybol Spor Kulübü U16",
         "played": 3,
         "won": 0,
         "lost": 3,
         "points": 0,
-        "sets_won": 0,
+        "sets_won": 1,
         "sets_lost": 9,
-        "form": []
-      },
-      {
-        "rank": 11,
-        "team": "Lotus Voleybol Spor Kulübü U16",
-        "played": 2,
-        "won": 0,
-        "lost": 2,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 6,
         "form": []
       },
       {
         "rank": 12,
         "team": "23 Nisan Akademi Spor Kulübü U16",
-        "played": 2,
+        "played": 4,
         "won": 0,
-        "lost": 2,
+        "lost": 4,
         "points": -3,
         "sets_won": 1,
-        "sets_lost": 6,
+        "sets_lost": 12,
         "form": []
       }
     ]
@@ -3486,11 +3486,15 @@
       "match_no": "16",
       "home_team": "MBA Aksaray Anka Spor Kulübü - B U16",
       "away_team": "MBA Aksaray Anka Spor Kulübü - C U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-15",
+        "25-12",
+        "25-8"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444858",
@@ -3503,14 +3507,14 @@
         "vb_time": "20:00",
         "vb_hall": "Aksaray Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-28",
           "vb_time": "20:00",
           "vb_hall": "Aksaray Merkez Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2026-12-24 / VB: 2026-12-28) | Saat Değişti (TVF: 18:30 / VB: 20:00)"
+          "details": null
         }
       }
     },
@@ -3527,11 +3531,15 @@
       "match_no": "17",
       "home_team": "MBA Aksaray Anka Spor Kulübü U16",
       "away_team": "MBA Aksaray Anka Spor Kulübü - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-21",
+        "25-9",
+        "25-21"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444865",
@@ -3613,11 +3621,16 @@
       "match_no": "19",
       "home_team": "Eskil Tuzgölü Spor Kulübü U16",
       "away_team": "Lotus Voleybol Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 1",
+      "home_score": 3,
+      "away_score": 1,
+      "set_scores": [
+        "23-25",
+        "25-12",
+        "25-20",
+        "25-23"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444862",
@@ -3654,11 +3667,15 @@
       "match_no": "20",
       "home_team": "MBA Aksaray Anka Spor Kulübü - C U16",
       "away_team": "23 Nisan Akademi Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-9",
+        "25-10",
+        "25-11"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444861",
@@ -3695,11 +3712,15 @@
       "match_no": "21",
       "home_team": "23 Nisan Akademi Spor Kulübü U16",
       "away_team": "Aksaray Eğitim Futbol Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "13-25",
+        "23-25",
+        "19-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444860",
@@ -3736,11 +3757,15 @@
       "match_no": "22",
       "home_team": "MBA Aksaray Anka Spor Kulübü - D U16",
       "away_team": "MBA Aksaray Anka Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "9-25",
+        "12-25",
+        "11-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444859",
@@ -4021,8 +4046,8 @@
       "gender": "Kız",
       "group": "Grup",
       "match_no": "29",
-      "home_team": "Kuzeyboru Maxipipe Spor Kulübü U16",
-      "away_team": "MBA Aksaray Anka Spor Kulübü - B U16",
+      "home_team": "Aksaray Eğitim Futbol Spor Kulübü U16",
+      "away_team": "MBA Aksaray Anka Spor Kulübü - C U16",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -4030,24 +4055,24 @@
       "status": "upcoming",
       "volleybox": {
         "synced": true,
-        "match_id": "446189",
-        "url": "https://women.volleybox.net/tr/kuzeyboru-maxipipe-spor-kulubu-u16-mba-aksaray-anka-spor-kulubu-b-u16-c446189",
-        "host_name": "Kuzeyboru Maxipipe Spor Kulübü U16",
-        "guest_name": "MBA Aksaray Anka Spor Kulübü - B U16",
+        "match_id": "446186",
+        "url": "https://women.volleybox.net/tr/aksaray-egitim-futbol-spor-kulubu-u16-mba-aksaray-anka-spor-kulubu-c-u16-c446186",
+        "host_name": "Aksaray Eğitim Futbol Spor Kulübü U16",
+        "guest_name": "MBA Aksaray Anka Spor Kulübü - C U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-02",
-        "vb_time": "10:00",
+        "vb_date": "2027-01-03",
+        "vb_time": "11:30",
         "vb_hall": "Aksaray Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
-          "vb_date": "2027-01-02",
-          "vb_time": "10:00",
+          "vb_date": "2027-01-03",
+          "vb_time": "11:30",
           "vb_hall": "Aksaray Merkez Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2027-01-02 / VB: 2027-01-03) | Saat Değişti (TVF: 10:00 / VB: 11:30)"
         }
       }
     },
@@ -4144,8 +4169,8 @@
       "gender": "Kız",
       "group": "Grup",
       "match_no": "32",
-      "home_team": "Aksaray Eğitim Futbol Spor Kulübü U16",
-      "away_team": "MBA Aksaray Anka Spor Kulübü - C U16",
+      "home_team": "Kuzeyboru Maxipipe Spor Kulübü U16",
+      "away_team": "MBA Aksaray Anka Spor Kulübü - B U16",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -4153,24 +4178,24 @@
       "status": "upcoming",
       "volleybox": {
         "synced": true,
-        "match_id": "446186",
-        "url": "https://women.volleybox.net/tr/aksaray-egitim-futbol-spor-kulubu-u16-mba-aksaray-anka-spor-kulubu-c-u16-c446186",
-        "host_name": "Aksaray Eğitim Futbol Spor Kulübü U16",
-        "guest_name": "MBA Aksaray Anka Spor Kulübü - C U16",
+        "match_id": "446189",
+        "url": "https://women.volleybox.net/tr/kuzeyboru-maxipipe-spor-kulubu-u16-mba-aksaray-anka-spor-kulubu-b-u16-c446189",
+        "host_name": "Kuzeyboru Maxipipe Spor Kulübü U16",
+        "guest_name": "MBA Aksaray Anka Spor Kulübü - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-03",
-        "vb_time": "11:30",
+        "vb_date": "2027-01-02",
+        "vb_time": "10:00",
         "vb_hall": "Aksaray Merkez Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
-          "vb_date": "2027-01-03",
-          "vb_time": "11:30",
+          "vb_date": "2027-01-02",
+          "vb_time": "10:00",
           "vb_hall": "Aksaray Merkez Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2027-01-03 / VB: 2027-01-02) | Saat Değişti (TVF: 11:30 / VB: 10:00)"
         }
       }
     },
@@ -4216,9 +4241,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-27T12:47:37.337699+00:00",
-  "last_success_at": "2026-12-27T12:47:37.337699+00:00",
-  "content_changed_at": "2026-12-27T12:47:37.337699+00:00",
+  "last_attempt_at": "2026-12-28T10:17:49.380605+00:00",
+  "last_success_at": "2026-12-28T10:17:49.380605+00:00",
+  "content_changed_at": "2026-12-28T10:17:49.380605+00:00",
   "volleybox_synced_matches": 89,
-  "volleybox_sync_updated_at": "2026-12-27T16:00:51.654252"
+  "volleybox_sync_updated_at": "2026-12-28T13:31:10.711054"
 }

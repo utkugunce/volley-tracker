@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27T15:47:29.707927+03:00",
+  "updated_at": "2026-12-28T13:17:32.249831+03:00",
   "city": "Niğde",
   "slug": "nigde",
   "title": "TVF Niğde Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 10,
+  "total_matches": 12,
   "source": "https://nigde.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -542,11 +542,79 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "nigde-20261229-011",
+      "city": "Niğde",
+      "date": "2026-12-29",
+      "time": "18:00",
+      "hall": "5 Şubat Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Mahalli Lig Yıldız Kızlar",
+      "match_no": "11",
+      "home_team": "Niğde Sev Voleybol Kulübü U16",
+      "away_team": "Nahita Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "nigde-20261229-012",
+      "city": "Niğde",
+      "date": "2026-12-29",
+      "time": "19:30",
+      "hall": "5 Şubat Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Mahalli Lig Yıldız Kızlar",
+      "match_no": "12",
+      "home_team": "Niğde Gençlik Spor Kulübü U16",
+      "away_team": "Niğde Volley Akademi Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-27T12:47:29.708693+00:00",
-  "last_success_at": "2026-12-27T12:47:29.708693+00:00",
-  "content_changed_at": "2026-12-27T12:47:29.708693+00:00",
+  "last_attempt_at": "2026-12-28T10:17:32.251020+00:00",
+  "last_success_at": "2026-12-28T10:17:32.251020+00:00",
+  "content_changed_at": "2026-12-28T10:17:32.251020+00:00",
   "volleybox_synced_matches": 10,
-  "volleybox_sync_updated_at": "2026-12-27T16:01:59.325649"
+  "volleybox_sync_updated_at": "2026-12-28T13:32:58.922369"
 }

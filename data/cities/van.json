@@ -1405,18 +1405,18 @@
         "guest_name": "Van Büyükşehir Belediyespor - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-17",
-        "vb_time": "15:00",
+        "vb_date": "2027-01-16",
+        "vb_time": "13:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-17",
-          "vb_time": "15:00",
+          "vb_date": "2027-01-16",
+          "vb_time": "13:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-16 / VB: 2027-01-17) | Saat Değişti (TVF: 13:00 / VB: 15:00)"
+          "details": null
         }
       }
     },
@@ -1446,18 +1446,18 @@
         "guest_name": "Van Edremit Belediyesi Spor Kulübü - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-17",
-        "vb_time": "17:00",
+        "vb_date": "2027-01-16",
+        "vb_time": "15:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-17",
-          "vb_time": "17:00",
+          "vb_date": "2027-01-16",
+          "vb_time": "15:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-16 / VB: 2027-01-17) | Saat Değişti (TVF: 15:00 / VB: 17:00)"
+          "details": null
         }
       }
     },
@@ -2245,5 +2245,5 @@
   "last_success_at": "2026-12-27T12:47:37.629369+00:00",
   "content_changed_at": "2026-12-27T12:47:37.629369+00:00",
   "volleybox_synced_matches": 47,
-  "volleybox_sync_updated_at": "2026-12-27T16:02:09.429429"
+  "volleybox_sync_updated_at": "2026-12-28T13:33:09.892975"
 }

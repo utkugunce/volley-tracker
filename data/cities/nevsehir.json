@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:47:29.873180+03:00",
+  "updated_at": "2026-12-28T13:17:26.648357+03:00",
   "city": "Nevşehir",
   "slug": "nevsehir",
   "title": "TVF Nevşehir Genç & Yıldız Kızlar Süper Lig",
@@ -66,6 +66,17 @@
       },
       {
         "rank": 4,
+        "team": "Kayaşehir Voleybol Kulübü - C U18",
+        "played": 2,
+        "won": 1,
+        "lost": 1,
+        "points": 3,
+        "sets_won": 3,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Kayaşehir Voleybol Kulübü U18",
         "played": 1,
         "won": 0,
@@ -76,25 +87,14 @@
         "form": []
       },
       {
-        "rank": 5,
-        "team": "Kayaşehir Voleybol Kulübü - C U18",
-        "played": 1,
-        "won": 0,
-        "lost": 1,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
-        "form": []
-      },
-      {
         "rank": 6,
         "team": "Kayaşehir Voleybol Kulübü - B U18",
-        "played": 1,
+        "played": 2,
         "won": 0,
-        "lost": 1,
+        "lost": 2,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 3,
+        "sets_lost": 6,
         "form": []
       }
     ],
@@ -456,11 +456,15 @@
       "match_no": "6",
       "home_team": "Kayaşehir Voleybol Kulübü - C U18",
       "away_team": "Kayaşehir Voleybol Kulübü - B U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-19",
+        "27-25",
+        "27-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "444003",
@@ -489,53 +493,12 @@
       "city": "Nevşehir",
       "date": "2026-12-29",
       "time": "18:30",
-      "hall": "Avanos Atatürk Spor Salonu",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "1. Grup",
-      "match_no": "7",
-      "home_team": "Nevşehir Yurdum Spor Kulübü U18",
-      "away_team": "Avanos Anadolu Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "444001",
-        "url": "https://women.volleybox.net/tr/nevsehir-yurdum-spor-kulubu-u18-avanos-anadolu-spor-kulubu-u18-c444001",
-        "host_name": "Nevşehir Yurdum Spor Kulübü U18",
-        "guest_name": "Avanos Anadolu Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-29",
-        "vb_time": "18:30",
-        "vb_hall": "Avanos Atatürk Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-29",
-          "vb_time": "18:30",
-          "vb_hall": "Avanos Atatürk Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "nevsehir-20261229-008",
-      "city": "Nevşehir",
-      "date": "2026-12-29",
-      "time": "18:30",
       "hall": "Damat İbrahim Paşa Spor Salonu",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
       "group": "1. Grup",
-      "match_no": "8",
+      "match_no": "7",
       "home_team": "Kayaşehir Voleybol Kulübü U18",
       "away_team": "Kayaşehir Voleybol Kulübü - C U18",
       "score": "- : -",
@@ -563,6 +526,47 @@
           "vb_time": "18:30",
           "vb_hall": "Damat İbrahim Paşa Spor Salonu",
           "details": null
+        }
+      }
+    },
+    {
+      "id": "nevsehir-20261229-008",
+      "city": "Nevşehir",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "hall": "Avanos Atatürk Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "1. Grup",
+      "match_no": "8",
+      "home_team": "Nevşehir Yurdum Spor Kulübü U18",
+      "away_team": "Avanos Anadolu Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "444001",
+        "url": "https://women.volleybox.net/tr/nevsehir-yurdum-spor-kulubu-u18-avanos-anadolu-spor-kulubu-u18-c444001",
+        "host_name": "Nevşehir Yurdum Spor Kulübü U18",
+        "guest_name": "Avanos Anadolu Spor Kulübü U18",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2026-12-29",
+        "vb_time": "18:30",
+        "vb_hall": "Avanos Atatürk Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": false,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2026-12-29",
+          "vb_time": "18:30",
+          "vb_hall": "Avanos Atatürk Spor Salonu",
+          "details": "Saat Değişti (TVF: 19:00 / VB: 18:30)"
         }
       }
     },
@@ -895,48 +899,7 @@
       }
     },
     {
-      "id": "nevsehir-20270110-017",
-      "city": "Nevşehir",
-      "date": "2027-01-10",
-      "time": "13:00",
-      "hall": "Avanos Atatürk Spor Salonu",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
-      "gender": "Kız",
-      "group": "A Grubu",
-      "match_no": "2",
-      "home_team": "Avanos Anadolu Spor Kulübü U16",
-      "away_team": "Kapadokya Voleybol Akademi Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "446426",
-        "url": "https://women.volleybox.net/tr/avanos-anadolu-spor-kulubu-u16-kapadokya-voleybol-akademi-spor-kulubu-u16-c446426",
-        "host_name": "Avanos Anadolu Spor Kulübü U16",
-        "guest_name": "Kapadokya Voleybol Akademi Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2027-01-10",
-        "vb_time": "13:00",
-        "vb_hall": "Avanos Atatürk Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-10",
-          "vb_time": "13:00",
-          "vb_hall": "Avanos Atatürk Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "nevsehir-20270117-018",
+      "id": "nevsehir-20270117-017",
       "city": "Nevşehir",
       "date": "2027-01-17",
       "time": "13:00",
@@ -945,7 +908,7 @@
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "A Grubu",
-      "match_no": "3",
+      "match_no": "2",
       "home_team": "Nevşehir Gençlik ve Spor Kulübü U16",
       "away_team": "Avanos Anadolu Spor Kulübü U16",
       "score": "- : -",
@@ -977,7 +940,7 @@
       }
     },
     {
-      "id": "nevsehir-20270117-019",
+      "id": "nevsehir-20270117-018",
       "city": "Nevşehir",
       "date": "2027-01-17",
       "time": "15:00",
@@ -986,7 +949,7 @@
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "A Grubu",
-      "match_no": "4",
+      "match_no": "3",
       "home_team": "Kapadokya Voleybol Akademi Spor Kulübü U16",
       "away_team": "Kayaşehir Voleybol Kulübü U16",
       "score": "- : -",
@@ -1014,6 +977,47 @@
           "vb_time": "15:00",
           "vb_hall": "Damat İbrahim Paşa Spor Salonu",
           "details": null
+        }
+      }
+    },
+    {
+      "id": "nevsehir-20270120-019",
+      "city": "Nevşehir",
+      "date": "2027-01-20",
+      "time": "19:00",
+      "hall": "Avanos Atatürk Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "4",
+      "home_team": "Avanos Anadolu Spor Kulübü U16",
+      "away_team": "Kapadokya Voleybol Akademi Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "446426",
+        "url": "https://women.volleybox.net/tr/avanos-anadolu-spor-kulubu-u16-kapadokya-voleybol-akademi-spor-kulubu-u16-c446426",
+        "host_name": "Avanos Anadolu Spor Kulübü U16",
+        "guest_name": "Kapadokya Voleybol Akademi Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-10",
+        "vb_time": "13:00",
+        "vb_hall": "Avanos Atatürk Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2027-01-10",
+          "vb_time": "13:00",
+          "vb_hall": "Avanos Atatürk Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-01-20 / VB: 2027-01-10) | Saat Değişti (TVF: 19:00 / VB: 13:00)"
         }
       }
     },
@@ -1305,48 +1309,7 @@
       }
     },
     {
-      "id": "nevsehir-20270110-027",
-      "city": "Nevşehir",
-      "date": "2027-01-10",
-      "time": "15:00",
-      "hall": "Damat İbrahim Paşa Spor Salonu",
-      "category": "Yıldız Kızlar Süper Lig",
-      "age_group": "Yıldız",
-      "gender": "Kız",
-      "group": "B Grubu",
-      "match_no": "2",
-      "home_team": "Nevşehir Yurdum Spor Kulübü U16",
-      "away_team": "Kapadokya Voleybol Akademi Spor Kulübü - B U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "446436",
-        "url": "https://women.volleybox.net/tr/nevsehir-yurdum-spor-kulubu-u16-kapadokya-voleybol-akademi-spor-kulubu-b-u16-c446436",
-        "host_name": "Nevşehir Yurdum Spor Kulübü U16",
-        "guest_name": "Kapadokya Voleybol Akademi Spor Kulübü - B U16",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2027-01-10",
-        "vb_time": "15:00",
-        "vb_hall": "Damat İbrahim Paşa Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2027-01-10",
-          "vb_time": "15:00",
-          "vb_hall": "Damat İbrahim Paşa Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "nevsehir-20270117-028",
+      "id": "nevsehir-20270117-027",
       "city": "Nevşehir",
       "date": "2027-01-17",
       "time": "13:00",
@@ -1355,7 +1318,7 @@
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "B Grubu",
-      "match_no": "3",
+      "match_no": "2",
       "home_team": "Kayaşehir Voleybol Kulübü - B U16",
       "away_team": "Açıksaray Spor Kulübü U16",
       "score": "- : -",
@@ -1383,6 +1346,47 @@
           "vb_time": "13:00",
           "vb_hall": "Hacıbektaş Spor Salonu",
           "details": null
+        }
+      }
+    },
+    {
+      "id": "nevsehir-20270118-028",
+      "city": "Nevşehir",
+      "date": "2027-01-18",
+      "time": "19:00",
+      "hall": "Damat İbrahim Paşa Spor Salonu",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "3",
+      "home_team": "Nevşehir Yurdum Spor Kulübü U16",
+      "away_team": "Kapadokya Voleybol Akademi Spor Kulübü - B U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "446436",
+        "url": "https://women.volleybox.net/tr/nevsehir-yurdum-spor-kulubu-u16-kapadokya-voleybol-akademi-spor-kulubu-b-u16-c446436",
+        "host_name": "Nevşehir Yurdum Spor Kulübü U16",
+        "guest_name": "Kapadokya Voleybol Akademi Spor Kulübü - B U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-10",
+        "vb_time": "15:00",
+        "vb_hall": "Damat İbrahim Paşa Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2027-01-10",
+          "vb_time": "15:00",
+          "vb_hall": "Damat İbrahim Paşa Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-01-18 / VB: 2027-01-10) | Saat Değişti (TVF: 19:00 / VB: 15:00)"
         }
       }
     },
@@ -1674,9 +1678,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-27T12:47:29.875130+00:00",
-  "last_success_at": "2026-12-27T12:47:29.875130+00:00",
-  "content_changed_at": "2026-12-27T12:47:29.875130+00:00",
+  "last_attempt_at": "2026-12-28T10:17:26.650909+00:00",
+  "last_success_at": "2026-12-28T10:17:26.650909+00:00",
+  "content_changed_at": "2026-12-28T10:17:26.650909+00:00",
   "volleybox_synced_matches": 35,
-  "volleybox_sync_updated_at": "2026-12-27T16:01:59.290206"
+  "volleybox_sync_updated_at": "2026-12-28T13:32:58.860476"
 }
