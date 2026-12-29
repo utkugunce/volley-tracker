@@ -1118,7 +1118,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "429968",
+        "url": "https://women.volleybox.net/tr/tusba-genclik-merkezi-sk-u18-altn-parmak-spor-kulubu-b-u18-c429968",
+        "host_name": "Tuşba Gençlik Merkezi SK U18",
+        "guest_name": "Altın Parmak Spor Kulübü - B U18",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-03",
+        "vb_time": "09:30",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2027-01-03",
+          "vb_time": "09:30",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-01-02 / VB: 2027-01-03) | Saat Değişti (TVF: 15:00 / VB: 09:30)"
+        }
+      }
     },
     {
       "id": "van-20270103-021",
@@ -1150,14 +1172,14 @@
         "vb_time": "11:30",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-03",
           "vb_time": "11:30",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 09:30 / VB: 11:30)"
         }
       }
     },
@@ -1424,7 +1446,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "429956",
+        "url": "https://women.volleybox.net/tr/van-buyuksehir-belediyespor-b-u16-van-genclik-ve-spor-l-mudurlugu-spor-kulubu-u16-c429956",
+        "host_name": "Van Büyükşehir Belediyespor - B U16",
+        "guest_name": "Van Gençlik ve Spor İl Müdürlüğü Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-24",
+        "vb_time": "17:00",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2027-01-24",
+          "vb_time": "17:00",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-01-23 / VB: 2027-01-24) | Saat Değişti (TVF: 15:00 / VB: 17:00)"
+        }
+      }
     },
     {
       "id": "van-20270124-029",
@@ -1607,7 +1651,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "429955",
+        "url": "https://women.volleybox.net/tr/ercis-ena-spor-kulubu-u16-van-buyuksehir-belediyespor-b-u16-c429955",
+        "host_name": "Erciş ENA Spor Kulübü U16",
+        "guest_name": "Van Büyükşehir Belediyespor - B U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-31",
+        "vb_time": "09:00",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-31",
+          "vb_time": "09:00",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-01-30 / VB: 2027-01-31)"
+        }
+      }
     },
     {
       "id": "van-20270130-034",
@@ -1626,7 +1692,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "429954",
+        "url": "https://women.volleybox.net/tr/van-edremit-belediyesi-spor-kulubu-u16-altn-parmak-spor-kulubu-u16-c429954",
+        "host_name": "Van Edremit Belediyesi Spor Kulübü U16",
+        "guest_name": "Altın Parmak Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-31",
+        "vb_time": "11:00",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-31",
+          "vb_time": "11:00",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-01-30 / VB: 2027-01-31)"
+        }
+      }
     },
     {
       "id": "van-20270130-035",
@@ -1645,7 +1733,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "429953",
+        "url": "https://women.volleybox.net/tr/tusba-genclik-merkezi-sk-u16-van-demir-spor-kulubu-u16-c429953",
+        "host_name": "Tuşba Gençlik Merkezi SK U16",
+        "guest_name": "Van Demir Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-31",
+        "vb_time": "13:00",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-31",
+          "vb_time": "13:00",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-01-30 / VB: 2027-01-31)"
+        }
+      }
     },
     {
       "id": "van-20270130-036",
@@ -1664,7 +1774,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "429952",
+        "url": "https://women.volleybox.net/tr/altn-parmak-spor-kulubu-b-u16-van-genclik-ve-spor-l-mudurlugu-spor-kulubu-u16-c429952",
+        "host_name": "Altın Parmak Spor Kulübü - B U16",
+        "guest_name": "Van Gençlik ve Spor İl Müdürlüğü Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-31",
+        "vb_time": "15:00",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-31",
+          "vb_time": "15:00",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-01-30 / VB: 2027-01-31)"
+        }
+      }
     },
     {
       "id": "van-20270130-037",
@@ -1683,7 +1815,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "429951",
+        "url": "https://women.volleybox.net/tr/van-buyuksehir-belediyespor-u16-emrah-eker-akademi-spor-kulubu-u16-c429951",
+        "host_name": "Van Büyükşehir Belediyespor U16",
+        "guest_name": "Emrah Eker Akademi Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-31",
+        "vb_time": "17:00",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-31",
+          "vb_time": "17:00",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-01-30 / VB: 2027-01-31)"
+        }
+      }
     },
     {
       "id": "van-20270131-038",
@@ -1702,7 +1856,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "429947",
+        "url": "https://women.volleybox.net/tr/altn-parmak-spor-kulubu-u16-tusba-genclik-merkezi-sk-u16-c429947",
+        "host_name": "Altın Parmak Spor Kulübü U16",
+        "guest_name": "Tuşba Gençlik Merkezi SK U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-02-07",
+        "vb_time": "17:00",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
+          "hall_diff": false,
+          "vb_date": "2027-02-07",
+          "vb_time": "17:00",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-01-31 / VB: 2027-02-07) | Saat Değişti (TVF: 09:00 / VB: 17:00)"
+        }
+      }
     },
     {
       "id": "van-20270131-039",
@@ -1721,7 +1897,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "429950",
+        "url": "https://women.volleybox.net/tr/altn-parmak-spor-kulubu-b-u16-ercis-ena-spor-kulubu-u16-c429950",
+        "host_name": "Altın Parmak Spor Kulübü - B U16",
+        "guest_name": "Erciş ENA Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-02-07",
+        "vb_time": "11:00",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-02-07",
+          "vb_time": "11:00",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-01-31 / VB: 2027-02-07)"
+        }
+      }
     },
     {
       "id": "van-20270131-040",
@@ -1740,7 +1938,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "429949",
+        "url": "https://women.volleybox.net/tr/van-buyuksehir-belediyespor-u16-van-edremit-belediyesi-spor-kulubu-u16-c429949",
+        "host_name": "Van Büyükşehir Belediyespor U16",
+        "guest_name": "Van Edremit Belediyesi Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-02-07",
+        "vb_time": "13:00",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-02-07",
+          "vb_time": "13:00",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-01-31 / VB: 2027-02-07)"
+        }
+      }
     },
     {
       "id": "van-20270131-041",
@@ -1759,7 +1979,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "429948",
+        "url": "https://women.volleybox.net/tr/van-edremit-belediyesi-spor-kulubu-b-u16-van-buyuksehir-belediyespor-b-u16-c429948",
+        "host_name": "Van Edremit Belediyesi Spor Kulübü - B U16",
+        "guest_name": "Van Büyükşehir Belediyespor - B U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-02-07",
+        "vb_time": "15:00",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-02-07",
+          "vb_time": "15:00",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-01-31 / VB: 2027-02-07)"
+        }
+      }
     },
     {
       "id": "van-20270207-042",
@@ -1778,7 +2020,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "429946",
+        "url": "https://women.volleybox.net/tr/van-genclik-ve-spor-l-mudurlugu-spor-kulubu-u16-ercis-ena-spor-kulubu-u16-c429946",
+        "host_name": "Van Gençlik ve Spor İl Müdürlüğü Spor Kulübü U16",
+        "guest_name": "Erciş ENA Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-02-14",
+        "vb_time": "09:00",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-02-14",
+          "vb_time": "09:00",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-02-07 / VB: 2027-02-14)"
+        }
+      }
     },
     {
       "id": "van-20270207-043",
@@ -1797,7 +2061,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "429945",
+        "url": "https://women.volleybox.net/tr/tusba-genclik-merkezi-sk-u16-van-buyuksehir-belediyespor-u16-c429945",
+        "host_name": "Tuşba Gençlik Merkezi SK U16",
+        "guest_name": "Van Büyükşehir Belediyespor U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-02-14",
+        "vb_time": "11:00",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-02-14",
+          "vb_time": "11:00",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-02-07 / VB: 2027-02-14)"
+        }
+      }
     },
     {
       "id": "van-20270207-044",
@@ -1816,7 +2102,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "429944",
+        "url": "https://women.volleybox.net/tr/altn-parmak-spor-kulubu-u16-van-demir-spor-kulubu-u16-c429944",
+        "host_name": "Altın Parmak Spor Kulübü U16",
+        "guest_name": "Van Demir Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-02-14",
+        "vb_time": "13:00",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-02-14",
+          "vb_time": "13:00",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-02-07 / VB: 2027-02-14)"
+        }
+      }
     },
     {
       "id": "van-20270207-045",
@@ -1835,7 +2143,29 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "429943",
+        "url": "https://women.volleybox.net/tr/van-edremit-belediyesi-spor-kulubu-b-u16-altn-parmak-spor-kulubu-b-u16-c429943",
+        "host_name": "Van Edremit Belediyesi Spor Kulübü - B U16",
+        "guest_name": "Altın Parmak Spor Kulübü - B U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-02-14",
+        "vb_time": "15:00",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-02-14",
+          "vb_time": "15:00",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-02-07 / VB: 2027-02-14)"
+        }
+      }
     },
     {
       "id": "van-20270207-046",
@@ -1854,10 +2184,34 @@
       "home_score": null,
       "away_score": null,
       "set_scores": [],
-      "status": "upcoming"
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "429942",
+        "url": "https://women.volleybox.net/tr/van-edremit-belediyesi-spor-kulubu-u16-emrah-eker-akademi-spor-kulubu-u16-c429942",
+        "host_name": "Van Edremit Belediyesi Spor Kulübü U16",
+        "guest_name": "Emrah Eker Akademi Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-02-14",
+        "vb_time": "17:00",
+        "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+        "discrepancy": {
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-02-14",
+          "vb_time": "17:00",
+          "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
+          "details": "Tarih Değişti (TVF: 2027-02-07 / VB: 2027-02-14)"
+        }
+      }
     }
   ],
   "last_attempt_at": "2026-12-29T09:28:45.295428+00:00",
   "last_success_at": "2026-12-29T09:28:45.295428+00:00",
-  "content_changed_at": "2026-12-29T09:28:45.295428+00:00"
+  "content_changed_at": "2026-12-29T09:28:45.295428+00:00",
+  "volleybox_synced_matches": 46,
+  "volleybox_sync_updated_at": "2026-12-29T12:36:13.833637"
 }
