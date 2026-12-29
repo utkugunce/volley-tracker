@@ -516,28 +516,37 @@ def _build_standings_from_matches(matches: list, base_forfeit_points: dict | Non
 
 def split_hatay_quarter_and_final(matches: list, standings: dict):
     """Hatay il temsilciliğinin aynı 'Çeyrek Final' grubu altına girdiği
-    07-08.12 tek maçlık Çeyrek Final ile 10.12+ 4'lü Final Grubu maçlarını ayırır."""
+    eleme maçlarını Volleybox'taki gerçek turlarına ayırır:
+    07-08.12 -> 2. Tur, 10-13.12 -> Çeyrek Final, 19.12 -> Yarı Final,
+    26.12 14:00 -> 3.lük Maçı, 26.12 15:30 -> Final."""
     cat = "Genç Kızlar Süper Lig"
     qf_key = f"{cat} - Çeyrek Final"
     final_key = f"{cat} - Final Grubu"
-    qf_matches = []
-    final_matches = []
+    changed = False
     for m in matches:
-        if m.get("category") == cat and m.get("group") == "Çeyrek Final":
-            if (m.get("date") or "") >= "2026-12-10":
-                m["group"] = "Final Grubu"
-                final_matches.append(m)
+        if m.get("category") != cat or m.get("group") not in ("Çeyrek Final", "Final Grubu"):
+            continue
+        d = m.get("date") or ""
+        t = m.get("time") or ""
+        if d in ("2026-12-07", "2026-12-08"):
+            m["group"] = "2. Tur"
+            changed = True
+        elif "2026-12-10" <= d <= "2026-12-18":
+            m["group"] = "Çeyrek Final"
+            changed = True
+        elif d == "2026-12-19":
+            m["group"] = "Yarı Final"
+            changed = True
+        elif d >= "2026-12-26":
+            if t == "14:00" or "Defne Lider" in (m.get("home_team") or "") or "Hatay Yıldızlar" in (m.get("away_team") or ""):
+                m["group"] = "3.lük Maçı"
+                m["is_third_place"] = True
             else:
-                qf_matches.append(m)
-    if not final_matches:
-        return
-    forfeit_pts = {}
-    for row in standings.get(qf_key, []):
-        if row.get("points", 0) < 0:
-            forfeit_pts[row["team"]] = row["points"]
-    if qf_matches:
-        standings[qf_key] = _build_standings_from_matches(qf_matches, forfeit_pts)
-    standings[final_key] = _build_standings_from_matches(final_matches)
+                m["group"] = "Final"
+            changed = True
+    if changed:
+        standings.pop(qf_key, None)
+        standings.pop(final_key, None)
 
 
 def split_diyarbakir_u16_playoffs(matches: list, standings: dict):
