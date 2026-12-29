@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:17:36.597407+03:00",
+  "updated_at": "2026-12-29T12:11:01.458069+03:00",
   "city": "Tekirdağ",
   "slug": "tekirdag",
   "title": "TVF Tekirdağ Genç & Yıldız Kızlar Süper Lig",
@@ -409,6 +409,17 @@
     "Yıldız Kızlar Süper Lig - Yarı Final E Grubu": [
       {
         "rank": 1,
+        "team": "Çağdaş Spor Kulübü U16",
+        "played": 5,
+        "won": 4,
+        "lost": 1,
+        "points": 13,
+        "sets_won": 14,
+        "sets_lost": 3,
+        "form": []
+      },
+      {
+        "rank": 2,
         "team": "Çerkezköy Voleybol Akademi Spor Kulübü U16",
         "played": 5,
         "won": 4,
@@ -419,7 +430,7 @@
         "form": []
       },
       {
-        "rank": 2,
+        "rank": 3,
         "team": "Tekirdağ Voleybol Akademi Spor Kulübü U16",
         "played": 5,
         "won": 4,
@@ -427,17 +438,6 @@
         "points": 11,
         "sets_won": 12,
         "sets_lost": 6,
-        "form": []
-      },
-      {
-        "rank": 3,
-        "team": "Çağdaş Spor Kulübü U16",
-        "played": 4,
-        "won": 3,
-        "lost": 1,
-        "points": 10,
-        "sets_won": 11,
-        "sets_lost": 3,
         "form": []
       },
       {
@@ -454,12 +454,12 @@
       {
         "rank": 5,
         "team": "Çorlu GSB Spor Kulübü U16",
-        "played": 4,
+        "played": 5,
         "won": 1,
-        "lost": 3,
+        "lost": 4,
         "points": 2,
         "sets_won": 4,
-        "sets_lost": 11,
+        "sets_lost": 14,
         "form": []
       },
       {
@@ -1203,7 +1203,7 @@
       "id": "tekirdag-20270103-017",
       "city": "Tekirdağ",
       "date": "2027-01-03",
-      "time": "--:--",
+      "time": "11:00",
       "hall": "Çerkezköy S.S",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
@@ -1244,7 +1244,7 @@
       "id": "tekirdag-20270103-018",
       "city": "Tekirdağ",
       "date": "2027-01-03",
-      "time": "--:--",
+      "time": "13:00",
       "hall": "İsmet İnönü Ss",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
@@ -5876,11 +5876,15 @@
       "match_no": "15",
       "home_team": "Çorlu GSB Spor Kulübü U16",
       "away_team": "Çağdaş Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "17-25",
+        "19-25",
+        "10-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "427064",
@@ -5905,9 +5909,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-28T10:17:36.605356+00:00",
-  "last_success_at": "2026-12-28T10:17:36.605356+00:00",
-  "content_changed_at": "2026-12-28T10:17:36.605356+00:00",
+  "last_attempt_at": "2026-12-29T09:11:01.462149+00:00",
+  "last_success_at": "2026-12-29T09:11:01.462149+00:00",
+  "content_changed_at": "2026-12-29T09:11:01.462149+00:00",
   "volleybox_synced_matches": 120,
-  "volleybox_sync_updated_at": "2026-12-28T13:33:08.809558"
+  "volleybox_sync_updated_at": "2026-12-29T12:26:35.289361"
 }

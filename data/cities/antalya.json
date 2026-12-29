@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28T13:16:46.992519+03:00",
+  "updated_at": "2026-12-29T12:10:24.789043+03:00",
   "city": "Antalya",
   "slug": "antalya",
   "title": "TVF Antalya Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 115,
+  "total_matches": 116,
   "source": "https://antalya.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -270,6 +270,30 @@
         "points": -3,
         "sets_won": 0,
         "sets_lost": 3,
+        "form": []
+      }
+    ],
+    "Genç Kızlar Süper Lig - Final Grubu": [
+      {
+        "rank": 1,
+        "team": "Antalya Açı Koleji Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Elit Akdeniz Spor Kulübü U18",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
         "form": []
       }
     ],
@@ -608,6 +632,30 @@
         "points": 0,
         "sets_won": 0,
         "sets_lost": 3,
+        "form": []
+      }
+    ],
+    "Yıldız Kızlar Süper Lig - Final Grubu": [
+      {
+        "rank": 1,
+        "team": "Akdeniz Bilgi Spor Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Antalya Açı Koleji Spor Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
         "form": []
       }
     ]
@@ -5847,11 +5895,45 @@
           "details": null
         }
       }
+    },
+    {
+      "id": "antalya-20270109-116",
+      "city": "Antalya",
+      "date": "2027-01-09",
+      "time": "11:00",
+      "hall": "Kepez Ç.A.S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "1",
+      "home_team": "Antalya Açı Koleji Spor Kulübü U16",
+      "away_team": "Akdeniz Bilgi Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
     }
   ],
-  "last_attempt_at": "2026-12-28T10:16:47.032720+00:00",
-  "last_success_at": "2026-12-28T10:16:47.032720+00:00",
-  "content_changed_at": "2026-12-28T10:16:47.032720+00:00",
+  "last_attempt_at": "2026-12-29T09:10:24.804767+00:00",
+  "last_success_at": "2026-12-29T09:10:24.804767+00:00",
+  "content_changed_at": "2026-12-29T09:10:24.804767+00:00",
   "volleybox_synced_matches": 115,
-  "volleybox_sync_updated_at": "2026-12-28T13:31:29.792674"
+  "volleybox_sync_updated_at": "2026-12-29T12:24:51.705302"
 }

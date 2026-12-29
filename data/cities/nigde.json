@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:17:32.249831+03:00",
+  "updated_at": "2026-12-29T12:10:59.401324+03:00",
   "city": "Niğde",
   "slug": "nigde",
   "title": "TVF Niğde Genç & Yıldız Kızlar Süper Lig",
@@ -562,18 +562,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "447172",
+        "url": "https://women.volleybox.net/tr/nigde-sev-voleybol-kulubu-u16-nahita-spor-kulubu-u16-c447172",
+        "host_name": "Niğde Sev Voleybol Kulübü U16",
+        "guest_name": "Nahita Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-29",
+        "vb_time": "18:00",
+        "vb_hall": "5 Şubat Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-29",
+          "vb_time": "18:00",
+          "vb_hall": "5 Şubat Spor Salonu",
+          "details": null
         }
       }
     },
@@ -596,25 +603,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "447171",
+        "url": "https://women.volleybox.net/tr/nigde-genclik-spor-kulubu-u16-nigde-volley-akademi-spor-kulubu-u16-c447171",
+        "host_name": "Niğde Gençlik Spor Kulübü U16",
+        "guest_name": "Niğde Volley Akademi Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-29",
+        "vb_time": "19:30",
+        "vb_hall": "5 Şubat Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-29",
+          "vb_time": "19:30",
+          "vb_hall": "5 Şubat Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-28T10:17:32.251020+00:00",
-  "last_success_at": "2026-12-28T10:17:32.251020+00:00",
-  "content_changed_at": "2026-12-28T10:17:32.251020+00:00",
-  "volleybox_synced_matches": 10,
-  "volleybox_sync_updated_at": "2026-12-28T13:32:58.922369"
+  "last_attempt_at": "2026-12-29T09:10:59.402033+00:00",
+  "last_success_at": "2026-12-29T09:10:59.402033+00:00",
+  "content_changed_at": "2026-12-29T09:10:59.402033+00:00",
+  "volleybox_synced_matches": 12,
+  "volleybox_sync_updated_at": "2026-12-29T12:26:24.436639"
 }

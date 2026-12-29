@@ -14453,18 +14453,25 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "447170",
+        "url": "https://women.volleybox.net/tr/rota-koleji-sk-u16-karsyaka-sk-u16-c447170",
+        "host_name": "Rota Koleji SK U16",
+        "guest_name": "Karşıyaka SK U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2026-12-28",
+        "vb_time": "18:30",
+        "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2026-12-28",
+          "vb_time": "18:30",
+          "vb_hall": "TVF Atatürk Voleybol Salonu Vestel Spor Kompleksi",
+          "details": null
         }
       }
     },
@@ -14636,6 +14643,6 @@
   "last_attempt_at": "2026-12-28T10:17:15.911628+00:00",
   "last_success_at": "2026-12-28T10:17:15.911628+00:00",
   "content_changed_at": "2026-12-28T10:17:15.911628+00:00",
-  "volleybox_synced_matches": 293,
-  "volleybox_sync_updated_at": "2026-12-28T13:32:28.056698"
+  "volleybox_synced_matches": 294,
+  "volleybox_sync_updated_at": "2026-12-29T12:25:51.356182"
 }

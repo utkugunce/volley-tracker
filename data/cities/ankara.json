@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:16:50.735475+03:00",
+  "updated_at": "2026-12-29T12:10:28.098054+03:00",
   "city": "Ankara",
   "slug": "ankara",
   "title": "TVF Ankara Genç & Yıldız Kızlar Süper Lig",
@@ -386,23 +386,23 @@
       {
         "rank": 5,
         "team": "Yedidağ Spor Kulübü - B U18",
-        "played": 1,
-        "won": 0,
+        "played": 2,
+        "won": 1,
         "lost": 1,
-        "points": 0,
-        "sets_won": 0,
+        "points": 3,
+        "sets_won": 3,
         "sets_lost": 3,
         "form": []
       },
       {
         "rank": 6,
         "team": "Atmosfer Academy Spor Kulübü U18",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       },
       {
@@ -510,6 +510,17 @@
       },
       {
         "rank": 2,
+        "team": "Epik Ankara Spor Kulübü U18",
+        "played": 2,
+        "won": 2,
+        "lost": 0,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 1,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Hedef Ankara Spor Kulübü U18",
         "played": 2,
         "won": 2,
@@ -520,7 +531,7 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 4,
         "team": "Eryaman Gelişim SK - B U18",
         "played": 2,
         "won": 1,
@@ -531,25 +542,14 @@
         "form": []
       },
       {
-        "rank": 4,
-        "team": "Epik Ankara Spor Kulübü U18",
-        "played": 1,
-        "won": 1,
-        "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 5,
         "team": "Eryaman Yıldızları Spor Kulübü U18",
-        "played": 2,
+        "played": 3,
         "won": 1,
-        "lost": 1,
+        "lost": 2,
         "points": 3,
-        "sets_won": 3,
-        "sets_lost": 3,
+        "sets_won": 4,
+        "sets_lost": 6,
         "form": []
       },
       {
@@ -895,11 +895,11 @@
       {
         "rank": 1,
         "team": "BEST Sports Academy U18",
-        "played": 2,
-        "won": 2,
+        "played": 3,
+        "won": 3,
         "lost": 0,
-        "points": 6,
-        "sets_won": 6,
+        "points": 9,
+        "sets_won": 9,
         "sets_lost": 0,
         "form": []
       },
@@ -961,12 +961,12 @@
       {
         "rank": 7,
         "team": "Başkent Ada Spor - B U18",
-        "played": 2,
+        "played": 3,
         "won": 0,
-        "lost": 2,
+        "lost": 3,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 6,
+        "sets_lost": 9,
         "form": []
       }
     ],
@@ -5096,11 +5096,15 @@
       "match_no": "8",
       "home_team": "Yedidağ Spor Kulübü - B U18",
       "away_team": "Atmosfer Academy Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-12",
+        "25-6",
+        "25-13"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429085",
@@ -5896,11 +5900,16 @@
       "match_no": "8",
       "home_team": "Eryaman Yıldızları Spor Kulübü U18",
       "away_team": "Epik Ankara Spor Kulübü U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "25-27",
+        "14-25",
+        "25-17",
+        "14-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "437648",
@@ -7837,11 +7846,15 @@
       "match_no": "7",
       "home_team": "Başkent Ada Spor - B U18",
       "away_team": "BEST Sports Academy U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "4-25",
+        "13-25",
+        "12-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "429084",
@@ -13538,9 +13551,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-28T10:16:50.799425+00:00",
-  "last_success_at": "2026-12-28T10:16:50.799425+00:00",
-  "content_changed_at": "2026-12-28T10:16:50.799425+00:00",
+  "last_attempt_at": "2026-12-29T09:10:28.126715+00:00",
+  "last_success_at": "2026-12-29T09:10:28.126715+00:00",
+  "content_changed_at": "2026-12-29T09:10:28.126715+00:00",
   "volleybox_synced_matches": 260,
-  "volleybox_sync_updated_at": "2026-12-28T13:31:25.901229"
+  "volleybox_sync_updated_at": "2026-12-29T12:24:47.540921"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:17:42.620171+03:00",
+  "updated_at": "2026-12-29T12:11:03.709119+03:00",
   "city": "Uşak",
   "slug": "usak",
   "title": "TVF Uşak Genç & Yıldız Kızlar Süper Lig",
@@ -915,7 +915,7 @@
       "id": "usak-20270116-019",
       "city": "Uşak",
       "date": "2027-01-16",
-      "time": "13:00",
+      "time": "11:30",
       "hall": "Uşak Kalfa Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -941,14 +941,14 @@
         "vb_time": "13:00",
         "vb_hall": "Uşak Kalfa Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-16",
           "vb_time": "13:00",
           "vb_hall": "Uşak Kalfa Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 11:30 / VB: 13:00)"
         }
       }
     },
@@ -956,7 +956,7 @@
       "id": "usak-20270116-020",
       "city": "Uşak",
       "date": "2027-01-16",
-      "time": "14:30",
+      "time": "13:00",
       "hall": "Uşak Kalfa Spor Salonu",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -982,14 +982,14 @@
         "vb_time": "14:30",
         "vb_hall": "Uşak Kalfa Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
-          "time_diff": false,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-16",
           "vb_time": "14:30",
           "vb_hall": "Uşak Kalfa Spor Salonu",
-          "details": null
+          "details": "Saat Değişti (TVF: 13:00 / VB: 14:30)"
         }
       }
     },
@@ -1076,9 +1076,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-28T10:17:42.622249+00:00",
-  "last_success_at": "2026-12-28T10:17:42.622249+00:00",
-  "content_changed_at": "2026-12-28T10:17:42.622249+00:00",
+  "last_attempt_at": "2026-12-29T09:11:03.711235+00:00",
+  "last_success_at": "2026-12-29T09:11:03.711235+00:00",
+  "content_changed_at": "2026-12-29T09:11:03.711235+00:00",
   "volleybox_synced_matches": 20,
-  "volleybox_sync_updated_at": "2026-12-28T13:33:09.389296"
+  "volleybox_sync_updated_at": "2026-12-29T12:26:36.009591"
 }

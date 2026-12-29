@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:17:04.329687+03:00",
+  "updated_at": "2026-12-29T12:10:35.797157+03:00",
   "city": "Gaziantep",
   "slug": "gaziantep",
   "title": "TVF Gaziantep Genç & Yıldız Kızlar Süper Lig",
@@ -1178,7 +1178,7 @@
       "city": "Gaziantep",
       "date": "2027-01-03",
       "time": "11:00",
-      "hall": "Dumlupınar Spor Salonu",
+      "hall": "Yurt Ss",
       "category": "Genç Kızlar Süper Lig",
       "age_group": "Genç",
       "gender": "Kız",
@@ -1203,14 +1203,14 @@
         "vb_time": "11:00",
         "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
+          "has_diff": true,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": false,
+          "hall_diff": true,
           "vb_date": "2027-01-03",
           "vb_time": "11:00",
           "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
-          "details": null
+          "details": "Salon Değişti (TVF: Yurt Ss / VB: Gaziantep Dumlupınar Spor Salonu)"
         }
       }
     },
@@ -2568,9 +2568,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-28T10:17:04.333107+00:00",
-  "last_success_at": "2026-12-28T10:17:04.333107+00:00",
-  "content_changed_at": "2026-12-28T10:17:04.333107+00:00",
+  "last_attempt_at": "2026-12-29T09:10:35.807991+00:00",
+  "last_success_at": "2026-12-29T09:10:35.807991+00:00",
+  "content_changed_at": "2026-12-29T09:10:35.807991+00:00",
   "volleybox_synced_matches": 52,
-  "volleybox_sync_updated_at": "2026-12-28T13:31:51.958564"
+  "volleybox_sync_updated_at": "2026-12-29T12:25:14.604030"
 }

@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28T13:17:07.031558+03:00",
+  "updated_at": "2026-12-29T12:10:38.863103+03:00",
   "city": "Eskişehir",
   "slug": "eskisehir",
   "title": "TVF Eskişehir Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 118,
+  "total_matches": 129,
   "source": "https://eskisehir.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -741,7 +741,7 @@
       },
       {
         "rank": 2,
-        "team": "Eskişehir DSİ Bentspor U16",
+        "team": "Eskişehir Peyman SK U16",
         "played": 2,
         "won": 2,
         "lost": 0,
@@ -752,18 +752,18 @@
       },
       {
         "rank": 3,
-        "team": "Eskişehir Peyman SK U16",
-        "played": 1,
-        "won": 1,
+        "team": "Eskişehir DSİ Bentspor U16",
+        "played": 2,
+        "won": 2,
         "lost": 0,
-        "points": 3,
-        "sets_won": 3,
-        "sets_lost": 0,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 1,
         "form": []
       },
       {
         "rank": 4,
-        "team": "Eskişehir Çağdaş Kolejliler Spor Kulübü U16",
+        "team": "Anadolu Kolej Spor Kulübü U16",
         "played": 2,
         "won": 0,
         "lost": 2,
@@ -774,13 +774,13 @@
       },
       {
         "rank": 5,
-        "team": "Anadolu Kolej Spor Kulübü U16",
-        "played": 1,
+        "team": "Eskişehir Çağdaş Kolejliler Spor Kulübü U16",
+        "played": 2,
         "won": 0,
-        "lost": 1,
+        "lost": 2,
         "points": 0,
-        "sets_won": 0,
-        "sets_lost": 3,
+        "sets_won": 1,
+        "sets_lost": 6,
         "form": []
       },
       {
@@ -877,7 +877,7 @@
     "Yıldız Kızlar Süper Lig - Klasman B Grubu": [
       {
         "rank": 1,
-        "team": "Es Voleybol Akademi Spor Kulübü - B U16",
+        "team": "Es Güneş Spor Kulübü U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -888,7 +888,51 @@
       },
       {
         "rank": 2,
+        "team": "Es Voleybol Akademi Spor Kulübü - B U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 3,
         "team": "Eskişehir Ata Spor Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 4,
+        "team": "Eskişehir Yıldız Spor Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 5,
+        "team": "Esnova Spor Kulübü U16",
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 6,
+        "team": "Esnova Spor Kulübü - B U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -2826,7 +2870,75 @@
       }
     },
     {
-      "id": "eskisehir-20260921-044",
+      "id": "eskisehir-20270114-044",
+      "city": "Eskişehir",
+      "date": "2027-01-14",
+      "time": "18:30",
+      "hall": "Kemal Unakıtan",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "7",
+      "home_team": "Şehir Koleji Eğitim Kültür SK U18",
+      "away_team": "Eskişehir Çağdaş Kolejliler Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "eskisehir-20270114-045",
+      "city": "Eskişehir",
+      "date": "2027-01-14",
+      "time": "20:00",
+      "hall": "Kemal Unakıtan",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "8",
+      "home_team": "Eskişehir Ata Spor Kulübü U18",
+      "away_team": "Eskişehir DSİ Bentspor U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "eskisehir-20260921-046",
       "city": "Eskişehir",
       "date": "2026-09-21",
       "time": "18:30",
@@ -2871,7 +2983,7 @@
       }
     },
     {
-      "id": "eskisehir-20260926-045",
+      "id": "eskisehir-20260926-047",
       "city": "Eskişehir",
       "date": "2026-09-26",
       "time": "16:00",
@@ -2916,7 +3028,7 @@
       }
     },
     {
-      "id": "eskisehir-20260928-046",
+      "id": "eskisehir-20260928-048",
       "city": "Eskişehir",
       "date": "2026-09-28",
       "time": "18:30",
@@ -2961,7 +3073,7 @@
       }
     },
     {
-      "id": "eskisehir-20261007-047",
+      "id": "eskisehir-20261007-049",
       "city": "Eskişehir",
       "date": "2026-10-07",
       "time": "20:00",
@@ -3006,7 +3118,7 @@
       }
     },
     {
-      "id": "eskisehir-20261018-048",
+      "id": "eskisehir-20261018-050",
       "city": "Eskişehir",
       "date": "2026-10-18",
       "time": "18:30",
@@ -3051,7 +3163,7 @@
       }
     },
     {
-      "id": "eskisehir-20261018-049",
+      "id": "eskisehir-20261018-051",
       "city": "Eskişehir",
       "date": "2026-10-18",
       "time": "20:00",
@@ -3097,7 +3209,7 @@
       }
     },
     {
-      "id": "eskisehir-20260921-050",
+      "id": "eskisehir-20260921-052",
       "city": "Eskişehir",
       "date": "2026-09-21",
       "time": "20:00",
@@ -3142,7 +3254,7 @@
       }
     },
     {
-      "id": "eskisehir-20260925-051",
+      "id": "eskisehir-20260925-053",
       "city": "Eskişehir",
       "date": "2026-09-25",
       "time": "18:30",
@@ -3187,7 +3299,7 @@
       }
     },
     {
-      "id": "eskisehir-20260926-052",
+      "id": "eskisehir-20260926-054",
       "city": "Eskişehir",
       "date": "2026-09-26",
       "time": "18:00",
@@ -3232,7 +3344,7 @@
       }
     },
     {
-      "id": "eskisehir-20260930-053",
+      "id": "eskisehir-20260930-055",
       "city": "Eskişehir",
       "date": "2026-09-30",
       "time": "20:00",
@@ -3277,7 +3389,7 @@
       }
     },
     {
-      "id": "eskisehir-20261002-054",
+      "id": "eskisehir-20261002-056",
       "city": "Eskişehir",
       "date": "2026-10-02",
       "time": "18:30",
@@ -3322,7 +3434,7 @@
       }
     },
     {
-      "id": "eskisehir-20261002-055",
+      "id": "eskisehir-20261002-057",
       "city": "Eskişehir",
       "date": "2026-10-02",
       "time": "18:30",
@@ -3369,7 +3481,7 @@
       }
     },
     {
-      "id": "eskisehir-20261013-056",
+      "id": "eskisehir-20261013-058",
       "city": "Eskişehir",
       "date": "2026-10-13",
       "time": "18:30",
@@ -3414,7 +3526,7 @@
       }
     },
     {
-      "id": "eskisehir-20261017-057",
+      "id": "eskisehir-20261017-059",
       "city": "Eskişehir",
       "date": "2026-10-17",
       "time": "18:30",
@@ -3460,7 +3572,7 @@
       }
     },
     {
-      "id": "eskisehir-20261017-058",
+      "id": "eskisehir-20261017-060",
       "city": "Eskişehir",
       "date": "2026-10-17",
       "time": "20:00",
@@ -3506,7 +3618,7 @@
       }
     },
     {
-      "id": "eskisehir-20261029-059",
+      "id": "eskisehir-20261029-061",
       "city": "Eskişehir",
       "date": "2026-10-29",
       "time": "16:00",
@@ -3551,7 +3663,7 @@
       }
     },
     {
-      "id": "eskisehir-20260921-060",
+      "id": "eskisehir-20260921-062",
       "city": "Eskişehir",
       "date": "2026-09-21",
       "time": "18:30",
@@ -3598,7 +3710,7 @@
       }
     },
     {
-      "id": "eskisehir-20260927-061",
+      "id": "eskisehir-20260927-063",
       "city": "Eskişehir",
       "date": "2026-09-27",
       "time": "18:00",
@@ -3643,7 +3755,7 @@
       }
     },
     {
-      "id": "eskisehir-20260928-062",
+      "id": "eskisehir-20260928-064",
       "city": "Eskişehir",
       "date": "2026-09-28",
       "time": "18:30",
@@ -3690,7 +3802,7 @@
       }
     },
     {
-      "id": "eskisehir-20261002-063",
+      "id": "eskisehir-20261002-065",
       "city": "Eskişehir",
       "date": "2026-10-02",
       "time": "20:00",
@@ -3735,7 +3847,7 @@
       }
     },
     {
-      "id": "eskisehir-20261005-064",
+      "id": "eskisehir-20261005-066",
       "city": "Eskişehir",
       "date": "2026-10-05",
       "time": "18:30",
@@ -3780,7 +3892,7 @@
       }
     },
     {
-      "id": "eskisehir-20261007-065",
+      "id": "eskisehir-20261007-067",
       "city": "Eskişehir",
       "date": "2026-10-07",
       "time": "18:30",
@@ -3825,7 +3937,7 @@
       }
     },
     {
-      "id": "eskisehir-20261013-066",
+      "id": "eskisehir-20261013-068",
       "city": "Eskişehir",
       "date": "2026-10-13",
       "time": "20:00",
@@ -3871,7 +3983,7 @@
       }
     },
     {
-      "id": "eskisehir-20261029-067",
+      "id": "eskisehir-20261029-069",
       "city": "Eskişehir",
       "date": "2026-10-29",
       "time": "18:00",
@@ -3916,7 +4028,7 @@
       }
     },
     {
-      "id": "eskisehir-20261031-068",
+      "id": "eskisehir-20261031-070",
       "city": "Eskişehir",
       "date": "2026-10-31",
       "time": "16:00",
@@ -3963,7 +4075,7 @@
       }
     },
     {
-      "id": "eskisehir-20261031-069",
+      "id": "eskisehir-20261031-071",
       "city": "Eskişehir",
       "date": "2026-10-31",
       "time": "18:00",
@@ -4009,7 +4121,7 @@
       }
     },
     {
-      "id": "eskisehir-20260921-070",
+      "id": "eskisehir-20260921-072",
       "city": "Eskişehir",
       "date": "2026-09-21",
       "time": "20:00",
@@ -4054,7 +4166,7 @@
       }
     },
     {
-      "id": "eskisehir-20260922-071",
+      "id": "eskisehir-20260922-073",
       "city": "Eskişehir",
       "date": "2026-09-22",
       "time": "20:00",
@@ -4099,7 +4211,7 @@
       }
     },
     {
-      "id": "eskisehir-20260925-072",
+      "id": "eskisehir-20260925-074",
       "city": "Eskişehir",
       "date": "2026-09-25",
       "time": "20:00",
@@ -4145,7 +4257,7 @@
       }
     },
     {
-      "id": "eskisehir-20260927-073",
+      "id": "eskisehir-20260927-075",
       "city": "Eskişehir",
       "date": "2026-09-27",
       "time": "14:00",
@@ -4190,7 +4302,7 @@
       }
     },
     {
-      "id": "eskisehir-20261001-074",
+      "id": "eskisehir-20261001-076",
       "city": "Eskişehir",
       "date": "2026-10-01",
       "time": "20:00",
@@ -4235,7 +4347,7 @@
       }
     },
     {
-      "id": "eskisehir-20261008-075",
+      "id": "eskisehir-20261008-077",
       "city": "Eskişehir",
       "date": "2026-10-08",
       "time": "18:30",
@@ -4281,7 +4393,7 @@
       }
     },
     {
-      "id": "eskisehir-20261008-076",
+      "id": "eskisehir-20261008-078",
       "city": "Eskişehir",
       "date": "2026-10-08",
       "time": "20:00",
@@ -4326,7 +4438,7 @@
       }
     },
     {
-      "id": "eskisehir-20261026-077",
+      "id": "eskisehir-20261026-079",
       "city": "Eskişehir",
       "date": "2026-10-26",
       "time": "18:30",
@@ -4371,7 +4483,7 @@
       }
     },
     {
-      "id": "eskisehir-20261029-078",
+      "id": "eskisehir-20261029-080",
       "city": "Eskişehir",
       "date": "2026-10-29",
       "time": "14:00",
@@ -4416,7 +4528,7 @@
       }
     },
     {
-      "id": "eskisehir-20261101-079",
+      "id": "eskisehir-20261101-081",
       "city": "Eskişehir",
       "date": "2026-11-01",
       "time": "16:00",
@@ -4462,7 +4574,7 @@
       }
     },
     {
-      "id": "eskisehir-20261112-080",
+      "id": "eskisehir-20261112-082",
       "city": "Eskişehir",
       "date": "2026-11-12",
       "time": "18:30",
@@ -4507,7 +4619,7 @@
       }
     },
     {
-      "id": "eskisehir-20261112-081",
+      "id": "eskisehir-20261112-083",
       "city": "Eskişehir",
       "date": "2026-11-12",
       "time": "20:00",
@@ -4554,7 +4666,7 @@
       }
     },
     {
-      "id": "eskisehir-20261203-082",
+      "id": "eskisehir-20261203-084",
       "city": "Eskişehir",
       "date": "2026-12-03",
       "time": "18:30",
@@ -4599,7 +4711,7 @@
       }
     },
     {
-      "id": "eskisehir-20261204-083",
+      "id": "eskisehir-20261204-085",
       "city": "Eskişehir",
       "date": "2026-12-04",
       "time": "18:30",
@@ -4644,7 +4756,7 @@
       }
     },
     {
-      "id": "eskisehir-20261213-084",
+      "id": "eskisehir-20261213-086",
       "city": "Eskişehir",
       "date": "2026-12-13",
       "time": "15:00",
@@ -4689,7 +4801,7 @@
       }
     },
     {
-      "id": "eskisehir-20261213-085",
+      "id": "eskisehir-20261213-087",
       "city": "Eskişehir",
       "date": "2026-12-13",
       "time": "17:00",
@@ -4734,7 +4846,7 @@
       }
     },
     {
-      "id": "eskisehir-20261109-086",
+      "id": "eskisehir-20261109-088",
       "city": "Eskişehir",
       "date": "2026-11-09",
       "time": "18:30",
@@ -4779,7 +4891,7 @@
       }
     },
     {
-      "id": "eskisehir-20261109-087",
+      "id": "eskisehir-20261109-089",
       "city": "Eskişehir",
       "date": "2026-11-09",
       "time": "20:00",
@@ -4824,7 +4936,7 @@
       }
     },
     {
-      "id": "eskisehir-20261204-088",
+      "id": "eskisehir-20261204-090",
       "city": "Eskişehir",
       "date": "2026-12-04",
       "time": "18:30",
@@ -4869,7 +4981,7 @@
       }
     },
     {
-      "id": "eskisehir-20261204-089",
+      "id": "eskisehir-20261204-091",
       "city": "Eskişehir",
       "date": "2026-12-04",
       "time": "20:00",
@@ -4914,7 +5026,7 @@
       }
     },
     {
-      "id": "eskisehir-20261212-090",
+      "id": "eskisehir-20261212-092",
       "city": "Eskişehir",
       "date": "2026-12-12",
       "time": "15:00",
@@ -4960,7 +5072,7 @@
       }
     },
     {
-      "id": "eskisehir-20261213-091",
+      "id": "eskisehir-20261213-093",
       "city": "Eskişehir",
       "date": "2026-12-13",
       "time": "19:00",
@@ -5007,7 +5119,7 @@
       }
     },
     {
-      "id": "eskisehir-20261105-092",
+      "id": "eskisehir-20261105-094",
       "city": "Eskişehir",
       "date": "2026-11-05",
       "time": "18:30",
@@ -5053,7 +5165,7 @@
       }
     },
     {
-      "id": "eskisehir-20261105-093",
+      "id": "eskisehir-20261105-095",
       "city": "Eskişehir",
       "date": "2026-11-05",
       "time": "20:00",
@@ -5099,7 +5211,7 @@
       }
     },
     {
-      "id": "eskisehir-20261202-094",
+      "id": "eskisehir-20261202-096",
       "city": "Eskişehir",
       "date": "2026-12-02",
       "time": "18:30",
@@ -5144,7 +5256,7 @@
       }
     },
     {
-      "id": "eskisehir-20261202-095",
+      "id": "eskisehir-20261202-097",
       "city": "Eskişehir",
       "date": "2026-12-02",
       "time": "20:00",
@@ -5189,7 +5301,7 @@
       }
     },
     {
-      "id": "eskisehir-20261212-096",
+      "id": "eskisehir-20261212-098",
       "city": "Eskişehir",
       "date": "2026-12-12",
       "time": "17:00",
@@ -5236,7 +5348,7 @@
       }
     },
     {
-      "id": "eskisehir-20261212-097",
+      "id": "eskisehir-20261212-099",
       "city": "Eskişehir",
       "date": "2026-12-12",
       "time": "19:00",
@@ -5281,7 +5393,7 @@
       }
     },
     {
-      "id": "eskisehir-20261217-098",
+      "id": "eskisehir-20261217-100",
       "city": "Eskişehir",
       "date": "2026-12-17",
       "time": "18:30",
@@ -5326,7 +5438,7 @@
       }
     },
     {
-      "id": "eskisehir-20261217-099",
+      "id": "eskisehir-20261217-101",
       "city": "Eskişehir",
       "date": "2026-12-17",
       "time": "20:00",
@@ -5371,7 +5483,7 @@
       }
     },
     {
-      "id": "eskisehir-20261218-100",
+      "id": "eskisehir-20261218-102",
       "city": "Eskişehir",
       "date": "2026-12-18",
       "time": "18:30",
@@ -5417,7 +5529,7 @@
       }
     },
     {
-      "id": "eskisehir-20261225-101",
+      "id": "eskisehir-20261225-103",
       "city": "Eskişehir",
       "date": "2026-12-25",
       "time": "18:30",
@@ -5462,7 +5574,7 @@
       }
     },
     {
-      "id": "eskisehir-20261225-102",
+      "id": "eskisehir-20261225-104",
       "city": "Eskişehir",
       "date": "2026-12-25",
       "time": "20:00",
@@ -5507,7 +5619,7 @@
       }
     },
     {
-      "id": "eskisehir-20261228-103",
+      "id": "eskisehir-20261228-105",
       "city": "Eskişehir",
       "date": "2026-12-28",
       "time": "18:30",
@@ -5519,11 +5631,16 @@
       "match_no": "6",
       "home_team": "Anadolu Kolej Spor Kulübü U16",
       "away_team": "Eskişehir Peyman SK U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "1 - 3",
+      "home_score": 1,
+      "away_score": 3,
+      "set_scores": [
+        "19-25",
+        "20-25",
+        "25-23",
+        "21-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "437649",
@@ -5548,7 +5665,7 @@
       }
     },
     {
-      "id": "eskisehir-20270104-104",
+      "id": "eskisehir-20270104-106",
       "city": "Eskişehir",
       "date": "2027-01-04",
       "time": "18:30",
@@ -5589,7 +5706,7 @@
       }
     },
     {
-      "id": "eskisehir-20270104-105",
+      "id": "eskisehir-20270104-107",
       "city": "Eskişehir",
       "date": "2027-01-04",
       "time": "20:00",
@@ -5630,7 +5747,7 @@
       }
     },
     {
-      "id": "eskisehir-20270105-106",
+      "id": "eskisehir-20270105-108",
       "city": "Eskişehir",
       "date": "2027-01-05",
       "time": "18:30",
@@ -5671,7 +5788,143 @@
       }
     },
     {
-      "id": "eskisehir-20261121-107",
+      "id": "eskisehir-20270111-109",
+      "city": "Eskişehir",
+      "date": "2027-01-11",
+      "time": "18:30",
+      "hall": "Kemal Unakıtan",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "10",
+      "home_team": "Es Voleybol Akademi Spor Kulübü U16",
+      "away_team": "Anadolu Kolej Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "eskisehir-20270112-110",
+      "city": "Eskişehir",
+      "date": "2027-01-12",
+      "time": "18:30",
+      "hall": "Kemal Unakıtan",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "11",
+      "home_team": "Şehir Koleji Eğitim Kültür SK U16",
+      "away_team": "Eskişehir DSİ Bentspor U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "eskisehir-20270113-111",
+      "city": "Eskişehir",
+      "date": "2027-01-13",
+      "time": "20:00",
+      "hall": "Kemal Unakıtan",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "12",
+      "home_team": "Eskişehir DSİ Bentspor U16",
+      "away_team": "Anadolu Kolej Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "eskisehir-20270115-112",
+      "city": "Eskişehir",
+      "date": "2027-01-15",
+      "time": "18:30",
+      "hall": "Kemal Unakıtan",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Final Grubu",
+      "match_no": "13",
+      "home_team": "Eskişehir Çağdaş Kolejliler Spor Kulübü U16",
+      "away_team": "Eskişehir Peyman SK U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "eskisehir-20261121-113",
       "city": "Eskişehir",
       "date": "2026-11-21",
       "time": "15:00",
@@ -5717,7 +5970,7 @@
       }
     },
     {
-      "id": "eskisehir-20261127-108",
+      "id": "eskisehir-20261127-114",
       "city": "Eskişehir",
       "date": "2026-11-27",
       "time": "18:30",
@@ -5762,7 +6015,7 @@
       }
     },
     {
-      "id": "eskisehir-20261129-109",
+      "id": "eskisehir-20261129-115",
       "city": "Eskişehir",
       "date": "2026-11-29",
       "time": "15:00",
@@ -5808,7 +6061,7 @@
       }
     },
     {
-      "id": "eskisehir-20261129-110",
+      "id": "eskisehir-20261129-116",
       "city": "Eskişehir",
       "date": "2026-11-29",
       "time": "19:00",
@@ -5854,7 +6107,7 @@
       }
     },
     {
-      "id": "eskisehir-20261205-111",
+      "id": "eskisehir-20261205-117",
       "city": "Eskişehir",
       "date": "2026-12-05",
       "time": "15:00",
@@ -5899,7 +6152,7 @@
       }
     },
     {
-      "id": "eskisehir-20261205-112",
+      "id": "eskisehir-20261205-118",
       "city": "Eskişehir",
       "date": "2026-12-05",
       "time": "19:00",
@@ -5944,7 +6197,7 @@
       }
     },
     {
-      "id": "eskisehir-20261218-113",
+      "id": "eskisehir-20261218-119",
       "city": "Eskişehir",
       "date": "2026-12-18",
       "time": "18:30",
@@ -5989,7 +6242,7 @@
       }
     },
     {
-      "id": "eskisehir-20261219-114",
+      "id": "eskisehir-20261219-120",
       "city": "Eskişehir",
       "date": "2026-12-19",
       "time": "15:00",
@@ -6035,7 +6288,7 @@
       }
     },
     {
-      "id": "eskisehir-20261227-115",
+      "id": "eskisehir-20261227-121",
       "city": "Eskişehir",
       "date": "2026-12-27",
       "time": "16:00",
@@ -6082,7 +6335,7 @@
       }
     },
     {
-      "id": "eskisehir-20261229-116",
+      "id": "eskisehir-20261229-122",
       "city": "Eskişehir",
       "date": "2026-12-29",
       "time": "20:00",
@@ -6123,7 +6376,7 @@
       }
     },
     {
-      "id": "eskisehir-20270105-117",
+      "id": "eskisehir-20270105-123",
       "city": "Eskişehir",
       "date": "2027-01-05",
       "time": "20:00",
@@ -6164,7 +6417,41 @@
       }
     },
     {
-      "id": "eskisehir-20270109-118",
+      "id": "eskisehir-20270116-124",
+      "city": "Eskişehir",
+      "date": "2027-01-16",
+      "time": "19:00",
+      "hall": "Şehit Anıl Gül",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Klasman A Grubu",
+      "match_no": "12",
+      "home_team": "Eskişehir Türk Telekom Spor Kulübü - B U16",
+      "away_team": "Beyhan Rıfat Çıkılıoğlu Anadolu Lisesi Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "eskisehir-20270109-125",
       "city": "Eskişehir",
       "date": "2027-01-09",
       "time": "19:00",
@@ -6176,6 +6463,149 @@
       "match_no": "1",
       "home_team": "Es Voleybol Akademi Spor Kulübü - B U16",
       "away_team": "Eskişehir Ata Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": true,
+        "match_id": "447169",
+        "url": "https://women.volleybox.net/tr/es-voleybol-akademi-spor-kulubu-b-u16-eskisehir-ata-spor-kulubu-u16-c447169",
+        "host_name": "Es Voleybol Akademi Spor Kulübü - B U16",
+        "guest_name": "Eskişehir Ata Spor Kulübü U16",
+        "score": null,
+        "has_score": false,
+        "vb_date": "2027-01-09",
+        "vb_time": "19:00",
+        "vb_hall": "Şehit Anıl Gül Spor Salonu",
+        "discrepancy": {
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-09",
+          "vb_time": "19:00",
+          "vb_hall": "Şehit Anıl Gül Spor Salonu",
+          "details": null
+        }
+      }
+    },
+    {
+      "id": "eskisehir-20270110-126",
+      "city": "Eskişehir",
+      "date": "2027-01-10",
+      "time": "15:00",
+      "hall": "Şehit Anıl Gül",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Klasman B Grubu",
+      "match_no": "2",
+      "home_team": "Esnova Spor Kulübü - B U16",
+      "away_team": "Es Voleybol Akademi Spor Kulübü - B U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "eskisehir-20270113-127",
+      "city": "Eskişehir",
+      "date": "2027-01-13",
+      "time": "18:30",
+      "hall": "Kemal Unakıtan",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Klasman B Grubu",
+      "match_no": "3",
+      "home_team": "Eskişehir Ata Spor Kulübü U16",
+      "away_team": "Eskişehir Yıldız Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "eskisehir-20270116-128",
+      "city": "Eskişehir",
+      "date": "2027-01-16",
+      "time": "15:00",
+      "hall": "Şehit Anıl Gül",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Klasman B Grubu",
+      "match_no": "4",
+      "home_team": "Es Güneş Spor Kulübü U16",
+      "away_team": "Esnova Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "eskisehir-20270116-129",
+      "city": "Eskişehir",
+      "date": "2027-01-16",
+      "time": "17:00",
+      "hall": "Şehit Anıl Gül",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "Klasman B Grubu",
+      "match_no": "5",
+      "home_team": "Eskişehir Yıldız Spor Kulübü U16",
+      "away_team": "Esnova Spor Kulübü - B U16",
       "score": "- : -",
       "home_score": null,
       "away_score": null,
@@ -6198,9 +6628,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-28T10:17:07.038688+00:00",
-  "last_success_at": "2026-12-28T10:17:07.038688+00:00",
-  "content_changed_at": "2026-12-28T10:17:07.038688+00:00",
-  "volleybox_synced_matches": 117,
-  "volleybox_sync_updated_at": "2026-12-28T13:31:50.927967"
+  "last_attempt_at": "2026-12-29T09:10:38.870569+00:00",
+  "last_success_at": "2026-12-29T09:10:38.870569+00:00",
+  "content_changed_at": "2026-12-29T09:10:38.870569+00:00",
+  "volleybox_synced_matches": 118,
+  "volleybox_sync_updated_at": "2026-12-29T12:25:13.576823"
 }

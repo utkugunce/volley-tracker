@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:16:47.242728+03:00",
+  "updated_at": "2026-12-29T12:10:27.471539+03:00",
   "city": "Bilecik",
   "slug": "bilecik",
   "title": "TVF Bilecik Genç & Yıldız Kızlar Süper Lig",
@@ -91,6 +91,17 @@
       {
         "rank": 1,
         "team": "Bilecik Voley 11 Spor Kulübü U16",
+        "played": 2,
+        "won": 2,
+        "lost": 0,
+        "points": 6,
+        "sets_won": 6,
+        "sets_lost": 0,
+        "form": []
+      },
+      {
+        "rank": 2,
+        "team": "Bozüyük Belediyesi Eğitim Spor Kulübü U16",
         "played": 1,
         "won": 1,
         "lost": 0,
@@ -100,8 +111,8 @@
         "form": []
       },
       {
-        "rank": 2,
-        "team": "Vezirhan SK U16",
+        "rank": 3,
+        "team": "Lefke Akademi Spor Kulübü U16",
         "played": 1,
         "won": 0,
         "lost": 1,
@@ -111,7 +122,18 @@
         "form": []
       },
       {
-        "rank": 3,
+        "rank": 4,
+        "team": "Vezirhan SK U16",
+        "played": 2,
+        "won": 0,
+        "lost": 2,
+        "points": 0,
+        "sets_won": 0,
+        "sets_lost": 6,
+        "form": []
+      },
+      {
+        "rank": 5,
         "team": "Bayırköy Spor Kulübü U16",
         "played": 0,
         "won": 0,
@@ -122,30 +144,8 @@
         "form": []
       },
       {
-        "rank": 4,
-        "team": "Bozüyük 1922 SK U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 5,
-        "team": "Bozüyük Belediyesi Eğitim Spor Kulübü U16",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
         "rank": 6,
-        "team": "Lefke Akademi Spor Kulübü U16",
+        "team": "Bozüyük 1922 SK U16",
         "played": 0,
         "won": 0,
         "lost": 0,
@@ -1160,11 +1160,15 @@
       "match_no": "3",
       "home_team": "Lefke Akademi Spor Kulübü U16",
       "away_team": "Bilecik Voley 11 Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "6-25",
+        "22-25",
+        "16-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "443944",
@@ -1201,11 +1205,15 @@
       "match_no": "4",
       "home_team": "Vezirhan SK U16",
       "away_team": "Bozüyük Belediyesi Eğitim Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "0 - 3",
+      "home_score": 0,
+      "away_score": 3,
+      "set_scores": [
+        "7-25",
+        "10-25",
+        "12-25"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "443942",
@@ -2296,9 +2304,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-28T10:16:47.246164+00:00",
-  "last_success_at": "2026-12-28T10:16:47.246164+00:00",
-  "content_changed_at": "2026-12-28T10:16:47.246164+00:00",
+  "last_attempt_at": "2026-12-29T09:10:27.480363+00:00",
+  "last_success_at": "2026-12-29T09:10:27.480363+00:00",
+  "content_changed_at": "2026-12-29T09:10:27.480363+00:00",
   "volleybox_synced_matches": 50,
-  "volleybox_sync_updated_at": "2026-12-28T13:31:34.866401"
+  "volleybox_sync_updated_at": "2026-12-29T12:24:56.748656"
 }

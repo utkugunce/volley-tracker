@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:17:53.292535+03:00",
+  "updated_at": "2026-12-29T12:11:14.423267+03:00",
   "city": "Yalova",
   "slug": "yalova",
   "title": "TVF Yalova Genç & Yıldız Kızlar Süper Lig",
@@ -132,23 +132,23 @@
       {
         "rank": 5,
         "team": "Yalova Gençlik Ve Spor İl Müdürlüğü SK U16",
-        "played": 4,
-        "won": 0,
+        "played": 5,
+        "won": 1,
         "lost": 4,
-        "points": 0,
-        "sets_won": 0,
+        "points": 3,
+        "sets_won": 3,
         "sets_lost": 12,
         "form": []
       },
       {
         "rank": 6,
         "team": "Yalova Elit Akademi Spor Kulübü U16",
-        "played": 4,
+        "played": 5,
         "won": 0,
-        "lost": 4,
+        "lost": 5,
         "points": 0,
         "sets_won": 0,
-        "sets_lost": 12,
+        "sets_lost": 15,
         "form": []
       }
     ]
@@ -1612,11 +1612,15 @@
       "match_no": "13",
       "home_team": "Yalova Gençlik Ve Spor İl Müdürlüğü SK U16",
       "away_team": "Yalova Elit Akademi Spor Kulübü U16",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
+      "score": "3 - 0",
+      "home_score": 3,
+      "away_score": 0,
+      "set_scores": [
+        "25-23",
+        "25-13",
+        "25-16"
+      ],
+      "status": "finished",
       "volleybox": {
         "synced": true,
         "match_id": "399653",
@@ -1682,10 +1686,10 @@
       }
     },
     {
-      "id": "yalova-20270110-035",
+      "id": "yalova-20270103-035",
       "city": "Yalova",
-      "date": "2027-01-10",
-      "time": "14:00",
+      "date": "2027-01-03",
+      "time": "18:00",
       "hall": "90.Yıl S.S.",
       "category": "Yıldız Kızlar Süper Lig",
       "age_group": "Yıldız",
@@ -1711,14 +1715,14 @@
         "vb_time": "14:00",
         "vb_hall": "Yalova 90. Yıl Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
+          "has_diff": true,
+          "date_diff": true,
+          "time_diff": true,
           "hall_diff": false,
           "vb_date": "2027-01-10",
           "vb_time": "14:00",
           "vb_hall": "Yalova 90. Yıl Kapalı Spor Salonu",
-          "details": null
+          "details": "Tarih Değişti (TVF: 2027-01-03 / VB: 2027-01-10) | Saat Değişti (TVF: 18:00 / VB: 14:00)"
         }
       }
     },
@@ -2338,9 +2342,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-28T10:17:53.296308+00:00",
-  "last_success_at": "2026-12-28T10:17:53.296308+00:00",
-  "content_changed_at": "2026-12-28T10:17:53.296308+00:00",
+  "last_attempt_at": "2026-12-29T09:11:14.425426+00:00",
+  "last_success_at": "2026-12-29T09:11:14.425426+00:00",
+  "content_changed_at": "2026-12-29T09:11:14.425426+00:00",
   "volleybox_synced_matches": 50,
-  "volleybox_sync_updated_at": "2026-12-28T13:33:10.986702"
+  "volleybox_sync_updated_at": "2026-12-29T12:26:37.665229"
 }
