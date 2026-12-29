@@ -1,7 +1,36 @@
 {
-  "updated_at": "2026-12-27T14:53:13.000000+00:00",
-  "total": 24,
+  "updated_at": "2026-12-29T11:12:45.000000+00:00",
+  "total": 25,
   "champions": [
+    {
+      "city": "Hatay",
+      "city_slug": "hatay",
+      "category": "Genç Kızlar Süper Lig",
+      "age_category": "U18",
+      "season": "2026/27",
+      "tournament_name": "Hatay Süper Ligi U18 2026/27",
+      "tournament_url": "https://women.volleybox.net/women-hatay-super-ligi-u18-2026-27-o51216",
+      "podium": [
+        {
+          "rank": 1,
+          "team": "Antakya Güneş Spor Kulübü U18",
+          "team_url": "https://women.volleybox.net/gunes-spor-kulubu-u18-t43551",
+          "logo_url": null
+        },
+        {
+          "rank": 2,
+          "team": "Vipark Gençlik Ve Spor U18",
+          "team_url": "https://women.volleybox.net/vipark-genclik-ve-spor-u18-t43559",
+          "logo_url": null
+        },
+        {
+          "rank": 3,
+          "team": "Defne Lider Akademi Spor Kulübü U18",
+          "team_url": "https://women.volleybox.net/defne-lider-akademi-spor-kulubu-u18-t43550",
+          "logo_url": null
+        }
+      ]
+    },
     {
       "city": "Erzurum",
       "city_slug": "erzurum",
