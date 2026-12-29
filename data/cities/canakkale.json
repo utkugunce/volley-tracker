@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29T12:10:31.737406+03:00",
+  "updated_at": "2026-12-29T14:13:25.310129+03:00",
   "city": "Çanakkale",
   "slug": "canakkale",
   "title": "TVF Çanakkale Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 75,
+  "total_matches": 81,
   "source": "https://canakkale.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -567,7 +567,75 @@
       }
     },
     {
-      "id": "canakkale-20261220-004",
+      "id": "canakkale-20270104-004",
+      "city": "Çanakkale",
+      "date": "2027-01-04",
+      "time": "20:00",
+      "hall": "Sporcu Gelişim Merkezi",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "4",
+      "home_team": "Çanakkale Onsekiz Mart Üniversitesi Spor Kulübü U18",
+      "away_team": "Çan Kale Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "canakkale-20270107-005",
+      "city": "Çanakkale",
+      "date": "2027-01-07",
+      "time": "20:00",
+      "hall": "Gelibolu Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "5",
+      "home_team": "Nehir Spor Kulübü U18",
+      "away_team": "Çan Kale Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "canakkale-20261220-006",
       "city": "Çanakkale",
       "date": "2026-12-20",
       "time": "16:00",
@@ -613,7 +681,7 @@
       }
     },
     {
-      "id": "canakkale-20261228-005",
+      "id": "canakkale-20261228-007",
       "city": "Çanakkale",
       "date": "2026-12-28",
       "time": "18:00",
@@ -642,8 +710,8 @@
         "url": "https://women.volleybox.net/tr/biga-ciceklidedespor-u18-canakkale-belediyespor-u18-c445824",
         "host_name": "Biga Çiçeklidedespor U18",
         "guest_name": "Çanakkale Belediyespor U18",
-        "score": null,
-        "has_score": false,
+        "score": "2 - 3",
+        "has_score": true,
         "vb_date": "2026-12-28",
         "vb_time": "18:00",
         "vb_hall": "Biga Kapalı Spor Salonu",
@@ -660,7 +728,75 @@
       }
     },
     {
-      "id": "canakkale-20261221-006",
+      "id": "canakkale-20270102-008",
+      "city": "Çanakkale",
+      "date": "2027-01-02",
+      "time": "15:00",
+      "hall": "Biga Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "3",
+      "home_team": "Biga Çiçeklidedespor U18",
+      "away_team": "Eceabat Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "canakkale-20270108-009",
+      "city": "Çanakkale",
+      "date": "2027-01-08",
+      "time": "18:30",
+      "hall": "18 Mart Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "B Grubu",
+      "match_no": "4",
+      "home_team": "Çanakkale Belediyespor U18",
+      "away_team": "Eceabat Spor Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "canakkale-20261221-010",
       "city": "Çanakkale",
       "date": "2026-12-21",
       "time": "20:30",
@@ -705,7 +841,7 @@
       }
     },
     {
-      "id": "canakkale-20261225-007",
+      "id": "canakkale-20261225-011",
       "city": "Çanakkale",
       "date": "2026-12-25",
       "time": "20:00",
@@ -752,7 +888,7 @@
       }
     },
     {
-      "id": "canakkale-20261228-008",
+      "id": "canakkale-20261228-012",
       "city": "Çanakkale",
       "date": "2026-12-28",
       "time": "20:00",
@@ -779,8 +915,8 @@
         "url": "https://women.volleybox.net/tr/biga-gelisim-voleybol-kulubu-u18-canakkale-belediyespor-b-u18-c445823",
         "host_name": "Biga Gelişim Voleybol Kulübü U18",
         "guest_name": "Çanakkale Belediyespor - B U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-28",
         "vb_time": "20:00",
         "vb_hall": "Biga Kapalı Spor Salonu",
@@ -797,7 +933,41 @@
       }
     },
     {
-      "id": "canakkale-20261224-009",
+      "id": "canakkale-20270107-013",
+      "city": "Çanakkale",
+      "date": "2027-01-07",
+      "time": "20:30",
+      "hall": "18 Mart Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "C Grubu",
+      "match_no": "4",
+      "home_team": "Çanakkale Belediyespor - B U18",
+      "away_team": "Biga Gelişim Voleybol Kulübü U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "canakkale-20261224-014",
       "city": "Çanakkale",
       "date": "2026-12-24",
       "time": "20:00",
@@ -842,7 +1012,41 @@
       }
     },
     {
-      "id": "canakkale-20260926-010",
+      "id": "canakkale-20270102-015",
+      "city": "Çanakkale",
+      "date": "2027-01-02",
+      "time": "15:00",
+      "hall": "18 Mart Spor Salonu",
+      "category": "Genç Kızlar Süper Lig",
+      "age_group": "Genç",
+      "gender": "Kız",
+      "group": "D Grubu",
+      "match_no": "2",
+      "home_team": "Kepez Spor Kulübü U18",
+      "away_team": "Biga Ada Spor U18",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "canakkale-20260926-016",
       "city": "Çanakkale",
       "date": "2026-09-26",
       "time": "17:00",
@@ -889,7 +1093,7 @@
       }
     },
     {
-      "id": "canakkale-20260927-011",
+      "id": "canakkale-20260927-017",
       "city": "Çanakkale",
       "date": "2026-09-27",
       "time": "15:00",
@@ -934,7 +1138,7 @@
       }
     },
     {
-      "id": "canakkale-20261003-012",
+      "id": "canakkale-20261003-018",
       "city": "Çanakkale",
       "date": "2026-10-03",
       "time": "15:00",
@@ -979,7 +1183,7 @@
       }
     },
     {
-      "id": "canakkale-20261006-013",
+      "id": "canakkale-20261006-019",
       "city": "Çanakkale",
       "date": "2026-10-06",
       "time": "18:00",
@@ -1024,7 +1228,7 @@
       }
     },
     {
-      "id": "canakkale-20261008-014",
+      "id": "canakkale-20261008-020",
       "city": "Çanakkale",
       "date": "2026-10-08",
       "time": "20:00",
@@ -1069,7 +1273,7 @@
       }
     },
     {
-      "id": "canakkale-20261010-015",
+      "id": "canakkale-20261010-021",
       "city": "Çanakkale",
       "date": "2026-10-10",
       "time": "16:00",
@@ -1115,7 +1319,7 @@
       }
     },
     {
-      "id": "canakkale-20261012-016",
+      "id": "canakkale-20261012-022",
       "city": "Çanakkale",
       "date": "2026-10-12",
       "time": "20:00",
@@ -1161,7 +1365,7 @@
       }
     },
     {
-      "id": "canakkale-20261017-017",
+      "id": "canakkale-20261017-023",
       "city": "Çanakkale",
       "date": "2026-10-17",
       "time": "11:00",
@@ -1206,7 +1410,7 @@
       }
     },
     {
-      "id": "canakkale-20261023-018",
+      "id": "canakkale-20261023-024",
       "city": "Çanakkale",
       "date": "2026-10-23",
       "time": "20:15",
@@ -1252,7 +1456,7 @@
       }
     },
     {
-      "id": "canakkale-20261025-019",
+      "id": "canakkale-20261025-025",
       "city": "Çanakkale",
       "date": "2026-10-25",
       "time": "17:00",
@@ -1297,7 +1501,7 @@
       }
     },
     {
-      "id": "canakkale-20261026-020",
+      "id": "canakkale-20261026-026",
       "city": "Çanakkale",
       "date": "2026-10-26",
       "time": "20:00",
@@ -1344,7 +1548,7 @@
       }
     },
     {
-      "id": "canakkale-20261030-021",
+      "id": "canakkale-20261030-027",
       "city": "Çanakkale",
       "date": "2026-10-30",
       "time": "20:00",
@@ -1391,7 +1595,7 @@
       }
     },
     {
-      "id": "canakkale-20261031-022",
+      "id": "canakkale-20261031-028",
       "city": "Çanakkale",
       "date": "2026-10-31",
       "time": "12:00",
@@ -1436,7 +1640,7 @@
       }
     },
     {
-      "id": "canakkale-20261102-023",
+      "id": "canakkale-20261102-029",
       "city": "Çanakkale",
       "date": "2026-11-02",
       "time": "20:00",
@@ -1481,7 +1685,7 @@
       }
     },
     {
-      "id": "canakkale-20261103-024",
+      "id": "canakkale-20261103-030",
       "city": "Çanakkale",
       "date": "2026-11-03",
       "time": "20:00",
@@ -1526,7 +1730,7 @@
       }
     },
     {
-      "id": "canakkale-20261104-025",
+      "id": "canakkale-20261104-031",
       "city": "Çanakkale",
       "date": "2026-11-04",
       "time": "20:00",
@@ -1572,7 +1776,7 @@
       }
     },
     {
-      "id": "canakkale-20261106-026",
+      "id": "canakkale-20261106-032",
       "city": "Çanakkale",
       "date": "2026-11-06",
       "time": "20:00",
@@ -1617,7 +1821,7 @@
       }
     },
     {
-      "id": "canakkale-20261107-027",
+      "id": "canakkale-20261107-033",
       "city": "Çanakkale",
       "date": "2026-11-07",
       "time": "13:00",
@@ -1662,7 +1866,7 @@
       }
     },
     {
-      "id": "canakkale-20261108-028",
+      "id": "canakkale-20261108-034",
       "city": "Çanakkale",
       "date": "2026-11-08",
       "time": "15:00",
@@ -1708,7 +1912,7 @@
       }
     },
     {
-      "id": "canakkale-20261113-029",
+      "id": "canakkale-20261113-035",
       "city": "Çanakkale",
       "date": "2026-11-13",
       "time": "18:15",
@@ -1753,7 +1957,7 @@
       }
     },
     {
-      "id": "canakkale-20260926-030",
+      "id": "canakkale-20260926-036",
       "city": "Çanakkale",
       "date": "2026-09-26",
       "time": "15:00",
@@ -1799,7 +2003,7 @@
       }
     },
     {
-      "id": "canakkale-20261004-031",
+      "id": "canakkale-20261004-037",
       "city": "Çanakkale",
       "date": "2026-10-04",
       "time": "14:00",
@@ -1844,7 +2048,7 @@
       }
     },
     {
-      "id": "canakkale-20261007-032",
+      "id": "canakkale-20261007-038",
       "city": "Çanakkale",
       "date": "2026-10-07",
       "time": "20:00",
@@ -1889,7 +2093,7 @@
       }
     },
     {
-      "id": "canakkale-20261009-033",
+      "id": "canakkale-20261009-039",
       "city": "Çanakkale",
       "date": "2026-10-09",
       "time": "20:00",
@@ -1934,7 +2138,7 @@
       }
     },
     {
-      "id": "canakkale-20261015-034",
+      "id": "canakkale-20261015-040",
       "city": "Çanakkale",
       "date": "2026-10-15",
       "time": "18:00",
@@ -1979,7 +2183,7 @@
       }
     },
     {
-      "id": "canakkale-20261016-035",
+      "id": "canakkale-20261016-041",
       "city": "Çanakkale",
       "date": "2026-10-16",
       "time": "20:00",
@@ -2025,7 +2229,7 @@
       }
     },
     {
-      "id": "canakkale-20261021-036",
+      "id": "canakkale-20261021-042",
       "city": "Çanakkale",
       "date": "2026-10-21",
       "time": "18:15",
@@ -2071,7 +2275,7 @@
       }
     },
     {
-      "id": "canakkale-20261021-037",
+      "id": "canakkale-20261021-043",
       "city": "Çanakkale",
       "date": "2026-10-21",
       "time": "18:30",
@@ -2116,7 +2320,7 @@
       }
     },
     {
-      "id": "canakkale-20261025-038",
+      "id": "canakkale-20261025-044",
       "city": "Çanakkale",
       "date": "2026-10-25",
       "time": "18:00",
@@ -2161,7 +2365,7 @@
       }
     },
     {
-      "id": "canakkale-20261031-039",
+      "id": "canakkale-20261031-045",
       "city": "Çanakkale",
       "date": "2026-10-31",
       "time": "12:00",
@@ -2206,7 +2410,7 @@
       }
     },
     {
-      "id": "canakkale-20261104-040",
+      "id": "canakkale-20261104-046",
       "city": "Çanakkale",
       "date": "2026-11-04",
       "time": "18:15",
@@ -2251,7 +2455,7 @@
       }
     },
     {
-      "id": "canakkale-20261107-041",
+      "id": "canakkale-20261107-047",
       "city": "Çanakkale",
       "date": "2026-11-07",
       "time": "16:00",
@@ -2296,7 +2500,7 @@
       }
     },
     {
-      "id": "canakkale-20260926-042",
+      "id": "canakkale-20260926-048",
       "city": "Çanakkale",
       "date": "2026-09-26",
       "time": "15:00",
@@ -2343,7 +2547,7 @@
       }
     },
     {
-      "id": "canakkale-20261001-043",
+      "id": "canakkale-20261001-049",
       "city": "Çanakkale",
       "date": "2026-10-01",
       "time": "20:00",
@@ -2389,7 +2593,7 @@
       }
     },
     {
-      "id": "canakkale-20261003-044",
+      "id": "canakkale-20261003-050",
       "city": "Çanakkale",
       "date": "2026-10-03",
       "time": "11:00",
@@ -2434,7 +2638,7 @@
       }
     },
     {
-      "id": "canakkale-20261005-045",
+      "id": "canakkale-20261005-051",
       "city": "Çanakkale",
       "date": "2026-10-05",
       "time": "20:00",
@@ -2480,7 +2684,7 @@
       }
     },
     {
-      "id": "canakkale-20261007-046",
+      "id": "canakkale-20261007-052",
       "city": "Çanakkale",
       "date": "2026-10-07",
       "time": "20:00",
@@ -2526,7 +2730,7 @@
       }
     },
     {
-      "id": "canakkale-20261009-047",
+      "id": "canakkale-20261009-053",
       "city": "Çanakkale",
       "date": "2026-10-09",
       "time": "20:00",
@@ -2572,7 +2776,7 @@
       }
     },
     {
-      "id": "canakkale-20261013-048",
+      "id": "canakkale-20261013-054",
       "city": "Çanakkale",
       "date": "2026-10-13",
       "time": "20:00",
@@ -2618,7 +2822,7 @@
       }
     },
     {
-      "id": "canakkale-20261022-049",
+      "id": "canakkale-20261022-055",
       "city": "Çanakkale",
       "date": "2026-10-22",
       "time": "20:15",
@@ -2663,7 +2867,7 @@
       }
     },
     {
-      "id": "canakkale-20261030-050",
+      "id": "canakkale-20261030-056",
       "city": "Çanakkale",
       "date": "2026-10-30",
       "time": "20:00",
@@ -2708,7 +2912,7 @@
       }
     },
     {
-      "id": "canakkale-20261031-051",
+      "id": "canakkale-20261031-057",
       "city": "Çanakkale",
       "date": "2026-10-31",
       "time": "12:00",
@@ -2754,7 +2958,7 @@
       }
     },
     {
-      "id": "canakkale-20261101-052",
+      "id": "canakkale-20261101-058",
       "city": "Çanakkale",
       "date": "2026-11-01",
       "time": "14:00",
@@ -2801,7 +3005,7 @@
       }
     },
     {
-      "id": "canakkale-20261108-053",
+      "id": "canakkale-20261108-059",
       "city": "Çanakkale",
       "date": "2026-11-08",
       "time": "17:00",
@@ -2847,7 +3051,7 @@
       }
     },
     {
-      "id": "canakkale-20260926-054",
+      "id": "canakkale-20260926-060",
       "city": "Çanakkale",
       "date": "2026-09-26",
       "time": "12:00",
@@ -2893,7 +3097,7 @@
       }
     },
     {
-      "id": "canakkale-20260928-055",
+      "id": "canakkale-20260928-061",
       "city": "Çanakkale",
       "date": "2026-09-28",
       "time": "20:00",
@@ -2938,7 +3142,7 @@
       }
     },
     {
-      "id": "canakkale-20261010-056",
+      "id": "canakkale-20261010-062",
       "city": "Çanakkale",
       "date": "2026-10-10",
       "time": "12:00",
@@ -2983,7 +3187,7 @@
       }
     },
     {
-      "id": "canakkale-20261010-057",
+      "id": "canakkale-20261010-063",
       "city": "Çanakkale",
       "date": "2026-10-10",
       "time": "14:00",
@@ -3029,7 +3233,7 @@
       }
     },
     {
-      "id": "canakkale-20261014-058",
+      "id": "canakkale-20261014-064",
       "city": "Çanakkale",
       "date": "2026-10-14",
       "time": "18:00",
@@ -3074,7 +3278,7 @@
       }
     },
     {
-      "id": "canakkale-20261017-059",
+      "id": "canakkale-20261017-065",
       "city": "Çanakkale",
       "date": "2026-10-17",
       "time": "12:00",
@@ -3120,7 +3324,7 @@
       }
     },
     {
-      "id": "canakkale-20261018-060",
+      "id": "canakkale-20261018-066",
       "city": "Çanakkale",
       "date": "2026-10-18",
       "time": "12:30",
@@ -3165,7 +3369,7 @@
       }
     },
     {
-      "id": "canakkale-20261020-061",
+      "id": "canakkale-20261020-067",
       "city": "Çanakkale",
       "date": "2026-10-20",
       "time": "18:00",
@@ -3211,7 +3415,7 @@
       }
     },
     {
-      "id": "canakkale-20261101-062",
+      "id": "canakkale-20261101-068",
       "city": "Çanakkale",
       "date": "2026-11-01",
       "time": "12:00",
@@ -3257,7 +3461,7 @@
       }
     },
     {
-      "id": "canakkale-20261102-063",
+      "id": "canakkale-20261102-069",
       "city": "Çanakkale",
       "date": "2026-11-02",
       "time": "18:00",
@@ -3302,7 +3506,7 @@
       }
     },
     {
-      "id": "canakkale-20261105-064",
+      "id": "canakkale-20261105-070",
       "city": "Çanakkale",
       "date": "2026-11-05",
       "time": "18:15",
@@ -3347,7 +3551,7 @@
       }
     },
     {
-      "id": "canakkale-20261107-065",
+      "id": "canakkale-20261107-071",
       "city": "Çanakkale",
       "date": "2026-11-07",
       "time": "12:00",
@@ -3393,7 +3597,7 @@
       }
     },
     {
-      "id": "canakkale-20261126-066",
+      "id": "canakkale-20261126-072",
       "city": "Çanakkale",
       "date": "2026-11-26",
       "time": "20:00",
@@ -3438,7 +3642,7 @@
       }
     },
     {
-      "id": "canakkale-20261127-067",
+      "id": "canakkale-20261127-073",
       "city": "Çanakkale",
       "date": "2026-11-27",
       "time": "18:30",
@@ -3484,7 +3688,7 @@
       }
     },
     {
-      "id": "canakkale-20261128-068",
+      "id": "canakkale-20261128-074",
       "city": "Çanakkale",
       "date": "2026-11-28",
       "time": "14:00",
@@ -3529,7 +3733,7 @@
       }
     },
     {
-      "id": "canakkale-20261129-069",
+      "id": "canakkale-20261129-075",
       "city": "Çanakkale",
       "date": "2026-11-29",
       "time": "14:00",
@@ -3574,7 +3778,7 @@
       }
     },
     {
-      "id": "canakkale-20261205-070",
+      "id": "canakkale-20261205-076",
       "city": "Çanakkale",
       "date": "2026-12-05",
       "time": "13:00",
@@ -3620,7 +3824,7 @@
       }
     },
     {
-      "id": "canakkale-20261209-071",
+      "id": "canakkale-20261209-077",
       "city": "Çanakkale",
       "date": "2026-12-09",
       "time": "18:30",
@@ -3665,7 +3869,7 @@
       }
     },
     {
-      "id": "canakkale-20261211-072",
+      "id": "canakkale-20261211-078",
       "city": "Çanakkale",
       "date": "2026-12-11",
       "time": "19:00",
@@ -3710,7 +3914,7 @@
       }
     },
     {
-      "id": "canakkale-20261213-073",
+      "id": "canakkale-20261213-079",
       "city": "Çanakkale",
       "date": "2026-12-13",
       "time": "14:00",
@@ -3757,7 +3961,7 @@
       }
     },
     {
-      "id": "canakkale-20261214-074",
+      "id": "canakkale-20261214-080",
       "city": "Çanakkale",
       "date": "2026-12-14",
       "time": "20:00",
@@ -3804,7 +4008,7 @@
       }
     },
     {
-      "id": "canakkale-20261217-075",
+      "id": "canakkale-20261217-081",
       "city": "Çanakkale",
       "date": "2026-12-17",
       "time": "19:00",
@@ -3849,9 +4053,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-29T09:10:31.748964+00:00",
-  "last_success_at": "2026-12-29T09:10:31.748964+00:00",
-  "content_changed_at": "2026-12-29T09:10:31.748964+00:00",
+  "last_attempt_at": "2026-12-29T11:13:25.374998+00:00",
+  "last_success_at": "2026-12-29T11:13:25.374998+00:00",
+  "content_changed_at": "2026-12-29T11:13:25.374998+00:00",
   "volleybox_synced_matches": 75,
-  "volleybox_sync_updated_at": "2026-12-29T12:25:05.527724"
+  "volleybox_sync_updated_at": "2026-12-29T14:28:30.292246"
 }

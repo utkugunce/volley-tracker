@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:11:14.423267+03:00",
+  "updated_at": "2026-12-29T14:14:20.144982+03:00",
   "city": "Yalova",
   "slug": "yalova",
   "title": "TVF Yalova Genç & Yıldız Kızlar Süper Lig",
@@ -1492,8 +1492,8 @@
         "url": "https://women.volleybox.net/tr/yalova-atakent-spor-kulubu-u16-yalova-genclik-ve-spor-l-mudurlugu-sk-u16-c399656",
         "host_name": "Yalova Atakent Spor Kulübü U16",
         "guest_name": "Yalova Gençlik Ve Spor İl Müdürlüğü SK U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-26",
         "vb_time": "14:00",
         "vb_hall": "Yalova 90. Yıl Kapalı Spor Salonu",
@@ -1537,8 +1537,8 @@
         "url": "https://women.volleybox.net/tr/yalova-elit-akademi-spor-kulubu-u16-yalova-voleybol-spor-kulubu-u16-c399650",
         "host_name": "Yalova Elit Akademi Spor Kulübü U16",
         "guest_name": "Yalova Voleybol Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-26",
         "vb_time": "16:00",
         "vb_hall": "Yalova 90. Yıl Kapalı Spor Salonu",
@@ -1582,8 +1582,8 @@
         "url": "https://women.volleybox.net/tr/altn-manset-spor-kulubu-u16-koru-akademi-spor-kulubu-u16-c400387",
         "host_name": "Altın Manşet Spor Kulübü U16",
         "guest_name": "Koru Akademi Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-26",
         "vb_time": "18:00",
         "vb_hall": "Yalova 90. Yıl Kapalı Spor Salonu",
@@ -1627,8 +1627,8 @@
         "url": "https://women.volleybox.net/tr/yalova-genclik-ve-spor-l-mudurlugu-sk-u16-yalova-elit-akademi-spor-kulubu-u16-c399653",
         "host_name": "Yalova Gençlik Ve Spor İl Müdürlüğü SK U16",
         "guest_name": "Yalova Elit Akademi Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-28",
         "vb_time": "18:30",
         "vb_hall": "Yalova 90. Yıl Kapalı Spor Salonu",
@@ -1711,18 +1711,18 @@
         "guest_name": "Koru Akademi Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-10",
-        "vb_time": "14:00",
+        "vb_date": "2027-01-03",
+        "vb_time": "18:00",
         "vb_hall": "Yalova 90. Yıl Kapalı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-10",
-          "vb_time": "14:00",
+          "vb_date": "2027-01-03",
+          "vb_time": "18:00",
           "vb_hall": "Yalova 90. Yıl Kapalı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-03 / VB: 2027-01-10) | Saat Değişti (TVF: 18:00 / VB: 14:00)"
+          "details": null
         }
       }
     },
@@ -2342,9 +2342,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-29T09:11:14.425426+00:00",
-  "last_success_at": "2026-12-29T09:11:14.425426+00:00",
-  "content_changed_at": "2026-12-29T09:11:14.425426+00:00",
+  "last_attempt_at": "2026-12-29T11:14:20.178575+00:00",
+  "last_success_at": "2026-12-29T11:14:20.178575+00:00",
+  "content_changed_at": "2026-12-29T11:14:20.178575+00:00",
   "volleybox_synced_matches": 50,
-  "volleybox_sync_updated_at": "2026-12-29T12:26:37.665229"
+  "volleybox_sync_updated_at": "2026-12-29T14:30:03.536484"
 }

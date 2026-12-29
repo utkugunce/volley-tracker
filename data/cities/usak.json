@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:11:03.709119+03:00",
+  "updated_at": "2026-12-29T14:14:07.269505+03:00",
   "city": "Uşak",
   "slug": "usak",
   "title": "TVF Uşak Genç & Yıldız Kızlar Süper Lig",
@@ -938,17 +938,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-16",
-        "vb_time": "13:00",
+        "vb_time": "11:30",
         "vb_hall": "Uşak Kalfa Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-16",
-          "vb_time": "13:00",
+          "vb_time": "11:30",
           "vb_hall": "Uşak Kalfa Spor Salonu",
-          "details": "Saat Değişti (TVF: 11:30 / VB: 13:00)"
+          "details": null
         }
       }
     },
@@ -979,17 +979,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-16",
-        "vb_time": "14:30",
+        "vb_time": "13:00",
         "vb_hall": "Uşak Kalfa Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-16",
-          "vb_time": "14:30",
+          "vb_time": "13:00",
           "vb_hall": "Uşak Kalfa Spor Salonu",
-          "details": "Saat Değişti (TVF: 13:00 / VB: 14:30)"
+          "details": null
         }
       }
     },
@@ -1076,9 +1076,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-29T09:11:03.711235+00:00",
-  "last_success_at": "2026-12-29T09:11:03.711235+00:00",
-  "content_changed_at": "2026-12-29T09:11:03.711235+00:00",
+  "last_attempt_at": "2026-12-29T11:14:07.275102+00:00",
+  "last_success_at": "2026-12-29T11:14:07.275102+00:00",
+  "content_changed_at": "2026-12-29T11:14:07.275102+00:00",
   "volleybox_synced_matches": 20,
-  "volleybox_sync_updated_at": "2026-12-29T12:26:36.009591"
+  "volleybox_sync_updated_at": "2026-12-29T14:30:01.984281"
 }

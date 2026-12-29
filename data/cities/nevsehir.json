@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:10:56.973597+03:00",
+  "updated_at": "2026-12-29T14:13:58.538738+03:00",
   "city": "Nevşehir",
   "slug": "nevsehir",
   "title": "TVF Nevşehir Genç & Yıldız Kızlar Süper Lig",
@@ -289,8 +289,8 @@
         "url": "https://women.volleybox.net/tr/avanos-anadolu-spor-kulubu-u18-urgup-genclik-spor-u18-c444008",
         "host_name": "Avanos Anadolu Spor Kulübü U18",
         "guest_name": "Ürgüp Gençlik Spor U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 2",
+        "has_score": true,
         "vb_date": "2026-12-24",
         "vb_time": "18:30",
         "vb_hall": "Ürgüp Spor Salonu",
@@ -336,8 +336,8 @@
         "url": "https://women.volleybox.net/tr/urgup-genclik-spor-u18-kayasehir-voleybol-kulubu-u18-c444006",
         "host_name": "Ürgüp Gençlik Spor U18",
         "guest_name": "Kayaşehir Voleybol Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 2",
+        "has_score": true,
         "vb_date": "2026-12-26",
         "vb_time": "12:00",
         "vb_hall": "Damat İbrahim Paşa Spor Salonu",
@@ -381,8 +381,8 @@
         "url": "https://women.volleybox.net/tr/avanos-anadolu-spor-kulubu-u18-kayasehir-voleybol-kulubu-b-u18-c444005",
         "host_name": "Avanos Anadolu Spor Kulübü U18",
         "guest_name": "Kayaşehir Voleybol Kulübü - B U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-26",
         "vb_time": "14:00",
         "vb_hall": "Damat İbrahim Paşa Spor Salonu",
@@ -426,8 +426,8 @@
         "url": "https://women.volleybox.net/tr/urgup-genclik-spor-u18-nevsehir-yurdum-spor-kulubu-u18-c444004",
         "host_name": "Ürgüp Gençlik Spor U18",
         "guest_name": "Nevşehir Yurdum Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-27",
         "vb_time": "12:00",
         "vb_hall": "Damat İbrahim Paşa Spor Salonu",
@@ -471,8 +471,8 @@
         "url": "https://women.volleybox.net/tr/kayasehir-voleybol-kulubu-c-u18-kayasehir-voleybol-kulubu-b-u18-c444003",
         "host_name": "Kayaşehir Voleybol Kulübü - C U18",
         "guest_name": "Kayaşehir Voleybol Kulübü - B U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-27",
         "vb_time": "14:00",
         "vb_hall": "Damat İbrahim Paşa Spor Salonu",
@@ -556,17 +556,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2026-12-29",
-        "vb_time": "18:30",
+        "vb_time": "19:00",
         "vb_hall": "Avanos Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2026-12-29",
-          "vb_time": "18:30",
+          "vb_time": "19:00",
           "vb_hall": "Avanos Atatürk Spor Salonu",
-          "details": "Saat Değişti (TVF: 19:00 / VB: 18:30)"
+          "details": null
         }
       }
     },
@@ -1006,18 +1006,18 @@
         "guest_name": "Kapadokya Voleybol Akademi Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-10",
-        "vb_time": "13:00",
+        "vb_date": "2027-01-20",
+        "vb_time": "19:00",
         "vb_hall": "Avanos Atatürk Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-10",
-          "vb_time": "13:00",
+          "vb_date": "2027-01-20",
+          "vb_time": "19:00",
           "vb_hall": "Avanos Atatürk Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-20 / VB: 2027-01-10) | Saat Değişti (TVF: 19:00 / VB: 13:00)"
+          "details": null
         }
       }
     },
@@ -1375,18 +1375,18 @@
         "guest_name": "Kapadokya Voleybol Akademi Spor Kulübü - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-10",
-        "vb_time": "15:00",
+        "vb_date": "2027-01-18",
+        "vb_time": "19:00",
         "vb_hall": "Damat İbrahim Paşa Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-10",
-          "vb_time": "15:00",
+          "vb_date": "2027-01-18",
+          "vb_time": "19:00",
           "vb_hall": "Damat İbrahim Paşa Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-18 / VB: 2027-01-10) | Saat Değişti (TVF: 19:00 / VB: 15:00)"
+          "details": null
         }
       }
     },
@@ -1678,9 +1678,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-29T09:10:56.975092+00:00",
-  "last_success_at": "2026-12-29T09:10:56.975092+00:00",
-  "content_changed_at": "2026-12-29T09:10:56.975092+00:00",
+  "last_attempt_at": "2026-12-29T11:13:58.541872+00:00",
+  "last_success_at": "2026-12-29T11:13:58.541872+00:00",
+  "content_changed_at": "2026-12-29T11:13:58.541872+00:00",
   "volleybox_synced_matches": 35,
-  "volleybox_sync_updated_at": "2026-12-29T12:26:24.361785"
+  "volleybox_sync_updated_at": "2026-12-29T14:29:51.212668"
 }

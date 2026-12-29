@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:28:45.292169+03:00",
+  "updated_at": "2026-12-29T14:14:09.944317+03:00",
   "city": "Van",
   "slug": "van",
   "title": "TVF Van Genç & Yıldız Kızlar Süper Lig",
@@ -952,8 +952,8 @@
         "url": "https://women.volleybox.net/tr/van-edremit-belediyesi-spor-kulubu-u18-tusba-genclik-merkezi-sk-u18-c445673",
         "host_name": "Van Edremit Belediyesi Spor Kulübü U18",
         "guest_name": "Tuşba Gençlik Merkezi SK U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-26",
         "vb_time": "11:30",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
@@ -998,8 +998,8 @@
         "url": "https://women.volleybox.net/tr/van-genclik-ve-spor-l-mudurlugu-spor-kulubu-u18-van-buyuksehir-belediyespor-u18-c429971",
         "host_name": "Van Gençlik ve Spor İl Müdürlüğü Spor Kulübü U18",
         "guest_name": "Van Büyükşehir Belediyespor U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 1",
+        "has_score": true,
         "vb_date": "2026-12-27",
         "vb_time": "09:30",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
@@ -1043,8 +1043,8 @@
         "url": "https://women.volleybox.net/tr/altn-parmak-spor-kulubu-u18-tusba-genclik-merkezi-sk-u18-c429970",
         "host_name": "Altın Parmak Spor Kulübü U18",
         "guest_name": "Tuşba Gençlik Merkezi SK U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-27",
         "vb_time": "11:30",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
@@ -1127,18 +1127,18 @@
         "guest_name": "Altın Parmak Spor Kulübü - B U18",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-03",
-        "vb_time": "09:30",
+        "vb_date": "2027-01-02",
+        "vb_time": "15:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-03",
-          "vb_time": "09:30",
+          "vb_date": "2027-01-02",
+          "vb_time": "15:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-02 / VB: 2027-01-03) | Saat Değişti (TVF: 15:00 / VB: 09:30)"
+          "details": null
         }
       }
     },
@@ -1169,17 +1169,17 @@
         "score": null,
         "has_score": false,
         "vb_date": "2027-01-03",
-        "vb_time": "11:30",
+        "vb_time": "09:30",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
-          "time_diff": true,
+          "time_diff": false,
           "hall_diff": false,
           "vb_date": "2027-01-03",
-          "vb_time": "11:30",
+          "vb_time": "09:30",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Saat Değişti (TVF: 09:30 / VB: 11:30)"
+          "details": null
         }
       }
     },
@@ -1455,18 +1455,18 @@
         "guest_name": "Van Gençlik ve Spor İl Müdürlüğü Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-24",
-        "vb_time": "17:00",
+        "vb_date": "2027-01-23",
+        "vb_time": "15:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-24",
-          "vb_time": "17:00",
+          "vb_date": "2027-01-23",
+          "vb_time": "15:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-23 / VB: 2027-01-24) | Saat Değişti (TVF: 15:00 / VB: 17:00)"
+          "details": null
         }
       }
     },
@@ -1660,18 +1660,18 @@
         "guest_name": "Van Büyükşehir Belediyespor - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-31",
+        "vb_date": "2027-01-30",
         "vb_time": "09:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-31",
+          "vb_date": "2027-01-30",
           "vb_time": "09:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-30 / VB: 2027-01-31)"
+          "details": null
         }
       }
     },
@@ -1701,18 +1701,18 @@
         "guest_name": "Altın Parmak Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-31",
+        "vb_date": "2027-01-30",
         "vb_time": "11:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-31",
+          "vb_date": "2027-01-30",
           "vb_time": "11:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-30 / VB: 2027-01-31)"
+          "details": null
         }
       }
     },
@@ -1742,18 +1742,18 @@
         "guest_name": "Van Demir Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-31",
+        "vb_date": "2027-01-30",
         "vb_time": "13:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-31",
+          "vb_date": "2027-01-30",
           "vb_time": "13:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-30 / VB: 2027-01-31)"
+          "details": null
         }
       }
     },
@@ -1783,18 +1783,18 @@
         "guest_name": "Van Gençlik ve Spor İl Müdürlüğü Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-31",
+        "vb_date": "2027-01-30",
         "vb_time": "15:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-31",
+          "vb_date": "2027-01-30",
           "vb_time": "15:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-30 / VB: 2027-01-31)"
+          "details": null
         }
       }
     },
@@ -1824,18 +1824,18 @@
         "guest_name": "Emrah Eker Akademi Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-01-31",
+        "vb_date": "2027-01-30",
         "vb_time": "17:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-01-31",
+          "vb_date": "2027-01-30",
           "vb_time": "17:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-30 / VB: 2027-01-31)"
+          "details": null
         }
       }
     },
@@ -1865,18 +1865,18 @@
         "guest_name": "Tuşba Gençlik Merkezi SK U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-02-07",
-        "vb_time": "17:00",
+        "vb_date": "2027-01-31",
+        "vb_time": "09:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
-          "time_diff": true,
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-02-07",
-          "vb_time": "17:00",
+          "vb_date": "2027-01-31",
+          "vb_time": "09:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-31 / VB: 2027-02-07) | Saat Değişti (TVF: 09:00 / VB: 17:00)"
+          "details": null
         }
       }
     },
@@ -1906,18 +1906,18 @@
         "guest_name": "Erciş ENA Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-02-07",
+        "vb_date": "2027-01-31",
         "vb_time": "11:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-02-07",
+          "vb_date": "2027-01-31",
           "vb_time": "11:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-31 / VB: 2027-02-07)"
+          "details": null
         }
       }
     },
@@ -1947,18 +1947,18 @@
         "guest_name": "Van Edremit Belediyesi Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-02-07",
+        "vb_date": "2027-01-31",
         "vb_time": "13:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-02-07",
+          "vb_date": "2027-01-31",
           "vb_time": "13:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-31 / VB: 2027-02-07)"
+          "details": null
         }
       }
     },
@@ -1988,18 +1988,18 @@
         "guest_name": "Van Büyükşehir Belediyespor - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-02-07",
+        "vb_date": "2027-01-31",
         "vb_time": "15:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-02-07",
+          "vb_date": "2027-01-31",
           "vb_time": "15:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-31 / VB: 2027-02-07)"
+          "details": null
         }
       }
     },
@@ -2029,18 +2029,18 @@
         "guest_name": "Erciş ENA Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-02-14",
+        "vb_date": "2027-02-07",
         "vb_time": "09:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-02-14",
+          "vb_date": "2027-02-07",
           "vb_time": "09:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-02-07 / VB: 2027-02-14)"
+          "details": null
         }
       }
     },
@@ -2070,18 +2070,18 @@
         "guest_name": "Van Büyükşehir Belediyespor U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-02-14",
+        "vb_date": "2027-02-07",
         "vb_time": "11:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-02-14",
+          "vb_date": "2027-02-07",
           "vb_time": "11:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-02-07 / VB: 2027-02-14)"
+          "details": null
         }
       }
     },
@@ -2111,18 +2111,18 @@
         "guest_name": "Van Demir Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-02-14",
+        "vb_date": "2027-02-07",
         "vb_time": "13:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-02-14",
+          "vb_date": "2027-02-07",
           "vb_time": "13:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-02-07 / VB: 2027-02-14)"
+          "details": null
         }
       }
     },
@@ -2152,18 +2152,18 @@
         "guest_name": "Altın Parmak Spor Kulübü - B U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-02-14",
+        "vb_date": "2027-02-07",
         "vb_time": "15:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-02-14",
+          "vb_date": "2027-02-07",
           "vb_time": "15:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-02-07 / VB: 2027-02-14)"
+          "details": null
         }
       }
     },
@@ -2193,25 +2193,25 @@
         "guest_name": "Emrah Eker Akademi Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2027-02-14",
+        "vb_date": "2027-02-07",
         "vb_time": "17:00",
         "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2027-02-14",
+          "vb_date": "2027-02-07",
           "vb_time": "17:00",
           "vb_hall": "İpekyolu Çok Amaçlı Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-02-07 / VB: 2027-02-14)"
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-29T09:28:45.295428+00:00",
-  "last_success_at": "2026-12-29T09:28:45.295428+00:00",
-  "content_changed_at": "2026-12-29T09:28:45.295428+00:00",
+  "last_attempt_at": "2026-12-29T11:14:09.993167+00:00",
+  "last_success_at": "2026-12-29T11:14:09.993167+00:00",
+  "content_changed_at": "2026-12-29T11:14:09.993167+00:00",
   "volleybox_synced_matches": 46,
-  "volleybox_sync_updated_at": "2026-12-29T12:36:13.833637"
+  "volleybox_sync_updated_at": "2026-12-29T14:30:02.455655"
 }

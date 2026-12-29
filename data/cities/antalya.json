@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:10:24.789043+03:00",
+  "updated_at": "2026-12-29T14:13:17.685573+03:00",
   "city": "Antalya",
   "slug": "antalya",
   "title": "TVF Antalya Genç & Yıldız Kızlar Süper Lig",
@@ -5915,25 +5915,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "447303",
+        "url": "https://women.volleybox.net/tr/antalya-ac-koleji-spor-kulubu-u16-akdeniz-bilgi-spor-kulubu-u16-c447303",
+        "host_name": "Antalya Açı Koleji Spor Kulübü U16",
+        "guest_name": "Akdeniz Bilgi Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-09",
+        "vb_time": "11:00",
+        "vb_hall": "Kepez Çok Amaçlı Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-09",
+          "vb_time": "11:00",
+          "vb_hall": "Kepez Çok Amaçlı Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-29T09:10:24.804767+00:00",
-  "last_success_at": "2026-12-29T09:10:24.804767+00:00",
-  "content_changed_at": "2026-12-29T09:10:24.804767+00:00",
-  "volleybox_synced_matches": 115,
-  "volleybox_sync_updated_at": "2026-12-29T12:24:51.705302"
+  "last_attempt_at": "2026-12-29T11:13:17.692299+00:00",
+  "last_success_at": "2026-12-29T11:13:17.692299+00:00",
+  "content_changed_at": "2026-12-29T11:13:17.692299+00:00",
+  "volleybox_synced_matches": 116,
+  "volleybox_sync_updated_at": "2026-12-29T14:28:13.195746"
 }

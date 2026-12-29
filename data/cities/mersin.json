@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29T12:10:38.371238+03:00",
+  "updated_at": "2026-12-29T14:13:39.081971+03:00",
   "city": "Mersin",
   "slug": "mersin",
   "title": "TVF Mersin Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 61,
+  "total_matches": 63,
   "source": "https://mersin.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -1754,8 +1754,8 @@
         "url": "https://women.volleybox.net/tr/yenisehir-genclerbirligi-spor-kulubu-u18-mezitli-belediyesi-genclik-ve-spor-kulubu-u18-c443968",
         "host_name": "Yenişehir Gençlerbirliği Spor Kulübü U18",
         "guest_name": "Mezitli Belediyesi Gençlik ve Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-25",
         "vb_time": "19:00",
         "vb_hall": "Mersinli Ahmet Spor Salonu",
@@ -2906,23 +2906,91 @@
         "guest_name": "Alsancak Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": "2026-12-27",
+        "vb_date": "2027-01-02",
         "vb_time": "11:00",
         "vb_hall": "Mersinli Ahmet Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
-          "date_diff": true,
+          "has_diff": false,
+          "date_diff": false,
           "time_diff": false,
           "hall_diff": false,
-          "vb_date": "2026-12-27",
+          "vb_date": "2027-01-02",
           "vb_time": "11:00",
           "vb_hall": "Mersinli Ahmet Spor Salonu",
-          "details": "Tarih Değişti (TVF: 2027-01-02 / VB: 2026-12-27)"
+          "details": null
         }
       }
     },
     {
-      "id": "mersin-20270106-060",
+      "id": "mersin-20270104-060",
+      "city": "Mersin",
+      "date": "2027-01-04",
+      "time": "17:15",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "27",
+      "home_team": "Toroslar Belediye Spor Kulübü U16",
+      "away_team": "Yenişehir Gençlerbirliği Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20270104-061",
+      "city": "Mersin",
+      "date": "2027-01-04",
+      "time": "19:00",
+      "hall": "Mersinli Ahmet S.S.",
+      "category": "Yıldız Kızlar Süper Lig",
+      "age_group": "Yıldız",
+      "gender": "Kız",
+      "group": "A Grubu",
+      "match_no": "28",
+      "home_team": "Tarsus Akkaya Spor Kulübü U16",
+      "away_team": "Alsancak Spor Kulübü U16",
+      "score": "- : -",
+      "home_score": null,
+      "away_score": null,
+      "set_scores": [],
+      "status": "upcoming",
+      "volleybox": {
+        "synced": false,
+        "match_id": null,
+        "url": null,
+        "host_name": null,
+        "guest_name": null,
+        "score": null,
+        "has_score": false,
+        "vb_date": null,
+        "vb_time": null,
+        "vb_hall": null,
+        "discrepancy": {
+          "has_diff": false
+        }
+      }
+    },
+    {
+      "id": "mersin-20270106-062",
       "city": "Mersin",
       "date": "2027-01-06",
       "time": "17:15",
@@ -2931,7 +2999,7 @@
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "A Grubu",
-      "match_no": "27",
+      "match_no": "29",
       "home_team": "Yenişehir Gençlerbirliği Spor Kulübü - B U16",
       "away_team": "MEV Toros Spor Kulübü U16",
       "score": "- : -",
@@ -2940,23 +3008,30 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "447334",
+        "url": "https://women.volleybox.net/tr/yenisehir-genclerbirligi-spor-kulubu-b-u16-mev-toros-spor-kulubu-u16-c447334",
+        "host_name": "Yenişehir Gençlerbirliği Spor Kulübü - B U16",
+        "guest_name": "MEV Toros Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-06",
+        "vb_time": "17:15",
+        "vb_hall": "Mersinli Ahmet Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-06",
+          "vb_time": "17:15",
+          "vb_hall": "Mersinli Ahmet Spor Salonu",
+          "details": null
         }
       }
     },
     {
-      "id": "mersin-20270107-061",
+      "id": "mersin-20270107-063",
       "city": "Mersin",
       "date": "2027-01-07",
       "time": "19:00",
@@ -2965,7 +3040,7 @@
       "age_group": "Yıldız",
       "gender": "Kız",
       "group": "A Grubu",
-      "match_no": "28",
+      "match_no": "30",
       "home_team": "Yenişehir Gençlerbirliği Spor Kulübü U16",
       "away_team": "Mersin İhtisas Spor Kulübü U16",
       "score": "- : -",
@@ -2974,25 +3049,32 @@
       "set_scores": [],
       "status": "upcoming",
       "volleybox": {
-        "synced": false,
-        "match_id": null,
-        "url": null,
-        "host_name": null,
-        "guest_name": null,
+        "synced": true,
+        "match_id": "447333",
+        "url": "https://women.volleybox.net/tr/yenisehir-genclerbirligi-spor-kulubu-u16-mersin-htisas-spor-kulubu-u16-c447333",
+        "host_name": "Yenişehir Gençlerbirliği Spor Kulübü U16",
+        "guest_name": "Mersin İhtisas Spor Kulübü U16",
         "score": null,
         "has_score": false,
-        "vb_date": null,
-        "vb_time": null,
-        "vb_hall": null,
+        "vb_date": "2027-01-07",
+        "vb_time": "19:00",
+        "vb_hall": "Mersinli Ahmet Spor Salonu",
         "discrepancy": {
-          "has_diff": false
+          "has_diff": false,
+          "date_diff": false,
+          "time_diff": false,
+          "hall_diff": false,
+          "vb_date": "2027-01-07",
+          "vb_time": "19:00",
+          "vb_hall": "Mersinli Ahmet Spor Salonu",
+          "details": null
         }
       }
     }
   ],
-  "last_attempt_at": "2026-12-29T09:10:38.374961+00:00",
-  "last_success_at": "2026-12-29T09:10:38.374961+00:00",
-  "content_changed_at": "2026-12-29T09:10:38.374961+00:00",
-  "volleybox_synced_matches": 59,
-  "volleybox_sync_updated_at": "2026-12-29T12:26:20.777036"
+  "last_attempt_at": "2026-12-29T11:13:39.087554+00:00",
+  "last_success_at": "2026-12-29T11:13:39.087554+00:00",
+  "content_changed_at": "2026-12-29T11:13:39.087554+00:00",
+  "volleybox_synced_matches": 61,
+  "volleybox_sync_updated_at": "2026-12-29T14:29:47.637954"
 }

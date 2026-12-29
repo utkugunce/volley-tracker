@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:10:35.797157+03:00",
+  "updated_at": "2026-12-29T14:13:35.463482+03:00",
   "city": "Gaziantep",
   "slug": "gaziantep",
   "title": "TVF Gaziantep Genç & Yıldız Kızlar Süper Lig",
@@ -1111,8 +1111,8 @@
         "url": "https://women.volleybox.net/tr/adrenalin-rekor-spor-kulubu-u18-merinos-sk-u18-c429104",
         "host_name": "Adrenalin Rekor Spor Kulübü U18",
         "guest_name": "Merinos SK U18",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-26",
         "vb_time": "09:30",
         "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
@@ -1156,8 +1156,8 @@
         "url": "https://women.volleybox.net/tr/antepia-spor-kulubu-u18-gaziantep-voleybol-gelisim-2023-spor-kulubu-u18-c426858",
         "host_name": "Antepia Spor Kulübü U18",
         "guest_name": "Gaziantep Voleybol Gelişim 2023 Spor Kulübü U18",
-        "score": null,
-        "has_score": false,
+        "score": "3 - 0",
+        "has_score": true,
         "vb_date": "2026-12-26",
         "vb_time": "11:00",
         "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
@@ -1201,16 +1201,16 @@
         "has_score": false,
         "vb_date": "2027-01-03",
         "vb_time": "11:00",
-        "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
+        "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
         "discrepancy": {
-          "has_diff": true,
+          "has_diff": false,
           "date_diff": false,
           "time_diff": false,
-          "hall_diff": true,
+          "hall_diff": false,
           "vb_date": "2027-01-03",
           "vb_time": "11:00",
-          "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
-          "details": "Salon Değişti (TVF: Yurt Ss / VB: Gaziantep Dumlupınar Spor Salonu)"
+          "vb_hall": "Gaziantep Üniversitesi Yurt Spor Salonu",
+          "details": null
         }
       }
     },
@@ -2550,8 +2550,8 @@
         "url": "https://women.volleybox.net/tr/gaziantep-buyuksehir-belediyespor-u16-anadolugucu-spor-kulubu-u16-c429102",
         "host_name": "Gaziantep Büyükşehir Belediyespor U16",
         "guest_name": "Anadolugücü Spor Kulübü U16",
-        "score": null,
-        "has_score": false,
+        "score": "0 - 3",
+        "has_score": true,
         "vb_date": "2026-12-27",
         "vb_time": "09:30",
         "vb_hall": "Gaziantep Dumlupınar Spor Salonu",
@@ -2568,9 +2568,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-29T09:10:35.807991+00:00",
-  "last_success_at": "2026-12-29T09:10:35.807991+00:00",
-  "content_changed_at": "2026-12-29T09:10:35.807991+00:00",
+  "last_attempt_at": "2026-12-29T11:13:35.467414+00:00",
+  "last_success_at": "2026-12-29T11:13:35.467414+00:00",
+  "content_changed_at": "2026-12-29T11:13:35.467414+00:00",
   "volleybox_synced_matches": 52,
-  "volleybox_sync_updated_at": "2026-12-29T12:25:14.604030"
+  "volleybox_sync_updated_at": "2026-12-29T14:28:40.118860"
 }
