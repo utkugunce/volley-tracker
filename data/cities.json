@@ -1,12 +1,12 @@
 {
   "updated_at": "2026-12-26T15:15:49.922583+03:00",
-  "last_attempt_at": "2026-12-29T12:28:45.314549+03:00",
+  "last_attempt_at": "2026-12-29T12:42:07.120688+03:00",
   "last_success_at": "2026-12-26T15:15:49.922583+03:00",
   "last_scan_at": "2026-12-29T12:11:21.565450+03:00",
-  "refresh_state": "partial",
+  "refresh_state": "success",
   "total_cities": 81,
   "active_cities": 53,
-  "total_matches": 3586,
+  "total_matches": 3580,
   "cities": [
     {
       "ilid": "1",
@@ -130,29 +130,13 @@
       "name": "Balıkesir",
       "slug": "balikesir",
       "url": "https://balikesir.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Önbellek: Eksik tarama (1 maç, 0 puan tablosu eksik) — Aktif (87 Maç Mevcut)",
-      "fetch_status": "cached",
-      "fetch_error": "Eksik tarama (1 maç, 0 puan tablosu eksik)",
-      "matches_count": 87,
+      "status": "Aktif (86 Maç Mevcut)",
+      "matches_count": 86,
       "standings_count": 3,
       "data_file": "data/cities/balikesir.json",
-      "incomplete": true,
-      "review": {
-        "fingerprint": "b09d65c0ce04",
-        "missing": [
-          {
-            "date": "2026-12-30",
-            "category": "Genç Kızlar Süper Lig",
-            "group": "B Grubu",
-            "home_team": "Ayvalık Gelişim Spor Kulübü U18",
-            "away_team": "Balıkesir Büyükşehir Belediyespor - B U18"
-          }
-        ],
-        "standings_lost": []
-      },
-      "last_attempt_at": "2026-12-29T12:11:21.565450+03:00",
-      "refresh_state": "partial",
-      "last_success_at": "2026-12-28T13:17:55.775311+03:00"
+      "last_attempt_at": "2026-12-29T12:42:07.120688+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-29T12:42:07.120688+03:00"
     },
     {
       "ilid": "11",
@@ -458,79 +442,26 @@
       "name": "İstanbul",
       "slug": "istanbul",
       "url": "https://istanbul.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Önbellek: Eksik tarama (1 maç, 0 puan tablosu eksik) — Aktif (299 Maç Mevcut)",
-      "fetch_status": "cached",
-      "fetch_error": "Eksik tarama (1 maç, 0 puan tablosu eksik)",
-      "matches_count": 299,
+      "status": "Aktif (298 Maç Mevcut)",
+      "matches_count": 298,
       "standings_count": 15,
       "data_file": "data/cities/istanbul.json",
-      "incomplete": true,
-      "review": {
-        "fingerprint": "ca4221b74e1c",
-        "missing": [
-          {
-            "date": "2027-01-01",
-            "category": "Yıldız Kızlar Süper Lig",
-            "group": "C Grubu",
-            "home_team": "Smaç SK U16",
-            "away_team": "Ünsped Spor Kulübü U16"
-          }
-        ],
-        "standings_lost": []
-      },
-      "last_attempt_at": "2026-12-29T12:11:21.565450+03:00",
-      "refresh_state": "partial",
-      "last_success_at": "2026-12-28T13:17:55.775311+03:00"
+      "last_attempt_at": "2026-12-29T12:41:55.092077+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-29T12:41:55.092077+03:00"
     },
     {
       "ilid": "35",
       "name": "İzmir",
       "slug": "izmir",
       "url": "https://izmir.voleyboliltemsilciligi.com/PuanDurumu",
-      "status": "Önbellek: Eksik tarama (4 maç, 0 puan tablosu eksik) — Aktif (294 Maç Mevcut)",
-      "fetch_status": "cached",
-      "fetch_error": "Eksik tarama (4 maç, 0 puan tablosu eksik)",
-      "matches_count": 294,
+      "status": "Aktif (290 Maç Mevcut)",
+      "matches_count": 290,
       "standings_count": 19,
       "data_file": "data/cities/izmir.json",
-      "incomplete": true,
-      "review": {
-        "fingerprint": "a583b2aaf080",
-        "missing": [
-          {
-            "date": "2027-01-12",
-            "category": "Genç Kızlar Süper Lig",
-            "group": "Final Grubu",
-            "home_team": "Göztepe SK U18",
-            "away_team": "Parla Voleybol Kulübü U18"
-          },
-          {
-            "date": "2027-01-12",
-            "category": "Yıldız Kızlar Süper Lig",
-            "group": "Final Grubu",
-            "home_team": "Alfa Gaziemir Voleybol Spor Kulübü U16",
-            "away_team": "Karşıyaka U16"
-          },
-          {
-            "date": "2027-01-14",
-            "category": "Yıldız Kızlar Süper Lig",
-            "group": "Final Grubu",
-            "home_team": "Göztepe SK - B U16",
-            "away_team": "Rota Koleji SK U16"
-          },
-          {
-            "date": "2027-01-15",
-            "category": "Yıldız Kızlar Süper Lig",
-            "group": "Final Grubu",
-            "home_team": "Göztepe SK - A U16",
-            "away_team": "Parla Voleybol Kulübü U16"
-          }
-        ],
-        "standings_lost": []
-      },
-      "last_attempt_at": "2026-12-29T12:11:21.565450+03:00",
-      "refresh_state": "partial",
-      "last_success_at": "2026-12-28T13:17:55.775311+03:00"
+      "last_attempt_at": "2026-12-29T12:42:02.472082+03:00",
+      "refresh_state": "success",
+      "last_success_at": "2026-12-29T12:42:02.472082+03:00"
     },
     {
       "ilid": "36",

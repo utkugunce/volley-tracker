@@ -15,5 +15,77 @@
       }
     ],
     "standings_lost": []
+  },
+  {
+    "at": "2026-12-29T12:41:55.092077+03:00",
+    "kind": "operator",
+    "city": "istanbul",
+    "reason": "Mac TVF/Volleybox'tan kaldirildi",
+    "fingerprint": "ca4221b74e1c",
+    "missing": [
+      {
+        "date": "2027-01-01",
+        "category": "Yıldız Kızlar Süper Lig",
+        "group": "C Grubu",
+        "home_team": "Smaç SK U16",
+        "away_team": "Ünsped Spor Kulübü U16"
+      }
+    ],
+    "standings_lost": []
+  },
+  {
+    "at": "2026-12-29T12:42:02.472082+03:00",
+    "kind": "operator",
+    "city": "izmir",
+    "reason": "4 mac TVF/Volleybox'tan kaldirildi",
+    "fingerprint": "a583b2aaf080",
+    "missing": [
+      {
+        "date": "2027-01-12",
+        "category": "Genç Kızlar Süper Lig",
+        "group": "Final Grubu",
+        "home_team": "Göztepe SK U18",
+        "away_team": "Parla Voleybol Kulübü U18"
+      },
+      {
+        "date": "2027-01-12",
+        "category": "Yıldız Kızlar Süper Lig",
+        "group": "Final Grubu",
+        "home_team": "Alfa Gaziemir Voleybol Spor Kulübü U16",
+        "away_team": "Karşıyaka U16"
+      },
+      {
+        "date": "2027-01-14",
+        "category": "Yıldız Kızlar Süper Lig",
+        "group": "Final Grubu",
+        "home_team": "Göztepe SK - B U16",
+        "away_team": "Rota Koleji SK U16"
+      },
+      {
+        "date": "2027-01-15",
+        "category": "Yıldız Kızlar Süper Lig",
+        "group": "Final Grubu",
+        "home_team": "Göztepe SK - A U16",
+        "away_team": "Parla Voleybol Kulübü U16"
+      }
+    ],
+    "standings_lost": []
+  },
+  {
+    "at": "2026-12-29T12:42:07.120688+03:00",
+    "kind": "operator",
+    "city": "balikesir",
+    "reason": "Mac TVF/Volleybox'tan kaldirildi",
+    "fingerprint": "b09d65c0ce04",
+    "missing": [
+      {
+        "date": "2026-12-30",
+        "category": "Genç Kızlar Süper Lig",
+        "group": "B Grubu",
+        "home_team": "Ayvalık Gelişim Spor Kulübü U18",
+        "away_team": "Balıkesir Büyükşehir Belediyespor - B U18"
+      }
+    ],
+    "standings_lost": []
   }
 ]

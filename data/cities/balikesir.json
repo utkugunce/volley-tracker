@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28T13:16:47.843989+03:00",
+  "updated_at": "2026-12-29T12:42:07.069722+03:00",
   "city": "Balıkesir",
   "slug": "balikesir",
   "title": "TVF Balıkesir Genç & Yıldız Kızlar Süper Lig",
-  "total_matches": 87,
+  "total_matches": 86,
   "source": "https://balikesir.voleyboliltemsilciligi.com",
   "filters": {
     "categories": [
@@ -138,17 +138,6 @@
       },
       {
         "rank": 4,
-        "team": "Balıkesir Büyükşehir Belediyespor - B U18",
-        "played": 0,
-        "won": 0,
-        "lost": 0,
-        "points": 0,
-        "sets_won": 0,
-        "sets_lost": 0,
-        "form": []
-      },
-      {
-        "rank": 5,
         "team": "Edremit Belediyesi Altınoluk Spor Kulübü U18",
         "played": 0,
         "won": 0,
@@ -159,7 +148,7 @@
         "form": []
       },
       {
-        "rank": 6,
+        "rank": 5,
         "team": "Kuzey Ege Gelişim Spor Kulübü U18",
         "played": 0,
         "won": 0,
@@ -375,48 +364,7 @@
       }
     },
     {
-      "id": "balikesir-20261230-004",
-      "city": "Balıkesir",
-      "date": "2026-12-30",
-      "time": "20:30",
-      "hall": "Ayvalık Ss.",
-      "category": "Genç Kızlar Süper Lig",
-      "age_group": "Genç",
-      "gender": "Kız",
-      "group": "B Grubu",
-      "match_no": "2",
-      "home_team": "Ayvalık Gelişim Spor Kulübü U18",
-      "away_team": "Balıkesir Büyükşehir Belediyespor - B U18",
-      "score": "- : -",
-      "home_score": null,
-      "away_score": null,
-      "set_scores": [],
-      "status": "upcoming",
-      "volleybox": {
-        "synced": true,
-        "match_id": "446380",
-        "url": "https://women.volleybox.net/tr/ayvalk-gelisim-spor-kulubu-u18-balkesir-buyuksehir-belediyespor-b-u18-c446380",
-        "host_name": "Ayvalık Gelişim Spor Kulübü U18",
-        "guest_name": "Balıkesir Büyükşehir Belediyespor Edremit U18",
-        "score": null,
-        "has_score": false,
-        "vb_date": "2026-12-30",
-        "vb_time": "20:30",
-        "vb_hall": "Ayvalık Spor Salonu",
-        "discrepancy": {
-          "has_diff": false,
-          "date_diff": false,
-          "time_diff": false,
-          "hall_diff": false,
-          "vb_date": "2026-12-30",
-          "vb_time": "20:30",
-          "vb_hall": "Ayvalık Spor Salonu",
-          "details": null
-        }
-      }
-    },
-    {
-      "id": "balikesir-20261003-005",
+      "id": "balikesir-20261003-004",
       "city": "Balıkesir",
       "date": "2026-10-03",
       "time": "18:30",
@@ -461,7 +409,7 @@
       }
     },
     {
-      "id": "balikesir-20261015-006",
+      "id": "balikesir-20261015-005",
       "city": "Balıkesir",
       "date": "2026-10-15",
       "time": "19:30",
@@ -506,7 +454,7 @@
       }
     },
     {
-      "id": "balikesir-20261021-007",
+      "id": "balikesir-20261021-006",
       "city": "Balıkesir",
       "date": "2026-10-21",
       "time": "18:00",
@@ -551,7 +499,7 @@
       }
     },
     {
-      "id": "balikesir-20261021-008",
+      "id": "balikesir-20261021-007",
       "city": "Balıkesir",
       "date": "2026-10-21",
       "time": "19:30",
@@ -596,7 +544,7 @@
       }
     },
     {
-      "id": "balikesir-20261023-009",
+      "id": "balikesir-20261023-008",
       "city": "Balıkesir",
       "date": "2026-10-23",
       "time": "18:00",
@@ -642,7 +590,7 @@
       }
     },
     {
-      "id": "balikesir-20261023-010",
+      "id": "balikesir-20261023-009",
       "city": "Balıkesir",
       "date": "2026-10-23",
       "time": "19:30",
@@ -687,7 +635,7 @@
       }
     },
     {
-      "id": "balikesir-20261026-011",
+      "id": "balikesir-20261026-010",
       "city": "Balıkesir",
       "date": "2026-10-26",
       "time": "18:00",
@@ -732,7 +680,7 @@
       }
     },
     {
-      "id": "balikesir-20261026-012",
+      "id": "balikesir-20261026-011",
       "city": "Balıkesir",
       "date": "2026-10-26",
       "time": "19:30",
@@ -777,7 +725,7 @@
       }
     },
     {
-      "id": "balikesir-20261029-013",
+      "id": "balikesir-20261029-012",
       "city": "Balıkesir",
       "date": "2026-10-29",
       "time": "16:00",
@@ -823,7 +771,7 @@
       }
     },
     {
-      "id": "balikesir-20261101-014",
+      "id": "balikesir-20261101-013",
       "city": "Balıkesir",
       "date": "2026-11-01",
       "time": "10:00",
@@ -869,7 +817,7 @@
       }
     },
     {
-      "id": "balikesir-20261004-015",
+      "id": "balikesir-20261004-014",
       "city": "Balıkesir",
       "date": "2026-10-04",
       "time": "17:00",
@@ -916,7 +864,7 @@
       }
     },
     {
-      "id": "balikesir-20261012-016",
+      "id": "balikesir-20261012-015",
       "city": "Balıkesir",
       "date": "2026-10-12",
       "time": "18:00",
@@ -962,7 +910,7 @@
       }
     },
     {
-      "id": "balikesir-20261013-017",
+      "id": "balikesir-20261013-016",
       "city": "Balıkesir",
       "date": "2026-10-13",
       "time": "18:00",
@@ -1007,7 +955,7 @@
       }
     },
     {
-      "id": "balikesir-20261015-018",
+      "id": "balikesir-20261015-017",
       "city": "Balıkesir",
       "date": "2026-10-15",
       "time": "18:00",
@@ -1053,7 +1001,7 @@
       }
     },
     {
-      "id": "balikesir-20261019-019",
+      "id": "balikesir-20261019-018",
       "city": "Balıkesir",
       "date": "2026-10-19",
       "time": "18:00",
@@ -1098,7 +1046,7 @@
       }
     },
     {
-      "id": "balikesir-20261022-020",
+      "id": "balikesir-20261022-019",
       "city": "Balıkesir",
       "date": "2026-10-22",
       "time": "18:00",
@@ -1143,7 +1091,7 @@
       }
     },
     {
-      "id": "balikesir-20261022-021",
+      "id": "balikesir-20261022-020",
       "city": "Balıkesir",
       "date": "2026-10-22",
       "time": "19:30",
@@ -1188,7 +1136,7 @@
       }
     },
     {
-      "id": "balikesir-20261027-022",
+      "id": "balikesir-20261027-021",
       "city": "Balıkesir",
       "date": "2026-10-27",
       "time": "18:00",
@@ -1233,7 +1181,7 @@
       }
     },
     {
-      "id": "balikesir-20261027-023",
+      "id": "balikesir-20261027-022",
       "city": "Balıkesir",
       "date": "2026-10-27",
       "time": "19:30",
@@ -1278,7 +1226,7 @@
       }
     },
     {
-      "id": "balikesir-20261029-024",
+      "id": "balikesir-20261029-023",
       "city": "Balıkesir",
       "date": "2026-10-29",
       "time": "18:00",
@@ -1323,7 +1271,7 @@
       }
     },
     {
-      "id": "balikesir-20261103-025",
+      "id": "balikesir-20261103-024",
       "city": "Balıkesir",
       "date": "2026-11-03",
       "time": "19:00",
@@ -1369,7 +1317,7 @@
       }
     },
     {
-      "id": "balikesir-20261103-026",
+      "id": "balikesir-20261103-025",
       "city": "Balıkesir",
       "date": "2026-11-03",
       "time": "19:30",
@@ -1415,7 +1363,7 @@
       }
     },
     {
-      "id": "balikesir-20261105-027",
+      "id": "balikesir-20261105-026",
       "city": "Balıkesir",
       "date": "2026-11-05",
       "time": "18:00",
@@ -1460,7 +1408,7 @@
       }
     },
     {
-      "id": "balikesir-20261105-028",
+      "id": "balikesir-20261105-027",
       "city": "Balıkesir",
       "date": "2026-11-05",
       "time": "19:30",
@@ -1505,7 +1453,7 @@
       }
     },
     {
-      "id": "balikesir-20261109-029",
+      "id": "balikesir-20261109-028",
       "city": "Balıkesir",
       "date": "2026-11-09",
       "time": "19:30",
@@ -1552,7 +1500,7 @@
       }
     },
     {
-      "id": "balikesir-20261006-030",
+      "id": "balikesir-20261006-029",
       "city": "Balıkesir",
       "date": "2026-10-06",
       "time": "19:00",
@@ -1597,7 +1545,7 @@
       }
     },
     {
-      "id": "balikesir-20261007-031",
+      "id": "balikesir-20261007-030",
       "city": "Balıkesir",
       "date": "2026-10-07",
       "time": "19:00",
@@ -1644,7 +1592,7 @@
       }
     },
     {
-      "id": "balikesir-20261007-032",
+      "id": "balikesir-20261007-031",
       "city": "Balıkesir",
       "date": "2026-10-07",
       "time": "20:30",
@@ -1689,7 +1637,7 @@
       }
     },
     {
-      "id": "balikesir-20261015-033",
+      "id": "balikesir-20261015-032",
       "city": "Balıkesir",
       "date": "2026-10-15",
       "time": "19:00",
@@ -1734,7 +1682,7 @@
       }
     },
     {
-      "id": "balikesir-20261015-034",
+      "id": "balikesir-20261015-033",
       "city": "Balıkesir",
       "date": "2026-10-15",
       "time": "20:30",
@@ -1779,7 +1727,7 @@
       }
     },
     {
-      "id": "balikesir-20261018-035",
+      "id": "balikesir-20261018-034",
       "city": "Balıkesir",
       "date": "2026-10-18",
       "time": "17:30",
@@ -1824,7 +1772,7 @@
       }
     },
     {
-      "id": "balikesir-20261021-036",
+      "id": "balikesir-20261021-035",
       "city": "Balıkesir",
       "date": "2026-10-21",
       "time": "19:00",
@@ -1870,7 +1818,7 @@
       }
     },
     {
-      "id": "balikesir-20261023-037",
+      "id": "balikesir-20261023-036",
       "city": "Balıkesir",
       "date": "2026-10-23",
       "time": "20:30",
@@ -1915,7 +1863,7 @@
       }
     },
     {
-      "id": "balikesir-20261027-038",
+      "id": "balikesir-20261027-037",
       "city": "Balıkesir",
       "date": "2026-10-27",
       "time": "19:00",
@@ -1960,7 +1908,7 @@
       }
     },
     {
-      "id": "balikesir-20261027-039",
+      "id": "balikesir-20261027-038",
       "city": "Balıkesir",
       "date": "2026-10-27",
       "time": "20:30",
@@ -2007,7 +1955,7 @@
       }
     },
     {
-      "id": "balikesir-20261103-040",
+      "id": "balikesir-20261103-039",
       "city": "Balıkesir",
       "date": "2026-11-03",
       "time": "19:00",
@@ -2052,7 +2000,7 @@
       }
     },
     {
-      "id": "balikesir-20261103-041",
+      "id": "balikesir-20261103-040",
       "city": "Balıkesir",
       "date": "2026-11-03",
       "time": "20:30",
@@ -2098,7 +2046,7 @@
       }
     },
     {
-      "id": "balikesir-20261105-042",
+      "id": "balikesir-20261105-041",
       "city": "Balıkesir",
       "date": "2026-11-05",
       "time": "19:00",
@@ -2144,7 +2092,7 @@
       }
     },
     {
-      "id": "balikesir-20261110-043",
+      "id": "balikesir-20261110-042",
       "city": "Balıkesir",
       "date": "2026-11-10",
       "time": "19:00",
@@ -2189,7 +2137,7 @@
       }
     },
     {
-      "id": "balikesir-20261110-044",
+      "id": "balikesir-20261110-043",
       "city": "Balıkesir",
       "date": "2026-11-10",
       "time": "20:30",
@@ -2234,7 +2182,7 @@
       }
     },
     {
-      "id": "balikesir-20261006-045",
+      "id": "balikesir-20261006-044",
       "city": "Balıkesir",
       "date": "2026-10-06",
       "time": "20:30",
@@ -2279,7 +2227,7 @@
       }
     },
     {
-      "id": "balikesir-20261018-046",
+      "id": "balikesir-20261018-045",
       "city": "Balıkesir",
       "date": "2026-10-18",
       "time": "16:00",
@@ -2325,7 +2273,7 @@
       }
     },
     {
-      "id": "balikesir-20261021-047",
+      "id": "balikesir-20261021-046",
       "city": "Balıkesir",
       "date": "2026-10-21",
       "time": "20:30",
@@ -2370,7 +2318,7 @@
       }
     },
     {
-      "id": "balikesir-20261023-048",
+      "id": "balikesir-20261023-047",
       "city": "Balıkesir",
       "date": "2026-10-23",
       "time": "19:00",
@@ -2416,7 +2364,7 @@
       }
     },
     {
-      "id": "balikesir-20261029-049",
+      "id": "balikesir-20261029-048",
       "city": "Balıkesir",
       "date": "2026-10-29",
       "time": "19:00",
@@ -2461,7 +2409,7 @@
       }
     },
     {
-      "id": "balikesir-20261029-050",
+      "id": "balikesir-20261029-049",
       "city": "Balıkesir",
       "date": "2026-10-29",
       "time": "20:30",
@@ -2506,7 +2454,7 @@
       }
     },
     {
-      "id": "balikesir-20261104-051",
+      "id": "balikesir-20261104-050",
       "city": "Balıkesir",
       "date": "2026-11-04",
       "time": "20:30",
@@ -2551,7 +2499,7 @@
       }
     },
     {
-      "id": "balikesir-20261105-052",
+      "id": "balikesir-20261105-051",
       "city": "Balıkesir",
       "date": "2026-11-05",
       "time": "20:30",
@@ -2596,7 +2544,7 @@
       }
     },
     {
-      "id": "balikesir-20261109-053",
+      "id": "balikesir-20261109-052",
       "city": "Balıkesir",
       "date": "2026-11-09",
       "time": "20:30",
@@ -2643,7 +2591,7 @@
       }
     },
     {
-      "id": "balikesir-20261115-054",
+      "id": "balikesir-20261115-053",
       "city": "Balıkesir",
       "date": "2026-11-15",
       "time": "18:00",
@@ -2689,7 +2637,7 @@
       }
     },
     {
-      "id": "balikesir-20261005-055",
+      "id": "balikesir-20261005-054",
       "city": "Balıkesir",
       "date": "2026-10-05",
       "time": "19:00",
@@ -2735,7 +2683,7 @@
       }
     },
     {
-      "id": "balikesir-20261005-056",
+      "id": "balikesir-20261005-055",
       "city": "Balıkesir",
       "date": "2026-10-05",
       "time": "20:30",
@@ -2780,7 +2728,7 @@
       }
     },
     {
-      "id": "balikesir-20261007-057",
+      "id": "balikesir-20261007-056",
       "city": "Balıkesir",
       "date": "2026-10-07",
       "time": "19:00",
@@ -2826,7 +2774,7 @@
       }
     },
     {
-      "id": "balikesir-20261007-058",
+      "id": "balikesir-20261007-057",
       "city": "Balıkesir",
       "date": "2026-10-07",
       "time": "20:30",
@@ -2871,7 +2819,7 @@
       }
     },
     {
-      "id": "balikesir-20261013-059",
+      "id": "balikesir-20261013-058",
       "city": "Balıkesir",
       "date": "2026-10-13",
       "time": "19:00",
@@ -2916,7 +2864,7 @@
       }
     },
     {
-      "id": "balikesir-20261014-060",
+      "id": "balikesir-20261014-059",
       "city": "Balıkesir",
       "date": "2026-10-14",
       "time": "19:00",
@@ -2961,7 +2909,7 @@
       }
     },
     {
-      "id": "balikesir-20261015-061",
+      "id": "balikesir-20261015-060",
       "city": "Balıkesir",
       "date": "2026-10-15",
       "time": "19:00",
@@ -3006,7 +2954,7 @@
       }
     },
     {
-      "id": "balikesir-20261019-062",
+      "id": "balikesir-20261019-061",
       "city": "Balıkesir",
       "date": "2026-10-19",
       "time": "19:00",
@@ -3052,7 +3000,7 @@
       }
     },
     {
-      "id": "balikesir-20261021-063",
+      "id": "balikesir-20261021-062",
       "city": "Balıkesir",
       "date": "2026-10-21",
       "time": "19:00",
@@ -3098,7 +3046,7 @@
       }
     },
     {
-      "id": "balikesir-20261022-064",
+      "id": "balikesir-20261022-063",
       "city": "Balıkesir",
       "date": "2026-10-22",
       "time": "19:00",
@@ -3143,7 +3091,7 @@
       }
     },
     {
-      "id": "balikesir-20261026-065",
+      "id": "balikesir-20261026-064",
       "city": "Balıkesir",
       "date": "2026-10-26",
       "time": "19:00",
@@ -3188,7 +3136,7 @@
       }
     },
     {
-      "id": "balikesir-20261027-066",
+      "id": "balikesir-20261027-065",
       "city": "Balıkesir",
       "date": "2026-10-27",
       "time": "19:00",
@@ -3233,7 +3181,7 @@
       }
     },
     {
-      "id": "balikesir-20261029-067",
+      "id": "balikesir-20261029-066",
       "city": "Balıkesir",
       "date": "2026-10-29",
       "time": "19:00",
@@ -3278,7 +3226,7 @@
       }
     },
     {
-      "id": "balikesir-20261030-068",
+      "id": "balikesir-20261030-067",
       "city": "Balıkesir",
       "date": "2026-10-30",
       "time": "19:00",
@@ -3323,7 +3271,7 @@
       }
     },
     {
-      "id": "balikesir-20261103-069",
+      "id": "balikesir-20261103-068",
       "city": "Balıkesir",
       "date": "2026-11-03",
       "time": "19:00",
@@ -3368,7 +3316,7 @@
       }
     },
     {
-      "id": "balikesir-20261117-070",
+      "id": "balikesir-20261117-069",
       "city": "Balıkesir",
       "date": "2026-11-17",
       "time": "18:00",
@@ -3413,7 +3361,7 @@
       }
     },
     {
-      "id": "balikesir-20261117-071",
+      "id": "balikesir-20261117-070",
       "city": "Balıkesir",
       "date": "2026-11-17",
       "time": "19:30",
@@ -3458,7 +3406,7 @@
       }
     },
     {
-      "id": "balikesir-20261119-072",
+      "id": "balikesir-20261119-071",
       "city": "Balıkesir",
       "date": "2026-11-19",
       "time": "19:30",
@@ -3503,7 +3451,7 @@
       }
     },
     {
-      "id": "balikesir-20261116-073",
+      "id": "balikesir-20261116-072",
       "city": "Balıkesir",
       "date": "2026-11-16",
       "time": "16:00",
@@ -3548,7 +3496,7 @@
       }
     },
     {
-      "id": "balikesir-20261116-074",
+      "id": "balikesir-20261116-073",
       "city": "Balıkesir",
       "date": "2026-11-16",
       "time": "20:00",
@@ -3593,7 +3541,7 @@
       }
     },
     {
-      "id": "balikesir-20261119-075",
+      "id": "balikesir-20261119-074",
       "city": "Balıkesir",
       "date": "2026-11-19",
       "time": "20:30",
@@ -3638,7 +3586,7 @@
       }
     },
     {
-      "id": "balikesir-20261116-076",
+      "id": "balikesir-20261116-075",
       "city": "Balıkesir",
       "date": "2026-11-16",
       "time": "19:00",
@@ -3683,7 +3631,7 @@
       }
     },
     {
-      "id": "balikesir-20261117-077",
+      "id": "balikesir-20261117-076",
       "city": "Balıkesir",
       "date": "2026-11-17",
       "time": "20:30",
@@ -3729,7 +3677,7 @@
       }
     },
     {
-      "id": "balikesir-20261119-078",
+      "id": "balikesir-20261119-077",
       "city": "Balıkesir",
       "date": "2026-11-19",
       "time": "19:00",
@@ -3775,7 +3723,7 @@
       }
     },
     {
-      "id": "balikesir-20261211-079",
+      "id": "balikesir-20261211-078",
       "city": "Balıkesir",
       "date": "2026-12-11",
       "time": "19:30",
@@ -3820,7 +3768,7 @@
       }
     },
     {
-      "id": "balikesir-20261212-080",
+      "id": "balikesir-20261212-079",
       "city": "Balıkesir",
       "date": "2026-12-12",
       "time": "14:00",
@@ -3866,7 +3814,7 @@
       }
     },
     {
-      "id": "balikesir-20261217-081",
+      "id": "balikesir-20261217-080",
       "city": "Balıkesir",
       "date": "2026-12-17",
       "time": "18:00",
@@ -3911,7 +3859,7 @@
       }
     },
     {
-      "id": "balikesir-20261217-082",
+      "id": "balikesir-20261217-081",
       "city": "Balıkesir",
       "date": "2026-12-17",
       "time": "19:00",
@@ -3956,7 +3904,7 @@
       }
     },
     {
-      "id": "balikesir-20261220-083",
+      "id": "balikesir-20261220-082",
       "city": "Balıkesir",
       "date": "2026-12-20",
       "time": "15:30",
@@ -4002,7 +3950,7 @@
       }
     },
     {
-      "id": "balikesir-20261223-084",
+      "id": "balikesir-20261223-083",
       "city": "Balıkesir",
       "date": "2026-12-23",
       "time": "19:00",
@@ -4049,7 +3997,7 @@
       }
     },
     {
-      "id": "balikesir-20261224-085",
+      "id": "balikesir-20261224-084",
       "city": "Balıkesir",
       "date": "2026-12-24",
       "time": "20:30",
@@ -4094,7 +4042,7 @@
       }
     },
     {
-      "id": "balikesir-20261225-086",
+      "id": "balikesir-20261225-085",
       "city": "Balıkesir",
       "date": "2026-12-25",
       "time": "18:00",
@@ -4140,7 +4088,7 @@
       }
     },
     {
-      "id": "balikesir-20261225-087",
+      "id": "balikesir-20261225-086",
       "city": "Balıkesir",
       "date": "2026-12-25",
       "time": "19:30",
@@ -4185,9 +4133,9 @@
       }
     }
   ],
-  "last_attempt_at": "2026-12-28T10:16:47.853375+00:00",
-  "last_success_at": "2026-12-28T10:16:47.853375+00:00",
-  "content_changed_at": "2026-12-27T13:33:03.447318+00:00",
-  "volleybox_synced_matches": 87,
-  "volleybox_sync_updated_at": "2026-12-29T12:24:56.218209"
+  "last_attempt_at": "2026-12-29T09:42:07.074216+00:00",
+  "last_success_at": "2026-12-29T09:42:07.074216+00:00",
+  "content_changed_at": "2026-12-29T09:42:07.074216+00:00",
+  "volleybox_synced_matches": 86,
+  "volleybox_sync_updated_at": "2026-12-29T12:46:31.427601"
 }
